@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2013-05-19 14:31:47+00'
   template: aspx
   sha256: 04ac0a64b9996a826c5cc90f76d599d60e3c2f8046563d0a6a409bb5bbe3a276
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -95,10 +88,14 @@ Krenko, Mob Boss | Art by [Karl Kopinski](https://web.archive.org/web/2012062500
 
 Krenko's Command | Art by [Karl Kopinski](https://web.archive.org/web/20120625000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22karl+kopinski%22])
 
-How about now? If you haven't gotten it yet, take a look at the alley behind Krenko. See those two goblins way in the background? They're the ones from Krenko's Command! Click here to see them clearly!
+How about now? If you haven't gotten it yet, take a look at the alley behind Krenko. See those two goblins way in the background? They're the ones from Krenko's Command! <a href="#reveal-hidden1">Click here</a> to see them clearly!
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/a7/3b/a73bf67e5d40da843d96a21efab9a7c7b0b818d1a13e01a0d336d33f40478eaf.jpg) 
 
 Krenko, Mob Boss detail | Art by [Karl Kopinski](https://web.archive.org/web/20120625000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22karl+kopinski%22])
 
 Neat!
+
+</div>

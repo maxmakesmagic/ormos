@@ -435,14 +435,6 @@ render_recovery:
   labels:
   - Vigilant Martyr
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to see
-  - How about you?
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: "\n            javascript:autoCardWindow('Island')\n          "
@@ -1238,7 +1230,8 @@ Taking all of this into account, how many lands should this deck have, and what 
 </div>
 </section>
 
-Looking at our color requirements and mana curve, how many and what kind of lands should this *Mirage/Mirage/Visions* deck run? Click here to see.
+<details class="reveal">
+<summary>Looking at our color requirements and mana curve, how many and what kind of lands should this <em>Mirage/Mirage/Visions</em> deck run? Click here to see.</summary>
 
 <section class="archive-deck" data-deck>
 <h2>Mirage/Mirage/Visions</h2>
@@ -1320,6 +1313,8 @@ Looking at our color requirements and mana curve, how many and what kind of land
 This one is pretty easy. The 17 land baseline seems very applicable here, with two main colors and a splashed third. We have a *ton* of three-drops, so getting to that point is very important. However, our curve is generally low, so we don't need too many more than that. In addition, our Sea Scryer counts as a decent source, further lessening the need to go above 17. Our color requirements are pretty light, with the only double colored casting cost in Undo, which is both worth the risk and not an early game card anyway. 
 
 Quantity isn't too tough when only working with basics and the like, but of course that's one portion of the total mana package. After determining the amount of lands you need, the next step would be asking
+
+</details>
 
 ### What Type of Mana Do I Want?
 
@@ -1414,7 +1409,9 @@ Triple Guildmage and tons of card advantage is pretty impressive. The above is h
 
 > “I thought you might find it interesting, because I chose to omit a few offensive cards as I was trying to make a more controlling build. Also I think the mana may have ended up a little wrong. The decision I made at the time was that Red was my splash and I could afford to wait until I drew a Karoo to play them. I also reasoned that I really needed to draw a Forest in the early game for my green cards to mean anything. Finally, I chose to play a higher land count because I figured that my deck would win through card drawing and control... as it turns out I never missed a land drop and my hand was always full of tricks”
 
-I like Daniel's reasoning here, but I think he took it a bit too far. The deck is glutted with card advantage spells. That's fine until there are so many you just end up drawing all CA spells and not enough action. That's in addition to the fact this deck is incredibly mana hungry, with the Guildmages and Soulsworn Jury preferring open mana. Looking at this build, it's safe to say White is the most important color. White has the three 2/2s for two and the three walls, all of which let you stem off a speedy start. The Green cards are relatively unimportant; Siege Wurm is pretty late and Coiling Oracle is effective enough at any stage. The interesting thing about the Oracle is its synergy with bounce lands in general and Simic Growth Chamber in particular. You don't need to glut the deck with Islands and Forests when one Growth Chamber gets you where you need to be. That in turn allows more Plains in the deck, which is what we want anyway. Daniel submitted the deck with 3 Izzet Boilerworks, 1 Simic Growth Chamber, 4 Islands, 6 Plains, and 4 Forests. I disagree with these proportions. How about you?
+I like Daniel's reasoning here, but I think he took it a bit too far. The deck is glutted with card advantage spells. That's fine until there are so many you just end up drawing all CA spells and not enough action. That's in addition to the fact this deck is incredibly mana hungry, with the Guildmages and Soulsworn Jury preferring open mana. Looking at this build, it's safe to say White is the most important color. White has the three 2/2s for two and the three walls, all of which let you stem off a speedy start. The Green cards are relatively unimportant; Siege Wurm is pretty late and Coiling Oracle is effective enough at any stage. The interesting thing about the Oracle is its synergy with bounce lands in general and Simic Growth Chamber in particular. You don't need to glut the deck with Islands and Forests when one Growth Chamber gets you where you need to be. That in turn allows more Plains in the deck, which is what we want anyway. Daniel submitted the deck with 3 Izzet Boilerworks, 1 Simic Growth Chamber, 4 Islands, 6 Plains, and 4 Forests. I disagree with these proportions. <a href="#reveal-2">How about you?</a>
+
+<div id="reveal-2" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Daniel Minutello</h2>
@@ -1485,6 +1482,8 @@ I like Daniel's reasoning here, but I think he took it a bit too far. The deck i
 First off, the 41 card deck size had to go. Mana is tough enough without adding even more complications. Secondly, 18 is too many with four bounce lands. I'd like to see the second Growth Chamber in there with those Coiling Oracles, so we can definitely reduce the total land count. All the Blue bounce lands let us cut back on actual Islands, giving us more chances to drop a Guildmage on turn 2 or a three-mana White card on turn 3. That makes it far less likely to prevent troubling tempo loss with all the bounce lands; 11 regulars is totally fine for this deck. Daniel is totally correct he wants to keep playing lands. This is a very mana hungry deck. However, the bounce lands plus the card draw should be enough to keep the mana flowing. Keep in mind that all those bounce lands fit this deck very well. Even if we're at 16 lands total, this deck can produce an amazing 21 mana with everything in play; an upgrade from the standard 17-19 sources of most decks. 21 is one less than the total mana production of Daniel's original build, but with one less Replicate card (below) and more early drops, I think we'll be fine. 
 
 The final minor alteration was adding the Terraformer; a card I think is necessary as a beater and a fixer for this 4color special. In addition, I couldn't see justifying a turn to tap out for Train of Thought. While it would always be gigantic, mana was just too valuable for other things. The Muddle is in there as pure Transmute, giving us a late-game shot to get a quality creature or Peel From Reality. Finally, I didn't feel comfortable with that many Red cards and those few Red sources, triple Izzet Boilerworks and Terraformer notwithstanding, so the second Ogre Savant got benched. This deck doesn't need tempo-boosting cards, it just wants to stay alive as long as possible.
+
+</div>
 
 The kind of process above seems… extreme, but it is a necessity. Knowing the likelihood of how your deck progresses is great knowledge to have. Again, this requires practice and experience with the environment. Finally, we're back to the original question:
 

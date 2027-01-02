@@ -67,13 +67,6 @@ render_recovery:
   - Mortis Dogs
   - Hollow Dogs
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -89,10 +82,13 @@ Mortis Dogs | Art by [Chippy](https://web.archive.org/web/20110512000000/http://
 
 Take a look at Mortis Dogs. Really drink it in. Does it look somehow ... familiar? Here's a hint: if you started playing in the last, say, ten years or so, you missed its original appearance.
 
-Click here to see the predecessor to Mortis Dogs!
+<details class="reveal">
+<summary>Click here to see the predecessor to Mortis Dogs!</summary>
 
- ![5606](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=5606&options=) 
+![5606](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=5606&options=)
 
 ![](https://i.ormos.uk/26/a5/26a599e918b6c66f46373d183b43c038915a99864c958698f4f5f39174a0bb3a.jpg) 
 
 Hollow Dogs | Art by [Jeff Miracola](https://web.archive.org/web/20110512000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jeff+miracola%22])
+
+</details>

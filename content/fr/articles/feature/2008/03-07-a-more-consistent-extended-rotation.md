@@ -110,13 +110,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Forest')
@@ -249,8 +242,11 @@ Les détails de la rotation de l’Étendu à la sortie du prochain bloc seront 
 
 Nous n’avions pas modifié la politique de rotation de l’Étendu depuis mai 2002. Je ne dirais pas que nous ne la changerons plus jamais, mais je soupçonne que cette politique de rotation durera au moins aussi longtemps, ce qui nous amène en 2014 et au delà. Si quelqu’un a des prédictions précoces sur les decks Étendus qui seront bons en 2014, envoyez-les-moi ! 
 
-En ce qui me concerne, j’ai une prédiction précoce sur une carte qui, j’en suis presque sûr, sera très jouable dans l’Étendu de 2014. Cliquez ici pour la voir et approuver ou non : 
+<details class="reveal">
+<summary>En ce qui me concerne, j’ai une prédiction précoce sur une carte qui, j’en suis presque sûr, sera très jouable dans l’Étendu de 2014. Cliquez ici pour la voir et approuver ou non :</summary>
 
 <figure class="card-frame"><a><img alt="Forest" src="https://i.ormos.uk/3c/82/3c82f99c3217e4f6a818b4dc7cbf0a6cda64c8b88f2aead0f64131fe3ac8142a.jpg"></a></figure>
+
+</details>
 
 *Traduction Émilien Wild*

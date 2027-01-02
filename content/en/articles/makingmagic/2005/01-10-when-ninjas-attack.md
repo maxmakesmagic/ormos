@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 04:20:32+00'
   template: contentful
   sha256: 19d9b79d2d757b518c574c5942e069ebbe543237bdb73920c15e16e265568a96
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Hey look, a ninja!
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -97,9 +90,13 @@ Welcome to *Betrayers of Kamigawa* Preview Week, Week One (of two)! And I get th
 
 </div>
 
-So here's my planned schedule for today's column: First, I'll show the preview card. Then, I will hold a small question and answer panel. Sound good? Okay, on with the preview. There's not much to say before I show you the card, so I'll just have to lead off with “Hey look, a ninja!”
+So here's my planned schedule for today's column: First, I'll show the preview card. Then, I will hold a small question and answer panel. Sound good? Okay, on with the preview. There's not much to say before I show you the card, so I'll just have to lead off with “<a href="#reveal-card">Hey look, a ninja!</a>”
+
+<div id="reveal-card" data-reveal="closed">
 
 ![](https://i.ormos.uk/8e/ef/8eefb28dab00876e992323fc688ecdc7549b2904c18d3d085574784bf8d54b4b.jpg)
+
+</div>
 
 Now, I'm ready to field some questions. Yes, you at your computer eating Diet Coke and Pork Rinds.
 

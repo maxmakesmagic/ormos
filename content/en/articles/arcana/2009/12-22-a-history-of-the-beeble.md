@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2021-12-08 06:50:00+00'
   template: drupal
   sha256: 18af1f3fd1bc6c353438913b39a3439a1ffa455b8c16e1f23a7c12a6a4b62153
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Reveal Orcish Artillery's fate!
-  occurrences: 2
+render_recovery: []
 ---
 *This article originally ran on July 1, 2009.*
 
@@ -189,10 +182,18 @@ Finally, they received a delicious send-off in [Sauté](https://web.archive.org/
 
 There are exactly sixteen cards that have been in every core set from *Alpha* to *Tenth Edition*. When ***Magic** 2010* comes out, only *eight* cards will have been in every core set. Over the weeks before the ***Magic** 2010* prerelease, we'll be counting them down in this special Arcana sub-feature, giving you an "IN" or "OUT" on one card a day. Step forward, [Orcish Artillery](https://web.archive.org/web/20091222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Artillery).
 
-Reveal Orcish Artillery's fate!
+<div id="reveal-div1" data-reveal="open">
+
+<a href="#reveal-div2" data-hide="reveal-div1">Reveal Orcish Artillery's fate!</a>
 
 <table><tbody><tr><td><p>Air Elemental<br> Bog Wraith<br><b>Drudge Skeletons—IN</b><br><b>Fear—OUT</b><br><b>Giant Growth—IN</b><br> Giant Spider<br><b>Goblin King—OUT</b><br><b>Grizzly Bears—OUT</b><br><b>Howling Mine—IN</b><br><b>Nightmare—IN</b><br> Orcish Artillery<br><b>Regeneration—OUT</b><br> Rod of Ruin<br> Samite Healer<br> Scathe Zombies<br> Wrath of God</p>&#10;								</td><td><div><div><img alt="Orcish Artillery" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Orcish+Artillery"></div></div></td></tr></tbody></table>
 
-Reveal Orcish Artillery's fate! It's **OUT**! [Orcish Artillery](https://web.archive.org/web/20091222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Artillery) is out of ***Magic** 2010*!
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2">Reveal Orcish Artillery's fate!</a> It's **OUT**! [Orcish Artillery](https://web.archive.org/web/20091222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Artillery) is out of ***Magic** 2010*!
 
 <table><tbody><tr><td><p>Air Elemental<br> Bog Wraith<br><b>Drudge Skeletons—IN</b><br><b>Fear—OUT</b><br><b>Giant Growth—IN</b><br> Giant Spider<br><b>Goblin King—OUT</b><br><b>Grizzly Bears—OUT</b><br><b>Howling Mine—IN</b><br><b>Nightmare—IN</b><br><b>Orcish Artillery—OUT</b><br><b>Regeneration—OUT</b><br> Rod of Ruin<br> Samite Healer<br> Scathe Zombies<br> Wrath of God</p>&#10;								</td><td><img alt="" src="https://i.ormos.uk/51/a0/51a092496329843238fde0f6513c3e1e4e856f185bbf63ad6c4d421932884a9c.jpg"><br></td></tr></tbody></table>
+
+</div>

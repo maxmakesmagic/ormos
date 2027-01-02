@@ -50,12 +50,12 @@ archive_source:
   captured_at: '2022-06-30 22:35:09+00'
   template: drupal
   sha256: eaa78dc8995dbbe377ce8694bb351d274757dff70782642853602992049317de
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
+render_recovery: []
+supplemental_sources:
+- url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1494
+  wayback_url: https://web.archive.org/web/20080503185255id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1494
+  captured_at: '2008-05-03 18:52:55+00'
+  sha256: 20426ba619f2e567dab3420fe516bb8b0c63934c9f732345dc50293b8c9c2feb
 ---
 *This article originally ran September 20, 2007*
 
@@ -67,4 +67,81 @@ The Dark Horse Comics title *Gerrard’s Quest* depicted part of the *Tempest* B
 
 Can you match these pages from the comic with the *Tempest* Block cards that show the same events?
 
-<table><tbody><tr><td><a><img alt="Click for answer" src="https://i.ormos.uk/f5/6e/f56ec8a625c5c10f204d7d0cfd851824a9e1953f7277ea45c23768df2860ea00.jpg"></a></td>&#10;			<td><a><img alt="Click for answer" src="https://i.ormos.uk/65/b8/65b846729ee5f2723c231874da668f2e6a1b4276e7895e62c58f8bd302e29418.jpg"></a></td>&#10;			<td><a><img alt="Click for answer" src="https://i.ormos.uk/7f/1a/7f1a85dc30c5146b9b99b672d265baaffbf46f8d831334e94e3c264aada7e8a7.jpg"></a></td>&#10;			<td><a><img alt="Click for answer" src="https://i.ormos.uk/2c/05/2c05e943762c13a2cdb33931389ff5cdb1f056a535daf6024dd6ece9e1a263b5.jpg"></a></td>&#10;			<td><a><img alt="Click for answer" src="https://i.ormos.uk/47/f1/47f1b824810248fc0e5a4b53f2933cc3a761de3796c1e4c73e53366f9c9f3e2b.jpg"></a></td>&#10;		</tr><tr><td colspan="5"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5"><img alt="Click for answer" src="https://i.ormos.uk/f5/6e/f56ec8a625c5c10f204d7d0cfd851824a9e1953f7277ea45c23768df2860ea00.jpg"></a></td>&#10;			<td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5"><img alt="Click for answer" src="https://i.ormos.uk/65/b8/65b846729ee5f2723c231874da668f2e6a1b4276e7895e62c58f8bd302e29418.jpg"></a></td>&#10;			<td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5"><img alt="Click for answer" src="https://i.ormos.uk/7f/1a/7f1a85dc30c5146b9b99b672d265baaffbf46f8d831334e94e3c264aada7e8a7.jpg"></a></td>&#10;			<td><a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5"><img alt="Click for answer" src="https://i.ormos.uk/2c/05/2c05e943762c13a2cdb33931389ff5cdb1f056a535daf6024dd6ece9e1a263b5.jpg"></a></td>&#10;			<td><a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4"><img alt="Click for answer" src="https://i.ormos.uk/47/f1/47f1b824810248fc0e5a4b53f2933cc3a761de3796c1e4c73e53366f9c9f3e2b.jpg"></a></td>&#10;		</tr><tr><td colspan="5"></td>&#10;		</tr></tbody></table>
+
+<div id="reveal-div1" data-reveal="closed">
+
+![](https://i.ormos.uk/0e/d7/0ed7a6c33a1f18dbbafeb02fe3148ddf4d7efec133006059c3671606ffea527d.jpg)
+
+That looks like the *Predator* grappling the *Weatherlight*. Look familiar?
+
+<details class="reveal">
+<summary>Click here.</summary>
+
+<figure class="card-frame"><a><img alt="Gerrard's Battle Cry" src="https://i.ormos.uk/6b/43/6b43fe0a39f364329e5ea1e4014398b2b243dfbc32779658c9cc281d24d8973c.jpg"></a></figure>
+
+</details>
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+![](https://i.ormos.uk/36/8d/368d1555b6dc9ded79eae7b65e9caf52cf8a590cf7f751c5c525ff2dba6adada.jpg)
+
+Ahhh, the death of Vhati *il*-Dal at the hands of Commander Greven *il*-Vec. Do you recognize the card?
+
+<details class="reveal">
+<summary>Click here.</summary>
+
+<figure class="card-frame"><a><img alt="Diabolic Edict" src="https://i.ormos.uk/5a/29/5a29e9c475b8b5d860e92a3749dfeaff0e0b7590e98ac03339029b3ce1d46624.jpg"></a></figure>
+
+</details>
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
+
+![](https://i.ormos.uk/02/51/02512415f3c7fc1ca931243570cad5d754b6a6dac93c39d0b553d7398b2c13e4.jpg)
+
+Tricky…. These events taking place in Volrath’s Stronghold seem to be shown on more than one card. Any ideas?
+
+<details class="reveal">
+<summary>Click here.</summary>
+
+<figure class="card-frame"><a><img alt="Invasion Plans" src="https://i.ormos.uk/b5/9f/b59fbb4a6b508c979a03da2a778cd79a6d7557569939127b8a62ea63c1a65be0.jpg"></a></figure>
+
+<figure class="card-frame"><a><img src="https://i.ormos.uk/88/65/88659d05cf3df9008ad84d82ae83866d18539adf6cbac4548d2bc788715fea9f.jpg"></a></figure>
+
+</details>
+
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
+
+![](https://i.ormos.uk/72/19/72195694d83614d7f3406c2334efe54703f7355012e755b19cff34282650a8d9.jpg)
+
+The noble Crovax kills the dark angel Selenia, triggering the foul curse that consumes him. It’s a familiar moment to many, but what card was it on?
+
+<details class="reveal">
+<summary>Click here.</summary>
+
+<figure class="card-frame"><a><img alt="Death Stroke" src="https://i.ormos.uk/5f/32/5f3210d5044454df6e0872765c4e6da48996089f4b4284136e83fb88924d6018.jpg"></a></figure>
+
+</details>
+
+</div>
+
+<div id="reveal-div5" data-reveal="closed">
+
+![](https://i.ormos.uk/fc/4d/fc4db4f5221ba23e0646628d2054fc89314360625e0366e7bd499b0050e26a07.jpg)
+
+Karn, Silver Golem pleads with the Sliver Queen for the pieces of the Legacy. Which card shows the results of his entreaties?
+
+<details class="reveal">
+<summary>Click here.</summary>
+
+<figure class="card-frame"><a><img alt="Change of Heart" src="https://i.ormos.uk/95/7b/957b0cfab3411a667384c60d5f3fbfa402fab267c2262db90a7c38566ea612a1.jpg"></a></figure>
+
+</details>
+
+</div>

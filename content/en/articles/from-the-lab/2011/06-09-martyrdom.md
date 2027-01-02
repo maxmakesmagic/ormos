@@ -112,13 +112,6 @@ render_recovery:
   - Seal of Doom
   - Karrthus, Tyrant of Jund
   occurrences: 53
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -145,9 +138,13 @@ That's why I've been pumped about this product ever since it was announced. Alig
 Wow, lots of rambling today! I guess I'm just excited about the whole affair. But enough dallying; I'll set up the preview card, shall I?
 
 Remember Grave Pact, one of the better multiplayer cards to ever exist? The powerful enchantment (also known as Butcher of Malakir nowadays) has wrecked many a creature-laden board. Well, my preview card is another spiritual descendant of the Pact, except a tad more widespread. And white. What?  
- Click here to see my preview card, from the "Political Puppets" deck.
+ Click <a href="#reveal-hidden1">here</a> to see my preview card, from the "Political Puppets" deck.
 
-![](https://i.ormos.uk/66/40/6640be12aba061e13301220c8afa946cf951bb58d21d30ab70750e343b0ec7d5.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/66/40/6640be12aba061e13301220c8afa946cf951bb58d21d30ab70750e343b0ec7d5.jpg)
+
+</div>
 
   
  

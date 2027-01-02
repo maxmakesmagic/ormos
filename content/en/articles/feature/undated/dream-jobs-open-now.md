@@ -51,30 +51,22 @@ archive_source:
   captured_at: '2007-10-10 01:51:30+00'
   template: classic_asp
   sha256: aeaf1ef75692ac519d26c37821117564cfcff939032705e745b65b6188b8c6ee
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Lead Software Development Engineer
-  - Art Director – Worldbuilding
-  - UI Specialist
-  - Sr. Game Designer
-  occurrences: 4
+render_recovery: []
 ---
 * * *
 
 ![](https://i.ormos.uk/a6/0b/a60bbbabe7a8aea758a9ca93542c564e56e292c4bf4126a6ef42c8980e219b04.gif)If you've ever dreamed of a job in the game industry working at Wizards of the Coast, this may be your best chance to make that dream a reality. Wizards of the Coast is currently seeking applications for a number of positions. As part of our ongoing digital initiative, we are particularly looking for qualified applicants for the following positions.
 
-*   Lead Software Development Engineer
-*   Art Director – Worldbuilding
-*   UI Specialist
-*   Sr. Game Designer
+*   <a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4">Lead Software Development Engineer</a>
+*   <a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4">Art Director – Worldbuilding</a>
+*   <a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4">UI Specialist</a>
+*   <a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3">Sr. Game Designer</a>
 
 Click any of those to see a job description below, and make sure to check [](https://web.archive.org/web/20071010015130/http://www.wizards.com/jobs)[www.wizards.com/jobs](https://web.archive.org/web/20071010015130/http://www.wizards.com/jobs) to see all of our current openings and get your application in. 
 
 Why us? Because we offer competitive salaries, a great benefits package, and the excitement of working in a creative organization. But the best part of working here is that most of us think selling games that bring hours of enjoyment to millions around the globe is an inherently cool way to earn a living. 
+
+<div id="reveal-div1" data-reveal="closed">
 
 **Lead Software Development Engineer**
 
@@ -106,6 +98,10 @@ QUALIFICATIONS:
 Note: Only local candidates need apply. There is no relocation assistance available for this position.
 
 Applications must be submitted online. To apply online, click on the following link: [www.wizards.com/jobs](https://web.archive.org/web/20071010015130/http://www.wizards.com/jobs)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 **Art Director – Worldbuilding**
 
@@ -140,6 +136,10 @@ Samples of work should be provided to support your application either through we
 
 Applications must be submitted online. To apply online, click on the following link: [www.wizards.com/jobs](https://web.archive.org/web/20071010015130/http://www.wizards.com/jobs)
 
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
+
 **User Interface Specialist**
 
 Wizards of the Coast is seeking a creative, results-oriented UI Specialist with at least 7 years of experience in game application and interaction design, with solid understanding of user interface engineering, conceptual design, information architecture, navigation, content presentation, layout and wire-framing. This role requires a creative, logical, problem solver who can create easy-to-use and compelling game application features. The chosen individual will be responsible for the entire user experience interface for all new digital games of Wizards. 
@@ -159,6 +159,10 @@ JOB DUTIES & QUALIFICATIONS
 Note: Only local candidates need apply. There is no relocation assistance available for this position.
 
 Applications must be submitted online. To apply online, click on the following link: [www.wizards.com/jobs](https://web.archive.org/web/20071010015130/http://www.wizards.com/jobs)
+
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
 
 **Senior Game Designer** 
 
@@ -203,3 +207,5 @@ Development at Wizards of the Coast is about game design tuning not engineering.
  Substantial experience with electronic entertainment and online products is necessary.
 
 Applications must be submitted online. To apply online, click on the following link: [www.wizards.com/jobs](https://web.archive.org/web/20071010015130/http://www.wizards.com/jobs)
+
+</div>

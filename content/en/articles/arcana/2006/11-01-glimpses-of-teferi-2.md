@@ -77,13 +77,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Reveal answer
-  occurrences: 5
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Disrupt','IN')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -143,47 +136,62 @@ Can you name these cards by their Teferi-involving art?
 ![Disrupt_640](https://i.ormos.uk/fe/2d/fe2d3bad383a3aa6ee288621fc5ff404578ce481564e8ee3c2a10f0d5b8d71b6.jpg)  
  *Art by Paolo Parente* 
 
-Reveal answer 
+<details class="reveal">
+<summary>Reveal answer</summary>
 
- ![](https://i.ormos.uk/33/da/33dae2f88b0b66e120c1e6d9718349d3e35576cace471308f7cc35c525ea7520.jpg) 
+![](https://i.ormos.uk/33/da/33dae2f88b0b66e120c1e6d9718349d3e35576cace471308f7cc35c525ea7520.jpg)
 
 Teferi and Urza team up to close the Phyrexian portal on Disrupt.
+
+</details>
 
 ![Spite_640](https://i.ormos.uk/f3/bf/f3bf77221e6cd24fc110cc825442c2984b89cf87384129dfedeb18e2bcd323f6.jpg)  
  *Art by David Martin* 
 
-Reveal answer 
+<details class="reveal">
+<summary>Reveal answer</summary>
 
- ![](https://i.ormos.uk/7c/c4/7cc4fd3333ecf87addced9dccd0565f5b860604c529fddea8472d95b7ad5eaf2.jpg) 
+![](https://i.ormos.uk/7c/c4/7cc4fd3333ecf87addced9dccd0565f5b860604c529fddea8472d95b7ad5eaf2.jpg)
 
 Teferi counters a spell on the “Spite” half of Spite // Malice.
+
+</details>
 
 ![Slow_Motion_640](https://i.ormos.uk/11/b2/11b2bc5c43e17d2da5bfc1ad4b5434547f6f6eff5e91f083c4e479d83fcbf9f6.jpg)  
  *Art by Todd Lockwood* 
 
-Reveal answer 
+<details class="reveal">
+<summary>Reveal answer</summary>
 
- ![](https://i.ormos.uk/6b/1f/6b1fbaa479b375308e3b088e348a4c220f06f14b560fda2d33f3966628c3f4d6.jpg) 
+![](https://i.ormos.uk/6b/1f/6b1fbaa479b375308e3b088e348a4c220f06f14b560fda2d33f3966628c3f4d6.jpg)
 
 Yep, that’s Teferi in there. In this scene, the artificer Jhoira looks on as Teferi becomes trapped in a “slow time” bubble, as seen on Slow Motion.
+
+</details>
 
 ![Wash_Out_640](https://i.ormos.uk/45/d0/45d07797ef8bfb17685b0ca2ee7beab4619fa32f3f59e8092a71496d4ca1c6d8.jpg)  
  *Art by Matthew D. Wilson* 
 
-Reveal answer 
+<details class="reveal">
+<summary>Reveal answer</summary>
 
- ![](https://i.ormos.uk/c1/26/c126690ba06de6bd40f615e4869d562499993b5278ebd70e056847c50ba54151.jpg) 
+![](https://i.ormos.uk/c1/26/c126690ba06de6bd40f615e4869d562499993b5278ebd70e056847c50ba54151.jpg)
 
 Teferi “washes out” some kavu. See him in the background on the left?
+
+</details>
 
 ![Confiscate_640](https://i.ormos.uk/ad/0f/ad0f4490dc7b13d7fc0128621c33e4351e0597f8ede5520f07d4f254049bbeca.jpg)  
  *Art by Adam Rex* 
 
-Reveal answer 
+<details class="reveal">
+<summary>Reveal answer</summary>
 
- ![](https://i.ormos.uk/da/dc/dadc480282beac67660df848a4ec14ad7cc5bfbf43339052b6c0b9f82ebea2a9.jpg) 
+![](https://i.ormos.uk/da/dc/dadc480282beac67660df848a4ec14ad7cc5bfbf43339052b6c0b9f82ebea2a9.jpg)
 
 Teferi at age 10! Teferi’s the mischievous student on the left, getting reprimanded by his teacher. He was always a plucky lad.
+
+</details>
 
 And then there’s Teferi today, after the events of *Time Spiral*:
 

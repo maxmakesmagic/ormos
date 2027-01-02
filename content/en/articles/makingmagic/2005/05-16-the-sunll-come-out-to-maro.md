@@ -91,13 +91,6 @@ render_recovery:
   labels:
   - Maro
   occurrences: 10
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here.
-  occurrences: 1
 ---
 * * *
 
@@ -189,9 +182,12 @@ One last quick aside before I show you the card. The development team (once agai
 
 Having written “Making **Magic**” for over three years has taught me to be able to sense what my readers want. Right now I'm getting: For the love of god, show us the preview card! Always wanting to please, here you go. I present the Black Maro:
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![](https://i.ormos.uk/59/79/59793f6a1ef17bfb31451f7a726e79bd5d77bdc428b28821e466342242551c7d.jpg)
+
+</details>
 
 Not too shabby, huh? Even by the high standards set by Maro. (I mean the card, not me. Eh, I mean me too.) I hope you all have a chance to enjoy it in action.
 

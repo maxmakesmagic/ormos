@@ -68,13 +68,6 @@ render_recovery:
   labels:
   - Swamp
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Vindicate')
@@ -130,9 +123,12 @@ Donc, lorsque la vision qu’avaient les créateurs des épouvantails se solidif
 
 Pendant ce temps, le cycle des cartes hybrides monochromes (telles qu’Implorer la reine, qui coûte ![Two or Black Mana](http://www.wizards.com/images/Symbols/Symbol_2B_mana.gif)![Two or Black Mana](http://www.wizards.com/images/Symbols/Symbol_2B_mana.gif)![Two or Black Mana](http://www.wizards.com/images/Symbols/Symbol_2B_mana.gif)) a inspiré les concepteurs de *Sombrelande* dans leur exploration d’autres moyens d’utiliser l’hybride pour surprendre en mélangeant des coûts incolores et colorés. Mais ça n’a pas marché. Ces conceptions furent toutes rejetées car trop bizarres, trop ‘différentes juste pour faire différent’, ou trop difficiles à comprendre dans une extension déjà remplie de coûts en mana inhabituels. Oui, elles furent toutes rejetées, *sauf* la plus bizarre d’entre elles, qui se trouvait être une créature artefact. 
 
-Cliquez ici pour la voir.
+<details class="reveal">
+<summary>Cliquez ici pour la voir.</summary>
 
 ![Le Roi faucheur](https://i.ormos.uk/ec/42/ec4220e96b3262a1278bbcfdd694c40cb69dec709ae07e3ad014560df7bef5a2.jpg "Le Roi faucheur")
+
+</details>
 
 Voila quelque chose… de spécial.
 

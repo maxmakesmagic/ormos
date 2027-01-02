@@ -109,13 +109,6 @@ render_recovery:
   labels:
   - Black Lotus
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -149,6 +142,9 @@ Technically, this is part of one of the few first-turn kills in Alpha (Swamp, Bl
 
   
 
-What card could this be? Can you guess? Here's a hint: it's not a unicorn of any sort. Click here to see.
+<details class="reveal">
+<summary>What card could this be? Can you guess? Here's a hint: it's not a unicorn of any sort. Click here to see.</summary>
 
 In fact, it's the back of the card! So it could be anything. Maybe even a unicorn, which means that the hint could have been completely wrong. Sorry about that. Anyway, from now on, whenever you see an Alpha playtest card, just know that there's a unicorn on the other side.
+
+</details>

@@ -60,13 +60,6 @@ archive_source:
   template: classic_asp
   sha256: d09d9a22f2ebcb918920409e4f53a30c8249c1a95ca02f93102bfaaccceef678
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Cliquez ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Vigilance')
@@ -144,9 +137,13 @@ Les blocs de l’ère actuelle de **Magic** ont immensément bénéficié d’un
 
 Pour que cette impression de ‘Sombre Reflet’ soit complète, les concepteurs de *Sombrelande* prirent de nombreuses mécaniques de *Lorwyn* et les déformèrent en de Sombres Reflets d’elles-mêmes pour *Sombrelande*. Par exemple, le thème répandu de *Sombrelande* des marqueurs -1/-1 est, pour raccourcir, le Sombre Reflet du thème répandu des marqueurs +1/+1 de *Lorwyn*/*Lèveciel*.
 
-Mais l’équipe conceptrice de *Sombrelande* voulait pousser un cran plus loin l’impression de Sombre Reflet, recherchant une mécanique qui ne serait pas seulement le Sombre Reflet de *Lorwyn*, mais également de tout **Magic**. Ce fut Mark Gottlieb (Gestionnaire des Règles de Magic, superméchant génial, et co-développeur de *Sombrelande*) qui trouva la réponse. Cliquez ici pour la révéler. 
+Mais l’équipe conceptrice de *Sombrelande* voulait pousser un cran plus loin l’impression de Sombre Reflet, recherchant une mécanique qui ne serait pas seulement le Sombre Reflet de *Lorwyn*, mais également de tout **Magic**. Ce fut Mark Gottlieb (Gestionnaire des Règles de Magic, superméchant génial, et co-développeur de *Sombrelande*) qui trouva la réponse. <a href="#reveal-1">Cliquez ici</a> pour la révéler.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![Knacksaw Clique](https://i.ormos.uk/e2/c1/e2c1730af4948f715830b672ab94ac249f5156add69c16e1c283718a091e03b7.jpg "Knacksaw Clique")
+
+</div>
 
 *’ (![Untap](http://www.wizards.com/images/Symbols/untap.gif) est le symbole de dégagement.)’* 
 

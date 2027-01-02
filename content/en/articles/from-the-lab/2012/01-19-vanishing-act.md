@@ -146,13 +146,6 @@ render_recovery:
   - Forest
   - Sunpetal Grove
   occurrences: 118
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Ready to forcibly check multiple coins into the Æther Motel
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -170,9 +163,12 @@ Of the many cornerstones of popularized magic tricks (note the lower case in thi
 
 Translated into upper-case-style **Magic**, this guile manifests through the various cards that act as ushers for the exile zone. Momentary Blink, Turn to Mist—that kind of thing. Blink something out for a sliver of time. These cards are versatile pieces that are welcome in many strategy webs.
 
-The latest riff on this wavering ability blows off its proportion hinges. Ready to forcibly check multiple coins into the Æther Motel?
+<details class="reveal">
+<summary>The latest riff on this wavering ability blows off its proportion hinges. Ready to forcibly check multiple coins into the Æther Motel?</summary>
 
-![](https://i.ormos.uk/8b/b1/8bb1050a1ad9213f04759df32f9962cf7de32821412254a6a3ac3ae5c9efc7fb.jpg) 
+![](https://i.ormos.uk/8b/b1/8bb1050a1ad9213f04759df32f9962cf7de32821412254a6a3ac3ae5c9efc7fb.jpg)
+
+</details>
 
   
  

@@ -187,13 +187,6 @@ render_recovery:
   labels:
   - Vinelasher Kudzu
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'My pick:'
-  occurrences: 24
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Civic_Wayfinder')
@@ -1905,7 +1898,8 @@ That's what's known as a “landslide”. If that's what the people want, that's
 
 ![](https://i.ormos.uk/3c/84/3c8469f81756b3089326f188942b3ca900085a3e816e7cfceb6df474c31528e7.jpg)**Pack 1, Pick 1**: Goblin Spelunkers, Farseek, Woodwraith Strangler, Nightguard Patrol, Muddle the Mixture, Goblin Fire Fiend, Sundering Vitae, Leave No Trace, Snapping Drake, Golgari Signet, Viashino Fangtail, Spectral Searchlight, Sunhome Enforcer, Grifter's Blade, Vinelasher Kudzu
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Things began on a complicated note, with multiple cards at very comparable power levels. After excluding the weakest cards, the choices were reduced to five:
 
@@ -1925,21 +1919,27 @@ For me, this pick came down to either Snapping Drake or Viashino Fangtail. In *R
 
 **My pick**: Viashino Fangtail
 
+</details>
+
 * * *
 
 **Pack 1, Pick 2**: Dogpile, Civic Wayfinder, Votary of the Conclave, Tidewater Minion, Sadistic Augermage, Scatter the Seeds, Shred Memory, Island, Golgari Brownscale, Compulsive Research, Svogthos, the Restless Tomb, Chant of Vitu-Ghazi, Duskmantle, House of Shadow, Autochthon Wurm
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 This one was pretty easy. Civic Wayfinder is a very fine card, but it's no Compulsive Research. I look forward to drafting Izzet whenever possible; this seemed like a good time to start. The presence of another quality Green card in the pack only cemented the decision.
 
 **My pick**: Compulsive Research
 
+</details>
+
 * * *
 
 **Pack 1, Pick 3**: Terrarion, Votary of the Conclave, Drift of Phantasms, Incite Hysteria, Scatter the Seeds, Rally the Righteous, Forest, Grayscaled Gharial, Elves of Deep Shadow, Conclave Equenaut, Carven Caryatid, Carrion Howler, Bloodletter Quill
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Now this pack had some interesting cards, and I note, upon reviewing this draft, that I have may have made an error. Definitely maybe, as it were. I'll just say right now I took the Drift of Phantasms, a card that fits very nicely with control/card advantage decks. Stay alive and ping, stay alive and draw cards; these are all positive formulae. It's just that Scatter the Seeds should have been a stronger consideration. I had, so far, been passed Civic Wayfinder and two Scatters. Is it possible the player on my right is not Green, and is it further possible that could lead into a Simic situation? That's quite possible, and if it's true, that's a good place to be. Izzet is good, IzzeGruuSim is even better. Some believe R/G/U to be the strongest archetype in *Ravnica* block. I don't know if that's true, but it's certainly a contender. 
 
@@ -1947,21 +1947,27 @@ With the potential to create a strong R/G/U deck - and I'd prefer that over Conc
 
 **My pick**: Drift of Phantasms
 
+</details>
+
 * * *
 
 **Pack 1, Pick 4**: Gaze of the Gorgon, Coalhauler Swine, Benevolent Ancestor, Surveilling Sprite, Necromantic Thirst, Perplex, Dryad's Caress, Brainspoil, Mark of Eviction, Drooling Groodion, Cleansing Beam, Searing Meditation
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 I required a moment's pause, lest mine eyes deceived me, but really, that was a fourth pick Mark of Eviction. People on the backend know the havoc this innocuous-seeming card could create. Briefly, it's cheap as all get out, and continues to fit with the control/card advantage theme we're creating. The fact that it goes oh-so-nice on Izzet's “coming into play” creatures and Simic's grafty dudes is what we call sweet gravy.
 
 **My pick**: Mark of Eviction
 
+</details>
+
 * * *
 
 **Pack 1, Pick 5**: Wojek Siren, Convolute, Clinging Darkness, Bramble Elemental, Ordruun Commando, Caregiver, Drake Familiar, Thoughtpicker Witch, Auratouched Mage, Lore Broker, Hunted Dragon
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 ![](https://i.ormos.uk/2b/f6/2bf6504013d8004b8dd1faf582806cf688d77b1b01098dc3a6c6f297e781a382.jpg)
 
@@ -1973,31 +1979,40 @@ This pack has the better options of either Bramble Elemental or Auratouched Mage
 
 **My pick**: Bramble Elemental
 
+</details>
+
 * * *
 
 **Pack 1, Pick 6**: Viashino Slasher, Golgari Rot Farm, Fists of Ironwood, War-Torch Goblin, Surge of Zeal, Gate Hound, Boros Signet, Recollect, Wojek Apothecary, Golgari Germination
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 That's a very late Golgari Rot Farm, once again showing Green and Black are under-drafted. While the Rot Farm would be very likely to make the final build, regardless of what we choose for our third color, I don't believe it's the pick here. Instead, since we just finished picking up a Mark of Eviction and Bramble Elemental, Fists of Ironwood is the way to go. It works well with what we have so far and plays very nicely with Graft creatures down the road. 
 
 **My pick**: Fists of Ironwood
 
+</details>
+
 * * *
 
 **Pack 1, Pick 7**: Terraformer, Gaze of the Gorgon, War-Torch Goblin, Boros Fury-Shield, Gate Hound, Lurking Informant, Sewerdreg, Mountain, Selesnya Sagittars
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Which Blue mana fixer will it be? Terraformer is better early as a Gray Ogre with a cheap activation cost. Lurking Informant is better late, where its activation cost won't be so damaging to development. Between Compulsive Research and Bramble Elemental, our deck is looking well suited to the later game. Thus, I went with the Wizard who plays better early. Since we're packing heavy Blue, double-Green, and double-Red, Terraformer's ability could definitely be relevant. 
 
 **My pick**: Terraformer
 
+</details>
+
 * * *
 
 **Pack 1, Pick 8**: Barbarian Riftcutter, Screeching Griffin, Vedalken Entrancer, Sewerdreg, Smash, Flight of Fancy, Sell-Sword Brute, Leashling
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 <figure class="card-frame"><a><img alt="Flight of Fancy" src="https://i.ormos.uk/b2/7b/b27b7b0b9182136177804f7fdbaadb80d54663862c07bd5debb08e3f9027ffc6.jpg"></a></figure>
 
@@ -2008,6 +2023,8 @@ So I consider the Red cards in the pack still in contention.
 Of those, Riftcutter can be removed from consideration. It's not unplayable, but in *Guildpact* alone, Izzet Chronarch, Ghor-Clan Savage, and Streetbreaker Wurm all look much better in the five spot. Sell-Sword Brute is a little more intriguing, less as a damage source, but rather as a way to slow their early rush. You could make an argument for Entrancer for similar reasons, but in the end I went with Flight of Fancy, again as a boost for Bramble and Mark. Due to far different *Dissension* evaluations from the rest of the table, this ends up being the wrong pick. However, even disregarding what actually happens down the road, I think Brute is the slightly better grab. It gives my mana a little breathing room in regards to Viashino Fangtail, and it could boost up some Bloodthirst down the road. Alas, dreams of the perfect aura deck distracted. This time my pick was FoF. 
 
 **My pick**: Flight of Fancy
+
+</details>
 
 * * *
 
@@ -2069,11 +2086,14 @@ Did you know uncommons on ***Magic** Online* are typically worth 32 per tic?
 
 ![](http://www.wizards.com/magic/images/mtgcom/fcpics/limited/nw12_guildpact.jpg)**Pack 2, Pick 1**: Bloodscale Prowler, Infiltrator's Magemark, Izzet Boilerworks, Withstand, Ostiary Thrull, Runeboggle, Mourning Thrull, Cry of Contrition, Tin Street Hooligan, Lionheart Maverick, Leap of Flame, Vedalken Plotter, Revenant Patriarch, Gelectrode, Stitch in Time
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Right now, the deck looks decent, although the mana is a little shaky. Knowing that, the Boilerworks looks mighty tempting, but in the end I had to take Gelectrode. I love the card so. The fact we already have a pinger to accompany it only makes the card stronger.
 
 **My pick**: Gelectrode
+
+</details>
 
   
 
@@ -2081,7 +2101,8 @@ Right now, the deck looks decent, although the mana is a little shaky. Knowing t
 
 **Pack 2, Pick 2**: Izzet Signet, Orzhov Euthanist, Ghost Warden, Silhana Starfletcher, Pyromatics, Orzhov Basilica, Cry of Contrition, Beastmaster's Magemark, Izzet Chronarch, Skyrider Trainee, Gigadrowse, Drowned Rusalka, Predatory Focus, Spelltithe Enforcer
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 This pack is far more challenging. Reasonable picks include: Izzet Signet, Pyromatics, Silhana Starfletcher, and Izzet Chronarch. Two mana enablers and two card advantage Izzet specials. The first card I dismissed was Izzet Chronarch. While it's excellent, we don't as yet have the cards to make it the ideal pick here. Only Mark of Eviction and Compulsive Research fit that bill. I can also cut Izzet Signet at this point. If you want a fixer, Silhana Starfletcher just does the job better. 
 
@@ -2089,65 +2110,85 @@ The decision between Pyromatics and Starfletcher turned out to be very close. Th
 
 **My pick**: Silhana Starfletcher
 
+</details>
+
 * * *
 
 **Pack 2, Pick 3**: Gruul Scrapper, Pyromatics, Infiltrator's Magemark, Absolver Thrull, Train of Thought, Beastmaster's Magemark, Wild Cantor, Poisonbelly Ogre, Guardian's Magemark, Crash Landing, Order of the Stars, Aetherplasm, Culling Sun
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 As much as I love Train of Thought, between Compulsive Research and Flight of Fancy, we're doing alright in the card-draw department. The arguments for Pyromatics remain valid, and this time there's no mana fixer to tempt us away. If there was a Gruul Turf in the pack, it might have been close, but that wasn't an option this time. Wait though, Wild Cantor makes mana! Every mana!
 
 **My pick**: Pyromatics
 
+</details>
+
 * * *
 
 **Pack 2, Pick 4**: Leap of Flame, Benediction of Moons, Silhana Ledgewalker, Mourning Thrull, Train of Thought, Restless Bones, Orzhov Signet, Steamcore Weird, Shrieking Grotesque, Orzhova, the Church of Deals, Skarrgan Skybreaker, Drowned Rusalka
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 The decision of either Steamcore Weird or Skarrgan Skybreaker was actually fairly difficult. Everyone respects Streamcore Weird, but the Skybreaker seems to fly under a lot of radars. This card is excellent, being one of the best late game cards a deck could hope for. Bloodthirst isn't even necessary, although clearly it helps. There was a fair amount of debate, but in the end I was just more interested in making it to the late game than dominating it. Those card advantage spells should help break open any kind of parity situation. In addition, Steamcore's two points plays well alongside Fangtail and Gelectrode, working together to take down a bigger monster. It's not as splashy as the Skybreaker, but Steamcore simply fit the deck better.
 
 **My pick**: Steamcore Weird
 
+</details>
+
 * * *
 
 **Pack 2, Pick 5**: Orzhov Basilica, Bloodscale Prowler, Ghost Warden, Fencer's Magemark, Skarrgan Pit-Skulk, Lionheart Maverick, Burning-Tree Bloodscale, Crystal Seer, Cryptwailing, Izzet Guildmage, Mizzium Transreliquat
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Those Basilicas are really flying around the table, perhaps indicating I didn't cut Red as well as I would have liked. Oh well, there's a more pressing decision at hand - another power versus consistency pick. Both Bloodthirst creatures are quite strong, whereas the Guildmage was simply a vanilla 2/2 for two. I ended up picking the Guildmage, to make the mana and early game situation a little more bearable. However, looking back I believe the Bloodscale Prowler would have been the better pick. The mana for Prowler is almost as soft as the Guildmage, but it enjoys far more board presence. It fits in particularly well with the pingers and Fists of Ironwood, as well as interacting nicely with the Graft effects of *Dissension*. Definitely an error but hey, you're not the only one learning from these walkthroughs.
 
 **My pick**: Izzet Guildmage
 
+</details>
+
 * * *
 
 **Pack 2, Pick 6**: Beastmaster's Magemark, Wild Cantor, Poisonbelly Ogre, Guardian's Magemark, Wee Dragonauts, Torch Drake, Absolver Thrull, Izzet Signet, Smogsteed Rider, Orzhova, the Church of Deals
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 You could make an argument for a flier here, but I thought Simic would be flowing in the next pack. It's a powerful but expensive guild, and I wanted the mana to cast stuff. Izzet Signet just seemed so appropriate after an Izzet Guildmage. Interestingly, I may have picked Torch Drake here if I had taken a Bloodthirst guy in the previous pack. The ripples of one pick always resonate for the rest of the draft. It makes the draft experience so delightfully challenging. Perhaps Torch Drake would have been the wrong pick though; having zero Signets and zero bounce lands up to this point was a bit frightening. Izzet Signet does play very well with the deck, equating an extra point of damage off Pyromatics, even in the late game. 
 
 **My pick**: Izzet Signet
 
+</details>
+
 * * *
 
 **Pack 2, Pick 7**: Wee Dragonauts, Runeboggle, Gruul Nodorog, Fencer's Magemark, Poisonbelly Ogre, Gruul Turf, Ostiary Thrull, Souls of the Faultless, Exhumer Thrull
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Oh happy day, a bounce land to call my own. That's an awfully late Exhumer Thrull, confirming the dearth of Black players, but it's far too late to dip my toe now. Gruul Turf, welcome home.
 
 **My pick**: Gruul Turf
 
+</details>
+
 * * *
 
 **Pack 2, Pick 8**: Runeboggle, Gruul Nodorog, Fencer's Magemark, Benediction of Moons, Infiltrator's Magemark, Withstand, Schismotivate, Vedalken Plotter
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 I reflected, why are the bounce lands so ephemeral? Are the packs unusually light, or are the players simply taking them higher? If it's the latter, the bounce lands will continue to go missing. Well if we can't have our own, we may as well steal theirs. No lie, I knew for a fact Vedalken Plotter was going to be a starter, and furthermore, I was excited to have it! 
 
 **My pick**: Vedalken Plotter
+
+</details>
 
 * * *
 
@@ -2209,7 +2250,8 @@ I suppose the Magemark is slightly more dangerous.
 
 ![](https://i.ormos.uk/74/23/7423757fd32cbec88f77267ec7830acacace03a4400b08b88ecb425279809431.jpg)**Pack 3, Pick 1**: Carom, Rakdos Signet, Rakdos Ickspitter, Ogre Gatecrasher, Ocular Halo, Gobhobbler Rats, Delirium Skeins, Sporeback Troll, Valor Made Real, Enigma Eidolon, Shielding Plax, Patagia Viper, Jagged Poppet, Squealing Devil, Cytoplast Root-Kin
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 This pick was by far the most difficult and time-consuming of the draft, although clearly with some of them I should have taken longer. This one went to the flashing red screen, but I simply could not decide between Cytoplast Root-Kin and Patagia Viper. Both are four-power worth of creature with a bonus. The Root-Kin has a little more potential to do obscene things, but the Viper is certainly no slouch. 
 
@@ -2221,75 +2263,98 @@ Really, Patagia Viper is the pick here for two reasons. One is that it's far eas
 
 **My erroneous pick**: Cytoplast Root-Kin
 
+</details>
+
 * * *
 
 **Pack 3, Pick 2**: Entropic Eidolon, Cackling Flames, Rakdos Signet, Aurora Eidolon, Azorius Chancery, Verdant Eidolon, Vision Skeins, Coiling Oracle, Whiptail Moloch, Thrive, Haazda Exonerator, Hellhole Rats, Novijen, Heart of Progress, War's Toll
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Thankfully, this one was a bit simpler. Cheap, effective removal made it a no-brainer.
 
 **My pick**: Cackling Flames
 
+</details>
+
 * * *
 
 **Pack 3, Pick 3**: Kill-Suit Cultist, Azorius First-Wing, Simic Initiate, Vision Skeins, Riot Spikes, Rakdos Signet, Aurora Eidolon, Azorius Chancery, Verdant Eidolon, Assault Zeppelid, Psychotic Fury, Vigean Intuition, Skyscribing
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Another easy one. *Guildpact* had kind of let the deck down, so we were in need of more potent monsters. Assault Zeppelid fits this description perfectly.
 
 **My pick**: Assault Zeppelid
 
+</details>
+
 * * *
 
 **Pack 3, Pick 4**: Simic Growth Chamber, Azorius Signet, Simic Ragworm, Steeling Stance, Soulsworn Jury, Enemy of the Guildpact, Utvara Scalper, Thrive, Shielding Plax, Brain Pry, Might of the Nephilim, Stormscale Anarch
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Feast or famine. We've got a *very* desirable bounce land, an effective combat trick, another combative monster, and Stormbind-in-a-box. Might of the Nephilim is darn good, but it doesn't compare to the other choices. That Growth Chamber was very tempting, but I could not pass the rare. As above, I thought the deck was lacking in the power cards. At least at this point, I knew Red was going to be heavily supported, and the Anarch has the potential to absolutely dominate games. There are times when a 2/2 for four is too small for a speedy tempo match, but whenever you're at parity and get a chance to untap with it, Stormscale Anarch simply goes nuts on creatures and/or life totals. Frankly, I was surprised to find it this late. 
 
 **My pick**: Stormscale Anarch
 
+</details>
+
 * * *
 
 **Pack 3, Pick 5**: Street Savvy, Azorius First-Wing, Writ of Passage, Vesper Ghoul, Helium Squirter, Helium Squirter (foil), Carom, Entropic Eidolon, Utopia Sprawl, Kindle the Carnage, Haazda Shield Mate
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 If I had to see two Helium Squirters, why couldn't they be over two packs? As long as we have the Root-Kin, we may as well get some grafters to play with. 
 
 **My pick**: Helium Squirter
 
+</details>
+
 * * *
 
 **Pack 3, Pick 6**: Beacon Hawk, Overrule, Utvara Scalper, Soulsworn Jury, Ogre Gatecrasher, Ocular Halo, Aurora Eidolon, Bond of Agony, Stomp and Howl, Anthem of Rakdos
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 One more aura, and it's a good one. With defenders and tokens, Halo doesn't lack for targets. In addition, more cards in hand goes nicely with the Anarch we just picked up. Ocular Halo is a nice grab this late; hopefully a Simic Ragworm will table.
 
 **My pick**: Ocular Halo
 
+</details>
+
 * * *
 
 **Pack 3, Pick 7**: Sandstorm Eidolon, Slaughterhouse Bouncer, Cytospawn Shambler, Enigma Eidolon, Valor Made Real, Nettling Curse, Kill-Suit Cultist, Ignorant Bliss, Ghost Quarter
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 **My pick**: Ignorant Bliss
 
 Does Ignorant Bliss look insane compared to Cytospawn Shambler? Perhaps, but consider: I was woefully short on mana acceleration. I had Stormscale Anarch, a card that gets better the more lands you hold onto. I was loaded to the brim with four-casting cost cards already, making a seven mana creature seem rather greedy. Finally, Izzet Guildmage can copy it, and it duplicates a Gelectrode ping. I simply couldn't imagine a game where the Shambler would actually matter. It would either be uncastable or my creatures and card advantage spells would make it irrelevant. So, I took the cantrip instant, another way to get to the magic four mana spot.
 
+</details>
+
 * * *
 
 **Pack 3, Pick 8**: Whiptail Moloch, Writ of Passage, Haazda Exonerator, Delirium Skeins, Aurora Eidolon, Entropic Eidolon, Novijen, Heart of Progress, Supply // Demand
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Two uncastable Eidolons, an uncastable split card and a land that, while it fits the colors, actually does nothing in this color-intensive deck. That's pretty much a blank pack, although again I took the card that had a teeny-tiny chance of making the final build.
 
 **My pick**: Novijen, Heart of Progress
+
+</details>
 
 * * *
 

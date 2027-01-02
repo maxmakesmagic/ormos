@@ -73,20 +73,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Convertible Turtle
-  - All-In Demon
-  - Gross Tonnage
-  - Kird Kitty
-  - Vortex Wurm
-  - Variance Reducer
-  - China Shop Bull
-  - Landfall Nauseator
-  occurrences: 8
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Abyssal_Persecutor')
@@ -138,55 +124,87 @@ When cards are first designed, they often have placeholder names, that just defi
 
 But sometimes a **Magic** card designer's creativity comes bubbling out in the name. There's usually some kind of joke or connection between the jokey name and the ability. So with that in mind, for how many of these *Worldwake* playtest names can you identify the final card?
 
- ![Calcite Snapper](https://i.ormos.uk/72/bd/72bdf848f49941ac9cd2e6a7df01e0a6c37f52f2f8af7aad0041275f1a573002.jpg) 
+ <div id="reveal-1" data-reveal="closed">
 
- **Convertible Turtle** 
+![Calcite Snapper](https://i.ormos.uk/72/bd/72bdf848f49941ac9cd2e6a7df01e0a6c37f52f2f8af7aad0041275f1a573002.jpg)
 
-  
-  
+</div>
 
- ![Abyssal Persecutor](https://i.ormos.uk/b6/5e/b65ee349e387620bd15937bd1d510a8c8e72427bb76919e4b67d988ff635d9ac.jpg) 
-
- **All-In Demon** 
+ **<a href="#reveal-1">Convertible Turtle</a>**
 
   
   
 
- ![Strength of the Tajuru](https://i.ormos.uk/d3/b5/d3b5de84ba4f9bea7836de57062ac0290ad32a3c8f7a3693230681a2658e4b80.jpg) 
+ <div id="reveal-2" data-reveal="closed">
 
- **Gross Tonnage** 
+![Abyssal Persecutor](https://i.ormos.uk/b6/5e/b65ee349e387620bd15937bd1d510a8c8e72427bb76919e4b67d988ff635d9ac.jpg)
 
-  
-  
+</div>
 
- ![Loam Lion](https://i.ormos.uk/33/8f/338f1c7be119a0795d49af2eda36c86327901a6516f180dd43b7b929fa854bd6.jpg) 
-
- **Kird Kitty** 
+ **<a href="#reveal-2">All-In Demon</a>**
 
   
   
 
- ![Novablast Wurm](https://i.ormos.uk/be/d9/bed9c3d6c7ae95b9bf025ff92f89b656325d34e5594974927ddefa5f03ebfbda.jpg) 
+ <div id="reveal-3" data-reveal="closed">
 
- **Vortex Wurm** 
+![Strength of the Tajuru](https://i.ormos.uk/d3/b5/d3b5de84ba4f9bea7836de57062ac0290ad32a3c8f7a3693230681a2658e4b80.jpg)
 
-  
-  
+</div>
 
- ![Quag Vampires](https://i.ormos.uk/71/48/71482a2229bec30cc4095d63c6be63b3bcdb5c3cb16c452634d45a5362295e58.jpg) 
-
- **Variance Reducer** 
+ **<a href="#reveal-3">Gross Tonnage</a>**
 
   
   
 
- ![Tuktuk Scrapper](https://i.ormos.uk/0b/70/0b70f22aaddbc247b5e3bc3147535dd91e6347c5e9b08132f8cd895be7202003.jpg) 
+ <div id="reveal-4" data-reveal="closed">
 
- **China Shop Bull** 
+![Loam Lion](https://i.ormos.uk/33/8f/338f1c7be119a0795d49af2eda36c86327901a6516f180dd43b7b929fa854bd6.jpg)
+
+</div>
+
+ **<a href="#reveal-4">Kird Kitty</a>**
 
   
   
 
- ![Caustic Crawler](https://i.ormos.uk/34/e5/34e5aa887d0c6d2d7af26f04b5eccbc4a809ba3cb89dbd5e6c345748d54d1034.jpg) 
+ <div id="reveal-5" data-reveal="closed">
 
- **Landfall Nauseator**
+![Novablast Wurm](https://i.ormos.uk/be/d9/bed9c3d6c7ae95b9bf025ff92f89b656325d34e5594974927ddefa5f03ebfbda.jpg)
+
+</div>
+
+ **<a href="#reveal-5">Vortex Wurm</a>**
+
+  
+  
+
+ <div id="reveal-6" data-reveal="closed">
+
+![Quag Vampires](https://i.ormos.uk/71/48/71482a2229bec30cc4095d63c6be63b3bcdb5c3cb16c452634d45a5362295e58.jpg)
+
+</div>
+
+ **<a href="#reveal-6">Variance Reducer</a>**
+
+  
+  
+
+ <div id="reveal-7" data-reveal="closed">
+
+![Tuktuk Scrapper](https://i.ormos.uk/0b/70/0b70f22aaddbc247b5e3bc3147535dd91e6347c5e9b08132f8cd895be7202003.jpg)
+
+</div>
+
+ **<a href="#reveal-7">China Shop Bull</a>**
+
+  
+  
+
+ <div id="reveal-8" data-reveal="closed">
+
+![Caustic Crawler](https://i.ormos.uk/34/e5/34e5aa887d0c6d2d7af26f04b5eccbc4a809ba3cb89dbd5e6c345748d54d1034.jpg)
+
+</div>
+
+ **<a href="#reveal-8">Landfall Nauseator</a>**

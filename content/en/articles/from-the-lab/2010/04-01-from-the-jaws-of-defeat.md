@@ -78,13 +78,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -155,9 +148,13 @@ Hello and welcome to Day Four of the massive *Rise of the Eldrazi* preview perio
 
 One aspect that *Rise of the Eldrazi* shares with both *Zendikar* and *Worldwake* is, obviously, the setting. If my memory serves right, the Eldrazi themselves are mega-badasses that annihilate everything in their path, and now they've put Zendikar at the top of their "Planes to Crush" list. (And if my memory serves wrong (bad memory!) I'd recommend reading the super flavorful [feature article](/en/articles/feature/2010/03-29-the-eldrazi-arisen) from this week, written by Vorthos vigilante Doug Beyer.)
 
-And that brings us to my preview card. Well, kind of. Upon my glance of the text of this card, I didn't make any immediate connections to anything Eldrazi-related. This was because my mind was already stalled on this card's first and only effect. However, when I read the art description, I understood that this card is meant to represent a completely pure "victory from the jaws of defeat" moment. Reading about art is much different than actually viewing a piece, and I'm probably just as eager to glimpse it as you all are to read it, so click here for an experience.
+And that brings us to my preview card. Well, kind of. Upon my glance of the text of this card, I didn't make any immediate connections to anything Eldrazi-related. This was because my mind was already stalled on this card's first and only effect. However, when I read the art description, I understood that this card is meant to represent a completely pure "victory from the jaws of defeat" moment. Reading about art is much different than actually viewing a piece, and I'm probably just as eager to glimpse it as you all are to read it, so click <a href="#reveal-hidden1">here</a> for an experience.
 
-![](https://i.ormos.uk/f4/48/f448a107162689fa93346e3a465470e4bcf6c08ebf24a140e7c225378ef25c3d.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/f4/48/f448a107162689fa93346e3a465470e4bcf6c08ebf24a140e7c225378ef25c3d.jpg)
+
+</div>
 
   
  

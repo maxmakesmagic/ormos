@@ -231,14 +231,6 @@ render_recovery:
   - Blood Tyrant
   - Progenitus
   occurrences: 164
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  - 'spoiler warning:'
-  occurrences: 2
 ---
 [![](https://i.ormos.uk/2c/4e/2c4e19ccd9910a0f6265ce634a01d83ad958f94fd11d043e87503fdbd3961fc2.jpg)](/en/articles/seriousfun/2009/10-27-whats-in-a-name-part-ii)
 
@@ -396,7 +388,9 @@ With this article, I decided to see how far I could stretch the premise of a col
 
 Although I'm a huge fan of Elder Dragon Highlander, I resisted writing about it in my column for a long time, because I know that not everyone is interested in a 100-card Singleton format with specialized rules. At the time I wrote this, despite several articles about it on our site and others, the popularity of EDH was mostly contained within the judge community. Since then, the format has really taken off in the wider world, and I've been more willing to write about it in my more recent columns.
 
-Note that the Sharuum deck in this article is no longer EDH-compliant, as Gifts Ungiven, Tinker, and Metalworker have since been added to the banned list. It has also gained a lot of cool stuff from recent sets, like Magister Sphinx and Sphinx of the Steel Wind. Click here to see the current list as of this writing.
+Note that the Sharuum deck in this article is no longer EDH-compliant, as Gifts Ungiven, Tinker, and Metalworker have since been added to the banned list. It has also gained a lot of cool stuff from recent sets, like Magister Sphinx and Sphinx of the Steel Wind. Click <a href="#reveal-hidden2">here</a> to see the current list as of this writing.
+
+<div id="reveal-hidden2" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Sharuum the Hegemon</h2>
@@ -523,6 +517,8 @@ Note that the Sharuum deck in this article is no longer EDH-compliant, as Gifts 
 <p><a href="http://www.wizards.com/magic/mtgdailysf60x1.dek?x=mtg/daily/sf/60&amp;decknum=1">Download Magic Online deck</a></p>
 </section>
 
+</div>
+
   
  
 
@@ -533,9 +529,13 @@ Note that the Sharuum deck in this article is no longer EDH-compliant, as Gifts 
 *Game Report* (The one where Matt is definitely up to something)  
 *Deck* (Matt's "Surprise!")
 
-My friends and I played a bit of Two-Headed Giant Constructed, specifically using decks that haven't been designed to work together to avoid shenanigans. I think this article really captures the fun of 2HG. Oh, and spoiler warning:
+My friends and I played a bit of Two-Headed Giant Constructed, specifically using decks that haven't been designed to work together to avoid shenanigans. I think this article really captures the fun of 2HG. Oh, and <a href="#reveal-hidden1">spoiler warning:</a>
 
-This is the one where Andrea and I lost to Coalition Victory. Coalition Victory! 
+<div id="reveal-hidden1" data-reveal="closed">
+
+This is the one where Andrea and I lost to Coalition Victory. Coalition Victory!
+
+</div>
 
 [**The Dragons**](/en/articles/seriousfun/2008/12-02-the-dragons)  
  *Game Report* (The one that didn't actually happen)  

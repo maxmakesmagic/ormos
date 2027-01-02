@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Progenitus
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - See the earlier card
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Relic_of_Progenitus')
@@ -95,10 +88,14 @@ As you know, Progenitus did not appear in *Shards of Alara*, but it did appear i
 
   
 
-Dramatic and iconic, yes? But it seems like we've seen that silhouette somewhere before. Almost as if a pre-*Conflux* card hinted at what Progenitus would look like. See the earlier card!
+Dramatic and iconic, yes? But it seems like we've seen that silhouette somewhere before. Almost as if a pre-*Conflux* card hinted at what Progenitus would look like. <a href="#reveal-1">See the earlier card</a>!
 
- ![Relic of Progenitus](https://i.ormos.uk/05/1e/051ef5863efe6993d0878397c1d5b821675d66da4966a474c4a3d83cb9042343.jpg) 
+ <div id="reveal-1" data-reveal="closed">
+
+![Relic of Progenitus](https://i.ormos.uk/05/1e/051ef5863efe6993d0878397c1d5b821675d66da4966a474c4a3d83cb9042343.jpg)
 
 If we blow up the art for Relic of Progenitus, you can even see what its body looks like!
 
 ![](https://i.ormos.uk/d5/4b/d54b685edddee02540d4e758510792532b27e1287515d2193888cf27a04b6965.jpg)
+
+</div>

@@ -75,13 +75,6 @@ archive_source:
   template: classic_asp
   sha256: 6dafcbe4ad36564985115364db93da79a5870c5a8a77f173c5003e1639c34da1
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - see what his card does
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Yawgmoth[s_Will')
@@ -583,11 +576,15 @@ render_recovery:
 
 <div class="drop-cap">
 
-I have an incredibly cool preview card. His name is Toshiro Umezawa, a Legendary Badass with an incredible power. For those that have already read Rei Nakazawa's [feature article](/en/articles/feature/2005/01-10-the-sting-of-betrayal) this week, you already know some of the reasons this particular character is special. Once you see what his card does, you'll have even more reason to give this guy respect!
+I have an incredibly cool preview card. His name is Toshiro Umezawa, a Legendary Badass with an incredible power. For those that have already read Rei Nakazawa's [feature article](/en/articles/feature/2005/01-10-the-sting-of-betrayal) this week, you already know some of the reasons this particular character is special. Once you <a href="#reveal-card">see what his card does</a>, you'll have even more reason to give this guy respect!
 
 </div>
 
+<div id="reveal-card" data-reveal="closed">
+
 ![](https://i.ormos.uk/03/12/03127c5fb9df0fcbffcea005aef96395d33aad2351cc739439e8af71c921ed01.jpg)
+
+</div>
 
 Of all of the preview cards that the **magicthegathering.com** columnists received, this one blew me away the most. I don't know why I got this for my preview card, but I have a hunch. Scott Johns knows me pretty well, and he knows that I've made more than a couple of decks with a favorite card that resembles Toshi:
 

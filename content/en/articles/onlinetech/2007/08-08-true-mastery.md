@@ -585,13 +585,6 @@ render_recovery:
   labels:
   - Stroke of Genius
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - card
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('High_Tide')
@@ -1451,9 +1444,13 @@ This predecessor of Boros Deck Wins also hinged on cheap aggressive creatures an
 
 I still have fond memories of the first PTQ I played in. It was – if I recall correctly – in 1999, a qualifier for Pro Tour New York. Those were the times where PTQs were just 9 rounds of Swiss, no Top 8, and the winner was sometimes decided on tiebreakers. If you registered a 59-card deck you would be disqualified; if you screwed up a step in resolving Time Spiral you would get a game loss; and heaven forbid you had a scratch on your sleeves. Penalties were much harder back then. I didn't come close to winning, but I enjoyed the tournament and posted a fine record (6-3 I think). I vowed to get better and qualify for a Pro Tour someday, which I did a year later.
 
-But the best thing about that PTQ was the deck I played. It was one of the most powerful combo decks that I have ever held in my hands. It was very resilient because it contained many counters and great card drawers, and it would never miss a land drop due to Thawing Glaciers. And it could easily generate infinite mana and combo out with Stroke of Genius. This deck was, of course, based around an innocent instant from *Fallen Empires*. The card?
+But the best thing about that PTQ was the deck I played. It was one of the most powerful combo decks that I have ever held in my hands. It was very resilient because it contained many counters and great card drawers, and it would never miss a land drop due to Thawing Glaciers. And it could easily generate infinite mana and combo out with Stroke of Genius. This deck was, of course, based around an innocent instant from *Fallen Empires*. The <a href="#reveal-1">card</a>?
+
+<div id="reveal-1" data-reveal="closed">
 
 <figure class="card-frame"><img src="https://i.ormos.uk/d8/09/d809d394bb71796eb9175dc31010f868d11882c7241673773da8876e57c74a99.jpg"></figure>
+
+</div>
 
 Yup, High Tide will also be available in *Masters Edition*!
 

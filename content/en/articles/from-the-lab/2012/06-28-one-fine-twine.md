@@ -123,13 +123,6 @@ render_recovery:
   - Mountain
   - Sulfur Falls
   occurrences: 73
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Check it out
-  occurrences: 1
 ---
 *Starting next week, From the Lab will now appear on Mondays alongside Making Magic. Be sure to check his next column out July 2! To learn more about this change [read my article from Monday](/en/articles/feature/2012/06-25-perilous-realms-and-more).* 
 
@@ -149,9 +142,12 @@ Hello and welcome back to the Lab. The site has shifted back to ***Magic** 2013*
 
 I've previewed a lot of psychotic blue spells (Infinite Reflection, Hive Mind, Laboratory Maniac) in this laboratory, a place where I essentially practice combining. The joining together of two or more forces into a thorough mix of both parts. My preview card today exists in similar company, and has stricken me so wistfully, it seems to my currently (and happily) addled brain that it encapsulates the art of combining things.
 
-I can't bear it any longer. Check it out!
+<details class="reveal">
+<summary>I can't bear it any longer. Check it out!</summary>
 
-![](https://i.ormos.uk/7c/1c/7c1c19405eb08873e3d452df49bca4db8e0ee6784769823778dfc017ba13e974.jpg) 
+![](https://i.ormos.uk/7c/1c/7c1c19405eb08873e3d452df49bca4db8e0ee6784769823778dfc017ba13e974.jpg)
+
+</details>
 
   
  

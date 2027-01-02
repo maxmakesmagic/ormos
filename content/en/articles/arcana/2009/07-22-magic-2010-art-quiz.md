@@ -70,11 +70,6 @@ archive_source:
   template: aspx
   sha256: c653429626f199f9d00b618c008d6dfb729b532ddce5dc8efa5809e5ada466d9
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Excommunicate')
@@ -122,7 +117,9 @@ Some of the art in ***Magic** 2010* is new, and some is classic art from the pre
 
 </div>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb1.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb2.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb3.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb4.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/238_thumb5.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="5">&#10;      <i>After you guess, click the images above to see the full art</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/b0/b7/b0b7bff7a052554b25560e6313d86d6fa94fe3ca9a9287ebe9d51322e9f25a0c.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/0b/e2/0be25ec3aa7dcb290fc74fda8907c648248e8b76fb207bae7844c3d99d3e3037.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/f8/b8/f8b8d3ef7f8f6d6c6e35782b606503f4f26ad29e9fcaec8bc26a1b1c8d462f16.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/4c/85/4c85c50ed9e1ce3d2bbca8bb60053deeb20ce020496e1b3eb7842d1e54a45e9d.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/75/78/757879c3a1ee50f1679900dd224faf39732d988e1ef823f7a293a497e017f9d9.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="5">&#10;      <i>After you guess, click the images above to see the full art</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+<div id="reveal-div1" data-reveal="closed">
 
 ![Excommunicate](https://i.ormos.uk/fe/a7/fea746757527a29c34c42390a44e037b87a79cd7a3dbb6be78ce8897eb5fa0f0.jpg "Excommunicate")
 
@@ -131,12 +128,20 @@ Some of the art in ***Magic** 2010* is new, and some is classic art from the pre
 
  ![Excommunicate](https://i.ormos.uk/93/2c/932c850d718db39bbbf9e782e883b3b191a384a53ee52bc9319588ad9c66d70a.jpg)
 
-![Sphinx Ambassador](http://www.wizards.com/mtg/images/daily/arcana/238_sphinxambassador.jpg "Sphinx Ambassador")
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+![Sphinx Ambassador](https://i.ormos.uk/10/0b/100bad76a46dd6576cde4f96d97fff14e547c0a2ca25824ccb0684b55c327b93.jpg "Sphinx Ambassador")
 
  *[Sphinx Ambassador](https://web.archive.org/web/20090722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+Ambassador) art by Jim Murray*\
   
 
  ![Sphinx Ambassador](https://i.ormos.uk/b1/fc/b1fcbf850f77f6d18d83ff71592ca727da0b5d7168ad5d1a583a0ace7b4fd425.jpg)
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
 
 ![Lightning Bolt](https://i.ormos.uk/1c/7a/1c7a990a3ed8235c1b7357598a608be125001ba2842f45095a7482e9a09be7b4.jpg "Lightning Bolt")
 
@@ -145,12 +150,20 @@ Some of the art in ***Magic** 2010* is new, and some is classic art from the pre
 
  ![Lightning Bolt](https://i.ormos.uk/55/78/5578357db4134219c525bf2f9afe638ed49a9c7950fe6f2259e1bd0511a5c077.jpg)
 
-![Underworld Dreams](http://www.wizards.com/mtg/images/daily/arcana/238_underworlddreams.jpg "Underworld Dreams")
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
+
+![Underworld Dreams](https://i.ormos.uk/dd/45/dd4565e49a1fcad787607d1ffcce6ec49e7d34e1bad5cd745f240e19b8d1b6fb.jpg "Underworld Dreams")
 
  *[Underworld Dreams](https://web.archive.org/web/20090722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams) art by Carl Critchlow*\
   
 
  ![Underworld Dreams](https://i.ormos.uk/17/e0/17e044abfe126eaeb822fe05267cc561836c8ee19d627a3f012fe0190c9979b8.jpg)
+
+</div>
+
+<div id="reveal-div5" data-reveal="closed">
 
 ![Runeclaw Bear](https://i.ormos.uk/dd/28/dd286de67d0ea8b17fe1397c7af3f02b2d3424831aee524062d535c102f18a90.jpg "Runeclaw Bear")
 
@@ -158,3 +171,5 @@ Some of the art in ***Magic** 2010* is new, and some is classic art from the pre
   
 
  ![Runeclaw Bear](https://i.ormos.uk/b2/66/b26655e11106ded5b4489407d4fbb502c78129c92baa2a6629a1bec10be90f5f.jpg)
+
+</div>

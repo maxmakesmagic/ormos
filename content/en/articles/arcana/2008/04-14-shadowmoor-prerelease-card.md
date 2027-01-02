@@ -77,12 +77,7 @@ archive_source:
   captured_at: '2012-02-29 18:01:48+00'
   template: aspx
   sha256: e653b33ecd5c1f9318b279609e495631d8b3ebb2e87c67f90c49368e9e893d72
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -90,10 +85,18 @@ Practically the first *Shadowmoor* card everyone saw (when they first opened the
 
 </div>
 
+<div id="reveal-div1" data-reveal="open">
+
 ![Demigod of Revenge](https://i.ormos.uk/1c/82/1c8296c87538e17a86238c67d3aa8ba917eb8f83e380b2e67e24a2b24ebe4b56.jpg)  
-![Click on the Promocorder](https://i.ormos.uk/eb/e0/ebe065eed18d35eca8c98e4261b6447d7448d06fc5a82d7858c18f1da4b3b53e.jpg)
+<a href="#reveal-div2" data-hide="reveal-div1">![Click on the Promocorder](https://i.ormos.uk/eb/e0/ebe065eed18d35eca8c98e4261b6447d7448d06fc5a82d7858c18f1da4b3b53e.jpg)</a>
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![Demigod of Revenge!](https://i.ormos.uk/7b/c1/7bc1ef0daa58d722ba4e47557e134d2e8426778be26fa998bbe2f341e4e416b7.jpg)  
-![!!!](https://i.ormos.uk/20/72/207201bdff55a8b258675abee5a9b375af6bceeb8d29e40208624fd1777ee044.jpg)
+<a href="#reveal-div1" data-hide="reveal-div2">![!!!](https://i.ormos.uk/20/72/207201bdff55a8b258675abee5a9b375af6bceeb8d29e40208624fd1777ee044.jpg)</a>
+
+</div>
 
 Yes, yes. Very impressive. But what about the *fancy* version, the one that will be given to you just for playing in a [*Shadowmoor* prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)? Click on our new and improved Promocorder to knock that thing up a few promo-notches!

@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Admonition Angel
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mayael[s_Aria')
@@ -97,9 +90,13 @@ That's lovely. We can all agree on that. And it's full of interesting aspects. F
 
 ![](http://www.wizards.com/mtg/images/daily/arcana/413_sketches.jpg) 
 
-And for another, as sharp-eyed viewers of [Worldwake: A Video Tour](http://tinyurl.com/y9xub8x) noted, the stained-glass windows on the side are references to a pair of other Steve Argyle cards. Click here to see what they are!
+And for another, as sharp-eyed viewers of [Worldwake: A Video Tour](http://tinyurl.com/y9xub8x) noted, the stained-glass windows on the side are references to a pair of other Steve Argyle cards. <a href="#reveal-1">Click here</a> to see what they are!
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <a href="https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190399">&#10;          <div>&#10;            <img src="http://www.wizards.com/mtg/images/daily/arcana/413_emeriaangel.jpg">&#10;          </div>&#10;        </a>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Mayael's Aria" src="https://i.ormos.uk/cb/5a/cb5a5d6887328d8b5f7ea02398dc8aa9cf23fc8ec34361b634e015d1582e63cd.jpg">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<div id="reveal-1" data-reveal="closed">
+
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <a href="https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190399">&#10;          <div>&#10;            <img src="https://i.ormos.uk/a6/8f/a68f4427c43234b71e916c5cd6e461dc1eeaf4e8068b58a69751a086ffee266b.jpg">&#10;          </div>&#10;        </a>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Mayael's Aria" src="https://i.ormos.uk/cb/5a/cb5a5d6887328d8b5f7ea02398dc8aa9cf23fc8ec34361b634e015d1582e63cd.jpg">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</div>
 
   
  

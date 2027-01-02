@@ -205,13 +205,6 @@ render_recovery:
   labels:
   - Liliana Vess
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 23
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Assassinate')
@@ -1602,27 +1595,34 @@ This article doesn't need much of an introduction. It's the eagerly awaited firs
 
 [![Pack 1 -- Click to enlarge](https://i.ormos.uk/d1/00/d100702b7678f3c0020dcb80b7630369a8c9b0be2742bedb01e3c0c73549e015.jpg)](https://i.ormos.uk/16/69/166984eb3a5b6a8c0d21bdcf96ce7a3927acda4afa320e39debe7a330cd21502.jpg)Surge of Thoughtweft, Mulldrifter, Weed Strangle, Mudbutton Torchrunner, Woodland Changeling, Springleaf Drum, Kithkin Healer, Springjack Knight, Heal the Scars, Inkfathom Divers, Boggart Birth Rite, Hunter of Eyeblights, Woodland Guidance, Glarewielder, Liliana Vess
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A reasonably strong pack to kick start with. Were it not for the rare, we would slam the Mulldrifter. I want to talk a little about Hunter of Eyeblights. I think it is an incredibly powerful card. Sure, he's a little slow, but he will often get the job done and in the process he'll leave you with a 3/3 body. He's kind of like an expensive Assassinate that you take an additional point of damage from. At the end of the day though, he is a removal spell that two-for-ones.
 
 Pick: Liliana Vess
 
+</details>
+
 **Pack 1, Pick 2**
 
 Kithkin Healer, Deeptread Merrow, Kithkin Daggerdare, Herbal Poultice, Avian Changeling, Warren Pilferers, Aquitect's Will, Kinsbaile Skirmisher, Spring Cleaning, Blind-Spot Giant, Giant Harbinger, Scattering Stroke, Silvergill Adept, Mad Auntie
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Lots of options here. Mad Auntie and Warren Pilferers are certainly lead contenders and are black to boot. I don't like taking a Giant Harbinger high unless I already have a Nameless Inversion or a Thundercloud Shaman. Avian Changeling is great but not a contender with the Pilferers. Silvergill Adept is a strong card; I like Merfolk and I am a fan of blue-black, even though I prefer Faeries in that colour combination. This leaves us toying between the two black cards. The Auntie is certainly a cute card, but much like Wizened Cenn, the tribe it makes you fill your deck with really is not that strong. This means we can take the more flexible, arguably more powerful Goblin.
 
 Pick: Warren Pilferers
 
+</details>
+
 **Pack 1, Pick 3**
 
 Moonglove Extract, Boggart Sprite-Chaser, Oaken Brawler, Smokebraider, Stonybrook Angler, Fertile Ground, Dawnfluke, Broken Ambitions, Nath's Buffoon, Faultgrinder, Drowner of Secrets, Treefolk Harbinger, Spinerock Knoll
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Another phenomenal pack. Before I go into the actual pick decision too much, I want to talk about the hideaway land. These cards are great and currently underrated. If you're about to pick a mediocre card for you deck instead—don't; it will probably be cut any way. These land are almost always good. They get activated in most games, giving you a free spell. Sure, several of their trigger conditions tend to require you to be winning (not Shelldock Isle, which is by far the best), but that's still fine. For example, Mosswort Bridge often gives you a free card when you are entrenched in a Silvergill Douser–induced stall. Pick these higher.
 
@@ -1634,35 +1634,46 @@ Having said all of that, we're not necessarily blue yet and I think the Extract 
 
 Pick: Moonglove Extract
 
+</details>
+
 **Pack 1, Pick 4**
 
 Pestermite, Boggart Sprite-Chaser, Thieving Sprite, Kinsbaile Balloonist, Whirlpool Whelm, Black Poplar Shaman, Shimmering Grotto, Elvish Eulogist, Giant's Ire, Lairwatch Giant, Seedguide Ash, Prowess of the Fair
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Neither Thieving Sprite nor Shimmering Grotto are powerful enough for us to stay with the black plan, so it's time to look elsewhere. Seedguide Ash is just a wrapped-up Durkwood Boars. For why I won't be picking the Kinsbaile Balloonist, read [last week's article](/en/articles/limitedinformation/2007/11-06-so-youve-first-picked-an-oblivion-ring-now-what), but on top of this both blue cards are more powerful. Whirlpool Whelm is a great trick but Pestermite is one of the better commons in the set as it does so much for so little. Untapping blockers, tapping attackers, Porting land in upkeeps, untapping Merfolk mid-combat to use their abilities again, triggering Dreamspoiler Witches, and then it attacks to boot.
 
 Pick: Pestermite
 
+</details>
+
 **Pack 1, Pick 5**
 
 Wispmare, Thieving Sprite, Hillcomber Giant, Warren-Scourge Elf, Lairwatch Giant, Spiderwig Boggart, Boggart Forager, Pollen Lullaby, Vivid Creek, Merrow Commerce, Thorn of Amethyst
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Unexciting, with the best playable being both in black and promoting any future Faerie theme.
 
 Pick: Thieving Sprite
 
+</details>
+
 **Pack 1, Pick 6**
 
 Battlewand Oak, Hurly-Burly, Plover Knights, Paperfin Rascal, Facevaulter, Hunt Down, Giant's Ire, Dawnfluke, Spellstutter Sprite, Knucklebone Witch
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The best card in this pack is the late Plover Knight. Normally I would snap up such a late colour signal as this, but I won't for several reasons. Firstly, I'm not a big fan of white, but that isn't the deciding factor here. I already have two five-drops and am likely to pick up more, and I don't want the deck to become too heavy. On top of all of this, white and black have no tribal synergy between them, meaning I won't be able to capitalize on any tribal theme. Added to all of this, there is a Spellstutter Sprite to push us into Faeries and to combo with any Dreamspoiler Witches down the line. The Paperfin Rascal never gets a shoe in as he's just pretty bad unless you really need a Merfolk.
 
 Pick: Spellstutter Sprite
+
+</details>
 
 **Pack 1, Pick 7**
 
@@ -1680,41 +1691,53 @@ Pick: Mournwhelk
 
 Springleaf Drum, Kithkin Healer, Springjack Knight, Heal the Scars, Boggart Birth Rite, Woodland Guidance, Glarewielder
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I was very tempted to cut the Glarewielder here as he is a very powerful card that generates a massive tempo swing and will often win you the game right there. However, the Springleaf Drum means I have more options to splash something if it comes my way, or to tap a Fallowsage if I'm short on playables. It keeps my options open, which is far better than cutting a card from someone who probably won't be one of your opponents.
 
 Pick: Springleaf Drum
 
+</details>
+
 **Pack 1, Pick 10**
 
 Kithkin Healer, Herbal Poultice, Aquitect's Will, Kinsbaile Skirmisher, Spring Cleaning, Scattering Stroke
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Scattering Stroke may not be the best card in the world, and when compared to the other counters in the format, it certainly pales in comparison, but sometimes you just need a counterspell, or another instant to trigger Dreamspoiler Witches. It probably won't make the final deck, but it's not the end of the world in a Faerie deck, where you often leave four mana up for a flash creature. I also sideboard it in a lot against slow decks and decks with big bombs I have no answer to.
 
 Pick: Scattering Stroke
 
+</details>
+
 **Pack 1, Pick 11**
 
 Boggart Sprite-Chaser, Oaken Brawler, Dawnfluke, Nath's Buffoon, Faultgrinder
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I was again very tempted to cut here. Lots of games in this format can drag on into the late game, meaning expensive cards seem to be the way to go. This means that Faultgrinder, a card that I see lining people's sideboards, is often good enough to maindeck. I've had lots of green decks featuring Fertile Grounds that just need a fattie to get there and Faultgrinder does that job. Having said all this, Nath's Buffoon gives me sideboarding options and, again, if there's something that's good for me, I take it rather than hurt someone else.
 
 Pick: Nath's Buffoon
 
+</details>
+
 **Pack 1, Pick 12**
 
 Boggart Sprite-Chaser, Black Poplar Shaman, Elvish Eulogist, Giant's Ire
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I don't like the Black Poplar Shaman and am happy to let it go past. In this case I cut the Boggart Sprite-Chaser because I do not want someone to my left picking up a few of these late and then dipping into my Faeries.
 
 Pick: Boggart Sprite-Chaser
+
+</details>
 
 **Pack 1, Pick 13**
 
@@ -1742,47 +1765,60 @@ Nothing too special after the first pack. We're strongly in black, blue is looki
 
 [![Pack 2 -- Click to enlarge](https://i.ormos.uk/b4/ff/b4fff455c9c33a98e1c76183c1d084d8ebca2bc80fd7e002499da4d040c706b7.jpg)](https://i.ormos.uk/ff/2d/ff2d08826b3a72c97da8efab473a460234988e4d649cca5db03856ffcb79ba55.jpg)Streambed Aquitects, Stinkdrinker Daredevil, Nameless Inversion, Battlewand Oak, Hurly-Burly, Plover Knights, Ringskipper, Hunt Down, Triclopean Sight, Nath's Buffoon, Caterwauling Boggart, Briarhorn, Thundercloud Shaman, Woodland Guidance, Thoughtseize
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is a phenomenal pack. It's worth hypothetically analyzing it as if it were the first pack. First, we'll analyze a great Constructed rare, Thoughtseize, in Limited context. I will normally play this card if I'm base black, but it's not worth picking too highly. Kind of like Distress but better. There are three good commons but we know that the Nameless Inversion is the best of the bunch, but how does it cope against the two potent uncommons, Briarhorn and Thundercloud Shaman? I'm fairly certain that both uncommons are better. The Inversion is a classic example of a great removal spell; what the uncommons offer are game swinging effects and card advantage. As a first pick, I think the Thundercloud Shaman is the more powerful of the two as Pyroclasm is pretty powerful against all the blue-based decks, and with enough synergy, it also crushes Elves. However, it's not our first pick and we are neither red or green, so we snag the Inversion.
 
 Pick: Nameless Inversion
 
+</details>
+
 **Pack 2, Pick 2**
 
 Dreamspoiler Witches, Nath's Elite, Neck Snap, Sentinels of Glen Elendra, Smokebraider, Gilt-Leaf Ambush, Black Poplar Shaman, Elvish Eulogist, Wings of Velis Vel, Caterwauling Boggart, Inner-Flame Igniter, Treefolk Harbinger, Nath of the Gilt-Leaf, Whirlpool Whelm
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The cornerstone of Faerie decks are the Dreamspoiler Witches. They amp up all of your removal, make playing counterspells even more playable, and they let the deck tick into overdrive. The Witches are better than the Sentinels of Glen Elendra, as well as the two cheap tricks. The only commons I pick above the Witches in blue-black are Silvergill Douser, Nameless Inversion, Eyeblighter's Ending, Mulldrifter, and Æthersnipe.
 
 Pick: Dreamspoiler Witches
 
+</details>
+
 **Pack 2, Pick 3**
 
 Glimmerdust Nap, Cloudcrown Oak, Oblivion Ring, Wanderer's Twig, Axegrinder Giant, Woodland Changeling, Kinsbaile Skirmisher, Lace with Moonglove, Scarred Vinebreeder, Springjack Knight, Lammastide Weave, Giant Harbinger, Thoughtweft Trio
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A disappointing pack here with no good pick. The Oblivion Ring is the obvious pick as it is the most powerful card, and if we pick up a Shimmering Grotto then we can play it and our Springleaf Drum. It is also perfectly possible that it will end up in the sideboard.
 
 Pick: Oblivion Ring
 
+</details>
+
 **Pack 2, Pick 4**
 
 Axegrinder Giant, Lignify, Quill-Slinger Boggart, Ingot Chewer, Soaring Hope, Shimmering Grotto, Judge of Currents, Lace with Moonglove, Ego Erasure, Veteran of the Depths, Vivid Marsh, Peppersmoke
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Peppersmoke or the enabling Shimmering Grotto or Vivid Marsh? The decision between the lands is pretty close. A lot of the choice is deck-dependent but after that, the temptation is to follow the rarity symbol. I think the Vivid lands are stronger unless your deck is has zero double colour-costed cards, in which case I prefer lands that come into play untapped, but as a rule of thumb, stick to the Vivid land. With that all said, I think the Peppersmoke is the stronger card in a Faerie deck and I'm not too fussed about the Oblivion Ring. Two-colour decks are way more consistent than those with a single-card splash, and I can always pick up a fixer later if I want.
 
 Pick: Peppersmoke
 
+</details>
+
 **Pack 2, Pick 5**
 
 Wanderer's Twig, Bog-Strider Ash, Mudbutton Torchrunner, Springleaf Drum, Gilt-Leaf Seer, Protective Bubble, Ingot Chewer, Amoeboid Changeling, Vivid Grove, Hunter of Eyeblights, Guardian of Cloverdell
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Some more fixers that I'm not really considering but might well wheel, and then two cards to choose between. I still love Amoeboid Changeling, but I'm beginning to think he's not that amazing in decks with little need of tribal themes. I call the deck I'm drafting a Faerie deck, but the only card that really needs multiples is Spellstutter Sprite, so I don't rate the changeling too highly right now. Plus, I already have an Amoeboid Changeling.
 
@@ -1790,25 +1826,33 @@ I've already said how much I like the Hunter, but the Faerie deck really wants t
 
 Pick: Hunter of Eyeblights
 
+</details>
+
 **Pack 2, Pick 6**
 
 Moonglove Winnower, Whirlpool Whelm, Leaf Gilder, Adder-Staff Boggart, Wispmare, Rootgrapple, Flamekin Brawler, Facevaulter, Makeshift Mannequin
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Moonglove Winnower's ideal home should be within a Faerie deck as he will hold the ground and trade with fatties that threaten to get out of control. However, the problem is that the four drop tends to be very heavy with Sentinels of Glen Elendra, Dreamspoiler Witches, Faerie Harbinger, and others that contend for the slot and are stronger. Luckily, we need take none of this into consideration because the Whirlpool Whelm is an excellent card, giving us both tempo and another card that triggers the Witches.
 
 Pick: Whirlpool Whelm
 
+</details>
+
 **Pack 2, Pick 7**
 
 Adder-Staff Boggart, Sentinels of Glen Elendra, Stinkdrinker Daredevil, Spellstutter Sprite, Spiderwig Boggart, Flamekin Brawler, Tideshaper Mystic, Ethereal Whiskergill, Glen Elendra Pranksters
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Wow, I just wanna scoop up this whole pile and forgo the rest of the pack. The Glen Elendra Pranksters can be game dominating, but we have little that combos with them and there are better cards in the pack. The Spellstutter Sprite is punching out of its weight class here. I picked the Sentinels as they are surprisingly large bodies in the faerie deck and tend to do everything the deck needs well. They mean you can leave mana open to counter, ambush attackers, trigger Witches, provide some much needed beatdown and evade Tarfire. The Ethereal Whiskergill is really, really tempting and it might have been worth taking because Faeries can fall too far behind sometimes, but I think that the Sentinels just do too much for the deck.
 
 Pick: Sentinels of Glen Elendra
+
+</details>
 
 **Pack 2, Pick 8**
 
@@ -1866,61 +1910,79 @@ Pack 2 went nicely. Plenty of cheap, efficient tricks, more Faeries, and the nee
 
 [![Pack 3 -- Click to enlarge](https://i.ormos.uk/4a/c3/4ac3d1c90f587f823e1d1dfbc8b89b451c2d6fec9b0599c1b9a773fcff238a26.jpg)](https://i.ormos.uk/1b/77/1b77d786709a6ef6f7b877df97cc4e51d8cdf40d0db50ce3931d41c7a17c2d97.jpg)Kithkin Greatheart, Mulldrifter, Footbottom Feast, Lowland Oaf, Lignify, Weed Strangle, Bog Hoodlums, Protective Bubble, Fire-Belly Changeling, Skeletal Changeling, Veteran of the Depths, Nectar Faerie, Thorntooth Witch, Epic Proportions, Glimmerdust Nap
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I've said we need defense, but it's not the correct pick to sacrifice a Mulldrifter for a lowly Skeletal Changeling. Weed Strangle is also not in the same league. Epic Proportions gets filed away in the memory bank to watch out for later and a quick glance at the names of the players to my left to see who's most likely to wind up with it.
 
 Pick: Mulldrifter
 
+</details>
+
 **Pack 3, Pick 2**
 
 Fertile Ground, Moonglove Extract, Hillcomber Giant, Sentinels of Glen Elendra, Stinkdrinker Daredevil, Dreamspoiler Witches, Lairwatch Giant, Spellstutter Sprite, Spiderwig Boggart, Flamekin Brawler, Tar Pitcher, Briarhorn, Eyes of the Wisent, Burrenton Forge-Tender
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Powerful though it is, I'm not willing to splash the Briarhorn, which leaves us toying between Moonglove Extract and Dreamspoiler Witches. At the moment, I think this is a really tight pick. It is obviously deck-dependent as if you've no instants you take the removal; as it is, I think the deck is shaping up really nicely to use the Witches, so I'll add a second to the deck.
 
 Pick: Dreamspoiler Witches
 
+</details>
+
 **Pack 3, Pick 3**
 
 Dreamspoiler Witches, Battlewand Oak, Oaken Brawler, Pestermite, Hurly-Burly, Peppersmoke, Rootgrapple, Nightshade Stinger, Faultgrinder, Faerie Trickery, Jagged-Scar Archers, Goatnapper, Boggart Harbinger
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 We can discard the Boggart Harbinger here even though it does fetch Warren Pilferers and Nameless Inversion, because there are just more valuable cards for the deck at hand. Pestermite is better than Peppersmoke, but right now, which Faerie is best? This is so close. A third Witches increases the chance of multiples and the ensuing insanity, but it might make the four drop too heavy. On the flip side, the deck needs tempo, defense, and more early drops. Pestermite provides all of these as well as being a great card to trigger the two Witches we already have. I'm still not sure which the correct pick is, but if in doubt, get greedy.
 
 Pick: Dreamspoiler Witches
 
+</details>
+
 **Pack 3, Pick 4**
 
 Deeptread Merrow, Kithkin Daggerdare, Herbal Poultice, Warren Pilferers, Lowland Oaf, Inkfathom Divers, Needle Drop, Soaring Hope, Elvish Branchbender, Kithkin Harbinger, Prowess of the Fair, Deathrender
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This pack offers nothing that the deck really wants. Deathrender is far too expensive for what it does, although it is still okay, but six mana to give a guy +2/+2 is pricey. Deeptread Merrow is unimpressive and gets outclassed fast, even if he is an early drop, he's just not good enough. This brings us to the star of the pack—the Pilferers. Normally, we would happily snap this up, but here it's just not what we're looking for as it's yet another expensive spell. I mean, I'm not too unhappy to pick it, I just don't really want it. I would have picked anything vaguely defensive or cheap over it, like a Whirlpool Whelm or Broken Ambition.
 
 Pick: Warren Pilferers
 
+</details>
+
 **Pack 3, Pick 5**
 
 Oakgnarl Warrior, Glimmerdust Nap, Soulbright Flamekin, Kithkin Daggerdare, Spring Cleaning, Exiled Boggart, Shields of Velis Vel, Needle Drop, Boggart Shenanigans, Familiar's Ruse, Windbrisk Heights
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Bleh. A completely empty pack. Although Familiar's Ruse is an instant and a counter, and one that returns Mulldrifter, Spellstutter Sprite, and Warren Pilferers back to my hand, the tempo setback is probably going to be too much. I'm going to pick the Glimmerdust Nap. It will shut off a problematic fattie that my Witches can't kill.
 
 Pick: Glimmerdust Nap
 
+</details>
+
 **Pack 3, Pick 6**
 
 Moonglove Winnower, Inner-Flame Acolyte, Paperfin Rascal, Nath's Elite, Goldmeadow Dodger, Faerie Trickery, Nightshade Stinger, Blades of Velis Vel, Elvish Handservant, Ceaseless Searblades
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The four-drop slot is far too heavy to consider the Winnower, and I'm not a fan of the Paperfin Rascal. However, I'm not really bothered by either as the Faerie Trickery is almost exactly what I'm looking for. Another instant to trigger the Witches, with the potential to stay well ahead in tempo when on the play and to protect my Witches in the late game to ensure I stay ahead.
 
 Pick: Faerie Trickery
+
+</details>
 
 **Pack 3, Pick 7**
 

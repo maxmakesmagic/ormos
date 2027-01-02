@@ -76,12 +76,7 @@ archive_source:
   captured_at: '2022-01-20 18:17:16+00'
   template: drupal
   sha256: 0f69e0d5f74623fe6b5c98fa4d4e101b653277e385709408149a9132305ba179
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
+render_recovery: []
 ---
 Welcome back to You Make the Card, where you, the **Magic**-playing community, get to collectively design a **Magic** card. We can now announce that the card we will be making is...
 
@@ -97,15 +92,35 @@ Here’s what our card looks like so far:
 
 The next step is to decide what color our enchantment should be. A spell’s color affects what sorts of effects it can have. In **Magic** R&D we have a thing we call the “color pie,” a concept that illustrates the differences in the philosophy and mechanics of each color. Colors have access to some abilities, both not to others. For instance, blue can counter spells, but can’t destroy permanents. For a more detailed explanation of why the color pie exists, read [this important article Mark Rosewater wrote](/en/articles/makingmagic/2003/08-18-the-value-of-pie).
 
-![](https://i.ormos.uk/9f/81/9f81dd8d9233892d34a337fc721807ed187f4f4112e78efb9c26e11d15b2d0cd.jpg)
+<div id="reveal-black" data-reveal="open">
 
-![](https://i.ormos.uk/18/66/1866a9476f435c775cdf0bd8f42cee7cb2e66e5a88c83ee0558bf53a36c329e9.jpg)
+<a href="#reveal-red" data-hide="reveal-black reveal-blue reveal-white reveal-green" title="Choose red">![](https://i.ormos.uk/9f/81/9f81dd8d9233892d34a337fc721807ed187f4f4112e78efb9c26e11d15b2d0cd.jpg)</a>
 
-![](https://i.ormos.uk/a2/41/a241be753cafc24ffdbe120bd45da154d94807aac35ebb2108104eaf0923d570.jpg)
+</div>
 
-![](https://i.ormos.uk/39/8a/398aad4ad794726d48aec087caae3f41a01e36c24bdc0c9a25ce6f3733d7063d.jpg)
+<div id="reveal-blue" data-reveal="closed">
 
-![](https://i.ormos.uk/ba/16/ba16190b6ecad4f56cba377f76702d18786a66e1b03dbfbe6d289638f6da5737.jpg)
+<a href="#reveal-black" data-hide="reveal-blue reveal-white reveal-green reveal-red" title="Choose black">![](https://i.ormos.uk/18/66/1866a9476f435c775cdf0bd8f42cee7cb2e66e5a88c83ee0558bf53a36c329e9.jpg)</a>
+
+</div>
+
+<div id="reveal-white" data-reveal="closed">
+
+<a href="#reveal-blue" data-hide="reveal-black reveal-white reveal-green reveal-red" title="Choose blue">![](https://i.ormos.uk/a2/41/a241be753cafc24ffdbe120bd45da154d94807aac35ebb2108104eaf0923d570.jpg)</a>
+
+</div>
+
+<div id="reveal-green" data-reveal="closed">
+
+<a href="#reveal-white" data-hide="reveal-black reveal-blue reveal-green reveal-red" title="Choose white">![](https://i.ormos.uk/39/8a/398aad4ad794726d48aec087caae3f41a01e36c24bdc0c9a25ce6f3733d7063d.jpg)</a>
+
+</div>
+
+<div id="reveal-red" data-reveal="closed">
+
+<a href="#reveal-green" data-hide="reveal-black reveal-blue reveal-white reveal-red" title="Choose green">![](https://i.ormos.uk/ba/16/ba16190b6ecad4f56cba377f76702d18786a66e1b03dbfbe6d289638f6da5737.jpg)</a>
+
+</div>
 
 The choice of color will impact what kind of rules text our enchantment can have, so it’s important to choose carefully.
 

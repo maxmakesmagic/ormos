@@ -79,13 +79,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Witness a cool Angel here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -136,9 +129,13 @@ Hello and welcome back to the Lab. Previews and spoilers for *Avacyn Restored* a
 
 </div>
 
-I'm happy to unveil another mythic rare Angel from the new set today. I could try to subtly tease the card through an exquisitely detailed sequence... but I won't, because the card's block of text hits with major impact. Witness a cool Angel here.
+I'm happy to unveil another mythic rare Angel from the new set today. I could try to subtly tease the card through an exquisitely detailed sequence... but I won't, because the card's block of text hits with major impact. <a href="#reveal-hidden1">Witness a cool Angel here</a>.
 
-![](https://i.ormos.uk/fd/5a/fd5a493ee0b3dbe3f7ef081a1ba4d54d4eaa453436d3faf169ca6ffe92af6eb8.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/fd/5a/fd5a493ee0b3dbe3f7ef081a1ba4d54d4eaa453436d3faf169ca6ffe92af6eb8.jpg)
+
+</div>
 
   
  

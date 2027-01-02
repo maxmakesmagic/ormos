@@ -74,15 +74,7 @@ archive_source:
   captured_at: '2024-05-18 04:08:48+00'
   template: contentful
   sha256: c372ac307539632852773f1c1c06f5551f8c034dd999656b2ce6f14abecf3780
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  - Here
-  occurrences: 11
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -157,9 +149,12 @@ One of my favorite things about the murals (besides that they look cool) is that
 
 If I told you one picture had more trouble than any other, would you have guessed this one? Well, rather than tell you why don't I start by showing you. Here's the original photo, we took during the initial walk through.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![](https://i.ormos.uk/5d/0b/5d0ba686e19dddab2db7e87dbca30d2e84713e7d7f545da9db8b972412f324d8.jpg)
+
+</details>
 
 Can you spot the difference? Yes, I incorrectly identified the statue as Goblin Bomb rather than Goblin Grenade.
 
@@ -169,9 +164,12 @@ Can you spot the difference? Yes, I incorrectly identified the statue as Goblin 
 
 I knew that the card was the red card from *Fallen Empires* but when I plucked the name out of my head somehow I went to Bomb rather than Grenade. When you think of it, isn't it really more of a Goblin Bomb? Anyway, Monty pointed out to me that I had named the wrong card. So I went back and took another picture.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![](https://i.ormos.uk/25/4d/254d80d96a7bd9c9aad020e6ead8082084d1c4194ea0178166d59a622eb5925b.jpg)
+
+</details>
 
 But this isn't the photo that ended up in the final article. Can you spot the difference?
 
@@ -221,17 +219,23 @@ On the wall next to the Pit hang three uncut **Magic** sheets: a Beta common she
 
 For those who like outtakes, here's the first photo Lora took.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![](https://i.ormos.uk/a4/c9/a4c9413079404e74e6fde7d7d7f90dd81c2f3f8c533e2bc56a300641344ad993.jpg)
+
+</details>
 
 That's why the shot we used has the camera slightly angled, to avoid the glare.
 
 I took one other picture because I wanted to explain that we had a sheet of each rarity, but the picture got cut when I was whittling down to eighty.
 
-Click here to see it.
+<details class="reveal">
+<summary>Click here to see it.</summary>
 
 ![](https://i.ormos.uk/11/a1/11a12fc0fb6c2a7005bcc6d49617246d7992f2ab55e6a926292c858f9cade5eb.jpg)
+
+</details>
 
 ![](https://i.ormos.uk/c7/52/c75292fef86a515d750620a7f7865ba7bb25fbdd0866773ccfd9fd9134652161.jpg)
 
@@ -247,9 +251,12 @@ My "take photos over lunch" plan worked great with one or two small hiccups. Thi
 
 Another thing I dislike about this shot is that it doesn't do a good job of showing off the Pit. My angle wasn't really good. Ironically since this picture was taken, the Pit has grown in size and now there is a much better vantage point to take the shot. I'll have to find a way to work it into a future article.
 
-Click here to see the even worse photo of the Pit.
+<details class="reveal">
+<summary>Click here to see the even worse photo of the Pit.</summary>
 
 ![](https://i.ormos.uk/3f/b4/3fb4d883a8ee59bd31dcb8ca833bb007a9d6a335008e502522700e09cba94be1.jpg)
+
+</details>
 
 ![](https://i.ormos.uk/c9/85/c985e232f26a8f86859fabaca9f2d2f90f9b00bb53613cd098b2fc6654635e9b.jpg)
 
@@ -305,9 +312,12 @@ Other observations:
 
 #6) That green thing is a stuffed cactus plant (think teddy bear or pillow). It was in my house growing up and I've kept it ever since.
 
-Click here to see the version I didn't end up using.
+<details class="reveal">
+<summary>Click here to see the version I didn't end up using.</summary>
 
 ![](https://i.ormos.uk/fd/31/fd314179252831ca112ba178b339e65f025c1c1e3298bf99ecaaca69144efc3d.jpg)
+
+</details>
 
 I felt the other picture did a better job of giving you the essence of my desk. There are a few things to see here though:
 
@@ -343,9 +353,12 @@ This photo was left lacking for several reasons. One, it was hard to get the sho
 
 Before I move on to the next picture, there's a photo that was taken that got cut. As this is the special director's version, I will now show you what you missed.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![](https://i.ormos.uk/01/13/01135067e0643b408893e37906aae36de178c3179250a52bd661fcfa3ab37524.jpg)
+
+</details>
 
 Ah, the infamous White Board of Wisdom made famous by the "[Is Gum Food?](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/features/mr147_gum.jpg)" argument. So why did I cut this picture? Because the board was empty. I wrote the question on it right before the photo was taken. When I was cutting photos I realized that the White Board of Wisdom needed lots of comments on it to recapture what you all had seen when last we showed it to you. Thus, I cut the photo.
 
@@ -374,9 +387,12 @@ Flash forward to the new building. R&D had grown very used to the Danger Room, s
 
 I will also point out that this is the only photo that allows you to see what the bottom of my shoes look like.
 
-Next is another picture I cut. Click here.
+<details class="reveal">
+<summary>Next is another picture I cut. Click here.</summary>
 
 ![](https://i.ormos.uk/a0/24/a0240dade2c1fd2460f1148e322ff0b85870927ac347fc26e3f92e4db9dba49d.jpg)
+
+</details>
 
 I cut this picture because it had little value other than letting that guy making the seating chart understand the location of Bill's office and the Danger Room.
 
@@ -416,9 +432,12 @@ Why didn't I want to name the room Castle Sengir? Because I didn't think the car
 
 Since this picture was taken, the couch has been stolen. Yes, Wizards of the Coast has office furniture poachers.
 
-Here, by the way, is a second shot we tried with me in the shot on the couch.
+<details class="reveal">
+<summary>Here, by the way, is a second shot we tried with me in the shot on the couch.</summary>
 
 ![](https://i.ormos.uk/d0/23/d023c26d20e03c89174303c493461120c45c39954c28c6ccdb04a157ad9f477d.jpg)
+
+</details>
 
 I decided later that you didn't need to actually see the couch to get that the room had a couch.
 
@@ -438,9 +457,12 @@ This photo is in the running for the lamest one in the tour. When the shelves ar
 
 This was another pick-up shot. I felt we needed something that conveyed how hard the creative team worked. Blank shelves really didn't do the job. This shot was one of the ones that we had to go over with a fine tooth comb to make sure we weren't making something public that wasn't supposed to be.
 
-Now here's a photo of the creative team that I had to cut. Click here.
+<details class="reveal">
+<summary>Now here's a photo of the creative team that I had to cut. Click here.</summary>
 
 ![](https://i.ormos.uk/cc/b7/ccb7bade1c56085e70fdf5495c307acb8e88d5ccfa225056e45d13c7626b29c8.jpg)
+
+</details>
 
 Why was this cut? Because I forgot that we hadn't yet made it public knowledge that Doug had replaced Matt Cavotta.
 
@@ -478,10 +500,13 @@ And "until then..." What, by the way, is going on with my face in this shot?
 
 For most of the pictures I just had Lora take one shot but since we knew we were at the end, she took several pictures for the last one. Yes, this was the best one.
 
-Here's the other two. Click here.
+<details class="reveal">
+<summary>Here's the other two. Click here.</summary>
 
 ![](https://i.ormos.uk/22/9f/229f801fe91cb5b8b65692ad97e77cc184022e80d4e6fa12cec1c1fd55be89c1.jpg)  
  ![](https://i.ormos.uk/c7/2f/c72fa57302260b66389dc536ba46e05b99df1d54a29dbf9de79646079c608070.jpg)
+
+</details>
 
 See, I said it was the best of the three. In the last picture I look constipated.
 

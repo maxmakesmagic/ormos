@@ -78,13 +78,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -140,9 +133,13 @@ Seriously though, the core set is **Magic**'s time to shine at its most flavorfu
 
 Perhaps the flagship cycle of the set, the five Titans are unique monsters who trigger whenever they enter the battlefield **or** attack. They're all in the [Visual Spoiler](https://web.archive.org/web/20130706191817/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler), and I can't wait to get my words on them after the set is released. In fact, I'm thinking the same thing about a bunch of Johnnytastic cards from ***Magic** 2011*.
 
-For now, though, we'll segue into my preview card. My card for today is interesting in that it comes off as fresh and exciting (which it very much is), but it also harkens back to some cards of old. I know your mouse pointer is trembling with anticipation, even before the column started. What do I mean? Click here.
+For now, though, we'll segue into my preview card. My card for today is interesting in that it comes off as fresh and exciting (which it very much is), but it also harkens back to some cards of old. I know your mouse pointer is trembling with anticipation, even before the column started. What do I mean? <a href="#reveal-hidden1">Click here</a>.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl97_ytreasdft7ygniuhbra.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/0b/00/0b00d1806e6a04f55e91cf7e005c6def247948db11a8b400bcad32f500e1f253.jpg)
+
+</div>
 
   
  

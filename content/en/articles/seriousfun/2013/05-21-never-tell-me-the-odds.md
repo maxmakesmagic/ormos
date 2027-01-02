@@ -75,13 +75,6 @@ render_recovery:
   - Ral Zarek
   - Goblin Test Pilot
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - (Spoiler! Click to read.)
-  occurrences: 1
 ---
  
 
@@ -166,9 +159,13 @@ That's right. It annoys me to see players throwing away opportunities, but every
  
 
 [\[1\]](#footnotetop1) For those of you unfamiliar with [*Game of Thrones*](http://en.wikipedia.org/wiki/Game_of_Thrones)...  
-(Spoiler! Click to read.) 
+<a href="#reveal-hidden1">(Spoiler! Click to read.)</a>
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 Theon suffers repeated flaying and dismemberments.
+
+</div>
 
 As I say, a slight overreaction to card flicking.[\[Return\]](#footnotetop1)
 

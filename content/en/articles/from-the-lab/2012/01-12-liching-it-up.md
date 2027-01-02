@@ -131,13 +131,6 @@ render_recovery:
   - Windfall
   - Shock
   occurrences: 85
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: ' /magic/flipcards/flipcard.html?ca=scuiy4uobiyehrniuwier&cb=cwiyertyutjyujnvmweilurb&lang=en'
@@ -160,9 +153,13 @@ More recently, liches have finally crept into living matter. Cards like Phylacte
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Phylactery Lich" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Phylactery%20Lich&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Dralnu, Lich Lord" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Dralnu,%20Lich%20Lord&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-Okay, so that's the Lab's spin on the history and capable insanity of liches in three paragraphs. They've always been intriguing and potent cards. I thought it'd be nice to write the prologue to lichdom, right before my preview card breaks your mind and shoots to the top of the "Best Lich Ever" list. For once, this lich doesn't need to exchange controllers to set up a ridiculous Johnny-approved situation. Havengul Lich does that right away. The very last thing I want to do is give it away. Even as a preview. It's that nuts. Ready yourself. Click here.
+Okay, so that's the Lab's spin on the history and capable insanity of liches in three paragraphs. They've always been intriguing and potent cards. I thought it'd be nice to write the prologue to lichdom, right before my preview card breaks your mind and shoots to the top of the "Best Lich Ever" list. For once, this lich doesn't need to exchange controllers to set up a ridiculous Johnny-approved situation. Havengul Lich does that right away. The very last thing I want to do is give it away. Even as a preview. It's that nuts. Ready yourself. <a href="#reveal-hidden1">Click here</a>.
 
-![](https://i.ormos.uk/f7/03/f70396566bc5ab7b0bd2efd565f912478ba6b18cde3de1d57762602576520a84.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/f7/03/f70396566bc5ab7b0bd2efd565f912478ba6b18cde3de1d57762602576520a84.jpg)
+
+</div>
 
   
  

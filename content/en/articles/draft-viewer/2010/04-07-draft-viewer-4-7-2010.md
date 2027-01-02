@@ -56,13 +56,6 @@ archive_source:
   template: aspx
   sha256: 6bd3c6fb718d4a864f807cf2f2a18ba32f197b4cabfabd22000043db23535053
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here!
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: "\n            javascript:autoCardWindow('Mountain')\n          "
@@ -1854,16 +1847,20 @@ Welcome back to the Draft Viewer! Today we've got another *Zendikar*-*Zendikar*-
 
 [![](http://www.wizards.com/mtg/images/daily/activity/act423_ss.jpg)](https://web.archive.org/web/20100407000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=1085735) 
 
-Wanna see the Bracket? Click here!
+<details class="reveal">
+<summary>Wanna see the Bracket? Click here!</summary>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;      </td><td>Quarterfinals </td>&#10;      <td> </td>&#10;      <td>Semifinals </td>&#10;      <td> </td>&#10;      <td>Finals </td>&#10;      <td> </td>&#10;      <td>Champion </td>&#10;    </tr>&#10;    <tr>&#10;      <td>1</td>&#10;      <td>&#10;        Artemis_Entreri_&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        Artemis_Entreri_, 2-1&#10;      </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3"> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>8</td>&#10;      <td>&#10;        Agame&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3">&#10;        Artemis_Entreri_, 2-0&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>4</td>&#10;      <td>&#10;        Mm_MalkiTech&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        Mm_MalkiTech, 2-0&#10;      </td>&#10;      <td rowspan="5"> </td>&#10;      <td rowspan="5">&#10;        Artemis_Entreri_, 2-0&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>5</td>&#10;      <td>&#10;        Turbostasis&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3"> </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>2</td>&#10;      <td>&#10;        MAGETAs_&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        MAGETAs_, 2-1&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>7</td>&#10;      <td>&#10;        tmoney846&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3">&#10;        MAGETAs_, 2-1&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>3</td>&#10;      <td>&#10;        Crisp_Od_Lag_Error&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        Crisp_Od_Lag_Error, 2-1&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>6</td>&#10;      <td>&#10;        Heinrick_A_Payaso&#10;      </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;  </tbody></table>
+
+</details>
 
   
  
 
   
 
-Wanna see the decks they made? Click here!
+<details class="reveal">
+<summary>Wanna see the decks they made? Click here!</summary>
 
 <section class="archive-deck" data-deck>
 <h2>Artemis_Entreri_ (1st Place)</h2>
@@ -2488,3 +2485,5 @@ Wanna see the decks they made? Click here!
 </div>
 </div>
 </section>
+
+</details>

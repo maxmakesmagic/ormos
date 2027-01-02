@@ -184,13 +184,6 @@ render_recovery:
   - Wall of Vines
   - Wurm's Tooth
   occurrences: 139
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -275,9 +268,12 @@ While one-drops like Steppe Lynx, Figure of Destiny, and Student of Warfare may 
 
 My preview card today is all about making it difficult for your opponent to find the right tool for their job. How often have you seen a White Weenie deck get shut down by a Trinket Mage fetching up Engineered Explosives? Or sacrificing a fetch land to find a red source for Firespout? Basically if they are reaching for their deck it is unlikely that anything good is going to come of it for your army of little guys.
 
-Check out this little slap to the back of their hands by clicking here:
+<details class="reveal">
+<summary>Check out this little slap to the back of their hands by clicking here:</summary>
 
 ![](https://i.ormos.uk/87/f7/87f79ccfbd5a80b8d539fe00c5bbe962a0e53002ba8d5e1686b434332e5f7008.jpg)
+
+</details>
 
   
  

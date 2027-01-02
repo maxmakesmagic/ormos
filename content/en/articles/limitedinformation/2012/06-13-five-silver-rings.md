@@ -77,13 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Ready to see them
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -106,13 +99,16 @@ But while Sublime Archangel is likely to make its presence felt in Constructed f
 
 My preview cards for this week are a cycle of five pieces of uncommon Equipment that will be in both **Duels of the Planeswalkers** 2013 and ***Magic** 2013*.
 
-Ready to see them?
+<details class="reveal">
+<summary>Ready to see them?</summary>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4a/77/4a77286b10c15da9f564a4a6f750e54becb589c6cb2abeba1468094142b7695d.jpg">&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4c/f5/4cf54fb08516fd4ecef2679aad7efb59248afeb8be1fb54a9e1fb3994e94a817.jpg">&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b9/24/b924eade607eb3739027efaca480d0d5cc8c3fbcf9393d7277f0c1da0ca7858a.jpg">&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b4/95/b49543e7da329074475742066c74f552222aaf1600783d6de483b63ca0959d30.jpg">&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-![](https://i.ormos.uk/24/5a/245a237460d2f98eae62128bed09370a72825a1795422ebffcd823861d4b4b35.jpg) 
+![](https://i.ormos.uk/24/5a/245a237460d2f98eae62128bed09370a72825a1795422ebffcd823861d4b4b35.jpg)
+
+</details>
 
   
  

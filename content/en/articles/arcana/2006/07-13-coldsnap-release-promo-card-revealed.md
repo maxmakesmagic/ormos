@@ -75,13 +75,6 @@ render_recovery:
   - frozen in a glacier's heart
   - Dark Depths
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - indestructible 20/20
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -94,10 +87,14 @@ Marit Lage: an epic sorcerer frozen in a glacier's heart. Her thundering steps h
   
  *Not the release promo card.* 
 
-If you attend a [*Coldsnap* Release Tournament](https://web.archive.org/web/20100704032756/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/release/coldsnap), you'll finally be able to summon that indestructible 20/20.
+If you attend a [*Coldsnap* Release Tournament](https://web.archive.org/web/20100704032756/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/release/coldsnap), you'll finally be able to summon that <a href="#reveal-hidden1">indestructible 20/20</a>.
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/37/e5/37e584436486df6a528f5af4468a5ca56d68d6949df644abb78621bc92d76723.jpg)  
- *Marit Lage walks the earth again.* 
+ *Marit Lage walks the earth again.*
+
+</div>
 
 That's right. It's a token card as the release promo—and might we add that it's only the biggest, baddest, most eldritch creature token in the history of trading card games? Don't wait 20 turns and miss your opportunity to tap for some snow mana, ripple up a 4-of and get your copy of a sorcerer gone mad.
 

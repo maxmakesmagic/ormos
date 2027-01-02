@@ -89,14 +89,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - some hints
-  - More.
-  occurrences: 6
 ---
 * * *
 
@@ -120,32 +112,51 @@ Although goblins have [a distinctive look](/en/articles/arcana/2007/03-07-time-v
 
 *Keeper of Kookus art by Scott Hampton*
 
-What features can you see that they have in common? Click for some hints.
+<details class="reveal">
+<summary>What features can you see that they have in common? Click for some hints.</summary>
 
-More.
+<a href="#reveal-2">More.</a>
+
+<div id="reveal-2" data-reveal="closed">
 
 • Thick-Skinned Goblin holds an iron rod in the fire that looks the same as Keeper of Kookus’s.
 
+</div>
+
   
   
-More.
+<details class="reveal">
+<summary>More.</summary>
 
 • Thick-Skinned Goblin lacks a nose, but you can see some familiar bushy eyebrows.
 
+</details>
+
   
   
-More.
+<details class="reveal">
+<summary>More.</summary>
 
 • Both have similar gloves and boots held dangerously close to a fire source.
 
+</details>
+
   
   
-More.
+<details class="reveal">
+<summary>More.</summary>
 
 • Both have a certain toothiness to their grins.
 
+</details>
+
   
   
-More.
+<details class="reveal">
+<summary>More.</summary>
 
 • Check out the flavor text of Keeper of Kookus.
+
+</details>
+
+</details>

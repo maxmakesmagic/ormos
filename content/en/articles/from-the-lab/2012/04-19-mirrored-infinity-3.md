@@ -117,13 +117,6 @@ render_recovery:
   - Lonely Sandbar
   - Quicksilver Geyser
   occurrences: 108
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Check out a wacky new Aura
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: ' /magic/flipcards/flipcard.html?ca=kjgtyusgdhfuybsvhjgdfddd&cb=sjdhgnfimyuosvhjdoinlfujs&lang=en'
@@ -144,9 +137,13 @@ When it comes to new sets, I'm always rapt with anticipation of the new mechanic
 
 As for the other cards previewed so far (hey, I can gush if I want to)... the Angels are flying out in a fearsome formation. One of my favorites so far is Restoration Angel, a versatile card that seems deceptively bland next to the multicolored heralds. Creature cards have been generally more powerful lately—a fact I've struggled at times to come to terms with—and for an exquisite exhibit of this creeping clout, check out Vexing Devil, a 4/3 for ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) (somehow) which burst through the screen and bit my head off.
 
-After previewing Bruna, Light of Alabaster last week, I'm ready to tackle another new card from *Avacyn Restored* today. Just a cautioning note here: You might want to read this card at least thrice. Check out a wacky new Aura.
+After previewing Bruna, Light of Alabaster last week, I'm ready to tackle another new card from *Avacyn Restored* today. Just a cautioning note here: You might want to read this card at least thrice. <a href="#reveal-hidden1">Check out a wacky new Aura</a>.
 
-![](https://i.ormos.uk/90/a9/90a94f8e7c041f97fef2ec6be17196586d077cabe4f0cab8fd786c4965dc130d.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/90/a9/90a94f8e7c041f97fef2ec6be17196586d077cabe4f0cab8fd786c4965dc130d.jpg)
+
+</div>
 
   
  

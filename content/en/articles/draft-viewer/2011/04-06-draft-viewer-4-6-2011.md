@@ -58,13 +58,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here!
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -295,13 +288,17 @@ Welcome back to the Draft Viewer! Today we've got a *Mirrodin Besieged / Scars o
 
 [![](https://i.ormos.uk/3f/33/3f337797345e11ab594b5f858d0f58041b9ca2f08e06bcb1271b26fe0a19af31.jpg)](https://web.archive.org/web/20110406000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2229322)
 
-Wanna see the bracket? Click here!
+<details class="reveal">
+<summary>Wanna see the bracket? Click here!</summary>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;      </td><td>Quarterfinals </td>&#10;      <td> </td>&#10;      <td>Semifinals </td>&#10;      <td> </td>&#10;      <td>Finals </td>&#10;      <td> </td>&#10;      <td>Champion </td>&#10;    </tr>&#10;    <tr>&#10;      <td>1</td>&#10;      <td>&#10;        Dip_the_Dog&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        Dip_the_Dog, 2-1&#10;      </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3"> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>8</td>&#10;      <td>&#10;        paulhomer&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3">&#10;        Dip_the_Dog, 2-0&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>4</td>&#10;      <td>&#10;        hyppi1126&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        hyppi1126, 2-1&#10;      </td>&#10;      <td rowspan="5"> </td>&#10;      <td rowspan="5">&#10;        Dip_the_Dog, 2-0&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>5</td>&#10;      <td>&#10;        GMANSokol&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3"> </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>2</td>&#10;      <td>&#10;        dsts22&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        dsts22, 2-1&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>7</td>&#10;      <td>&#10;        TaaNop&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3">&#10;        dsts22, 2-1&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>3</td>&#10;      <td>&#10;        Jaberwocki&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        Jaberwocki, 2-0&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>6</td>&#10;      <td>&#10;        Fat Pants&#10;      </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;  </tbody></table>
 
+</details>
+
   
 
-Wanna see the decks they made? Click here!
+<details class="reveal">
+<summary>Wanna see the decks they made? Click here!</summary>
 
 <section class="archive-deck" data-deck>
 <h2>Dip_the_Dog (1st Place)</h2>
@@ -930,3 +927,5 @@ Wanna see the decks they made? Click here!
 </div>
 </div>
 </section>
+
+</details>

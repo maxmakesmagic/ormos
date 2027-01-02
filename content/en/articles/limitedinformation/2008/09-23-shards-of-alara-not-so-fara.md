@@ -97,13 +97,6 @@ render_recovery:
   - Imperious Perfect
   - Cloudthresher
   occurrences: 24
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -139,9 +132,12 @@ Even if you only need two of the colors that a tricolor land would allow you to 
 
 ### Meeting the Gold Standard
 
-Oh, you know how I was just talking about how gold cards can be pretty awesome? Well, if you had any doubt, just take a look right here.
+<details class="reveal">
+<summary>Oh, you know how I was just talking about how gold cards can be pretty awesome? Well, if you had any doubt, just take a look right here.</summary>
 
-![Branching Bolt](https://i.ormos.uk/15/5f/155f06d4cc6e796b57437824b255fec73a9fcd5534428778384d2efff02b9834.jpg "Branching Bolt") 
+![Branching Bolt](https://i.ormos.uk/15/5f/155f06d4cc6e796b57437824b255fec73a9fcd5534428778384d2efff02b9834.jpg "Branching Bolt")
+
+</details>
 
   
  

@@ -749,13 +749,6 @@ render_recovery:
   labels:
   - Zendikar Farguide
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: "\n            javascript:autoCardWindow('Plains')\n          "
@@ -1131,7 +1124,8 @@ While I was gunslinging at [Gray Matter Convention](http://www.graymatterconvent
 
   
 
-Click here to see how I built my deck.
+<details class="reveal">
+<summary>Click here to see how I built my deck.</summary>
 
 <section class="archive-deck" data-deck>
 <h2>Steve’s build</h2>
@@ -1182,6 +1176,8 @@ Click here to see how I built my deck.
 </div>
 </div>
 </section>
+
+</details>
 
   
  

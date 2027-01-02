@@ -74,22 +74,19 @@ archive_source:
   captured_at: '2013-07-02 01:20:52+00'
   template: aspx
   sha256: c706e3622681d139271ce57a76f9a6b4e6f22ac0f0eefc6445cad61acd311944
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - one of these
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
-The countdown to [the release](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) of *Lorwyn* in your favorite local game store, October 12th, is on. You can get an early taste of the set *this* weekend at [select locations](https://web.archive.org/web/20070926000000/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prereleases-lor) at the prerelease—and you’re in for a lupine treat. You may have seen this card in yesterday’s Serious Fun preview article by the Ferrett, but you’ve never seen it like this. You can get one of these when you show up at the prerelease, while supplies last:
+The countdown to [the release](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) of *Lorwyn* in your favorite local game store, October 12th, is on. You can get an early taste of the set *this* weekend at [select locations](https://web.archive.org/web/20070926000000/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prereleases-lor) at the prerelease—and you’re in for a lupine treat. You may have seen this card in yesterday’s Serious Fun preview article by the Ferrett, but you’ve never seen it like this. You can get <a href="#reveal-hidden1">one of these</a> when you show up at the prerelease, while supplies last:
 
 </div>
 
-![](https://i.ormos.uk/55/ae/55ae738623159f503e4711b021319991858d07d946b558577205b86170e70452.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/55/ae/55ae738623159f503e4711b021319991858d07d946b558577205b86170e70452.jpg)
+
+</div>
 
 * * *
 

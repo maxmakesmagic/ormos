@@ -1182,13 +1182,6 @@ render_recovery:
   labels:
   - Phyrexian Arena
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to reveal.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Astral_Slide')
@@ -1920,9 +1913,12 @@ Junwei Hei, another one of my well-placed coverage sources, brought me the skinn
 
 ### September Spoils
 
-Just in time for heading back to school, September Friday Night **Magic** gives you a special foil-y treat. Click here to reveal.
+<details class="reveal">
+<summary>Just in time for heading back to school, September Friday Night <strong>Magic</strong> gives you a special foil-y treat. Click here to reveal.</summary>
 
 ![](https://i.ormos.uk/50/40/5040d270ee51a0c4af76e82df67c77e41e91ab8ad6cffda9a310edcf6dfc4b5d.jpg)
+
+</details>
 
 Find a [participating Friday Night **Magic** store](https://web.archive.org/web/20080503034047/http://www.wizards.com/default.asp?x=events/magic/fnm) near you and go play!
 

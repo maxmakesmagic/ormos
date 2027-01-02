@@ -70,13 +70,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - your creature, or your cards
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -172,7 +165,8 @@ And then you have the scene. You know the one. The scene where the hero has to c
 
 This is how the Dimir operate. They're always looking for the buttons to push to make others squirm.
 
-So I ask you, then. Which will you save, Planeswalker—your creature, or your cards?
+<details class="reveal">
+<summary>So I ask you, then. Which will you save, Planeswalker—your creature, or your cards?</summary>
 
 ![Soul Ransom](https://i.ormos.uk/eb/b1/ebb1c271834da34cecf132db02b79639ade2644b3f8d1394b4465cfe2f16f8cd.jpg "Soul Ransom") 
 
@@ -181,6 +175,8 @@ So I ask you, then. Which will you save, Planeswalker—your creature, or your c
 The good news is that from your side, this ultimatum is much more enticing. Let me make you an offer you can't refuse. Insane card advantage spell, or straight-up control **Magic**? I'll take either!
 
 Early on, your opponent is going to be tempted to pay the ransom. And that's perfect: you can dig right into more removal spells or a Supreme Verdict that way. And, late game, your opponent often won't even have the two cards he or she needs to pitch right away in the first place, making it a ransom your opponent can't pay if he or she wanted to.
+
+</details>
 
 So, where does this card fit?
 

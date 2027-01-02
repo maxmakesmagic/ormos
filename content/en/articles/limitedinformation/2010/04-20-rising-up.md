@@ -638,13 +638,6 @@ render_recovery:
   labels:
   - Sporecap Spider
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: "\n            javascript:autoCardWindow('Mountain')\n          "
@@ -1026,7 +1019,8 @@ When I opened my pool, I knew that I wanted to play a classic archetype with a b
 
   
 
-Click here to see how I built the deck!
+<details class="reveal">
+<summary>Click here to see how I built the deck!</summary>
 
 <section class="archive-deck" data-deck>
 <h2>Steve’s Final Build</h2>
@@ -1073,6 +1067,8 @@ Click here to see how I built the deck!
 </div>
 </div>
 </section>
+
+</details>
 
   
  

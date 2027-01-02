@@ -66,14 +66,15 @@ archive_source:
   captured_at: '2022-10-03 12:15:45+00'
   template: drupal
   sha256: b6b74218bf2c6a584e8929b2313721f79832575788d14268681ef07ac45e0bec
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 4
+render_recovery: []
 ---
- ![](https://i.ormos.uk/df/a0/dfa0cc6c7c155f67d6f38e74741adc405e9b5adefb8682d983e8d4fd487895d7.jpg) ![](https://i.ormos.uk/02/d2/02d2571038dbd4e9e7078fe5a9f48a693bdc42bdfe89041a82026c31c49cc229.jpg) 
+ <div id="reveal-toc" data-reveal="open">
+
+<a href="#reveal-Mirran" data-hide="reveal-Phyrexian reveal-toc" title="Show the Mirran side">![](https://i.ormos.uk/df/a0/dfa0cc6c7c155f67d6f38e74741adc405e9b5adefb8682d983e8d4fd487895d7.jpg)</a> <a href="#reveal-Phyrexian" data-hide="reveal-Mirran reveal-toc" title="Show the Phyrexian side">![](https://i.ormos.uk/02/d2/02d2571038dbd4e9e7078fe5a9f48a693bdc42bdfe89041a82026c31c49cc229.jpg)</a>
+
+</div>
+
+<div id="reveal-Mirran" data-reveal="closed">
 
 ![](https://i.ormos.uk/05/bf/05bf610cd0a2ab4d43defc5b93607a1616ac4b157ed76aaf5d0732dda2c7d827.jpg)
 
@@ -152,7 +153,11 @@ Sure, it's just a card game. In some ways, right and wrong don't enter into it. 
 *"The Phyrexians are vulnerable. Do not despair. We will prevail!"*  
 *—Juryan, rebel leader*
 
- ![](https://i.ormos.uk/5e/41/5e4191c1c82e9b08a6efbddf43b32dcee7c4d958e51bfee25fb82fccc3c63379.jpg) 
+ <a href="#reveal-Phyrexian" data-hide="reveal-toc reveal-Mirran" title="Show the Phyrexian side">![](https://i.ormos.uk/5e/41/5e4191c1c82e9b08a6efbddf43b32dcee7c4d958e51bfee25fb82fccc3c63379.jpg)</a>
+
+</div>
+
+<div id="reveal-Phyrexian" data-reveal="closed">
 
 ![](https://i.ormos.uk/c8/65/c8651c9b92fd01f768658209793a5c99839eadd91da94cc6dc73628ccba658e0.jpg)
 
@@ -237,4 +242,6 @@ It's just a card game, after all. Nobody ever said you had to be the good guys.
 *"From void evolved Phyrexia. Great Yawgmoth, Father of Machines, saw its perfection. Thus the Grand Evolution began."*  
 *—Phyrexian Scriptures*
 
- ![](https://i.ormos.uk/e8/47/e84713054dff7efe2dc71b3fb0b6d89f9852ad458ab102f0d84cd2665e67bf78.jpg)
+ <a href="#reveal-Mirran" data-hide="reveal-Phyrexian reveal-toc" title="Show the Mirran side">![](https://i.ormos.uk/e8/47/e84713054dff7efe2dc71b3fb0b6d89f9852ad458ab102f0d84cd2665e67bf78.jpg)</a>
+
+</div>

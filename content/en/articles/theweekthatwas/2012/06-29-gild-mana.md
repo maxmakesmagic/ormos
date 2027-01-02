@@ -124,13 +124,6 @@ render_recovery:
   - Gisela, Blade of Goldnight
   - Craterhoof Behemoth
   occurrences: 50
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - a glowing neon hint
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -215,9 +208,12 @@ It is an artifact...
 
 It appears as a singleton card in the main deck of the PT winning decklist above...
 
-The spelling of the word "gild" in the title of my column is pretty much a glowing neon hint...
+<details class="reveal">
+<summary>The spelling of the word "gild" in the title of my column is pretty much a glowing neon hint...</summary>
 
-![](http://media.wizards.com/images/magic/tcg/products/m13/wyx1vrydlo_en.jpg) 
+![](https://i.ormos.uk/f6/9d/f69d5c244d4a0d2f74156058dbd9e4a947cca922baa15d4b4b6939278dac1621.jpg)
+
+</details>
 
   
  

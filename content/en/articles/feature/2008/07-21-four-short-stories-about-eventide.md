@@ -241,13 +241,6 @@ render_recovery:
   labels:
   - Lure
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 *Welcome to Mimic Week! All this week on **magicthegathering.com**, the regular columns will appear as usual… but with a twist. Your eight regular writers, plus at least two guest authors who've written for the site before, are hiding in the ten regular column slots—maybe even their own—under a clever pseudonym: The Mimic! Can you figure out who actually wrote each article? Tune in Monday, July 28 for the answers!* 
 
@@ -261,8 +254,11 @@ render_recovery:
 
 Mimic Week is over! Did you guess who wrote this article?
 
-Click here to find out if you're right.
+<details class="reveal">
+<summary>Click here to find out if you're right.</summary>
 
 ![Kenneth Nagle](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)
 
 This article was written by *Eventide* designer / developer Kenneth Nagle!
+
+</details>

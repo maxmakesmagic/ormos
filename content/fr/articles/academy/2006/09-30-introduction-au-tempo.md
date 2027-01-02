@@ -77,13 +77,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - cliquez ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Rivalry')
@@ -186,7 +179,9 @@ Pour retirer toute notion de hasard de l'équation, chaque joueur va commencer a
 
 Que se passe-t-il ?
 
-Si vous avez répondu 'qui commence ?' vous avez tout compris. Commençons la partie avec les Grizzlis. Réfléchissez un instant à la manière dont cette partie va évoluer, puis cliquez ici quand vous serez prêt. 
+Si vous avez répondu 'qui commence ?' vous avez tout compris. Commençons la partie avec les Grizzlis. Réfléchissez un instant à la manière dont cette partie va évoluer, puis <a href="#reveal-hidden1">cliquez ici</a> quand vous serez prêt.
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 En commençant la partie, le deck Grizzlis obtiendra un ours au tour 2, mais le deck Ogres n'aura rien, ce qui donne un battement d'avance aux Grizzlis. Au troisième tour, il y a égalité car les deux decks sortent une 2/2, ce qui veut dire que les ours gardent le battement d'avance gagné au tour 2. Mais au tour 4, le deck Grizzlis gagne un nouveau battement en jouant deux créatures alors que l'adversaire ne joue qu'un ogre. Ce qui veut dire que le tour 4 donne un battement supplémentaire au deck d'ours, ce qui lui fait deux battements d'avance au total. Sans même se préoccuper des attaques et des blocages, remarquez combien de créatures chaque joueur a lancé à la fin du tour 4 :
 
@@ -197,6 +192,8 @@ Ceci dit, remarquez aussi qu'il se passera la même chose au tour 5, quand les o
 ![9 Grizzly Bears vs. 5 Gray Ogres](https://i.ormos.uk/dc/a8/dca85128b8a9553596c789c5a4b5ca984a4209ab6497570900eaabe1db21a3df.jpg)
 
 Le deck Grizzlis a un total de quatre battements d'avance arrivé à ce point de la partie. Ils ont été gagnés aux tours, 2, 4 et 6, à chaque fois que le decks d'ours a pu jouer plus de créatures que le deck Ogres. Un battement a été remporté à chaque fois.
+
+</div>
 
 ### Tous les battements ne sont pas égaux
 

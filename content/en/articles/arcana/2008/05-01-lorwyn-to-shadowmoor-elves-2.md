@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2009-08-22 23:57:55+00'
   template: aspx
   sha256: d806080b4ff0e58ce04c963190614f7b9e600079cd02da814799179f8448d0e0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -83,10 +76,18 @@ With the coming of *Shadowmoor*, races have changed, sometimes in subtle ways. T
 
   
 
+<div id="reveal-div1" data-reveal="open">
+
 ### *Lorwyn Elves*
 
-<table><tbody><tr><td><p><b>Keywords: </b> Beautiful, ruthless, vain, predatory, aristocratic.</p><p><b>Synopsis: </b>The elves are Lorwyn's dominant race. In a pastoral world, these masters of wilderness have long reigned, and their reign has begun to corrupt them. Outwardly the elves are all grace, elegance, and soft smiles. But they have a cruel, predatory streak. They believe themselves to be the height of the world's truth and beauty, and they see the other races as amusing at best, and as sport to be hunted at worst.</p><p><b>Mana colors: </b>Green with a bit of black. Lorwyn's elves are aligned primarily with green mana, but they also have an undercurrent of black mana. The black mana represents the corrupting influence of power—the elves lack mercy and compassion.</p></td></tr><tr><td><img alt="Shadowmoor Elf" src="https://i.ormos.uk/e3/26/e3261eb2e2200c91207f26786c0773e75a95ba42e1ba99e0516b7e7f0099110d.jpg"><p><a>Click here</a> to switch to <i>Shadowmoor</i>!</p></td></tr></tbody></table>
+<table><tbody><tr><td><p><b>Keywords: </b> Beautiful, ruthless, vain, predatory, aristocratic.</p><p><b>Synopsis: </b>The elves are Lorwyn's dominant race. In a pastoral world, these masters of wilderness have long reigned, and their reign has begun to corrupt them. Outwardly the elves are all grace, elegance, and soft smiles. But they have a cruel, predatory streak. They believe themselves to be the height of the world's truth and beauty, and they see the other races as amusing at best, and as sport to be hunted at worst.</p><p><b>Mana colors: </b>Green with a bit of black. Lorwyn's elves are aligned primarily with green mana, but they also have an undercurrent of black mana. The black mana represents the corrupting influence of power—the elves lack mercy and compassion.</p></td></tr><tr><td><img alt="Shadowmoor Elf" src="https://i.ormos.uk/e3/26/e3261eb2e2200c91207f26786c0773e75a95ba42e1ba99e0516b7e7f0099110d.jpg"><p><a href="#reveal-div2" data-hide="reveal-div1">Click here</a> to switch to <i>Shadowmoor</i>!</p></td></tr></tbody></table>
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ### *Shadowmoor Elves*
 
-<table><tbody><tr><td><p><b>Keywords: </b>Humble, hopeful, selfless, giving.</p><p><b>Synopsis: </b>The elves are the beacons of hope and salvation in the twilight world of Shadowmoor. The elves have taken it upon themselves to protect and foster what little beauty remains in the world.</p><p><b>Mana Colors: </b> Green with white. Shadowmoor's elves are aligned primarily with green mana, but they also have an element of white mana. The white mana represents their interest in community, the rule of law, the good of the many over the good of the few.</p></td></tr><tr><td><img alt="Shadowmoor Elf" src="https://i.ormos.uk/c0/20/c020e445e036455dea46bfefff67fc3c1fea095e5784ea2d237e6ca809c64906.jpg"><p><a>Click here</a> to switch to <i>Lorwyn</i>!</p></td></tr></tbody></table>
+<table><tbody><tr><td><p><b>Keywords: </b>Humble, hopeful, selfless, giving.</p><p><b>Synopsis: </b>The elves are the beacons of hope and salvation in the twilight world of Shadowmoor. The elves have taken it upon themselves to protect and foster what little beauty remains in the world.</p><p><b>Mana Colors: </b> Green with white. Shadowmoor's elves are aligned primarily with green mana, but they also have an element of white mana. The white mana represents their interest in community, the rule of law, the good of the many over the good of the few.</p></td></tr><tr><td><img alt="Shadowmoor Elf" src="https://i.ormos.uk/c0/20/c020e445e036455dea46bfefff67fc3c1fea095e5784ea2d237e6ca809c64906.jpg"><p><a href="#reveal-div1" data-hide="reveal-div2">Click here</a> to switch to <i>Lorwyn</i>!</p></td></tr></tbody></table>
+
+</div>

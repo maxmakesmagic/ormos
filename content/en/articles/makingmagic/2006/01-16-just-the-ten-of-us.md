@@ -237,13 +237,6 @@ render_recovery:
   labels:
   - Dimir Guildmage
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mirari')
@@ -361,9 +354,13 @@ The guild artifacts were designed such that they all had a base ability that any
 
 Finally, we come to the granddaddy of *Ravnica* ten-card cycles, the guildmages. Other than the cycles that are all identical, the guildmages have the tightest parallel construction. Here's what each guildmage must do. One, it must cost two (and exactly two) hybrid mana of the relevant colors. Second, it is a 2/2. Third, the creature will have exactly two activated abilities with equal cost except one uses the first color while the other uses the second color. Fourth, the two abilities have to capture the essence of the guild. And fifth, these two abilities must connect aesthetically.
 
-This last task can be accomplished in several ways. First, the two abilities could intersect in utility. The Selesnya Guildmage is a good example of this – creating creatures and granting all of your creatures +1/+1 overlaps in functionality. Second, the two abilities can work on two similar aspects of the game. The Dimir Guildmage is a good example of this category – drawing a card and forcing a discard are working towards the same goal from different ends. Three, the two abilities could workin parallel. Unfortunately, none of the *Ravnica* Guildmages really do what I'm talking about. I'd like to give you an example though. Oh yes, I forgot that I can invoke the power of the preview card. Oh mighty gods of previewing, bring forth a card of such example so that I might educate my reader. (While the previewing gods are quite powerful, they still need you to click here to see the preview card.)
+This last task can be accomplished in several ways. First, the two abilities could intersect in utility. The Selesnya Guildmage is a good example of this – creating creatures and granting all of your creatures +1/+1 overlaps in functionality. Second, the two abilities can work on two similar aspects of the game. The Dimir Guildmage is a good example of this category – drawing a card and forcing a discard are working towards the same goal from different ends. Three, the two abilities could workin parallel. Unfortunately, none of the *Ravnica* Guildmages really do what I'm talking about. I'd like to give you an example though. Oh yes, I forgot that I can invoke the power of the preview card. Oh mighty gods of previewing, bring forth a card of such example so that I might educate my reader. (While the previewing gods are quite powerful, they still need you to <a href="#reveal-1">click here</a> to see the preview card.)
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/4b/7b/4b7ba426c450c33278269d1b87fb7dbaf252a05524a3a9e4b9a310653bd42395.jpg)
+
+</div>
 
 If this guy doesn't impress/excite you then I recommend you avoid playing Izzet because the Izzet fans out there should be doing a little happy dance. I know I am. (I'm a fan of Izzet. Who didn't see that coming? Hi, welcome to my column.)
 

@@ -75,13 +75,6 @@ archive_source:
   template: classic_asp
   sha256: 8e1a453415729e9914219e508853c5cbfcd50720f797f052ffc944ed91d4084f
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - and the...
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Sylvan_Library')
@@ -1063,11 +1056,15 @@ render_recovery:
 
 <div class="drop-cap">
 
-Welcome to *Morningtide* Preview Week, Part II: This Time It's Later in the Year. I hope you've been enjoying the previews so far. Last week, I talked about, um, something that had nothing to do with prowling, reinforcing, kinshipping, or any other aspect of *Morningtide*. Well, no need to worry about missing out on a fancy and/or schmancy preview card this time. Instead of keeping you in suspense for, say, three thousand more words, why don't I just show you my preview card right now? Of all the cards I could've previewed, this one is the pick of the litter, the top dog, the, uh, best in show, and the...
+Welcome to *Morningtide* Preview Week, Part II: This Time It's Later in the Year. I hope you've been enjoying the previews so far. Last week, I talked about, um, something that had nothing to do with prowling, reinforcing, kinshipping, or any other aspect of *Morningtide*. Well, no need to worry about missing out on a fancy and/or schmancy preview card this time. Instead of keeping you in suspense for, say, three thousand more words, why don't I just show you my preview card right now? Of all the cards I could've previewed, this one is the pick of the litter, the top dog, the, uh, best in show, <a href="#reveal-1">and the...</a>
 
 </div>
 
+<div id="reveal-1" data-reveal="closed">
+
 ![Cream of the Crop](https://i.ormos.uk/3d/98/3d9836de4fa3d1c802a90a5cb7f07ba5ca5d0d9291997bf087fd5a51f65fc378.jpg)
+
+</div>
 
 Upon seeing this card, my first thought was, "Wow, a green Sylvan Library." That statement is understandably a little confusing, since the Library has all of the trappings of a green card. Among said trappings are the fact that it's got a little piece of broccoli in the top right corner, it, for lack of a better word, is "green," and it has "Sylvan" in the title, which, as you may know, comes from a French word meaning "little piece of broccoli." Even with all of those points in its favour, however, Sylvan Library isn't really a green card. For one thing, what is a library doing in the forest? Are the Elves and the Beasts checking out copies of *The 7 Habits of Highly Effective Beaters* or the latest Harry Potter? Despite those books being good reads, I highly doubt it. It makes no sense. Clearly, libraries should be on islands, where their contents can be perused by sentient fish and four-armed purple guys. It doesn't help Sylvan Library's case for greenness that it has appeared, most famously, in [decks with a lot of counterspells](/en/articles/singlecardstrategies/2006/11-30-gaeas-blessing) or [decks with next to no creatures](/en/articles/singlecardstrategies/2004/12-15-sullivan-library) (green's supposed forte).
 

@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - this Expendable
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -97,9 +90,13 @@ It is hard not to look at today's preview card and think back on the glory days 
 
 </div>
 
-How does my movie-going habits relate to the ***Magic** 2014* preview card you are impatiently waiting to see? While it might not be able to do all the same stunts as its younger self, I think this Expendable holds up a lot better than the above-the-title star of the film version. 
+How does my movie-going habits relate to the ***Magic** 2014* preview card you are impatiently waiting to see? While it might not be able to do all the same stunts as its younger self, I think <a href="#reveal-hidden1">this Expendable</a> holds up a lot better than the above-the-title star of the film version.
 
-![](https://i.ormos.uk/1e/ce/1ecee903d13732c58bb01006852f9364a87ed7d60370b74bb8ddb91abc7ee22f.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/1e/ce/1ecee903d13732c58bb01006852f9364a87ed7d60370b74bb8ddb91abc7ee22f.jpg)
+
+</div>
 
   
 

@@ -202,13 +202,6 @@ render_recovery:
   labels:
   - Imperious Perfect
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Spellstutter_Sprite')
@@ -573,9 +566,12 @@ Mike Turian, un grand avocat des parties rapides entre decks de créatures agres
 
 > '2 : NOMDECARTE devient une créature 1/1'
 
-pour en arriver à la version finale apparaissant dans *Lèveciel*. Cliquez ici :
+<details class="reveal">
+<summary>pour en arriver à la version finale apparaissant dans <em>Lèveciel</em>. Cliquez ici :</summary>
 
 ![Mutavault](https://i.ormos.uk/e0/d7/e0d70494353d676d355d236fe3bcc138501ed432b5268a21f900cb8ce9dac56e.jpg "Mutavault")
+
+</details>
 
 Maintenant, voyez ce qui se passe quand vous le avec Mad Auntie (Folle tantine) ; vu que le terrain ne coûte qu'1 mana à animer, vous pouvez à présent en animer deux à la fois. Comme c'est une créature 2/2 au départ, Mad Auntie (Folle tantine) transforme chaque Mutecaveau en 3/3. Et comme chacun d'eux garde tous les types de créature quand il est animé, quel que soit le terrain Gobelin 3/3 bloqué par votre adversaire, Mad Auntie (Folle tantine) peut même le régénérer. Avoir une armée 'régénérante' de force 8 rien qu'en sortant une créature, c'est pas mal !
 

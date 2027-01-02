@@ -75,13 +75,6 @@ render_recovery:
   - Vedalken Entrancer
   - Vedalken Dismisser
   occurrences: 12
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -126,7 +119,9 @@ That was the final version, which can be seen in *Ravnica* packs and, soon, in *
 
 Vedalken Entrancer | Art by [Dan Scott](https://web.archive.org/web/20120704000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22dan+scott%22])
 
-Seven years later, it's normally hard to tell why the hood needed all that work. That first version looks just like a Vedalken wizard, right? To see why they needed Dan to revamp it, click here.
+Seven years later, it's normally hard to tell why the hood needed all that work. That first version looks just like a Vedalken wizard, right? To see why they needed Dan to revamp it, <a href="#reveal-hidden1">click here</a>.
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/41/37/4137ce690cec4652d0e2e90818331b91b7580e7e1e83be275a64c9b0f84801ae.jpg) 
 
@@ -135,3 +130,5 @@ Vedalken Dismisser | Art by [Dan Scott](https://web.archive.org/web/201207040000
 Vedalken Entrancer wasn't the only Vedalken wizard in *Ravnica*! Dan Scott also illustrated Vedalken Dismisser, which had to be distinguished from the entrancer somehow. It would be confusing if these two cards showed characters who were dressed the same, right? That's also why Vedalken Entrancer got flipped horizontally; the glowing hand had to be moved to a different part of the card.
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="89028" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=89028&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="87898" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=87898&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</div>

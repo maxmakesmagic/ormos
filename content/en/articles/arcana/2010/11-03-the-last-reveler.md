@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Final Revels
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -85,14 +78,22 @@ The *Lorywn* card Final Revels portrayes a kithkin and a boggart dancing while u
 
 According to the flavor text, *One whiff of the sweet, pungent scent leads to euphoria—or to an early grave.* And as the dancers seem pretty cheerful, they're presumably experiencing the euphoria of a temporary +2/+0. But what about the -0/-2? There ought to be some kind of reference to something dying! Study the art and see if you can detect its presence.
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/09/1f/091fb514beddd3530e8e89d846c4c91a6bdfa99e36cd420293dc089aefae5571.jpg)
 
-Click here 
+<a href="#reveal-div2" data-hide="reveal-div1">Click here</a>
 
 Final Revels | Art by [Omar Rayyan](https://web.archive.org/web/20101103000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22omar+rayyan%22])
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/0e/10/0e10180c609253ebd9bcd0925b408a365c382aa145b38213d56486e967483210.jpg)
 
-Click here 
+<a href="#reveal-div1" data-hide="reveal-div2">Click here</a>
 
 Final Revels | Art by [Omar Rayyan](https://web.archive.org/web/20101103000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22omar+rayyan%22])
+
+</div>

@@ -67,13 +67,6 @@ archive_source:
   template: aspx
   sha256: bdb0eae64a39b06b9891611aacb8fe89fae555d927ac10ffde02455749f48c61
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - See the answer
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Windrider_Eel')
@@ -99,7 +92,8 @@ Knight of Cliffhaven | Art by [Matt Cavotta](https://web.archive.org/web/2010040
 
 Well, let's consider this logically. If you were a kor knight in Zendikar and you wanted to find something that could fly you around, maybe something that knew it's way around a +2/+2 boost, what would you look for?
 
-See the answer!
+<details class="reveal">
+<summary>See the answer!</summary>
 
 ![](https://i.ormos.uk/de/40/de40d699b08dcb821765eb5b4a34aa9c2029b28a8c454cf465f2e58af3c6c44f.jpg) 
 
@@ -108,3 +102,5 @@ Windrider Eel | Art by [Austin Hsu](https://web.archive.org/web/20100408000000/h
 It's a Windrider Eel!
 
  ![Windrider Eel](https://i.ormos.uk/45/fe/45fefe5c230a3103201bc886fde80280be40accac30534e0f02754b3f21ab223.jpg)
+
+</details>

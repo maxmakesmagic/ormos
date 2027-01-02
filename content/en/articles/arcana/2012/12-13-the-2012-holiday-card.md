@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2013-09-07 08:02:53+00'
   template: aspx
   sha256: 227324bb1e967cbbee9bd49434634a7414b7b8051130518af73229ac017180d2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,6 +66,9 @@ Every year since 2006, Wizards of the Coast has made special holiday-themed card
 
 </div>
 
-So it will come as no surprise that there's a new one this year. To see it, click here!
+<details class="reveal">
+<summary>So it will come as no surprise that there's a new one this year. To see it, click here!</summary>
 
 ![Naughty // Nice](https://i.ormos.uk/2b/8d/2b8d38b661722be9c6e7bb1146b03900a8eae3a8756266fe5aa4bfcb9f497989.jpg "Naughty // Nice")
+
+</details>

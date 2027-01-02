@@ -59,11 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 7fd016eb6b3e0fe9a9b9ddebb75762ddbc637b58d20781db90aa57bdeb98c313
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Trial_//_Error')
@@ -115,22 +110,37 @@ The *Dissension* set showcases **Magic**'s innovation and flexibility in the dou
 
 How well can you recognize the art of these split cards? To make this exercise more challenging, we're only showing either the right half or left half of five of *Dissension's* split cards. Here's a hint: the guild shown in the art will give you a clue to the colors in the card's mana cost; from there you may be able to guess the split card. *Click each art image to reveal the answer.*
 
-![Split card illustration](https://i.ormos.uk/8e/ab/8eab0dd49fdc4a74f0981a460e07211739efb14f7de48aabf91770b3f9683674.jpg "Split card illustration")
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/8e/ab/8eab0dd49fdc4a74f0981a460e07211739efb14f7de48aabf91770b3f9683674.jpg" alt="Split card illustration" title="Split card illustration"></summary>
 
 <table><tbody><tr><td><b>Answer:</b> The Trial half of <a>Trial // Error</a>. An Azorius lawmage delivers a harsh verdict.<br><i>Art by Ron Spears &amp; Wayne Reynolds</i></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Trial // Error" src="https://i.ormos.uk/8d/e5/8de5e729dee69be17e1edb0ec52aa07e2becd96be93b160fb274da14b7256a6e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-![Split card illustration](https://i.ormos.uk/1a/a8/1aa86ba185f0691668c72add0cabbf924c0217601050302ada5a2027c243ec68.jpg "Split card illustration")
+</details>
+
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/1a/a8/1aa86ba185f0691668c72add0cabbf924c0217601050302ada5a2027c243ec68.jpg" alt="Split card illustration" title="Split card illustration"></summary>
 
 <table><tbody><tr><td><b>Answer:</b> The Development half of <a>Research // Development</a>. An Izzet mage has summoned up a nasty Elemental to get his back.<br><i>Art by Greg Staples </i></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Research // Development" src="https://i.ormos.uk/88/ca/88ca980bf3884c0110c2cbd4e8cd343ff878c6ba0552c3fce892fe7ed3b27c38.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-![Split card illustration](https://i.ormos.uk/25/12/25126358352dd4428ba6eab1bae30603fbf38fa34cd5927557ac982a50cd0846.jpg "Split card illustration")
+</details>
+
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/25/12/25126358352dd4428ba6eab1bae30603fbf38fa34cd5927557ac982a50cd0846.jpg" alt="Split card illustration" title="Split card illustration"></summary>
 
 <table><tbody><tr><td><b>Answer:</b> The Ends half of <a>Odds // Ends</a>. A Boros siege golem smashes some pesky Golgari heathens.<br><i>Art by Michael Sutfin</i></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Odds // Ends" src="https://i.ormos.uk/bd/68/bd6870649010eecc00f4f15ef9cbcce6cd7dd80167619ce5e6e413795830caea.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-![Split card illustration](https://i.ormos.uk/db/0a/db0a45def4d0901a55664329479522d4f1b7ebca5ed77243ae95f6ece1c68cd8.jpg "Split card illustration")
+</details>
+
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/db/0a/db0a45def4d0901a55664329479522d4f1b7ebca5ed77243ae95f6ece1c68cd8.jpg" alt="Split card illustration" title="Split card illustration"></summary>
 
 <table><tbody><tr><td><b>Answer:</b> The Supply half of <a>Supply // Demand</a>. Selesnya saprolings bloom from the scarce Ravnican soil.<br><i>Art by Daren Bader</i></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Supply // Demand" src="https://i.ormos.uk/ab/e9/abe99dae55b27a014fd6f0fd478e23224ba845de43100c741890e5f5e4226307.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-![Split card illustration](https://i.ormos.uk/b3/5e/b35ed8df03b961a18edefcd7ade83b63deea87540ef99de9a7996c3cc99358ec.jpg "Split card illustration")
+</details>
+
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/b3/5e/b35ed8df03b961a18edefcd7ade83b63deea87540ef99de9a7996c3cc99358ec.jpg" alt="Split card illustration" title="Split card illustration"></summary>
 
 <table><tbody><tr><td><b>Answer:</b> The Bound half of <a>Bound // Determined</a>. A Golgari elf (representing life, and the creature sacrificed) finds himself magically bound to a zombie (representing death, and the cards retrieved from the graveyard). <br><i>Art by Jim Nelson</i></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Bound // Determined" src="https://i.ormos.uk/94/ed/94ede910a982b1e58f04f73087b6952449aec19554de8fc063f9120c0ba98e0f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>

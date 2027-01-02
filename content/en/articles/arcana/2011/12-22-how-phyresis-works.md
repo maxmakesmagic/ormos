@@ -69,22 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - A
-  - B
-  - C
-  - D
-  - E
-  - Fig. A
-  - Fig. C
-  - Fig. B
-  - Fig. D
-  - Fig. E
-  occurrences: 10
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -108,38 +92,58 @@ Then it goes on to illustrate five of those. Would you like to see them? Here we
   
   
 
-![](https://i.ormos.uk/b8/5e/b85e320fde6fdfef00ffb38a3a4511798e2f30288f60b421709d0c262f9b590c.jpg) 
+<div id="reveal-divA" data-reveal="open">
+
+![](https://i.ormos.uk/b8/5e/b85e320fde6fdfef00ffb38a3a4511798e2f30288f60b421709d0c262f9b590c.jpg)
+
+</div>
 
   
  
 
-![](https://i.ormos.uk/85/9c/859ce0b163c0cd1499a2e2885eb2d15e7200bf948dedad2849e14f6b7fa37466.jpg) 
+<div id="reveal-divB" data-reveal="closed">
+
+![](https://i.ormos.uk/85/9c/859ce0b163c0cd1499a2e2885eb2d15e7200bf948dedad2849e14f6b7fa37466.jpg)
+
+</div>
 
   
  
 
-![](https://i.ormos.uk/21/f5/21f58c59de9c079c2280e2a7ff79df497e0730271493c36abaf3d894e4743315.jpg) 
+<div id="reveal-divC" data-reveal="closed">
+
+![](https://i.ormos.uk/21/f5/21f58c59de9c079c2280e2a7ff79df497e0730271493c36abaf3d894e4743315.jpg)
+
+</div>
 
   
  
 
-![](https://i.ormos.uk/b6/fb/b6fb8eb694bfbf7f974390a63b0f2d365999f9ecde053adf579ed528713472a5.jpg) 
+<div id="reveal-divD" data-reveal="closed">
+
+![](https://i.ormos.uk/b6/fb/b6fb8eb694bfbf7f974390a63b0f2d365999f9ecde053adf579ed528713472a5.jpg)
+
+</div>
 
   
  
 
-![](https://i.ormos.uk/27/4a/274a207e86ea2c52234ebea494b4832d51fc8ba4a48146925e06385155734918.jpg) 
+<div id="reveal-divE" data-reveal="closed">
+
+![](https://i.ormos.uk/27/4a/274a207e86ea2c52234ebea494b4832d51fc8ba4a48146925e06385155734918.jpg)
+
+</div>
 
   
  
 
-A | B | C | D | E
+<a href="#reveal-divA" data-hide="reveal-divB reveal-divC reveal-divD reveal-divE">A</a> | <a href="#reveal-divB" data-hide="reveal-divA reveal-divC reveal-divD reveal-divE">B</a> | <a href="#reveal-divC" data-hide="reveal-divA reveal-divB reveal-divD reveal-divE">C</a> | <a href="#reveal-divD" data-hide="reveal-divA reveal-divB reveal-divC reveal-divE">D</a> | <a href="#reveal-divE" data-hide="reveal-divA reveal-divB reveal-divC reveal-divD">E</a>
 
-> In some cases it seems to start from the inside working its way out (Fig. A), or it may start from the outside and work its way in (Fig. C).
+> In some cases it seems to start from the inside working its way out (<a href="#reveal-divA" data-hide="reveal-divB reveal-divC reveal-divD reveal-divE">Fig. A</a>), or it may start from the outside and work its way in (<a href="#reveal-divC" data-hide="reveal-divA reveal-divB reveal-divD reveal-divE">Fig. C</a>).
 > 
-> It may even start somewhere in between (Fig. B).
+> It may even start somewhere in between (<a href="#reveal-divB" data-hide="reveal-divA reveal-divC reveal-divD reveal-divE">Fig. B</a>).
 > 
-> The process usually focuses on a single limb or appendage and slowly spreads and corrupts the entire creature (Fig. D & Fig. E).
+> The process usually focuses on a single limb or appendage and slowly spreads and corrupts the entire creature (<a href="#reveal-divD" data-hide="reveal-divA reveal-divB reveal-divC reveal-divE">Fig. D</a> & <a href="#reveal-divE" data-hide="reveal-divA reveal-divB reveal-divC reveal-divD">Fig. E</a>).
 
 This process ended up on a card called, appropriately enough, Phyresis.
 

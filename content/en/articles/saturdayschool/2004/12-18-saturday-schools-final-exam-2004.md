@@ -74,13 +74,6 @@ render_recovery:
   labels:
   - John Carter
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Answer
-  occurrences: 24
 ---
 <div class="drop-cap">
 
@@ -103,9 +96,12 @@ a) 1
  d) 10  
  e) ![8 generic mana](/assets/mana/colorless8.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 d) 10. Affinity reduces the total cost of a spell but does not change its converted mana cost. Converted mana cost does not include color.
+
+</details>
 
 2\. The maximum amount of damage you can deal with a [Spikeshot Goblin](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) and [Roar of the Kha](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Kha) is:
 
@@ -115,9 +111,12 @@ a) 1
  d) 4  
  e) 5
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 d) 4. Activate the [Spikeshot Goblin](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin), and play [Roar of the Kha](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Kha) with entwine in response. The Goblin untaps and becomes a 2/3. The original activation uses the Goblin's current power when the ability resolves \[CR 402.6\]. Since the Goblin is untapped, it can be activated a second time for an additional two damage.
+
+</details>
 
 3\. Controlling a player's turn with [Mindslaver](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) allows you to:
 
@@ -127,9 +126,12 @@ a) See the player's hand
  d) Have the player activate [Lethal Vapors](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lethal+Vapors) 1000 times  
  e) A, B, and D
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 e) A, B, and D. When controlling another player's turn \[CR 507\] you have all the access to information they would have, and you can make all decisions for them in the game (such as activating [Lethal Vapors](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lethal+Vapors) repeatedly in response to cause many skipped turns), but you may not force an opponent to concede.
+
+</details>
 
 ![Illuminate](https://i.ormos.uk/79/cb/79cbe8cb56fcca5663d20a2637040c7995a1f9f9d6f448e4592ced12e2a2aac7.jpg)
 
@@ -141,9 +143,12 @@ a) The [Platinum Angel](https://web.archive.org/web/20041218000000/https://gathe
  d) The [Platinum Angel](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) takes 4 damage, Paul draws three cards, the [Platinum Angel](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) is put into Cari's graveyard, and the game ends.  
  e) The [Platinum Angel](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) takes 4 damage, Paul draws three cards, the [Platinum Angel](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) is put into Cari's graveyard, and the game continues.
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 e) …the game continues. [Platinum Angel](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) was in play at the time when Paul attempted to draw but could not. The Angel is put into the graveyard as he should be losing, but the Angel's ability still applies. When state-based effects are rechecked, Paul has not drawn since the last time SBEs were checked \[CR 420.5g\].
+
+</details>
 
 5\. Which of the following works well with [Tooth and Nail](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)?
 
@@ -153,9 +158,12 @@ a) [Phage the Untouchable](https://web.archive.org/web/20041218000000/https://ga
  d) [Furnace Dragon](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon)  
  e) None of the above
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 e) None of the above. [Phyrexian Dreadnought](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)'s replacement applies no matter how it is being put into play. The rest of the cards have benefits (or avoid drawbacks) only if they were played from your hand. Being put into play is a different type of action than actually playing something, though the outcome appears to be the same.
+
+</details>
 
 6\. Indestructible means:
 
@@ -165,9 +173,12 @@ a) Unable to be eliminated from play
  d) Destruction effects are replaced by "do nothing"  
  e) None of the above
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 b) Destruction effects are ignored. This includes destruction from effects that read “destroy” and “destroy… can't be regenerated” as well as the lethal damage state-based effect. Indestructible does not prevent or replace destruction.
+
+</details>
 
 7\. How many cards were reprinted in *Darksteel*?
 
@@ -177,9 +188,12 @@ a) One
  d) Four  
  e) None
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 c) Three. [Fireball](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), [Inflame](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inflame), and [Juggernaut](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) are all reprints. [Fireball](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) last saw print in *Fifth Edition* (and the Beatdown Box). [Inflame](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inflame) debuted in *Prophecy*. [Juggernaut](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) was last in Revised.
+
+</details>
 
 8\. Lindsay has a [Neurok Transmuter](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Transmuter) and one untapped Island. What mana would Samantha need to steal Lindsay's Transmuter with [Memnarch](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch)?
 
@@ -189,9 +203,12 @@ a) ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.
  d) ![8 generic mana](/assets/mana/colorless8.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)  
  e) It's impossible to successfully use [Memnarch](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) with a Transmuter in play
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 c) ![7 generic mana](/assets/mana/colorless7.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg). Samantha uses [Memnarch](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) to make the Transmuter into an artifact (![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)). She then tries to take the Transmuter (![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)), and Lindsay responds by activating the Transmuter's second ability. Samantha responds by activating [Memnarch](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) again (![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)). ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) + ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg) x 2 = ![7 generic mana](/assets/mana/colorless7.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg).}
+
+</details>
 
 ![Arcbound Reclaimer](https://i.ormos.uk/90/ec/90ecf665b02577067f1498a7e52ad135cb600effb4053b63be1c4bcec87c5137.jpg)
 
@@ -200,9 +217,12 @@ c) ![7 generic mana](/assets/mana/colorless7.svg)![Blue mana](/assets/mana/blue.
 a) Yes, if you pay costs in the correct order  
  b) No, it's impossible
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 b) No. Targets are chosen before costs are paid. At the time the target for the ability would be chosen, the Reclaimer still has counters on it. Even if costs were able to be paid first, the Reclaimer wouldn’t be put into the graveyard until SBEs had checked—after the entire ability had been played.
+
+</details>
 
 10\. Can [Quicksilver Elemental](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Elemental) copy and use the ability granted by a [Leonin Bola](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) that is equipped to an opponent's creature?
 
@@ -212,9 +232,12 @@ a) Yes, but the Bola will become unattached once the Elemental is activated
  d) No, you cannot unattach equipment from a creature you don't control  
  e) No, the Elemental cannot copy the granted ability
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 a) Yes, but the Bola will become unattached from whichever creature it’s equipping once the Elemental is activated. [Leonin Bola](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) grants an ability to the equipped creature. [Quicksilver Elemental](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Elemental) can copy the grant ability. Activating the Bola requires only that it be attached somewhere. As part of the costs for activating the ability the equipment becomes unattached.
+
+</details>
 
 11\. The Sunburst mechanic owes its origin to which card?
 
@@ -224,9 +247,12 @@ a) [Saproling Burst](https://web.archive.org/web/20041218000000/https://gatherer
  d) [Chariot of the Sun](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chariot+of+the+Sun)  
  e) [Sunscape Master](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Master)
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 c) [Emblazoned Golem](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblazoned+Golem). The [Mycosynth Golem](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem)'s best friend is the direct ancestor of the Sunburst mechanic. Instead of kicker's additional cost with [Emblazoned Golem](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblazoned+Golem) (which Mycosynth Golem can reduce to great effect), Sunburst puts the multiple colors benefit directly into the cost of a card. Both Sunburst and Kicker are very ineffective when using reanimation effects though.
+
+</details>
 
 ![Fist of Suns](https://i.ormos.uk/ea/e2/eae275dfa32f0691d8450d63f2aabad1e9da245031d9919e1d330a931852c99a.jpg)
 
@@ -235,9 +261,12 @@ c) [Emblazoned Golem](https://web.archive.org/web/20041218000000/https://gathere
 a) Yes  
  b) No
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 a) Yes. Using ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) to pay for a spell's mana cost doesn't change the fact it's being played and being played from your hand.
+
+</details>
 
 13\. Eric is playing against Rob. Eric plays [Serum Visions](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) with [Future Sight](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight) in play. What card(s) will Rob get to see?
 
@@ -247,9 +276,12 @@ a) All the cards Eric sees
  d) The top card of the library, the card just below that when Eric draws  
  e) The top card of the library and the top card once Eric is done scrying
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 c) The top card of the library, the card just below that when Eric draws, and the top card once Eric is done scrying. Rob will see all the cards except the second card down while scrying. If Eric puts that second card on top, it will be seen. If Eric leaves the second card second or puts it on the bottom, Rob will never see it.
+
+</details>
 
 14\. How much mana would a player need to spend with a [Gorilla Shaman](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gorilla+Shaman) to destroy an [Engineered Explosives](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) with one charge counter on it?
 
@@ -259,9 +291,12 @@ a) 1
  d) 4  
  e) 5
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 a) 1. The value of X in a mana cost equals 0 if the card is in play \[CR Glossary: X\]. 1 + 0 + 0 = 1.
+
+</details>
 
 15\. Nick has a large amount of mana and attacks Jay with a [Myr Quadropod](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Quadropod). Nick can deal lethal damage to Jay if he switches the Quadropod's power and toughness. Jay does not have any creatures to declare as blockers. When is the best time for Jay to play a [Shock](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) targeting the Quadropod?
 
@@ -271,9 +306,12 @@ a) Before declining to block
  d) After the first switch and after damage is stacked  
  e) After declaring no blockers, waiting for Nick to switch, resolving the switch and passing priority again
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 b) In response to Nick's first switch. If Jay uses the [Shock](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) early, Nick will not switch the P/T and will whittle more of Jay's life away. If Jay waits for the first switch to resolve, Nick can switch the P/T again to survive the [Shock](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). Jay passing priority after the first switch has resolved and stacking damage after the switch has resolved are functionally identical—both result in Jay losing. If jay [Shock](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s in response to the first switch, then no matter how many times Nick could activate the switch ability the first one to resolve will result in a lethally damaged 4/1 Quadropod.
+
+</details>
 
 16\. Which of the following creature types went extinct in 2004?
 
@@ -283,9 +321,12 @@ a) Clone
  d) Wall  
  e) B and D
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 b) Legend. With *Champions of Kamigawa*, creatures that were Legends lost the Legend creature subtype and gained the Legendary supertype. Walls lost the rules baggage with their creature type and gained the defender ability, but Walls still exist.
+
+</details>
 
 17\. What major section of the rules was changed with the introduction of *Champions of Kamigawa*?
 
@@ -295,9 +336,12 @@ a) Bushido
  d) Targeting  
  e) Winning and losing the game
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 d) Targeting. With the introduction of Splice, *Champions of Kamigawa* made spells able to target the same object multiple times. Spells may now target something once per occurrence of the word “target”. ”. Bushido and Soulshift weren’t changed; they were added.
+
+</details>
 
 18\. Dan attacks with a [Kashi-Tribe Reaver](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kashi-Tribe+Reaver) and [Keiga, the Tide Star](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star). Becky blocks with [Kami of Old Stone](https://web.archive.org/web/20041218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Old+Stone) and a 5/5 flying token. When Keiga's leaves play trigger resolves, Dan takes the Kami. Will Dan be able to untap the Kami on his turn?
 
@@ -307,9 +351,12 @@ a) Yes, of course
  d) No, the Kami untaps on Becky's turn since she controlled it  
  e) It's Dan's choice depending on how he stacks the triggers
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 c) No, the Kami remains tapped until he skips an untap. The creature is affected during the next untap its controller enters. Who the controller is doesn’t lock in when the ability resolves.
+
+</details>
 
 ![Time Stop](https://i.ormos.uk/e2/9b/e29bc1935aba917df1618632b7dc9c254bc38d94f34458fb8f6819d9e2cc8b95.jpg)
 
@@ -321,9 +368,12 @@ a) The game goes to the end of that turn's second Main phase
  d) The game goes to the next player's Beginning phase  
  e) The game goes to the next player's Untap step
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 c) The game goes to the Cleanup step. After removing object from the stack and checking state-based effects the game proceeds to the cleanup step \[CR 509.1c\].
+
+</details>
 
 20\. In **Magic** terms, what is Arcane?
 
@@ -333,9 +383,12 @@ a) A type
  d) A and C  
  e) B and C
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 e) B and C. Arcane is a subtype of instants and sorceries. Arcane is the first of a new class of subtypes known as a “spell type”.
+
+</details>
 
 21\. State-based effects:
 
@@ -345,9 +398,12 @@ a) Are controlled by the active player
  d) Destroy creatures with zero or less toughness  
  e) Constantly apply
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 b) Are checked as the last action every turn. SBEs are not controlled by any player. They check only when a player gets priority or as the last action of Cleanup (the Untap does not include a SBE check). Zero toughness creatures are put in the graveyard, not destroyed. \[CR 420\]
+
+</details>
 
 22\. What is the minimum number of minutes for a DCI sanctioned round of **Magic**?
 
@@ -357,9 +413,12 @@ a) Untimed
  d) 60 minutes  
  e) It's up to the tournament organizer
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 b) 40 minutes. DCI rounds have a 40 minute minimum \[MFR 112\]. Premier events such as PTQs and Prereleases are contracted at 50 minutes, and the Pro Tour uses 60 minute rounds, but local events can be as short as 40 minutes per round. Final matches are best left untimed at all levels.
+
+</details>
 
 23\. When is a spell or ability is put on the stack and considered played?
 
@@ -369,18 +428,24 @@ a) When announced
  d) Once the player has received priority  
  e) Once the player passes priority
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 c) When announced and when costs are paid respectively. Being put on the stack is part of announcing the spell \[CR 409.1a\]. Once costs are paid, the spell is officially played \[CR 409.1i\]. No player gets priority in between these steps, but it's where all the normal choices for a spell or ability are made.
+
+</details>
 
 24\. Converted mana cost never changes.
 
 a) Yes  
  b) No
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 a) Yes. Converted mana cost normally never changes, but if something has an X in the cost and if it's on the stack, then the X variable will be set to the value chosen while playing the spell or ability \[CR 409.1b\]. In all other zones, the X is defined as always being 0 \[CR Glossary: X\].
+
+</details>
 
 Time's up.
 

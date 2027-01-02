@@ -75,6 +75,7 @@ SITE_ASSETS = (
     "crossword.css",
     "word-puzzle.js",
     "image-map.js",
+    "reveal.js",
     "youtube.js",
     "missing-image.svg",
     "crossword.js",

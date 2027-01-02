@@ -58,17 +58,7 @@ archive_source:
   captured_at: '2008-04-21 11:01:40+00'
   template: classic_asp
   sha256: 163be9a4436b55905ec5a717383c2b24c8661c667de1132aa619750b4552aa1a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Vai avanti
-  - ti meriti un'altra immagine
-  - Altro ancora
-  - divertiti!
-  occurrences: 4
+render_recovery: []
 ---
 * * *
 
@@ -82,28 +72,40 @@ E' fondamentale fermarsi e gustarsi questi momenti. Ti mostreremo per la prima v
 
   
 
-Vai avanti.
+<details class="reveal">
+<summary>Vai avanti.</summary>
 
 ![](https://i.ormos.uk/7e/6d/7e6d740129ee073b100c2aaeefb520d63456b3c1bb8e4fa89351e2fc8de91137.jpg)
 
+</details>
+
 Prendi il respiro. Rilassati. E' un buon giorno. Un buono e sostanzioso giorno. La vita ti sorride.
 
-Ora, ti meriti un'altra immagine.
+<details class="reveal">
+<summary>Ora, ti meriti un'altra immagine.</summary>
 
 ![](https://i.ormos.uk/1c/42/1c4248f6481150c5fb3e2af05022668a825e95f3b0f462cd94314ff52f78dd30.jpg)
+
+</details>
 
 Mettiti comodo. C'è dell'altro, ma ci vorrà un momento. Goditi questa sensazione. Ci stiamo divertendo.
 
 Ok, sei pronto?
 
-Altro ancora.
+<details class="reveal">
+<summary>Altro ancora.</summary>
 
 ![](https://i.ormos.uk/f4/3e/f43e639a35cc5bc6f5fe12d646f4749dadf3622c2483443bf1c7778509fbcd3a.jpg)
+
+</details>
 
 Solitamente mostriamo solo tre buste delle nuove espansioni, ma oggi faremo uno strappo alla regola mostrandone quattro. Fai una pausa.Questa è l'ultima per ora. Quella che ti accompagnerà per tutta la giornata. 
 
 Comunque, *Spirale Temporale* sarà lanciata il 6 Ottobre 2006. I Tornei di Anteprima Mondiali partiranno dal 23 Settembre. Troverai alcune anticipazioni sul sito **magicthegathering.com** a partire dal 4 Settembre 2006.
 
-Ed ora, divertiti!.
+<details class="reveal">
+<summary>Ed ora, divertiti!.</summary>
 
 ![](https://i.ormos.uk/cd/ae/cdaed8c5462af271466db5e283bd090fec6876e01ab9e322d011c521b23453f4.jpg)
+
+</details>

@@ -123,13 +123,6 @@ render_recovery:
   labels:
   - Library of Alexandria
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Recycle')
@@ -781,9 +774,12 @@ Apology 3: This one goes to the four non-green colours. You got swindled, fleece
 
 Apology 4: To the green mages: I'm sad to report that it does. What does it lose? Perhaps the most tantalizing, yet still unbroken, card-drawing engine ever made. Why not Recycle the concept, timeshift it, and put it in a colour that might make it even more dangerous?
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![](https://i.ormos.uk/97/fb/97fbeac3f56e7494f8fa5076d1a25f7a37b39729a46ea2c95634a3d92dc1d604.jpg)
+
+</details>
 
 Now that's some artwork! Admittedly, I haven't seen the art yet, but it's gotta be at least on par with the Recycle art, which featured Gerrard Capashen with a double-cheekful of what I have to believe is Soylent Green, or perhaps the much rarer Soylent Brown.
 

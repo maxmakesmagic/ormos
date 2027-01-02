@@ -179,25 +179,6 @@ render_recovery:
   labels:
   - Dromar's Charm
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Dromar-Go
-  - tier-one status on the back of Cavern Harpy
-  - the Ghost Dad deck
-  - Life deck that became popular in Extended during the 2005 season
-  - the Threshold deck
-  - heavily anti-Red deck
-  - harnessed the power of this 3/4 for three centaur
-  - Sliver decks
-  - two of the Top 3 slots
-  - Daniel Zink won the 2003 World Championships with his Wake deck while Marco Blume
-    rode the deck to a Grand Prix win in Atlanta
-  - a truly soul-crushing version of Stasis
-  - in his Affinity deck
-  occurrences: 12
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Coastal_Tower')
@@ -3166,7 +3147,9 @@ Sterling Grove has never quite lived up to its potential as the improved better-
 
 ### #49: Dromar's Charm  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-*Invasion* Block Constructed (or IBC, named after my favorite brand of Root Beer) was probably the most diverse block format ever in **Magic's** history (give or take *Ravnica* Block Constructed – stay tuned for Pro Tour--Charleston!). One of the most revered (or reviled, depending on which side of the table you were on) decks was Dromar-Go. This W/U/B deck played a heavy control element, and one of its key cards was Dromar's Charm. All three abilities make Dromar's Charm the most powerful three-modal spell ever printed. Most players would use the Charm to counter a spell or kill a creature, but in a pinch it could be used to gain five life. Even though it was hard to make the color commitments to the Charm, a mage with all three colors untapped was a mage prepared to deal with virtually any threat.
+*Invasion* Block Constructed (or IBC, named after my favorite brand of Root Beer) was probably the most diverse block format ever in **Magic's** history (give or take *Ravnica* Block Constructed – stay tuned for Pro Tour--Charleston!). One of the most revered (or reviled, depending on which side of the table you were on) decks was <a href="#reveal-1">Dromar-Go</a>. This W/U/B deck played a heavy control element, and one of its key cards was Dromar's Charm. All three abilities make Dromar's Charm the most powerful three-modal spell ever printed. Most players would use the Charm to counter a spell or kill a creature, but in a pinch it could be used to gain five life. Even though it was hard to make the color commitments to the Charm, a mage with all three colors untapped was a mage prepared to deal with virtually any threat.
+
+<div id="reveal-1" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Franck Canu</h2>
@@ -3228,6 +3211,8 @@ Sterling Grove has never quite lived up to its potential as the improved better-
 </div>
 </section>
 
+</div>
+
 ### #48: Artifact Mutation  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Artifact Mutation is a quirky little number which didn't see much play until long after it was printed. Once Mishra's Workshop-based decks began emerging as powerhouses in the Vintage metagame, answers needed to be found. Some players opted for old standbys like Gorilla Shaman or Rack and Ruin. Others thought outside the box and began running Artifact Mutation. Why kill an opponent's Smokestack with Shattering Pulse when you could kill it plus get four 1/1 creatures? The bigger the artifact, the harder the fall - players who Tinkered out Darksteel Colossus suddenly found themselves on the losing end of a race, as their opponents could make eleven 1/1 creatures and swing before the 11/11 trampler could get moving on the board.
@@ -3274,7 +3259,9 @@ Lobotomy was a twist on Jester's Cap, and in turn spawned a full cycle of cards 
 
 ### #38: Cavern Harpy  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-There are three harpies in **Magic**: Molting Harpy, Screeching Harpy, and Cavern Harpy. What do they all have in common? None of them are creature-type Harpy – they are either Mercenaries (Molting) or Beasts (Cavern and Screeching). It's this fact that made Cavern Harpy so powerful. You see, there was an Aluren deck that was missing a little bit of oomph to become a tier-one force. Along came a card called Wirewood Savage, and suddenly Cavern Harpy became a reusable engine for ridiculous amounts of card drawing. Simply play the Harpy for free with Aluren in play, let it bounce itself, and draw a card thanks to the Savage. Aluren decks quickly rose to tier-one status on the back of Cavern Harpy, and because an Extended staple until the *Tempest/Urza's/Masques* blocks rotated out of the format.
+There are three harpies in **Magic**: Molting Harpy, Screeching Harpy, and Cavern Harpy. What do they all have in common? None of them are creature-type Harpy – they are either Mercenaries (Molting) or Beasts (Cavern and Screeching). It's this fact that made Cavern Harpy so powerful. You see, there was an Aluren deck that was missing a little bit of oomph to become a tier-one force. Along came a card called Wirewood Savage, and suddenly Cavern Harpy became a reusable engine for ridiculous amounts of card drawing. Simply play the Harpy for free with Aluren in play, let it bounce itself, and draw a card thanks to the Savage. Aluren decks quickly rose to <a href="#reveal-2">tier-one status on the back of Cavern Harpy</a>, and because an Extended staple until the *Tempest/Urza's/Masques* blocks rotated out of the format.
+
+<div id="reveal-2" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Aluren</h2>
@@ -3341,6 +3328,8 @@ There are three harpies in **Magic**: Molting Harpy, Screeching Harpy, and Caver
 </div>
 </section>
 
+</div>
+
 ### #37: Mystic Snake  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 ![](https://i.ormos.uk/6c/5b/6c5b13af55d8269f579a536cda357570a3980248de1c434cbc17d00e6dda152b.jpg)
@@ -3353,7 +3342,9 @@ Niv-Mizzet is a card which I fully expect to be higher up on this list, except t
 
 ### #35: Pillory of the Sleepless  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-What did it take to get Pacifism played in Constructed **Magic**? It took that old Black Mana, it did! Unlike other passive auras that neutralize creatures, Pillory of the Sleepless acts as a clock unto itself. While it likely won't kill an opponent in-and-of-itself, the extra damage a turn it inflicts adds up over time. In addition, the Pillory was made extremely popular by the Ghost Dad deck, as it can be tutored for using Tallowisp. 
+What did it take to get Pacifism played in Constructed **Magic**? It took that old Black Mana, it did! Unlike other passive auras that neutralize creatures, Pillory of the Sleepless acts as a clock unto itself. While it likely won't kill an opponent in-and-of-itself, the extra damage a turn it inflicts adds up over time. In addition, the Pillory was made extremely popular by <a href="#reveal-3">the Ghost Dad deck</a>, as it can be tutored for using Tallowisp.
+
+<div id="reveal-3" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Team Faddy Josh</h2>
@@ -3414,6 +3405,8 @@ What did it take to get Pacifism played in Constructed **Magic**? It took that o
 </div>
 </section>
 
+</div>
+
 ### #34: Shadowmage Infiltrator  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Jon Finkel won the [**Magic** Invitational at Sydney in 2000](https://web.archive.org/web/20060522000000/http://wizards.com/sideboard/event.asp?event=MI00), and immediately designed “Wrath of LekniF”, a ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif) sorcery which destroyed all creatures in play and allowed you to untap up to four lands. After R&D advised Jon to get off whatever meds he was on, Jon submitted Shadowmage Infiltrator, which was unchanged from its original proposal. More powerful, yet paradoxically less-played, than Ophidian, Shadowmage Infiltrator was forced to compete with another card in the three-drop slot of B/U control decks. Can you name that creature? I know I can… and will, later on in this list.
@@ -3442,10 +3435,12 @@ Phantom Nishoba is a staple in Reanimator decks. It confounds direct damage, and
 
 ### #28: Eladamri's Call  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-Eladamri's Call became a fixture in the Life deck that became popular in Extended during the 2005 season. Eladamri's Call is a two-mana instant-speed tutor for creatures – think of Worldly Tutor, except the card goes directly to your hand instead of to the top of your deck, all for the low cost of one extra White mana. Popular in toolbox-style of decks, Eladamri's Call could be seen running alongside (or sometimes, in place of) Living Wish.
+Eladamri's Call became a fixture in the <a href="#reveal-4">Life deck that became popular in Extended during the 2005 season</a>. Eladamri's Call is a two-mana instant-speed tutor for creatures – think of Worldly Tutor, except the card goes directly to your hand instead of to the top of your deck, all for the low cost of one extra White mana. Popular in toolbox-style of decks, Eladamri's Call could be seen running alongside (or sometimes, in place of) Living Wish.
 
   
   
+
+<div id="reveal-4" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Masahiko Morita</h2>
@@ -3512,6 +3507,8 @@ Eladamri's Call became a fixture in the Life deck that became popular in Extende
 </div>
 </section>
 
+</div>
+
 ### #27: Firemane Angel  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Paying six mana for a 4/3 first-striking flyer isn't a horrible deal in-and-of itself, though those stats would not turn any heads on their own. It's the Angel's other two abilities that propel it to fame – life gain and reanimation. If the Angel is alive or dead, it's still giving you one life a turn – life that adds up over the course of the game. Once you hit eight mana, the Angel comes back to play (or comes into play for the first time), and continues expounding the virtues of a higher life total. 
@@ -3522,7 +3519,9 @@ What's better than getting a 3/4 creature for three mana? How about getting a ni
 
 ### #25: Mystic Enforcer  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-Mystic Enforcer saw some play when it was first released, mostly as a way to combat mono-Black control decks that were showing up in *Torment*-era Standard and Block play. Mystic Enforcer saw a bit of a renaissance come the advent of the Legacy format, and became a powerhouse finisher in the Threshold deck. Few decks are prepared to deal with a third-turn flying 6/6 protection from Black creature.
+Mystic Enforcer saw some play when it was first released, mostly as a way to combat mono-Black control decks that were showing up in *Torment*-era Standard and Block play. Mystic Enforcer saw a bit of a renaissance come the advent of the Legacy format, and became a powerhouse finisher in <a href="#reveal-5">the Threshold deck</a>. Few decks are prepared to deal with a third-turn flying 6/6 protection from Black creature.
+
+<div id="reveal-5" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Ben Goodman - ThreshGro</h2>
@@ -3583,9 +3582,13 @@ Mystic Enforcer saw some play when it was first released, mostly as a way to com
 </div>
 </section>
 
+</div>
+
 ### #24: Galina's Knight  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-Red was everywhere during the time Invasion ruled Standard – you couldn't look to your left or right without seeing Flametongue Kavu, Urza's Rage, Terminate, Raging Kavu, Ghitu Fire, or any other myriad of red creatures and burn spells. Enter Galina's Knight. Zvi Mowshowitz decimated the opposition in Tokyo in 2001 by playing a heavily anti-Red deck, headlined by an innocent-looking 2/2 for two. Galina's Knight was the most efficient aggro/control choice for battling against a red-heavy metagame until the advent of Silver Knight, and therefore found a home in many U/W control decks of its time.
+Red was everywhere during the time Invasion ruled Standard – you couldn't look to your left or right without seeing Flametongue Kavu, Urza's Rage, Terminate, Raging Kavu, Ghitu Fire, or any other myriad of red creatures and burn spells. Enter Galina's Knight. Zvi Mowshowitz decimated the opposition in Tokyo in 2001 by playing a <a href="#reveal-6">heavily anti-Red deck</a>, headlined by an innocent-looking 2/2 for two. Galina's Knight was the most efficient aggro/control choice for battling against a red-heavy metagame until the advent of Silver Knight, and therefore found a home in many U/W control decks of its time.
+
+<div id="reveal-6" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Zvi Mowshowitz</h2>
@@ -3638,6 +3641,8 @@ Red was everywhere during the time Invasion ruled Standard – you couldn't look
 </div>
 </section>
 
+</div>
+
 ### #23: Glare of Subdual  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Opposition was deemed to be too powerful of a card, as it could completely lock an opponent out of the game. The fixed version is Glare of Subdual, still a great card in its own right. Glare affords a player multiple options. You can lock down their opponent's board both offensively and defensively, or you can use your worse creatures to neutralize your opponent's best. No matter how you use it, Glare of Subdual ensures that no board will ever be stalemated, and that you will be able to swing for the win in any creature-heavy mirror match.
@@ -3670,7 +3675,9 @@ Brian Kibler did not stop at making a star of Rith, the Awakener. He also propel
 
 ### #16: Burning-Tree Shaman  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-Pro Tour--Honolulu 2006 winner Mark Herberholz harnessed the power of this 3/4 for three centaur. Much like Anurid Brushhopper before it, Burning-Tree Shaman fills an important role in its deck's curve. Unlike the Brushhopper, the Shaman affects the board directly – the entire flow of the game changes thanks to Manabarbs-on-activated abilities that comes built-in with the Shaman. Sensei's Divining Top becomes a painful Peek, and Umezawa's Jitte comes at much more of a price. Gruul is naturally trying to beat down, and it's a bonus that an efficient creature in the curve is capable of wrecking so much havoc without ever attacking.
+Pro Tour--Honolulu 2006 winner Mark Herberholz <a href="#reveal-7">harnessed the power of this 3/4 for three centaur</a>. Much like Anurid Brushhopper before it, Burning-Tree Shaman fills an important role in its deck's curve. Unlike the Brushhopper, the Shaman affects the board directly – the entire flow of the game changes thanks to Manabarbs-on-activated abilities that comes built-in with the Shaman. Sensei's Divining Top becomes a painful Peek, and Umezawa's Jitte comes at much more of a price. Gruul is naturally trying to beat down, and it's a bonus that an efficient creature in the curve is capable of wrecking so much havoc without ever attacking.
+
+<div id="reveal-7" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Mark Herberholz – Gruul Beats</h2>
@@ -3849,6 +3856,8 @@ Because of this shift in design philosophy, cards like Watchwolf, Electrolyze, a
 </div>
 </section>
 
+</div>
+
 ### #14: Cadaverous Bloom  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 The Cadaverous Bloom-combo deck was [the first modern combo deck that worked](/en/articles/swimmingwithsharks/2004/09-29-the-first-and-last), and the deck wouldn't have been successful without its eponymous enchantment. However, Cadaverous Bloom was not the most important card to this deck – that honor goes to another gold enchantment further down (or up, depending on your point of view) on this list. I'll talk more about Cadaverous Bloom then.
@@ -3861,7 +3870,9 @@ The flavor text says it all: “Which would you like first, the insult or the in
 
 ### #12: Crystalline Sliver  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-There was a time when Sliver decks were an integral part of the Extended metagame, and Crystalline Sliver was the most important creature in the deck. Once it hit the board, there was little on this side of Wrath of God an opponent could do to take out your army. Crystalline Sliver played full shield for an army of flying, 3/3, Shock-on-a-stick pests. Even outside the confines of a Sliver deck, Crystalline Sliver passed the test in its time – though these days, Humble Budoka isn't exactly tearing up the tournament scene. Still, in its time and its place, Crystalline Sliver was the real queen and overlord of the sliver army.
+There was a time when <a href="#reveal-9">Sliver decks</a> were an integral part of the Extended metagame, and Crystalline Sliver was the most important creature in the deck. Once it hit the board, there was little on this side of Wrath of God an opponent could do to take out your army. Crystalline Sliver played full shield for an army of flying, 3/3, Shock-on-a-stick pests. Even outside the confines of a Sliver deck, Crystalline Sliver passed the test in its time – though these days, Humble Budoka isn't exactly tearing up the tournament scene. Still, in its time and its place, Crystalline Sliver was the real queen and overlord of the sliver army.
+
+<div id="reveal-9" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Christian Lührs</h2>
@@ -3923,9 +3934,13 @@ There was a time when Sliver decks were an integral part of the Extended metagam
 </div>
 </section>
 
+</div>
+
 ### #11: Fires of Yavimaya  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-Fires of Yavimaya and Rebels decks dominated Standard for a full year, and the entire metagame revolved around these two decks. Fires was helped out mightily by the existence of Saproling Burst, which allowed for multiple 5/5 or 4/4 haste creatures to appear out of nowhere for a near-fatal strike. Fires combined the best of Fervor and Seal of Strength – two cards which were marginal on their own – but combined made for an all-encompassing haste-giver that had a use after your creatures already attacked. Fires-mania reached a fever pitch at U.S. Nationals in 2001, when it took four of the Top 8 and two of the Top 3 slots.
+Fires of Yavimaya and Rebels decks dominated Standard for a full year, and the entire metagame revolved around these two decks. Fires was helped out mightily by the existence of Saproling Burst, which allowed for multiple 5/5 or 4/4 haste creatures to appear out of nowhere for a near-fatal strike. Fires combined the best of Fervor and Seal of Strength – two cards which were marginal on their own – but combined made for an all-encompassing haste-giver that had a use after your creatures already attacked. Fires-mania reached a fever pitch at U.S. Nationals in 2001, when it took four of the Top 8 and <a href="#reveal-10">two of the Top 3 slots</a>.
+
+<div id="reveal-10" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Trevor Blackwell</h2>
@@ -4047,6 +4062,8 @@ Fires of Yavimaya and Rebels decks dominated Standard for a full year, and the e
 </div>
 </section>
 
+</div>
+
 ### #10: Mortify  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 If Absorb and Undermine are destined to be put in a state of perpetual comparison, so will Mortify and Putrefy. Putrefy kills artifacts, while Mortify kills enchantments. Each has a distinct use, so why is Mortify higher? Simply put, there are more B/W decks being played than B/G. Ghost Dad, Husk decks, B/W control – all find room for Mortify. Many B/G decks have found room for White for Mortify, Watchwolf, and one other creature of note. Mortify has become an instant staple, and a reason to play this color combination.
@@ -4077,7 +4094,9 @@ Except without the flipping.
 
 ### #6: Mirari's Wake  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-While it first appeared during *Odyssey* Block Constructed, with the release of *Scourge*, Mirari's Wake decks began to utterly dominate the tournament scene. Capitalizing upon the interaction between Decree of Justice and Mirari's Wake, the deck allowed a Wake player to power out over twenty-power of 2/2 soldiers in a single turn…plus draw a card. Daniel Zink won the 2003 World Championships with his Wake deck while Marco Blume rode the deck to a Grand Prix win in Atlanta, and numerous others used the deck to either win a trip to Nationals or a spot on the National team itself. It wasn't until the rise of Affinity a few months later that another deck took so many convincing tournament wins in Standard.
+While it first appeared during *Odyssey* Block Constructed, with the release of *Scourge*, Mirari's Wake decks began to utterly dominate the tournament scene. Capitalizing upon the interaction between Decree of Justice and Mirari's Wake, the deck allowed a Wake player to power out over twenty-power of 2/2 soldiers in a single turn…plus draw a card. <a href="#reveal-11">Daniel Zink won the 2003 World Championships with his Wake deck while Marco Blume rode the deck to a Grand Prix win in Atlanta</a>, and numerous others used the deck to either win a trip to Nationals or a spot on the National team itself. It wasn't until the rise of Affinity a few months later that another deck took so many convincing tournament wins in Standard.
+
+<div id="reveal-11" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Daniel Zink</h2>
@@ -4196,13 +4215,17 @@ While it first appeared during *Odyssey* Block Constructed, with the release of 
 </div>
 </section>
 
+</div>
+
 ### <figure class="card-frame"><a><img alt="Squandered Resources" src="https://i.ormos.uk/73/4c/734c952d9d73282d6171c4794d51a71529ae6c8515ecd9ccb348132366a70b1d.jpg"></a></figure>
 
 #5: Squandered Resources  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Squandered Resources is the only Gold card ever on the restricted/banned list (\*NOTE: When the banned/restricted list was first made, all Legendary creatures were listed as restricted. This wasn't for power reasons, but instead for flavor reasons – since you could only have one in play at a time, you should only be able to have one in your deck at a time, the reasoning went. This was done away with after some time, and I shudder to think that Pavel Maliki and Tobias Andrion were restricted at a time when Mind Twist and Balance were not.). It was the backbone of the ProspBloom deck – the mana engine that kept the others running. Without Squandered Resources, there could be no Natural Balance, no third-turn kills, and no bite to the first real combo-deck ever.
 
-Later Squandered Resources was revived for a truly soul-crushing version of Stasis. I say soul-crushing because it's bad enough waiting for a Stasis to run out – having an enchantment in play that lets the lock become permanent is just demoralizing and wrong.
+Later Squandered Resources was revived for <a href="#reveal-12">a truly soul-crushing version of Stasis</a>. I say soul-crushing because it's bad enough waiting for a Stasis to run out – having an enchantment in play that lets the lock become permanent is just demoralizing and wrong.
+
+<div id="reveal-12" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Squandered/Stasis</h2>
@@ -4246,13 +4269,17 @@ Later Squandered Resources was revived for a truly soul-crushing version of Stas
 </div>
 </section>
 
+</div>
+
 ### #4: Loxodon Hierarch  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Decks that run Green go out of their way to splash white for Loxodon Hierarch – and decks that run White go out of their way to splash green for Loxodon Hierarch. Hierarch is like Ravenous Baloth with benefits – you get your life payment up front, and he can take one for the team, if need be. Loxodon Hierarch is one of the most efficient battle-oriented creatures ever printed – it has a huge body, a tempo-swinging life change, and the ability to save the rest of the team from Wildfire or Pyroclasm. Loxodon Hierarch is what Staunch Defenders dreamed it could be, and it has emerged as one of the most played creatures in **Magic**.
 
 ### #3: Meddling Mage  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
-[Chris Pikula's Invitational card](https://web.archive.org/web/20060522000000/http://wizards.com/sideboard/article.asp?x=INVITATIONAL9900/welcome) has become a staple in every format it's been played in (Block, Standard, Legacy, Vintage, Extended). It is quite simple – a 2/2 that prevents your opponent from playing their business spell. Meddling Mage is the reverse side of Lobotomy – it costs half the mana, and it can swing. The effect looks deceptively weak, but only because it is simplicity itself. Time has proven the Mage to be one of the most formidable impediments known to **Magic** – so powerful that Pro Tour--Columbus 2004 winner Pierre Canali found a way to run the Meddling one in his *Affinity* deck!
+[Chris Pikula's Invitational card](https://web.archive.org/web/20060522000000/http://wizards.com/sideboard/article.asp?x=INVITATIONAL9900/welcome) has become a staple in every format it's been played in (Block, Standard, Legacy, Vintage, Extended). It is quite simple – a 2/2 that prevents your opponent from playing their business spell. Meddling Mage is the reverse side of Lobotomy – it costs half the mana, and it can swing. The effect looks deceptively weak, but only because it is simplicity itself. Time has proven the Mage to be one of the most formidable impediments known to **Magic** – so powerful that Pro Tour--Columbus 2004 winner Pierre Canali found a way to run the Meddling one <a href="#reveal-13">in his *Affinity* deck</a>!
+
+<div id="reveal-13" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Pierre Canali</h2>
@@ -4311,6 +4338,8 @@ Decks that run Green go out of their way to splash white for Loxodon Hierarch �
 </div>
 </div>
 </section>
+
+</div>
 
 ### #2: Pernicious Deed  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 

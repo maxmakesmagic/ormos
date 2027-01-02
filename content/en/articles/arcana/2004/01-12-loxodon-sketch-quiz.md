@@ -69,14 +69,7 @@ archive_source:
   captured_at: '2022-07-05 01:52:20+00'
   template: drupal
   sha256: 9396d3d7a8a846c0152ba0919f2714bc989791755921c3116953b526b25aaadf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Hide all answers
-  occurrences: 5
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -88,26 +81,42 @@ But to make things a little more challenging, we'll only provide you with the sk
 
 *(Click each picture below to reveal the name of the card. This may not work for all web browsers. If you have questions, ask at the [Magic message boards](https://web.archive.org/web/20040112000000/http://boards1.wizards.com/forumdisplay.php?s=&forumid=144).)*
 
-![Loxodon mystery art!](https://i.ormos.uk/81/72/8172534ce8cc240b913e458cc6cd67d4156200220b1dd0bb432ae0413628e14b.jpg)\
+<a href="#reveal-q2">![Loxodon mystery art!](https://i.ormos.uk/81/72/8172534ce8cc240b913e458cc6cd67d4156200220b1dd0bb432ae0413628e14b.jpg)</a>\
 *Illus. Terese Nielsen*
+
+<div id="reveal-q2" data-reveal="closed">
 
 ### [Loxodon Punisher](https://web.archive.org/web/20040112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Punisher)
 
-![Loxodon mystery art!](https://i.ormos.uk/3f/8d/3f8dbfca2b90d8446d6cb6cef6390b7d35c5b75b882de64c02d91c649e1a5213.jpg)\
+</div>
+
+<a href="#reveal-q1">![Loxodon mystery art!](https://i.ormos.uk/3f/8d/3f8dbfca2b90d8446d6cb6cef6390b7d35c5b75b882de64c02d91c649e1a5213.jpg)</a>\
 *Illus. Heather Hudson*
+
+<div id="reveal-q1" data-reveal="closed">
 
 ### [Loxodon Mender](https://web.archive.org/web/20040112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mender)
 
-![Loxodon mystery art!](https://i.ormos.uk/32/d6/32d6e80a7bac92317e4235c1bbef660e8d41b50a5361a869dcef3bd1de0636d1.jpg)\
+</div>
+
+<a href="#reveal-q4">![Loxodon mystery art!](https://i.ormos.uk/32/d6/32d6e80a7bac92317e4235c1bbef660e8d41b50a5361a869dcef3bd1de0636d1.jpg)</a>\
 *Illus. Jeremy Jarvis*
+
+<div id="reveal-q4" data-reveal="closed">
 
 ### [Loxodon Warhammer](https://web.archive.org/web/20040112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)
 
-![Loxodon mystery art!](https://i.ormos.uk/20/4b/204b763d0da22b8f55027442dcc19ccd2e257b3f794117fe3d88fa36037b9f7f.jpg)\
+</div>
+
+<a href="#reveal-q3">![Loxodon mystery art!](https://i.ormos.uk/20/4b/204b763d0da22b8f55027442dcc19ccd2e257b3f794117fe3d88fa36037b9f7f.jpg)</a>\
 *Illus. Michael Sutfin*
+
+<div id="reveal-q3" data-reveal="closed">
 
 ### [Loxodon Peacekeeper](https://web.archive.org/web/20040112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Peacekeeper)
 
-**Hide all answers**
+</div>
+
+**<a href="#reveal-q1" data-hide="reveal-q1 reveal-q2 reveal-q3 reveal-q4">Hide all answers</a>**
 
 How well did you do?

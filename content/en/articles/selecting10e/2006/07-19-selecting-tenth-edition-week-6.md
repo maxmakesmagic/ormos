@@ -75,13 +75,6 @@ render_recovery:
   labels:
   - Kird Ape
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 4
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Crucible_of_Worlds')
@@ -213,9 +206,10 @@ Last week's card vs. card vote pitted two of the most powerful 1-casting cost cr
 
 This week we've got double votes for card vs. card and the artist sketches. 
 
-Click here when you're ready for your first vote.
+<details class="reveal">
+<summary>Click here when you're ready for your first vote.</summary>
 
-![](http://www.wizards.com/magic/images/mtgcom/fcpics/features/10e_week6_choices_rvw3pnaqq.jpg)  
+![](https://i.ormos.uk/e2/27/e2278010bd93cabd4b1e05e0e622ed3ca1f45abefb960dae0d8f98b37248794c.jpg)
   
 ![](https://i.ormos.uk/00/5e/005ed9efe23a25041a84773b44b186615dccaf08a848fc4c8557ef36731b4072.jpg)
 
@@ -231,9 +225,12 @@ Click here when you're ready for your first vote.
 > 
 > Give in to your fun side--you made it, you enjoy playing with it--vote Forgotten Ancient!
 
+</details>
+
 Next comes your bonus card vs. card vote this week.
 
-Click here to reveal your choice. 
+<details class="reveal">
+<summary>Click here to reveal your choice.</summary>
 
 ![](https://i.ormos.uk/4c/93/4c93368f511b6a3a4b2fae7592d268d96c0823fe7db1f64dd51bc90afb7d9fb2.jpg)
 
@@ -244,6 +241,8 @@ Click here to reveal your choice.
 *Comments from Aaron Forsythe*
 
 > Three little words. Three tiny, harmless little words--that's all it takes to communicate one of the most jaw-dropping card abilities we've ever dared to print. End. The. Turn. Part Counterspell, part Stifle, part Fog, part Time Walk, Time Stop does it all. Of all of our attempts to make blue feel like the "time matters" color, Time Stop does it best of all, manipulating the temporal fabric in tricky and unexpected ways. Don't let that brick of reminder text deter you... vote for the card that wowed you in *Champions*, Time Stop.
+
+</details>
 
 ### Basic Land Art
 
@@ -259,17 +258,24 @@ Like the card vs. card votes, this week also lets you double up on artist sketch
 
 <table><tbody><tr><td>Sketch A (Dan Scott)</td>&#10;<td>9863</td>&#10;<td>90.0%</td>&#10;</tr>&#10;<tr><td>Sketch B (Anthony Waters)</td>&#10;<td>1099</td>&#10;<td>10.0%</td>&#10;</tr>&#10;<tr><td><b>Totals</b></td>&#10;<td><b>10962</b></td>&#10;<td><b>100%</b></td>&#10;</tr>&#10;</tbody></table>
 
-The first art vote this week features sketches from Ralph Horsley and Terese Nielsen for one of the classics. Click here to reveal the sketches for Howling Mine.
+<details class="reveal">
+<summary>The first art vote this week features sketches from Ralph Horsley and Terese Nielsen for one of the classics. Click here to reveal the sketches for Howling Mine.</summary>
 
 *Click each image for a larger version.*
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/fc/8a/fc8aa3aeab8ccf5e4f7ee97d6b7e9f7ce0b8531a49d49836c0cb6f9afb7cfaf6.jpg"><img src="https://i.ormos.uk/1e/b2/1eb232e1cc4a0724a23e5f97288f8999da46b9a8faa96100b6ff3c40c255d02d.jpg"></a><br><i>Sketch A</i></td>&#10;<td><a href="https://i.ormos.uk/5a/f4/5af40acada45a992394e9d27837e5f8c3be2ae03d86e2cc70fa1a782e5cbdb2f.jpg"><img src="https://i.ormos.uk/2d/09/2d09bd79d8f80ca53a92b36e0fa52ac603955bef3ae00772703727e90c61297a.jpg"></a><br><i>Sketch B</i></td>&#10;</tr>&#10;</tbody></table>
 
-The second art vote this week turns out to be the battle of the Wizards employees. For Might of Oaks, will it be [Matt Cavotta of Taste The Magic](/en/articles/tastethemagic) fame, or will you opt for [**Magic's** new Art Director](/en/articles/arcana/2006/05-31-magic-dossier-jeremy-jarvis) Jeremy Jarvis? Click here to reveal their sketches!
+</details>
+
+The second art vote this week turns out to be the battle of the Wizards employees. For Might of Oaks, will it be [Matt Cavotta of Taste The Magic](/en/articles/tastethemagic) fame, or will you opt for [**Magic's** new Art Director](/en/articles/arcana/2006/05-31-magic-dossier-jeremy-jarvis) Jeremy Jarvis? <a href="#reveal-4">Click here</a> to reveal their sketches!
+
+<div id="reveal-4" data-reveal="closed">
 
 *Click each image for a larger version.*
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/a9/fe/a9fed7be7dd23986bedd8999f83a6fe0ec86f37b2e253e559c010b47ef5e2529.jpg"><img src="https://i.ormos.uk/48/58/48583eec908974b909f334e944111418ca687bfe4c80c92742863a79f99002ec.jpg"></a><br><i>Sketch A</i></td>&#10;<td><a href="https://i.ormos.uk/b5/84/b584d11843ee5226faa0803b247329eb2c09ca94ce83fc410fd102ac58fb97ee.jpg"><img src="https://i.ormos.uk/8a/78/8a782021ef385010e1bf657db774b1e903a92b0dc8e66894b33ebe089a8f439d.jpg"></a><br><i>Sketch B</i></td>&#10;</tr>&#10;</tbody></table>
+
+</div>
 
 ### Go Vote!
 

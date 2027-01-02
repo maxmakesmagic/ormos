@@ -89,13 +89,6 @@ render_recovery:
   - Stoneforge Mystic
   - Force of Will
   occurrences: 15
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click this link to reveal the October Player of the Month
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -180,7 +173,9 @@ But the third camp was the most vocal and they advocated that the award should n
 
 [](https://twitter.com/rbuehler/statuses/398174229075484672)[ ](#0)  
 
-I have to admit that coming into the process for this month I was leaning toward the second school of thought. After all, only a relatively small number of all **Magic** players have ever won a Pro Tour, and it is the goal of every player who has ever breathed a competitive breath. Click this link to reveal the October Player of the Month. 
+I have to admit that coming into the process for this month I was leaning toward the second school of thought. After all, only a relatively small number of all **Magic** players have ever won a Pro Tour, and it is the goal of every player who has ever breathed a competitive breath. <a href="#reveal-hidden1">Click this link to reveal the October Player of the Month</a>.
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/c3/43/c343f3feeb436e6dfe8946f544c4285a82ce5c7321715aa537206dde87d3e02c.png) 
 
@@ -216,6 +211,8 @@ Sam Black becomes the first write-in candidate to take the Player of the Month t
 [](https://twitter.com/HueyJensen/statuses/398166009858641920)[ ](#0)  
 
 I understand that this will be mildly controversial but part of this award is about the public dialogue regarding it, and while I appreciate the hardware that Dezani earned I also appreciate the experience of the likes of a former Player of the Year, Rookie of the Year, three Hall of Famers, and—this is the crucial piece—multiple Pro Tour Champions who know firsthand that Black's month was worthy of this honor.
+
+</div>
 
 Join the ongoing conversation using the [#MTGPoM](https://twitter.com/search?q=%23MTGPoM) hashtag and tell me what you think about the decision. And don't forget to chime in, in a couple of weeks, when we do it all over again. 
 

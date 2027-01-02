@@ -59,11 +59,6 @@ archive_source:
   template: aspx
   sha256: 69fe52b8753716cb79af3d0fcf2d60fb26a910051b9ffdab86639153b3392e81
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Lich_Lord_of_Unx')
@@ -101,35 +96,53 @@ A*lara Reborn* features creatures and settings from all five of the shards all m
 
 </div>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/50/73/5073b0fc337c88f49946f9b527de12af6f940e4feedb6b2b8150bd49acaf8156.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/c2/a6/c2a62b63ff80c165f1172ecb78bc78b8b11040aa61770fd0d36e220d8626991c.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/7a/f2/7af2b2693d9b5a575bc65c1f43052918141014f5165b6945f052534d86625a4f.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/96/41/964151a2828b1b5d08bdece8404b417258c017be6a321a63eab5240d759ad812.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/f7/16/f716b05e6744f431854282e197acc945b351223fa62a2a6957aa04c51672d1cc.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="5">&#10;      <i>After you guess, click the images above to see the full art</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/50/73/5073b0fc337c88f49946f9b527de12af6f940e4feedb6b2b8150bd49acaf8156.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/c2/a6/c2a62b63ff80c165f1172ecb78bc78b8b11040aa61770fd0d36e220d8626991c.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/7a/f2/7af2b2693d9b5a575bc65c1f43052918141014f5165b6945f052534d86625a4f.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/96/41/964151a2828b1b5d08bdece8404b417258c017be6a321a63eab5240d759ad812.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4">&#10;        <div>&#10;          <img alt="Click to see!" src="https://i.ormos.uk/f7/16/f716b05e6744f431854282e197acc945b351223fa62a2a6957aa04c51672d1cc.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="5">&#10;      <i>After you guess, click the images above to see the full art</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+<div id="reveal-div1" data-reveal="closed">
 
 ![Lich Lord of Unx](https://i.ormos.uk/34/f5/34f5fb221f7dcda74384cd327c87a90b32f995a4332f1fd0097baa91c18c5512.jpg "Lich Lord of Unx") 
 
 *Lich Lord of Unx art by Dave Allsop*  
   
 
- ![Lich Lord of Unx](https://i.ormos.uk/b9/63/b9635d5dacffab391f095f621f9cb51e18f70487aa88118f35a99bd90b7cf4aa.jpg) 
+ ![Lich Lord of Unx](https://i.ormos.uk/b9/63/b9635d5dacffab391f095f621f9cb51e18f70487aa88118f35a99bd90b7cf4aa.jpg)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![Colossal Might](https://i.ormos.uk/5d/b3/5db31c2accbabda779cabe94599580498c4e4be615619a39ef1598fc994fed4a.jpg "Colossal Might") 
 
 *Colossal Might art by Justin Sweet*  
   
 
- ![Colossal Might](https://i.ormos.uk/10/8c/108c9604f8dcaf3ad6ca40f946087ce10620aa52b3d56d2f3eda4a0f9da78ee6.jpg) 
+ ![Colossal Might](https://i.ormos.uk/10/8c/108c9604f8dcaf3ad6ca40f946087ce10620aa52b3d56d2f3eda4a0f9da78ee6.jpg)
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
 
 ![Necromancer's Covenant](https://i.ormos.uk/ee/51/ee5115d23d9ee70a7ac1c1aef35ad038762ec258617f0403aea0ab86afe0a2a3.jpg "Necromancer's Covenant") 
 
 *Necromancer's Covenant art by Thomas M. Baxa*  
   
 
- ![Necromancer's Covenant](https://i.ormos.uk/3a/ff/3aff050adc6e290ca11d4b115969d6d055c123597e08e445fceb27e5a915592a.jpg) 
+ ![Necromancer's Covenant](https://i.ormos.uk/3a/ff/3aff050adc6e290ca11d4b115969d6d055c123597e08e445fceb27e5a915592a.jpg)
+
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
 
 ![Glory of Warfare](https://i.ormos.uk/a2/c5/a2c59838a901e107d6a49c18b7229fa4ace3f2a0344d5248368bad7d5bdcedf5.jpg "Glory of Warfare") 
 
 *Glory of Warfare art by Parente*  
   
 
- ![Glory of Warfare](https://i.ormos.uk/73/95/7395f930bf67cee7c442a7a1cc5c7ddb519270ddf51dffb0acea4caeec575017.jpg) 
+ ![Glory of Warfare](https://i.ormos.uk/73/95/7395f930bf67cee7c442a7a1cc5c7ddb519270ddf51dffb0acea4caeec575017.jpg)
+
+</div>
+
+<div id="reveal-div5" data-reveal="closed">
 
 ![Zealous Persecution](https://i.ormos.uk/04/64/046492756101eb5eebc303dbe38c0231aa81f96f258b2df04d0820319c24efe9.jpg "Zealous Persecution") 
 
@@ -138,3 +151,5 @@ A*lara Reborn* features creatures and settings from all five of the shards all m
  *Zealous Persecution art by Christopher Moeller*
 
  ![Zealous Persecution](https://i.ormos.uk/a6/0d/a60d62088ac0ed75d7ad19adf8a7641041f3bc5f36445d7064923e1dcdddf476.jpg)
+
+</div>

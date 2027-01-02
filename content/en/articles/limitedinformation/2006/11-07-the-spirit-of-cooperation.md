@@ -179,14 +179,6 @@ render_recovery:
   labels:
   - Fiery Temper
   occurrences: 9
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  - Click Here
-  occurrences: 27
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Durkwood_Baloth')
@@ -1529,7 +1521,8 @@ The usual suspects were there, some of Washington's best drafting with intuition
 
 ![](https://i.ormos.uk/41/55/4155b392c0674dbddf2fe1ed3db397c0cfd3bbf3b911a1a1590ff0ca3319670a.jpg)Castle Raptors, Tolarian Sentinel, Chromatic Star, Flowstone Channeler, Trespasser il-Vec, Thallid Shell-Dweller, Jhoira's Timebug, Jedit's Dragoons, Savage Thallid, Ancient Grudge, Tectonic Fiend, Smallpox, Phyrexian Totem, Evangelize, Fiery Temper
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 This was a solid booster to kick things off, although that seems to be *Time Spiral*'s specialty. Of these fifteen, four stood out as reasonable first picks. Castle Raptors, Phyrexian Totem, Evangelize, and Fiery Temper were all possibilities and legitimate openings in a draft. I discarded Phyrexian Totem first, as it's slightly underwhelming compared to the rest. It's an awfully good card, it just creates a lot of commitment to Black for a fairly narrow card. Everything else was just more flexible, while playing just as powerfully.
 
@@ -1539,31 +1532,40 @@ But all this white discussion was moot, as I could just take the red card and se
 
 **My pick:** Fiery Temper.
 
+</details>
+
 **Pack 1, Pick 2**
 
 Durkwood Baloth, Scarwood Treefolk, Amrou Scout, Keldon Halberdier, Mana Skimmer, Cyclopean Giant, Brass Gnat, Savage Thallid, Durkwood Tracker, Foriysian Totem, Truth or Tale, Ith, High Arcanist, Trickbind, Enduring Renewal
 
-Click Here
+<details class="reveal">
+<summary>Click Here</summary>
 
 Were I blue or white already, the Ith versus Amrou Scout question would be pretty interesting. However, I started off red. White, the color my neighbors are squabbling over, plays very poorly with green. Green plays well with red. I think I'll go with the best common in the color that best works alongside my first pick.
 
 **My pick:** Durkwood Baloth
 
+</details>
+
 **Pack 1, Pick 3**
 
 Nantuko Shaman, Gorgon Recluse, Spiketail Drakeling, Slipstream Serpent, Thallid Shell-Dweller, Detainment Spell, Bewilder, Mindstab, Call to the Netherworld, Brine Elemental, Spirit Loop, Careful Consideration, Darkness
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Nice blue! Is it time to abandon a color? No, I think not. The saturation of blue cards here looks appealing, but it really is too much. I could take a blue card and pass a bunch of blue cards, making the white/Ith player very happy. That's a bad spot to be in, when we have such an easy out. I adore suspend, and look, the excellent Nantuko Shaman to add to the collection. We may have to pick a new color sometime, but when there's no compelling reason to do so I'm certainly not going to try.
 
 **My pick:** Nantuko Shaman
 
+</details>
+
 **Pack 1, Pick 4**
 
 Swamp, Coal Stoker, Gaze of Justice, Children of Korlis, Viscid Lemures, Molder, Ophidian Eye, Viashino Bladescout, Coral Trickster, Molten Slagheap, Foriysian Totem , Pandemonium
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 See, that lack of red before was just an aberration. Where's the green!?
 
@@ -1571,55 +1573,72 @@ Anyhoo, between Foriysian Totem and Coal Stoker I lean towards the Stoker. Coal 
 
 **My pick:** Coal Stoker
 
+</details>
+
 **Pack 1, Pick 5**
 
 Fortify, Viashino Bladescout, Flamecore Elemental, Thrill of the Hunt, Shadow Sliver, Sangrophage, Mountain, Mystical Teachings, Phyrexian Totem, Locket of Yesterdays, Voidmage Husher
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 One of these red creatures can be cast off Coal Stoker, and one can't. Yes, that's a fairly juicy Phyrexian Totem, but once again, it's not compelling enough to undo all our previous good works. The pick here is a red creature and I chose Bladescout. It seems to work just a little better alongside green's themes and mana curve, but it's a close call. Flamecore Elemental would not be a poor decision.
 
 **My pick:** Viashino Bladescout
 
+</details>
+
 **Pack 1, Pick 6**
 
 Molder, Coal Stoker, Ivory Giant, Gaze of Justice, Eternity Snare, Venser's Sliver, Children of Korlis, Mindstab, Fool's Demise, Flagstones of Trokair
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Excellent, another Coal Stoker. There's nothing here to even tempt us away from this pick, although the lack of good green is a concern. But as long as there's something solid in one of our chosen two, I can't worry too much.
 
 **My pick:** Coal Stoker
 
+</details>
+
 **Pack 1, Pick 7**
 
 Mana Skimmer, Flamecore Elemental, Primal Forcemage, Pit Keeper, Momentary Blink, Ghitu Firebreathing, Fortify, Greenseeker, Gustcloak Cavalier
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 That's quite a late Momentary Blink. The card is strong and, it appears, still underrated. I hope the Ith player enjoys it. As for me, that Greenseeker looks great. An early drop and a Fiery Temper outlet, it certainly outshines the Flamecore or Primal Forcemage. A spellshaper I'm excited to have.
 
 **My pick:** Greenseeker
 
+</details>
+
 **Pack 1, Pick 8**
 
 Gorgon Recluse, Fortify, Detainment Spell, Psychotic Episode, Bewilder, Herd Gnarr, Plated Pegasus, Magus of the Candelabra
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Ah Plated P, you little Grapeshot killer you. And while all these suspend cards and Coal Stokers would play very well with storm, it seems we're totally short of representatives! Besides, there's the underrated Herd Gnarr staring back at us. We even have a Flash card to make the Gnarr extra tricky special good! An easy grab.
 
 **My pick:** Herd Gnarr
 
+</details>
+
 **Pack 1, Pick 9**
 
 Savage Thallid, Trespasser il-Vec, Flowstone Channeler, Jhoira's Timebug, Tolarian Sentinel, Ancient Grudge, Tectonic Fiend
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Now Tectonic Fiend isn't bad, precisely, but its role is clearly that of a finisher. You do some early damage, run out of steam, and Tectonic comes and does the rest. I respect that. It's just, this isn't the deck where that's particularly likely to happen. For explanation I can only point out our second pick, another 6cc in Durkwood Baloth. The Channeler, on the other hand, helps out Temper, is a sink for Coal Stoker, and overall is a fine card to have access to. It fits the mana and it fits the style of the deck. Another happy pick.
 
 **My pick:** Flowstone Channeler
+
+</details>
 
 **Pack 1, Pick 10**
 
@@ -1673,7 +1692,8 @@ Draft analysis: So far I've got Fiery Temper and guys. Lots and lots of guys. Th
 
 ![](https://i.ormos.uk/5d/79/5d79bcb9bf5c30c643b0bbad5daebd07e13da9fc55d80b8266c79c3f0f891904.jpg)Gaze of Justice, Strangling Soot, Fathom Seer, Flamecore Elemental, Gemhide Sliver, Feebleness, Two-Headed Sliver, Blazing Blade Askari, Shadow Sliver, Ophidian Eye, Fool's Demise, Tromp the Domains, Vampiric Sliver, Stronghold Overseer, Fire Whip
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Nice Pack.
 
@@ -1683,11 +1703,14 @@ Overseer is a scary card, but not scary enough to sacrifice one of the amazing c
 
 **My pick:** Fire Whip
 
+</details>
+
 **Pack 2, Pick 2**
 
 Gorgon Recluse, Chromatic Star, Looter il-Kor, Venser's Sliver, Clockspinning, Bogardan Rager, Fool's Demise, Fathom Seer, Herd Gnarr, Fortify, Wormwood Treefolk, Thick-Skinned Goblin, Might Sliver, Cockatrice
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Another close pick. The Thick-Skinned may have gotten a look if we had gone Flamecore crazy from before, but as it is, it's a minor two-drop and a good sink for the Stokers. The green creatures are a little more worthwhile. Of them, the Herd Gnarr and Treefolk hit the bench. The Treefolk is strictly average and the Gnarr, while better, just didn't have the snap of the other two.
 
@@ -1697,61 +1720,79 @@ Between Might Sliver and Cockatrice it's a close call. They both reside in the s
 
 **My pick:** Might Sliver
 
+</details>
+
 **Pack 2, Pick 3**
 
 Keldon Halberdier, Benalish Cavalry, Feebleness, Looter il-Kor, Spinneret Sliver, Viashino Bladescout, Mystical Teachings, Thrill of the Hunt, Children of Korlis, Sangrophage, Volcanic Awakening, Sulfurous Blast, Dodecapod
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Ding ding, we have a winner. All that agonizing effort in setting colors and staying the course; we finally hit a payoff. Sisyphus made it over the hill, and we've added a crazy strong card to the deck. The creatures are nice, but they ain't no S-Blast.
 
 **My pick:** Sulfurous Blast
 
+</details>
+
 **Pack 2, Pick 4**
 
 Think Twice, Sage of Epityr, Divine Congregation, Mindlash Sliver, Thallid Shell-Dweller, Cancel, Empty the Warrens, Icatian Crier, Bonesplitter Sliver, Harmonic Sliver, Phantom Wurm, Thornscape Battlemage
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Well, there's that storm card we mentioned before. And look, more Slivers. All fine and dandy, but they're not Nekretaals that can also hit players. Another gift for staying on target, and it's rude not to accept a present.
 
 **My pick:** Thornscape Battlemage
 
+</details>
+
 **Pack 2, Pick 5**
 
 Orcish Cannonade, Brass Gnat, Tolarian Sentinel, Screeching Sliver, Savage Thallid, Call to the Netherworld, Benalish Cavalry, Cyclopean Giant, Phantom Wurm, Dread Return, Dementia Sliver
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 More green fat. While there is room in our deck for more high-end stuff, as we can see here, filling that hole isn't too difficult. There's also more room for cantrip removal spells, and filling *that* void takes some determination. Admittedly, there is a limit to the number of Cannonades one can play in a deck. Seeing as how our first shot is in the middle of pack two, I'm not precisely worried about hitting the ceiling. The first one plays *really* well.
 
 **My pick:** Orcish Cannonade
 
+</details>
+
 **Pack 2, Pick 6**
 
 Skulking Knight, Plunder, Thallid Germinator, Brass Gnat, Thrill of the Hunt, Watcher Sliver, Terramorphic Expanse, Ignite Memories, Gustcloak Cavalier, Dandan
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 You could make an argument here for Thallid Germinator, but I think that's a disappointing pick. This isn't a Thallid deck, nor is it a particularly green one. At this point I'm not worried about getting to 23, and all the Germinator represents is filler. Watcher Sliver is a little more defendable, and probably a legitimate pick. Had I taken that, it would have led to some very interesting situations down the road. Instead, I went with Terramorphic Expanse. I'm not a deep fan of the card, but between it and Greenseeker, it does provide some potential for a splash card later. I know that scenario hasn't been realized yet, but no card in this pack is better than the negative feelings I would get had I skipped the land search option for something lame. Terramorphic Expanse will definitely make the deck, and it may even do something great later on (hint: it does).
 
 **My pick:** Terramorphic Expanse
 
+</details>
+
 **Pack 2, Pick 7**
 
 Screeching Sliver, Pentarch Ward, Thallid Germinator, Ironclaw Buzzardiers, Ancient Grudge, Savage Thallid, Return to Dust, Urza's Factory, Mishra, Artificer Prodigy
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 An easy pick here in the Buzzardiers. They fit well with the Coal Stokers at any point in the game and will probably deal more damage than any of the Thallids. Urza's Factory wouldn't be bad, but it would require playing 18 lands and at this point, I don't think we need it.
 
 **My pick:** Ironclaw Buzzardiers
 
+</details>
+
 **Pack 2, Pick 8**
 
 Ashcoat Bear, Basal Sliver, Drifter il-Dal, Durkwood Tracker, Think Twice, Mogg War Marshal, Ghostflame Sliver, Hivestone
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 A surprisingly deep pack for this late in the draft. The Bear and Tracker didn't really interest me, even though they do have a place in green decks. The War Marshal did have some potential as a boost to Herd Gnarr or a surviving remnant off Sulfurous Blast.
 
@@ -1759,15 +1800,20 @@ Yet I took the Hivestone instead. For one, it's a fine combo alongside Might Sli
 
 **My pick:** Hivestone
 
+</details>
+
 **Pack 2, Pick 9**
 
 Two-Headed Sliver, Blazing Blade Askari, Flamecore Elemental, Gaze of Justice, Shadow Sliver, Ophidian Eye, Fool's Demise
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 The deal is, after you take a risky but narrow card, you need to start drafting cards to make it less narrow. Otherwise, it's a wasted pick or a sideboard card. Flamecore Elemental looked good as a survivor of the Blast, but our four-slot was getting full with no plans to change anytime soon. Two-Headed Sliver, on the other hand, represented a continuation of the theme and a genuine player in the as-yet unconquered two drop zone. Not a great card by any means, but getting better.
 
 **My pick:** Two-Headed Sliver
+
+</details>
 
 **Pack 2, Pick 10**
 
@@ -1821,7 +1867,8 @@ Screeching Sliver
 
 ![](https://i.ormos.uk/f7/dc/f7dc88672ec51157dea2c838c82de40e1971253d3e8767737534c0a51fd56795.jpg)Corpulent Corpse, Cancel, Empty the Warrens, Icatian Crier, Bonesplitter Sliver, Tendrils of Corruption, Children of Korlis, Sangrophage, Viashino Bladescout, Mystical Teachings, Barbed Shocker, Return to Dust, Foriysian Totem, Ith, High Arcanist, Psionic Blast
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Right, there's Ith and there's a Psi Blast. Packs like these make me awfully glad our group doesn't do the rare drafting bit. The winner of our eight-man gets all the rares, at the least including one delicious Psionic Blast. Great card, but it's not my pick here.
 
@@ -1829,11 +1876,14 @@ Foriysian Totem could almost be correct, and in a "normal" deck it probably woul
 
 **My pick:** Bonesplitter Sliver
 
+</details>
+
 **Pack 3, Pick 2**
 
 ![](https://i.ormos.uk/a3/1f/a31fb60def1e10e63c1c3e77448e7c4df295f25718c1e251293fbbcfb899d42d.jpg)Ophidian Eye, Molder, Benalish Cavalry, Coal Stoker, Fortify, Deathspore Thallid, Tolarian Sentinel, Mwonvuli Acid-Moss, Evil Eye of Urborg, Griffin Guide, Premature Burial, Magus of the Jar, Honorable Passage
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 These are some dry pickings, tragic so early into pack 3. By this point a third Coal Stoker would seem really excessive, as this deck is far away from storm builds and continues to add cards in the four-spot. One could justify hate-drafting here, I suppose, but what would you take? Everyone who looks at this pack who isn't playing red-green is going to get something good.
 
@@ -1841,11 +1891,14 @@ Actually there is something fine here: the enchanto-riffic Griffin Guide. It fit
 
 **My pick:** Griffin Guide
 
+</details>
+
 **Pack 3, Pick 3**
 
 Herd Gnarr, Chromatic Star, Looter il-Kor, Gorgon Recluse, Ground Rift, Eternity Snare, Skulking Knight, Sidewinder Sliver, Forest, Brine Elemental, Outrider en-Kor, Sedge Sliver, Avalanche Riders
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Feast or famine. Sedge Sliver is one of the best Slivers in *Time Spiral*, so we're happy to see it here third. The only issue is that irksome Swamp requirement. Clearly we can add the land, but it would mean losing the Plains/Griffin Guide option. Is that worth it here? Avalanche Riders is quite good, and doesn't require and fancy mana juggling. For that matter, the Outrider en-Kor stays within the G/R/w scheme, and the Star could simply let us cast all these pipe dreams. A lot of options in this pack.
 
@@ -1853,31 +1906,40 @@ Yet for all that, I can't let the Sedge Sliver go. It's truly excellent, and its
 
 **My pick:** Sedge Sliver
 
+</details>
+
 **Pack 3, Pick 4**
 
 Flamecore Elemental, Venser's Sliver, Fortify, Mana Skimmer, Molder, Coral Trickster, Plunder, Spiketail Drakeling, Eternity Snare, Paradox Haze, Fortune Thief, Dragon Whelp
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 Over dinner one night in Kobe, we got to talking about which was better: Dragon Whelp or Pardic Dragon. Each side had its advocates, although my instincts and the majority of the people did align with Dragon Whelp. The fact that Whelp can even be compared to Pardic Dragon, and that Whelp might be the better of the two, should give you some idea on just how strong this creature is. To see it here fourth pick is simply an error in someone's judgment, but an error I'm happy to take advantage of.
 
 **My pick:** Dragon Whelp
 
+</details>
+
 **Pack 3, Pick 5**
 
 Flamecore Elemental, Detainment Spell, Feebleness, Jedit's Dragoons, Chromatic Star, Foriysian Interceptor, Aetherflame Wall, Primal Forcemage, Spike Tiller (foil), Chronosavant, Gaea's Liege
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 I've always been a big fan of the Spikes. Innocuous-seeming, but their effect on the board is really pronounced. Tiller is pricey, but offering the inherent Spike ability or *nine* power worth of creatures is a great deal. Chronosavant may have been interesting had this deck still been with white, but as it is, I like the Tiller here as a late game gem.
 
 **My pick:** Spike Tiller
 
+</details>
+
 **Pack 3, Pick 6**
 
 Pentarch Ward, Dementia Sliver, Ophidian Eye, Dreadship Reef, Viscerid Deepwalker, Shadow Sliver, Ashcoat Bear, Mistform Ultimus, Chronatog Totem, Amrou Seekers
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 I know Ashcoat Bear has its supporters, but I find it a little too weak for main stage play. For every good thing it does, there are three instances of it having miniscule effect on the board. Had I taken it here, I was 100% sure it wouldn't be in the maindeck, nor was it very likely I'd side it in.
 
@@ -1885,15 +1947,20 @@ Instead, I snatched up the 4cc Venser's Sliver Rebel, Mistform Ultimus. By far i
 
 **My pick:** Mistform Ultimus
 
+</details>
+
 **Pack 3, Pick 7**
 
 Dream Stalker, Goblin Skycutter, Skulking Knight, Brass Gnat, Ancient Grudge, Plunder, Undying Rage, Aspect of Mongoose, Restore Balance
 
-Click here
+<details class="reveal">
+<summary>Click here</summary>
 
 According to everyone, Undying Rage is really good. Not Moldervine Cloak good, the card its most often compared to, but quite excellent all the same. In one of draft's most common ironies, there's not one card but two I'd like to add to the deck, even at pick seven. With its cheap cost and solid ability, Goblin Skycutter would certainly find a home in the final build. But it's no Undying Rage, a card that can win games all by itself. In answer to my own question from above, Red was clearly the right place to be this week.
 
 **My pick:** Undying Rage
+
+</details>
 
 **Pack 3, Pick 8**
 
@@ -2044,9 +2111,12 @@ Opponent (11 life): In play - Dreadship Reef with two counters on it, 3 Islands 
 ![](http://www.wizards.com/magic/images/mtgcom/fcpics/features/nw28_7.jpg)  
  Me (8 life): In play - Spike Tiller with 3 counters on it (untapped), Dragon Whelp (untapped), Swamp (untapped), Forest (untapped), 2x Mountain (untapped), Sedge Sliver (tapped), 2x Forest (tapped), and 2x Mountain (tapped) 
 
-With me at 8 life and Tony at 11, what's the play? Click here. 
+<details class="reveal">
+<summary>With me at 8 life and Tony at 11, what's the play? Click here.</summary>
 
 It's pretty obvious that the face-down is a Brine Elemental. As such, I was interested in killing it before its stats or ability became a real issue. The play here is to minimize the damage it can do by unmorphing while making sure it's dead no matter what it could be. Before blockers, I spent two mana to make the Tiller a 2/2 and an untapped land a 3/3. The land and Tiller jumped in front of the morph, and the Whelp stepped into the Familiar. The Brine did unmorph, and damage both its blockers. I used the last two mana (creature land and regular land) to animate something else. All Tony's creatures died, and I was left with a Dragon Whelp and two 3/3s. Not bad.
+
+</details>
 
 After that, Tony couldn't come back, and my creatures took him down.
 
@@ -2070,13 +2140,16 @@ Opponent (8 life): In play - Ashcoat Bear (untapped), Gorgon Recluse (untapped),
 ![](http://www.wizards.com/magic/images/mtgcom/fcpics/features/nw28_8.jpg)  
  Me (4 life): In play - 5 Mountains (all untapped), 3 Forest (all untapped), Swamp (untapped), Venser’s Sliver (untapped), Sedge Sliver (untapped), Greenseeker (untapped), and Hivestone (untapped). In hand - Mountain, Sulfurous Blast, and Flowstone Channeler. 
 
-At 4 life to my opponent's 8, what's my move? Click here.
+<details class="reveal">
+<summary>At 4 life to my opponent's 8, what's my move? Click here.</summary>
 
 The play is to cast Flowstone Channeler and say go. Two things have to go right on the next turn. David needs to attack with his Slivers, and he can't play a creature with toughness 3 or greater. If both of these things happen, I win.
 
 On David's turn he again attacked with the Slivers. My Greenseeker jumped in the way of one and Venser's blocked another, with Venser's regenerating. David tapped three and played... Trespasser il-Vec. Woot.
 
 My turn was an attack with all three remaining creatures, a Sedge Sliver, Venser's Sliver, and 3/3 Flowstone Channeler. In the combat step before blockers, Sulfurous Blast for two points killed all of David's blockers but the Recluse. The Recluse blocked the 4/4, leaving the two 3/3s to deal damage. Those 6 points plus the 2 from the Blast was 8, and enough for the match win.
+
+</details>
 
 <figure class="card-frame"><img src="http://www.wizards.com/global/images/magic/tsb/Psionic_Blast.jpg"></figure>
 

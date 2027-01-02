@@ -186,13 +186,6 @@ render_recovery:
   - Torpor Orb
   - Witchbane Orb
   occurrences: 205
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Stealer of Secrets
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -208,9 +201,12 @@ Shadowmage Infiltrator was originally printed when I was in high school. I playe
 
 Since then, we've seen a lot of Ophidian-style creatures printed. Three-mana creatures that let you draw cards when they connect have become a staple in both competitive and casual **Magic**. Cards like Ohran Viper, Cold-Eyed Selkie, and Scroll Thief have set the bar for creatures that attempt to make themselves into Phyrexian Arenas.
 
-*Return to Ravnica* brings us a common Ophidian. Let's take a look at Stealer of Secrets:
+<details class="reveal">
+<summary><em>Return to Ravnica</em> brings us a common Ophidian. Let's take a look at Stealer of Secrets:</summary>
 
-![Stealer of Secrets](http://media.wizards.com/images/magic/tcg/products/rtr/dqq98pcdap_en.jpg "Stealer of Secrets") 
+![Stealer of Secrets](https://i.ormos.uk/4c/b7/4cb7d92f6c927774379818ae7dbab3d924333d06c0540e128cdaf0a50ebed783.jpg "Stealer of Secrets")
+
+</details>
 
   
  

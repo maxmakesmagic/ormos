@@ -155,13 +155,6 @@ render_recovery:
   labels:
   - Heroes' Reunion
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Check it out
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Cremate')
@@ -591,9 +584,12 @@ Yeah, but this isn't just any Aura. You don't put it on some Elf Rogue or on you
 
 *Boring—Wait, what?*
 
-What if I told you that the first line of text on this card was "Enchant instant card in a graveyard"? That's right. Check it out:
+<details class="reveal">
+<summary>What if I told you that the first line of text on this card was "Enchant instant card in a graveyard"? That's right. Check it out:</summary>
 
 ![Spellweaver Volute](https://i.ormos.uk/6c/6d/6c6dc35fc49d60e57f63a9dd3762bf9d1e587aab5e750eba2b3095b590471d96.jpg)
+
+</details>
 
 The rules FAQ entry for Spellweaver Volute is a bit long, but it's riveting reading. I especially like the part about how you get to attach the Volute to a card in *a different zone*. Call the physics majors!
 

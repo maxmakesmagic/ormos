@@ -543,6 +543,16 @@ td .youtube-player { min-width: 15rem; }
 .image-reveals summary { cursor: pointer; }
 .image-reveals summary img { vertical-align: middle; }
 .image-reveals p { margin-block: .4rem 0; }
+.article-body details.reveal { margin-block: 1em; }
+.article-body details.reveal > summary {
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.article-body details.reveal > summary:hover { text-decoration-thickness: .12em; }
+.article-body details.reveal[open] > summary { margin-block-end: .6em; }
+
 .picture-puzzle { text-align: center; }
 .picture-puzzle summary { display: block; cursor: pointer; }
 .picture-puzzle summary::-webkit-details-marker { display: none; }

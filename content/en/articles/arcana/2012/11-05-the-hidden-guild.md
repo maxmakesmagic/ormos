@@ -74,13 +74,6 @@ render_recovery:
   labels:
   - Dispel
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 3
 ---
 <div class="drop-cap">
 
@@ -96,20 +89,32 @@ For example, take Dispel.
 
 Because it's a blue card, Dispel could technically be Azorius, Dimir, Izzet, or Simic. But if you examine the art carefully, you'll figure out which one it *really* is.
 
-![](https://i.ormos.uk/3f/c6/3fc61152612b2b9c0882f3bfbf146462886a5b50b021a90877aa2cc01ce2d35c.jpg)
-
-Dispel | Art by [Chase Stone](https://web.archive.org/web/20121105000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
-
-Give up? Click here to see the answer!
+<div id="reveal-div1" data-reveal="open">
 
 ![](https://i.ormos.uk/3f/c6/3fc61152612b2b9c0882f3bfbf146462886a5b50b021a90877aa2cc01ce2d35c.jpg)
 
 Dispel | Art by [Chase Stone](https://web.archive.org/web/20121105000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
 
-It's Simic! The mage is clothed in the Simic garb and he's got the characteristic facial spirals. And there's something else you might not have noticed. Click here to see something really neat!
+Give up? <a href="#reveal-div2" data-hide="reveal-div1">Click here</a> to see the answer!
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+![](https://i.ormos.uk/3f/c6/3fc61152612b2b9c0882f3bfbf146462886a5b50b021a90877aa2cc01ce2d35c.jpg)
+
+Dispel | Art by [Chase Stone](https://web.archive.org/web/20121105000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
+
+It's Simic! The mage is clothed in the Simic garb and he's got the characteristic facial spirals. And there's something else you might not have noticed. <a href="#reveal-div3" data-hide="reveal-div2">Click here</a> to see something really neat!
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
 
 ![](https://i.ormos.uk/a2/67/a267f0728af2bd3080493b798651bf4bdfe9225b92bab0be5bf16a80d3f2fe4b.jpg)
 
 Dispel | Art by [Chase Stone](https://web.archive.org/web/20121105000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
 
-By turning the fire into a cloud of bubbles, the Simic mage is mimicking his own guild symbol! Click here to see the original version again.
+By turning the fire into a cloud of bubbles, the Simic mage is mimicking his own guild symbol! <a href="#reveal-div1" data-hide="reveal-div2 reveal-div3">Click here</a> to see the original version again.
+
+</div>

@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2022-07-03 04:09:55+00'
   template: drupal
   sha256: a138ddc980c77764f44097ac08af96ba47c7e037b255285ff7296181f6408c96
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -84,8 +79,16 @@ What would you pack if you were going on a **Magic** cruise for a week?
 
 Here's Ken Nagle's suitcase. Click on it to see inside.
 
-![](https://i.ormos.uk/f9/84/f984e507e49f6a8858731913926638da753a636c488c97401720292948612e7a.jpg)  
+<div id="reveal-div1" data-reveal="open">
 
-![](https://i.ormos.uk/9b/11/9b111f3fed6273fc0da67eb6b1b0f8579bc6fe0d3cc01dfcf2fe5cce81434124.jpg)  
+<a href="#reveal-div2" data-hide="reveal-div1" title="Open the suitcase">![](https://i.ormos.uk/f9/84/f984e507e49f6a8858731913926638da753a636c488c97401720292948612e7a.jpg)</a>
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2" title="Close the suitcase">![](https://i.ormos.uk/9b/11/9b111f3fed6273fc0da67eb6b1b0f8579bc6fe0d3cc01dfcf2fe5cce81434124.jpg)</a>
 
 Yes, it's **Magic** cards all the way down. We're told that he also brought a (small) backpack with some clothes in it.
+
+</div>

@@ -78,22 +78,19 @@ archive_source:
   captured_at: '2022-07-01 20:08:23+00'
   template: drupal
   sha256: 989e9136c94b4a8b44ed0b2c748ff9eac2d1858684cb0f8520c18ed51373a472
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
-Today's preview article is a little short, but I believe that in this case less is more. The card speaks (and howls) for itself. There's a saying that good men are hard to find. That's been true in the past, but it is not true now. We've come a long way from when pros like Bob Maher and Steve OMS complained that all creatures did was die. Creatures are stronger and more central to the game while the removal has been scaled back to allow them to shine. Two drops that are 2/2 with highly useful abilities have been elevated from an ability reserved for white mages to par for the course in the world of *Ravnica*. Good men are remarkably easy to find. That raises the bar on what it takes to be a good man. To keep its edge, white and its partner green needed to go the extra mile. If it had become standard to get a 2/2, then there was only one thing to do. What is it? Click here to see.
+Today's preview article is a little short, but I believe that in this case less is more. The card speaks (and howls) for itself. There's a saying that good men are hard to find. That's been true in the past, but it is not true now. We've come a long way from when pros like Bob Maher and Steve OMS complained that all creatures did was die. Creatures are stronger and more central to the game while the removal has been scaled back to allow them to shine. Two drops that are 2/2 with highly useful abilities have been elevated from an ability reserved for white mages to par for the course in the world of *Ravnica*. Good men are remarkably easy to find. That raises the bar on what it takes to be a good man. To keep its edge, white and its partner green needed to go the extra mile. If it had become standard to get a 2/2, then there was only one thing to do. What is it? Click <a href="#reveal-card">here</a> to see.
 
 </div>
 
+<div id="reveal-card" data-reveal="closed">
+
 ![](https://i.ormos.uk/30/8a/308a8cf0304773e46f40f1aae9e8f2f058f7e38a08578d884b1032a0cee181e2.jpg)
+
+</div>
 
 Watchwolf has no drawbacks. It isn't even a legend. It is just a creature bigger than it has any right to be. When Watchwolf hits the table opposite you on turn two, it feels a lot like it does when Isamaru hits the table on turn one. Your life just got harder, and there's nothing you can do but deal with it. They have a three drop out on the second turn without any need for acceleration from Birds or Elves. That is one reason that Watchwolf doesn't feel as unfair as it could: With the power of Birds and Elves, it's not unexpected that a green deck would get a 3/3 into play on turn two. If we weren't used to that, I might be off on a Flores-style tour of previous two drops right now. The closest parallel to Watchwolf is either [Albino Troll](https://web.archive.org/web/20050914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Albino+Troll) or [Rogue Elephant](https://web.archive.org/web/20050914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Elephant), and both of those took a heavy toll on your mana development. 
 

@@ -234,13 +234,6 @@ render_recovery:
   labels:
   - Plague Boiler
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Putrefy')
@@ -1090,7 +1083,8 @@ The one Flamewave Invoker is in the deck to take advantage of the infinite mana 
 
 He builds up mana while I get down a Lightning Crafter (championing a Mogg War Marshal), a Mogg Fanatic, the Flamewave Invoker in my deck, and four Mountains. He has Urborg, Tomb of Yawgmoth, double Cloudpost, and three Forests, and has just dropped a Plague Boiler. I draw, and my hand is another Mogg Fanatic, Kiki-Jiki, Mirror Breaker, and Skirk Prospector. Jarund is at 15 life. Can you figure out how I can kill jarund this turn?
 
-Click here. 
+<details class="reveal">
+<summary>Click here.</summary>
 
 I think about my hand for a minute, and come up with the following plan:
 
@@ -1109,6 +1103,8 @@ I think about my hand for a minute, and come up with the following plan:
  11) Sacrifice Kiki-Jiki, Mirror Breaker, 3x Mogg War Marshal tokens (one from step 7, one from step 9, and one from step 10) and Skirk Prospector to Skirk Prospector (![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) in mana pool).  
  12) Activate Flamewave Invoker to deal 5 to jarund (1 life).  
  13) Sacrifice Mogg Fanatic to kill jarund.
+
+</details>
 
 Much to my chagrin, jarund destroys my plan by casting Putrefy on my Flamewave Invoker in response to step 4, leaving me just a couple of points short of killing him. He then follows it up by blowing up my board with Plagueboiler the next turn (leaving me with Kiki-Jiki, which I had championed under Lightning Crafter, and a Mogg War Marshal token) and a Tendrils of Corruption on Kiki-Jiki. This puts him way out of range considering I have a single token on the board and no cards in hand, and he finishes me off by wiping my entire board clean with Possessed Portal and kills me with *Urza's Factory*.
 

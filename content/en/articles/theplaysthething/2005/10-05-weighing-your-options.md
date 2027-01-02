@@ -66,19 +66,7 @@ archive_source:
   captured_at: '2022-08-08 23:29:36+00'
   template: drupal
   sha256: ad2f92bff94dd2c7eac2327dc835a0b8ddd15767c62e07efe92c3e93acd3e2bf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'What he did:'
-  - How good is this plan?
-  - What are your other options?
-  - which option is better?
-  - How would your plan change if you were at sixteen life instead of four?
-  - 'here''s how it actually turned out:'
-  occurrences: 6
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -171,27 +159,40 @@ That's what he asked, after which he described what happened. Things do not look
 
 ![](https://i.ormos.uk/d8/c8/d8c85a94951f10878b2394c76c2e835b8480864724485a943a72cec784676837.jpg)
 
-What he did:
+<details class="reveal">
+<summary>What he did:</summary>
 
 > What I did was play the Mountain. I tapped a mountain and Swamp to make Higure unblockable. I paid U to ninjutsu in the [Mistblade Shinobi](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi), returning the [Okiba-Gang Shinobi](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) to his hand.
 > 
 > At this point, I had an untapped Mountain, Island, and Swamp. I knew he had the Okiba-Gang in hand. I could either hold the mana to cast [Hisoka's Defiance](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) or cast [Dreamcatcher](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher). I knew that I didn't have anyone with enough toughness to really absorb an equipped Okiba Gang, so I decided to play [Dreamcatcher](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher) to help absorb the Shinobi.
 
-How good is this plan?
+</details>
+
+<details class="reveal">
+<summary>How good is this plan?</summary>
 
 Before considering whether the general approach is right, you should notice that this approach can clearly be improved upon. There is no need to tap the two mana to make Higure unblockable. If you attack it is highly unlikely that he will block, and even if he does the only cards that will let him win that fight can be stopped by [Hisoka's Defiance](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance). That's the only reason he would block, and you want him to block. You can now use ninjutsu to bring out [Mistblade Shinobi](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi) if you so desire. The problem is that you can't recast Higure this turn.
 
 Casting [Dreamcatcher](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher) seems almost as bad as playing it in the first place. You shut off [Hisoka's Defiance](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) and in exchange you get very little. In fact, I'm not sure [Dreamcatcher](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher) isn't a bigger asset in your hand so you can discard it if he tramples over Higure in a turn.
 
-All right, so you can modify the plan this way. What are your other options?
+</details>
+
+<details class="reveal">
+<summary>All right, so you can modify the plan this way. What are your other options?</summary>
 
 There is only one other option available. You can hold back Higure to block, presumably trading it off and taking two trample damage. You would then discard [Dreamcatcher](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher) and Mountain and hold [Hisoka's Defiance](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance). You lose three cards, but Mountain is unlikely to matter and [Dreamcatcher](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher) is not much of a creature. That will leave you at two life, with [Mistblade Shinobi](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi) and [Hisoka's Defiance](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) against a four card hand. Those aren't good odds, but depending on what he has and what you draw it could work.
 
-All right, which option is better?
+</details>
+
+<details class="reveal">
+<summary>All right, which option is better?</summary>
 
 The first option is far better because of the way this game is likely to go. On his turn, he will most likely recast Okiba and even if he does not he will probably cast a creature. You then untap and try to draw a land. If you do, you can cast Higure, make the [Mistblade Shinobi](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi) unblockable and bounce his creature. You're now tapped out, but if he doesn't have anything cheap then he is now locked and hopefully you can use your draw step to deal with anything that doesn't get locked down. If you don't draw that land, there's a good chance you can make the trade of Higure for Okiba anyway. You'll just make it a turn later.
 
-How would your plan change if you were at sixteen life instead of four?
+</details>
+
+<details class="reveal">
+<summary>How would your plan change if you were at sixteen life instead of four?</summary>
 
 ![Hisoka's Defiance](https://i.ormos.uk/e2/e4/e2e4e50d2cacc400971848c9ab21125866af0ec47b41ffa6434df70d45d21e00.jpg)
 
@@ -201,15 +202,20 @@ The real question now is how important keeping Mountain and [Dreamcatcher](https
 
 The real hidden benefit of the first approach is that you keep Defiance available at all times. He can't use an arcane removal spell to stop you and there are other cards you may want to stop. If this is his primary way out of the lock, then this is worth making a big sacrifice. Otherwise, playing the land and hoping to draw another risks only that you will draw and lose a spell on your next turn and in exchange you can buy a full turn worth of time if you get lucky. That's a good risk.
 
+</details>
+
 As always it comes down to risk and reward: What you think you need to win the game, how likely you are to win under each scenario, and the chance each will happen. Keep in mind that some things may not be able to often make the difference between winning and losing – if you feel that those two cards don't matter, then losing them is not that big a deal to you. It's possible under some similar scenarios that the biggest problem with discarding them is that you might get hit again later!
 
-As a postscript, here's how it actually turned out:
+<details class="reveal">
+<summary>As a postscript, here's how it actually turned out:</summary>
 
 > On his turn, he cast Kokusho. With no way to stop the trampling flyer (thanks to [O-Naginata](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=O-Naginata)) on his next turn, Kokusho swung for the win.
 > 
 > Clearly, I had a bad situation. I had used a fair amount of my removal to try and restabilize the board. The [Hearth Kami](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearth+Kami) (somewhere in the deck) was the only way I knew to deal with the Equipment.
 > 
 > Thanks so much!
+
+</details>
 
 Note that while [Hisoka's Defiance](https://web.archive.org/web/20051005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance) can counter Kokusho, Kokusho is not a particularly dangerous card for your opponent to have in this spot because you can deal with it if you still have your toolbox of Ninjas, and you need those Ninjas. The key is to preserve your tools. When your deck is overmatched or your draw is relatively poor, often you need to choose the path that preserves your best cards. Early on, trading can help you if your opponent has a mana problem but later trading off will leave you at a bigger disadvantage and simplify the board. You give up your good cards for some of his good cards, and that leaves his good cards against your bad cards. Then you lose.
 

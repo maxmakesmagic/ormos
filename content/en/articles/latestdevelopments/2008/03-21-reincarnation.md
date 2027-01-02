@@ -100,14 +100,7 @@ archive_source:
   captured_at: '2022-05-23 15:59:07+00'
   template: drupal
   sha256: 229506451801f6cb8d2c786cfd528b6da9375385f3bc01c19ed1f84614749bba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click to toggle.
-  occurrences: 36
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -143,7 +136,7 @@ Taking a closer look at the reprints in *Mirrodin* provides a window into the be
 
  
 
-<table><tbody><tr><td>&#10;					<div id="shatter1"><a><img src="https://i.ormos.uk/85/36/853698ba7e299449057e07020b02fb2f54bfea375ccb8a928028bdce11e8c550.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="shatter2"><a><img src="https://i.ormos.uk/2d/3c/2d3c47227337299015be365e927eb3ab7c8048acd7e3db5c2303f461a9c96f89.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="shatter1"><a href="#shatter2" data-hide="shatter1"><img src="https://i.ormos.uk/85/36/853698ba7e299449057e07020b02fb2f54bfea375ccb8a928028bdce11e8c550.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="shatter2"><a href="#shatter1" data-hide="shatter2"><img src="https://i.ormos.uk/2d/3c/2d3c47227337299015be365e927eb3ab7c8048acd7e3db5c2303f461a9c96f89.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Shatter](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) (Alpha)
 
@@ -153,7 +146,7 @@ But [Shatter](https://web.archive.org/web/20080321000000/https://gatherer.wizard
 
 [Shatter](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) is a great example of how interesting it can be that the exact same card can have such a different impact in different environments.
 
-<table><tbody><tr><td>&#10;					<div id="creepingmold1"><a><img src="https://i.ormos.uk/8e/c6/8ec6e69f043137921c591c4e5b4c520548713e4c19c8ec6db9a5713186e1273f.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="creepingmold2"><a><img src="https://i.ormos.uk/aa/07/aa07b7a19b91481be3a543561f5811aa640b25f1f843254f9e24ac2bae9d7c9e.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="creepingmold1"><a href="#creepingmold2" data-hide="creepingmold1"><img src="https://i.ormos.uk/8e/c6/8ec6e69f043137921c591c4e5b4c520548713e4c19c8ec6db9a5713186e1273f.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="creepingmold2"><a href="#creepingmold1" data-hide="creepingmold2"><img src="https://i.ormos.uk/aa/07/aa07b7a19b91481be3a543561f5811aa640b25f1f843254f9e24ac2bae9d7c9e.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Creeping Mold](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold) (*Visions*)
 
@@ -161,19 +154,19 @@ In *Visions*, [Creeping Mold](https://web.archive.org/web/20080321000000/https:/
 
  
 
-<table><tbody><tr><td>&#10;					<div id="annul1"><a><img src="https://i.ormos.uk/5f/36/5f3680d91ab7a234fe3bab6d541ecc7c9e9d3cae7c5a44a8a3f81ce42bd7a113.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="annul2"><a><img src="https://i.ormos.uk/40/97/4097b8690bcc474e27657181de2a24b22b809679d7251dac896bf3c93c8f4a52.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="annul1"><a href="#annul2" data-hide="annul1"><img src="https://i.ormos.uk/5f/36/5f3680d91ab7a234fe3bab6d541ecc7c9e9d3cae7c5a44a8a3f81ce42bd7a113.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="annul2"><a href="#annul1" data-hide="annul2"><img src="https://i.ormos.uk/40/97/4097b8690bcc474e27657181de2a24b22b809679d7251dac896bf3c93c8f4a52.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Annul](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul) (*Urza's Saga*)
 
 This card was originally proposed as "![Blue mana](/assets/mana/blue.svg). Instant. Counter target artifact spell." But after a few arguments, reprinting the exact [Annul](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul) from *Urza's Saga* won out. In *Urza's Saga*, [Annul](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul) served mostly to counter the block's many powerful enchantments like [Vile Requiem](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Requiem), [Hidden Spider](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Spider), and [Opal Archangel](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opal+Archangel), with a little bit of artifact countering on the side. In *Mirrodin*, the focus is reversed, with countering artifacts becoming the primary value, with countering enchantments as a side benefit.
 
-<table><tbody><tr><td>&#10;					<div id="uktabiorangutan1"><a><img src="https://i.ormos.uk/d8/1d/d81d25b6b8f3c8add417e5e40b12ec4bb8964f6d89b17f536c4689902faedaed.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="uktabiorangutan2"><a><img src="https://i.ormos.uk/b4/ba/b4bac9893c1de72a8c51e0d30481cf16e0ed20544950f27538f73bb410406182.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="uktabiorangutan1"><a href="#uktabiorangutan2" data-hide="uktabiorangutan1"><img src="https://i.ormos.uk/d8/1d/d81d25b6b8f3c8add417e5e40b12ec4bb8964f6d89b17f536c4689902faedaed.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="uktabiorangutan2"><a href="#uktabiorangutan1" data-hide="uktabiorangutan2"><img src="https://i.ormos.uk/b4/ba/b4bac9893c1de72a8c51e0d30481cf16e0ed20544950f27538f73bb410406182.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Viridian Shaman](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) (*Visions*, as [Uktabi Orangutan](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Orangutan))
 
 As one of the very first "comes into play" creatures, [Uktabi Orangutan](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Orangutan) was famous for busting [Nevinyrral's Disk](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk)s and [Cursed Scroll](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)s. The reprint [Viridian Shaman](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) had the right stats to pummel the powerful artifacts in Limited, Standard, and Block Constructed, with a new emphasis on destroying artifact lands that Uktabi never had. [Viridian Shaman](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman)'s Elf Shaman subtypes also brought Uktabi into Elf decks and even one [Sachi, Daughter of Seshiro](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sachi%2C+Daughter+of+Seshiro) FFL build. [Viridian Shaman](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman)'s appearance in *Tenth Edition* makes her an option in modern-day Elf or Shaman decks based on *Lorwyn* and *Morningtide* as well.
 
-<table><tbody><tr><td>&#10;					<div id="detonate1"><a><img src="https://i.ormos.uk/fa/36/fa36c27b5f048229f2ce3ddbe49f3134a21b9ab5b2f3f6a4f685ec0b50ba3a0e.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="detonate2"><a><img src="https://i.ormos.uk/b7/94/b7943ea50b70772de88a8299cea30f99bfb370cbacc68321160f9109c6afaf96.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="detonate1"><a href="#detonate2" data-hide="detonate1"><img src="https://i.ormos.uk/fa/36/fa36c27b5f048229f2ce3ddbe49f3134a21b9ab5b2f3f6a4f685ec0b50ba3a0e.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="detonate2"><a href="#detonate1" data-hide="detonate2"><img src="https://i.ormos.uk/b7/94/b7943ea50b70772de88a8299cea30f99bfb370cbacc68321160f9109c6afaf96.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Detonate](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate) (*Antiquities*)
 
@@ -181,7 +174,7 @@ A flavorful combination of burn and artifact destruction, [Detonate](https://web
 
 ### Different Interactions in an Artifact World
 
-<table><tbody><tr><td>&#10;					<div id="bouncingbeebles1"><a><img src="https://i.ormos.uk/37/66/3766d600cda33f9bab2e11108bc30a809013fdba4a53e63928630441b7a6e034.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="bouncingbeebles2"><a><img src="https://i.ormos.uk/73/0b/730bb02df51b0605102ee4093cb1eda7862ad13df23ac95c5dce15543f6ee03e.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="bouncingbeebles1"><a href="#bouncingbeebles2" data-hide="bouncingbeebles1"><img src="https://i.ormos.uk/37/66/3766d600cda33f9bab2e11108bc30a809013fdba4a53e63928630441b7a6e034.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="bouncingbeebles2"><a href="#bouncingbeebles1" data-hide="bouncingbeebles2"><img src="https://i.ormos.uk/73/0b/730bb02df51b0605102ee4093cb1eda7862ad13df23ac95c5dce15543f6ee03e.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Neurok Spy](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy) (*Urza's Saga*, as [Bouncing Beebles](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bouncing+Beebles))
 
@@ -189,19 +182,19 @@ A flavorful combination of burn and artifact destruction, [Detonate](https://web
 
  
 
-<table><tbody><tr><td>&#10;					<div id="razortoothrats1"><a><img src="https://i.ormos.uk/bd/09/bd0977e7da2bbdbb032902879b8cdbb873e7c1ab3b0f14c7f0800ba12e2d827f.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="razortoothrats2"><a><img src="https://i.ormos.uk/b3/bc/b3bc0e3c8e0c13f018c36869bf4824d32d4b94703c41b859e23ca4a00dc534fb.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="razortoothrats1"><a href="#razortoothrats2" data-hide="razortoothrats1"><img src="https://i.ormos.uk/bd/09/bd0977e7da2bbdbb032902879b8cdbb873e7c1ab3b0f14c7f0800ba12e2d827f.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="razortoothrats2"><a href="#razortoothrats1" data-hide="razortoothrats2"><img src="https://i.ormos.uk/b3/bc/b3bc0e3c8e0c13f018c36869bf4824d32d4b94703c41b859e23ca4a00dc534fb.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Dross Prowler](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler) (*Weatherlight*, as [Razortooth Rats](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razortooth+Rats))
 
 On the flip side, fear creatures like [Razortooth Rats](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razortooth+Rats) are usually reliably unblockable, but with all the artifact creatures of *Mirrodin*, fear decreased a lot in value. Perceptive players picked up this quickly, learning that a ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg) 2/1 fear is a very different Zombie in *Mirrodin* than in other sets.
 
-<table><tbody><tr><td>&#10;					<div id="terror1"><a><img src="https://i.ormos.uk/12/78/12785b4c0b1409c062663804a1b12d31789ec6a7ee62dbc90199bb04f74af529.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="terror2"><a><img src="https://i.ormos.uk/46/51/465185f7e526d80f158e155ef2cfcc2dd669ae0a4e5cc54f1900f75f76007740.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="terror1"><a href="#terror2" data-hide="terror1"><img src="https://i.ormos.uk/12/78/12785b4c0b1409c062663804a1b12d31789ec6a7ee62dbc90199bb04f74af529.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="terror2"><a href="#terror1" data-hide="terror2"><img src="https://i.ormos.uk/46/51/465185f7e526d80f158e155ef2cfcc2dd669ae0a4e5cc54f1900f75f76007740.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Terror](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) (Alpha)
 
 [Terror](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) leads you down a similar path as [Dross Prowler](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler): Since [Terror](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) doesn't hit artifact creatures, it's got to be way worse than it is in core set drafts, right? Smart players figured out that while [Terror](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) is indeed weaker in *Mirrodin* than it is in *Tenth Edition*, [Terror](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) in *Mirrodin* is still a pretty good card! [Dross Prowler](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler) decreases a lot in value if your opponent has half artifact creatures and half fleshy ones, since he can't get through. But while [Dross Prowler](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler) is weak against that lineup, [Terror](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) is still pretty good, since it can still kill half of the opponent's creatures. Taking down [Somber Hoverguard](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard)s, [Spikeshot Goblin](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin)s, and [Fangren Hunter](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter)s made [Terror](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) still well worth its cost.
 
-<table><tbody><tr><td>&#10;					<div id="BrownOuphe1"><a><img src="https://i.ormos.uk/22/71/22719d2a0ae6aa5daebaeefe4bbf5e848dcdc5c5337ae7b2525176249cb231db.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="BrownOuphe2"><a><img src="https://i.ormos.uk/f2/3e/f23e04666e3034793a80531c17b4f87966e41b5ce4179622864bcdbaad9ee667.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="BrownOuphe1"><a href="#BrownOuphe2" data-hide="BrownOuphe1"><img src="https://i.ormos.uk/22/71/22719d2a0ae6aa5daebaeefe4bbf5e848dcdc5c5337ae7b2525176249cb231db.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="BrownOuphe2"><a href="#BrownOuphe1" data-hide="BrownOuphe2"><img src="https://i.ormos.uk/f2/3e/f23e04666e3034793a80531c17b4f87966e41b5ce4179622864bcdbaad9ee667.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Brown Ouphe](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brown+Ouphe) (*Ice Age*)
 
@@ -211,42 +204,42 @@ This kooky Ouphe is a fun example. *Ice Age* quietly contains far more artifacts
 
 This category includes artifacts the *Mirrodin* design team felt were among the most beloved, most powerful, most unique, or most artifact-feeling artifacts of all time. Reprinting in *Mirrodin*allowed these old artifacts to take center stage, interacting with a variety of new "artifact matters" cards in the block in new ways, and allowing a whole new generation of players to get their hands on them.
 
-<table><tbody><tr><td>&#10;					<div id="BottleGnomes1"><a><img src="https://i.ormos.uk/64/0e/640e8559ca2012450bc1fec331430859a5195b9388449bd4361aceb49810df17.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="BottleGnomes2"><a><img src="https://i.ormos.uk/df/95/df954624b47b4103ee0a90058d2b922cd204d6ca890caef9a3b6dd082c2f164d.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="BottleGnomes1"><a href="#BottleGnomes2" data-hide="BottleGnomes1"><img src="https://i.ormos.uk/64/0e/640e8559ca2012450bc1fec331430859a5195b9388449bd4361aceb49810df17.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="BottleGnomes2"><a href="#BottleGnomes1" data-hide="BottleGnomes2"><img src="https://i.ormos.uk/df/95/df954624b47b4103ee0a90058d2b922cd204d6ca890caef9a3b6dd082c2f164d.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Bottle Gnomes](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) (*Tempest*)
 
 Classic, beloved, and powerful against *Tempest*'s high-profile red weenie and burn decks.
 
-<table><tbody><tr><td>&#10;					<div id="Cathodion1"><a><img src="https://i.ormos.uk/a9/f6/a9f6007888b98fab80b238d3994fb28ee7216167a30d49690b45d60d3241d54e.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="Cathodion2"><a><img src="https://i.ormos.uk/97/81/9781fe9047ff21c307b036846bbf976f34cc24d8bc43a4f7ade5bb4be99eec21.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="Cathodion1"><a href="#Cathodion2" data-hide="Cathodion1"><img src="https://i.ormos.uk/a9/f6/a9f6007888b98fab80b238d3994fb28ee7216167a30d49690b45d60d3241d54e.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="Cathodion2"><a href="#Cathodion1" data-hide="Cathodion2"><img src="https://i.ormos.uk/97/81/9781fe9047ff21c307b036846bbf976f34cc24d8bc43a4f7ade5bb4be99eec21.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Cathodion](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) (*Urza's Saga*)
 
 Bizarre and very much an artifact. He's bigger than any color could get for this cost at that time. Like his predecessor [Su-Chi](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Su-Chi), [Cathodion](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion)'s ability was costed as a drawback for its mana burn danger, but clever mages found ways to turn it into an advantage. A host of new "Sacrifice an artifact:" abilities in the block gave him plenty of new combo potential.
 
-<table><tbody><tr><td>&#10;					<div id="DragonBlood1"><a><img src="https://i.ormos.uk/32/4f/324fe59f5598b51f06d112b7ef24364f0e22ace45a9104f99f4e54125e757b21.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="DragonBlood2"><a><img src="https://i.ormos.uk/0b/f0/0bf00099a8ab43ba3c6179e9bb62f2abf107465390aebc85d4cdd14e1da49447.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="DragonBlood1"><a href="#DragonBlood2" data-hide="DragonBlood1"><img src="https://i.ormos.uk/32/4f/324fe59f5598b51f06d112b7ef24364f0e22ace45a9104f99f4e54125e757b21.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="DragonBlood2"><a href="#DragonBlood1" data-hide="DragonBlood2"><img src="https://i.ormos.uk/0b/f0/0bf00099a8ab43ba3c6179e9bb62f2abf107465390aebc85d4cdd14e1da49447.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Dragon Blood](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Blood) (*Urza's Saga*)  
  A definite artifact feel and good interaction with *Mirrodin* block's +1/+1 counter theme made this a good fit.
 
-<table><tbody><tr><td>&#10;					<div id="IcyManipulator1"><a><img src="https://i.ormos.uk/7e/81/7e815ac8d7463dcb0365482c3f127fef8b34dbd87ce9b473d5e81cbb4abb4177.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="IcyManipulator2"><a><img src="https://i.ormos.uk/27/fa/27faaf08e7722cea476b472049daf67989cdbf4dd6361a5ecc73177491e51ef4.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="IcyManipulator1"><a href="#IcyManipulator2" data-hide="IcyManipulator1"><img src="https://i.ormos.uk/7e/81/7e815ac8d7463dcb0365482c3f127fef8b34dbd87ce9b473d5e81cbb4abb4177.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="IcyManipulator2"><a href="#IcyManipulator1" data-hide="IcyManipulator2"><img src="https://i.ormos.uk/27/fa/27faaf08e7722cea476b472049daf67989cdbf4dd6361a5ecc73177491e51ef4.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Icy Manipulator](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) (Alpha)
 
 In the early days of **Magic**, Icy was one of the most famous artifacts of all time, carrying a special mystique. Along with [Chrome Mox](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) and [Gilded Lotus](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus), [Icy Manipulator](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) provided a "Greatest Artifact Hits of **Magic**" feel.
 
-<table><tbody><tr><td>&#10;					<div id="Ornithopter1"><a><img src="https://i.ormos.uk/3a/cc/3acc3113958419eb83a52439c07751b5d9d53533a01c18589cd581dc9a563fe8.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="Ornithopter2"><a><img src="https://i.ormos.uk/47/fe/47fe01e6f27b731bb20b7e0915503ece1d3cf135dafda82194553858017e9469.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="Ornithopter1"><a href="#Ornithopter2" data-hide="Ornithopter1"><img src="https://i.ormos.uk/3a/cc/3acc3113958419eb83a52439c07751b5d9d53533a01c18589cd581dc9a563fe8.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="Ornithopter2"><a href="#Ornithopter1" data-hide="Ornithopter2"><img src="https://i.ormos.uk/47/fe/47fe01e6f27b731bb20b7e0915503ece1d3cf135dafda82194553858017e9469.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Ornithopter](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) (*Antiquities*)
 
 This humble whirring fellow is another of **Magic**'s most famous artifacts as the first card that cost zero mana to play, breaking the fundamental rules of mana-for-effect. The designers also knew he'd be good with two of our major block themes: both Equipment and affinity for artifacts. Unfortunately, the department did not foresee just *how good* this little 0/2 would be with Equipment and the overpowered affinity for artifacts, and the whole affinity mechanic proceeded to annoy people in Standard, Block Constructed, and Extended for years. (Oops.)
 
-<table><tbody><tr><td>&#10;					<div id="Triskelion1"><a><img src="https://i.ormos.uk/4f/13/4f13c69b22641bc0b9777f778dda3b53cdd0102cb718d688a42d99e4758c8983.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="Triskelion2"><a><img src="https://i.ormos.uk/12/85/1285bc76099912bb26f01b0d271fabb39b54186879c81454c986cd6ad212e304.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="Triskelion1"><a href="#Triskelion2" data-hide="Triskelion1"><img src="https://i.ormos.uk/4f/13/4f13c69b22641bc0b9777f778dda3b53cdd0102cb718d688a42d99e4758c8983.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="Triskelion2"><a href="#Triskelion1" data-hide="Triskelion2"><img src="https://i.ormos.uk/12/85/1285bc76099912bb26f01b0d271fabb39b54186879c81454c986cd6ad212e304.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Triskelion](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) (*Antiquities*)
 
 A classic, powerful artifact creature and a great fit with the +1/+1 counter theme of the block.
 
-<table><tbody><tr><td>&#10;					<div id="YotianSoldier1"><a><img src="https://i.ormos.uk/f6/9b/f69becc89536431e1510d50c50f2b21082aa21b869d18aa453bd44f1ec1880a9.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="YotianSoldier2"><a><img src="https://i.ormos.uk/fc/c4/fcc493a8ee276bebb793e23e26483e6d4259ca63cc811b4150a994f17137e5bd.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="YotianSoldier1"><a href="#YotianSoldier2" data-hide="YotianSoldier1"><img src="https://i.ormos.uk/f6/9b/f69becc89536431e1510d50c50f2b21082aa21b869d18aa453bd44f1ec1880a9.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="YotianSoldier2"><a href="#YotianSoldier1" data-hide="YotianSoldier2"><img src="https://i.ormos.uk/fc/c4/fcc493a8ee276bebb793e23e26483e6d4259ca63cc811b4150a994f17137e5bd.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Yotian Soldier](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) (*Antiquities*)
 
@@ -254,7 +247,7 @@ Another artifact creature that had subtly struck a chord with many **Magic** pla
 
 ### Combining Artifacts with New Types
 
-<table><tbody><tr><td>&#10;					<div id="StalkingStones1"><a><img src="https://i.ormos.uk/21/ac/21ac794bc013fc54fe8a1d1fa4cd50f860718e01e6447ea6bc3b7e25253933ab.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="StalkingStones2"><a><img src="https://i.ormos.uk/0b/b4/0bb48f1af9d97d0b7d5061fef1e89c4e6731dac8de6694607044a009116e7f0e.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="StalkingStones1"><a href="#StalkingStones2" data-hide="StalkingStones1"><img src="https://i.ormos.uk/21/ac/21ac794bc013fc54fe8a1d1fa4cd50f860718e01e6447ea6bc3b7e25253933ab.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="StalkingStones2"><a href="#StalkingStones1" data-hide="StalkingStones2"><img src="https://i.ormos.uk/0b/b4/0bb48f1af9d97d0b7d5061fef1e89c4e6731dac8de6694607044a009116e7f0e.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Stalking Stones](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones) (*Tempest*)
 
@@ -262,7 +255,7 @@ Another artifact creature that had subtly struck a chord with many **Magic** pla
 
 ### What's an Artifact?
 
-<table><tbody><tr><td>&#10;					<div id="Arrest1"><a><img src="https://i.ormos.uk/42/b0/42b0a8d87d0fbabee20b8205db4461fe2406f9b531685b425feb01eefff96dbb.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div id="Arrest2"><a><img src="https://i.ormos.uk/60/13/6013cc9d561dbe4ed2d2de92c587c37441bdc09c644c29de11e03a5b37dc4367.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div data-reveal="open" id="Arrest1"><a href="#Arrest2" data-hide="Arrest1"><img src="https://i.ormos.uk/42/b0/42b0a8d87d0fbabee20b8205db4461fe2406f9b531685b425feb01eefff96dbb.jpg"><br><i>Click to toggle.</i></a></div>&#10;&#10;					<div data-reveal="closed" id="Arrest2"><a href="#Arrest1" data-hide="Arrest2"><img src="https://i.ormos.uk/60/13/6013cc9d561dbe4ed2d2de92c587c37441bdc09c644c29de11e03a5b37dc4367.jpg"><br><i>Click to toggle.</i></a></div>&#10;				</td>&#10;			</tr></tbody></table>
 
 [Arrest](https://web.archive.org/web/20080321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) (*Mercadian Masques*)
 

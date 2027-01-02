@@ -130,13 +130,6 @@ render_recovery:
   - Bojuka Brigand
   - Exsanguinate
   occurrences: 74
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -152,9 +145,12 @@ I mean, just check out perfect reprints like the mana-making Myrs, Mindslaver (w
 
 I'm proud to be able to share another of these *Scars of Mirrodin* cards that hearkens back to a 2003 predecessor. I'm equally proud to mention that the effect of Necrotic Ooze is part of an incredibly small subset of effects (only three cards have had this sort of thing before.)
 
-Click here to enter the Ooze attraction.
+<details class="reveal">
+<summary>Click here to enter the Ooze attraction.</summary>
 
 ![](https://i.ormos.uk/04/b9/04b9397f5c2c3f1d235d4e0a5732b5d026a4955e46c01d64364fd0621fb34a84.jpg)
+
+</details>
 
   
  

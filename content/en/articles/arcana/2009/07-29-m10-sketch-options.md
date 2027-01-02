@@ -67,13 +67,6 @@ archive_source:
   template: aspx
   sha256: 9602ad58d8a47edd8634070b9d31efdb2d169b377d9155a85a2c3e06ff57b815
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Reveal the answer.
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Act_of_Treason')
@@ -117,12 +110,15 @@ Here are some groups of sketches. One sketch in each group was the basis for the
 
   
 
-Reveal the answer. 
+<details class="reveal">
+<summary>Reveal the answer.</summary>
 
-![](http://www.wizards.com/mtg/images/daily/arcana/arcana243_act1.jpg) 
+![](https://i.ormos.uk/08/37/0837d1e8921579baaa5313946d7afd33a09ba560ed0c16204a9f4849b49bfc5a.jpg)
 
   
- Three great sketches by Eric Deschamps—but only sketch A, on the left, could become Act of Treason. 
+ Three great sketches by Eric Deschamps—but only sketch A, on the left, could become Act of Treason.
+
+</details>
 
   
 
@@ -132,12 +128,15 @@ Here's another group of sketches, this time by Mike Bierek.
 
   
 
-Reveal the answer. 
+<details class="reveal">
+<summary>Reveal the answer.</summary>
 
-![](http://www.wizards.com/mtg/images/daily/arcana/arcana243_ice1.jpg) 
+![](https://i.ormos.uk/ce/63/ce6315c7f5445196c3da2506991c60e301469a2889dc3e1ab565c5d92cd8baa0.jpg)
 
   
- All three depict an enormous spider being frozen in a block of ice. Sketch C, on the right, would be finished to grace Ice Cage. 
+ All three depict an enormous spider being frozen in a block of ice. Sketch C, on the right, would be finished to grace Ice Cage.
+
+</details>
 
   
 
@@ -147,9 +146,12 @@ Here's one more, from Eric Deschamps again. Only one could make it, of course, b
 
   
 
-Reveal the answer. 
+<details class="reveal">
+<summary>Reveal the answer.</summary>
 
-![](http://www.wizards.com/mtg/images/daily/arcana/arcana243_blind1.jpg) 
+![](https://i.ormos.uk/a7/c3/a7c3414556204c60561a95409046954ac6bdc358fcd47f27a2057841bd27f523.jpg)
 
   
  Sketch B, in the middle, became the art for Blinding Mage that you see in booster packs.
+
+</details>

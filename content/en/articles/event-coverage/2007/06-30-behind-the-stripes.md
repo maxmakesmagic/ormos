@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-08-18 18:26:29+00'
   template: drupal
   sha256: db00a58acf820a3e28e316044e5fa0e6e11518cafc344ef5b335205c784890a6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/aa/cc/aacc737b5b494455e1c1cca40a3cb0bdceb8f7df5570bc46c77714d4ca71d6a0.jpg)
 
@@ -116,9 +109,13 @@ As a community, judges are usually very passionate about our work… for a lot o
 
 There are other worthwhile motivations, though, which players sometimes misunderstand. Most of them revolve around challenging oneself: the intellectual puzzles, the stress of dealing with high-pressure players, and the responsibilities of leadership and management. The desire to help the game succeed, to lead people or build communities, is strong in many judges.
 
-It's perhaps the most common misconception about the program that judges do it for the product we receive in thanks. Very few people judge *just* for the material compensation. That said, though, at the end of the weekend it's nice to be appreciated, and the judge foils are a gorgeous and fun way for Wizards to show it. On that note, I present the newest judge foil to be released, that subtle masterpiece of brokenness. Click here to see it.
+It's perhaps the most common misconception about the program that judges do it for the product we receive in thanks. Very few people judge *just* for the material compensation. That said, though, at the end of the weekend it's nice to be appreciated, and the judge foils are a gorgeous and fun way for Wizards to show it. On that note, I present the newest judge foil to be released, that subtle masterpiece of brokenness. <a href="#reveal-div1">Click here</a> to see it.
+
+<div id="reveal-div1" data-reveal="closed">
 
 ![](https://i.ormos.uk/69/b4/69b483793df73df4ae13f9fbac0633fe46b57fbb43aa652586556454757a627b.jpg)
+
+</div>
 
 ### Saturday, June 30: 10:03 p.m. - Cultural Exchange
 

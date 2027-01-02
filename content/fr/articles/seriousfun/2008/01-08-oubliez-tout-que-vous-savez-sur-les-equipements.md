@@ -83,13 +83,6 @@ render_recovery:
   labels:
   - Cranial Plating
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Tatsumasa,_the_Dragon[s_Fang')
@@ -289,9 +282,13 @@ Eh oui : terrifiés par ce dont est capable le Loxodon Warhammer (Marteau de gue
 
 Quand bien même, ce n’est pas une grosse surprise. Ils peuvent toujours tuer ma créature en réponse, et si l’on exclut les équipements instantanés de *La Cinquième Aube*, comme Cranial Plating (Blindage crânien), je ne peux même pas balancer ma meilleure carte sur une autre créature au milieu du combat. 
 
-Mais si le Géant tailleur de pierre survit assez longtemps pour avoir la célérité, vous pouvez *vraiment* semer le chaos. Laissez-moi vous présenter un monsieur très costaud et très sympa… Cliquez ici.
+Mais si le Géant tailleur de pierre survit assez longtemps pour avoir la célérité, vous pouvez *vraiment* semer le chaos. Laissez-moi vous présenter un monsieur très costaud et très sympa… Cliquez <a href="#reveal-1">ici</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/6f/e9/6fe9ee9ee34451b4618551da763b7a4da467b6cbce7e688cc7304041e3afbc40.jpg)
+
+</div>
 
 Pour un coût étonnamment abordable (![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) pour un 4/4 avec la vigilance, c’est correct), vous avez en plus un effet dont vous pouvez incroyablement abuser, puisqu’il vous permet de court-circuiter *à la fois* le coût de mana et le coût d’équipement. 
 

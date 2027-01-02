@@ -77,16 +77,6 @@ render_recovery:
   labels:
   - Sudden Impact
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 1. Sketch
-  - 2. Color sketch
-  - 3. Raw scan
-  - 4. Final
-  occurrences: 4
 ---
 * * *
 
@@ -110,18 +100,34 @@ It gets yet another facelift for *Tenth Edition*, this time under the hand of ma
 
 Alrighty then! Let's see the sketch-to-final process. Click the links below the image to see the piece move from sketch stage to its final art.
 
-![](http://www.wizards.com/magic/images/mtgcom/arcana1000/1373_suddenimpact_sketch.jpg)
+<div id="reveal-div1" data-reveal="open">
+
+![](https://i.ormos.uk/a6/2b/a62b5051902c1c871e929c29d4035428f096645c212cad9e78aea9eff220bac4.jpg)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/f0/fe/f0fea6fd04c95355aba8cb82946b1b7aa6a236ec9e8e97f310deb329d69131d4.jpg)
 
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
+
 ![](https://i.ormos.uk/ab/46/ab46e02fe300a95429cd8abfd4c6d672854e8d84170ecbd404781fc89d5cde7d.jpg)
 
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
+
 ![](https://i.ormos.uk/75/e5/75e5e3fcf072e61a41f5a9ada65b0555dd153ec596600f3f688eece7c61f8733.jpg)
+
+</div>
 
   
 *Sudden Impact art by Wayne Reynolds*
 
-<table><tbody><tr><td><a>1. Sketch</a></td>&#10;<td><a>2. Color sketch</a></td>&#10;<td><a>3. Raw scan</a></td>&#10;<td><a>4. Final</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4">1. Sketch</a></td>&#10;<td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4">2. Color sketch</a></td>&#10;<td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4">3. Raw scan</a></td>&#10;<td><a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3">4. Final</a></td>&#10;</tr>&#10;</tbody></table>
 
 Cause a Sudden Impact at **Magic** Game Day, this Saturday at a retailer near you.
 

@@ -107,13 +107,6 @@ render_recovery:
   - Ponder
   - Island
   occurrences: 27
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - these
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/10/3b/103b6a0df80d04ea5d15e7855dcf551f72b2fdf04f944f8f6cf2a0285e0eadd9.jpg)
 
@@ -131,9 +124,12 @@ Trouble is, so many magical spells and effects are designed to do ill to that pr
 
 All designed to compromise facial integrity—to *mar your perfect face*. What's a planeswalker to do? Fashionable mask-wear? Omnipresent tower shield? Entourage of cosmetic reconstruction surgeons? Practiced agoraphobia? All impractical! You can rock the mask, though, if it's fashionable enough.
 
-The real solution is a bit of **Magic**, of course. The real solution is to get yourself one of these in your opening hand:
+<details class="reveal">
+<summary>The real solution is a bit of <strong>Magic</strong>, of course. The real solution is to get yourself one of these in your opening hand:</summary>
 
-![](https://i.ormos.uk/6a/6f/6a6fe2be8946812237f6cbe046ff81c4f69cfc737359319b600b91efba309706.jpg) 
+![](https://i.ormos.uk/6a/6f/6a6fe2be8946812237f6cbe046ff81c4f69cfc737359319b600b91efba309706.jpg)
+
+</details>
 
   
  

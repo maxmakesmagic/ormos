@@ -413,13 +413,6 @@ render_recovery:
   labels:
   - Scryb Sprites
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 * * *
 
@@ -633,9 +626,12 @@ Quick old school judge test question: A Sengir Vampire with a Lance on it giving
 
 ![Alpha Sengir Vampire enchanted with Alpha Lance on one side, three Alpha Scryb Sprites with a question mark over them stacked up on the other side](https://i.ormos.uk/2b/48/2b481ff155627f1c78ebc934a66f45f1076020cfebbf880cd316a6c5a813a065.jpg)
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The answer is twelve. The Sengir Vampire would destroy four with first strike which would grant it four +1/+1 counters making it an 8/8 which would be just enough for the remaining eight Scryb Sprites to take out.
+
+</details>
 
 ### +1/+1 Singular Sensation
 

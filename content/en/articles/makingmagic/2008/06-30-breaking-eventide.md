@@ -90,15 +90,7 @@ archive_source:
   captured_at: '2022-10-04 17:14:07+00'
   template: drupal
   sha256: 671ba3d9757e95f961a34f9abaea4461d73756c03136b1228048e81f5c1c3fd3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Left Brain’s Article
-  - Right Brain’s Article
-  occurrences: 2
+render_recovery: []
 display_title: Breaking <i>Eventide</i>
 ---
 <div class="drop-cap">
@@ -114,9 +106,11 @@ This means that there will be two columns today. Click below to read each one.
 
  
 
-<table><tbody><tr><td>&#10;			<h3><a>Left Brain’s Article</a></h3>&#10;			</td>&#10;			<td>&#10;			<h3><a>Right Brain’s Article</a></h3>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<h3><a href="#reveal-div1" data-hide="reveal-div2">Left Brain’s Article</a></h3>&#10;			</td>&#10;			<td>&#10;			<h3><a href="#reveal-div2" data-hide="reveal-div1">Right Brain’s Article</a></h3>&#10;			</td>&#10;		</tr></tbody></table>
 
  
+
+<div id="reveal-div1" data-reveal="closed">
 
 ### Left Brain’s Article
 
@@ -199,7 +193,11 @@ Mark Rosewater (Left Brain)
 
 [Click here](#up) to read the Right Brain’s article.
 
+</div>
+
  
+
+<div id="reveal-div2" data-reveal="closed">
 
 ### Right Brain’s Article
 
@@ -254,5 +252,7 @@ That’s all I got for today. Join me next week when I show how some cool mechan
 Mark Rosewater (Right Brain)
 
 [Click here](#up) to read the Left Brain’s article.
+
+</div>
 
 The *Eventide* street release and [Launch Parties](https://web.archive.org/web/20080630000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) kick off on July 25, but you don’t have to wait. Get your first chance to play with *Eventide* cards at the [Prerelease](https://web.archive.org/web/20080630000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) on July 12 and 13!

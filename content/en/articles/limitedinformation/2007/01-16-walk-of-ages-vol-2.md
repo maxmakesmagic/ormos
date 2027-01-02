@@ -435,13 +435,6 @@ render_recovery:
   labels:
   - Herd Gnarr
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Do you see it
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Yavimaya_Dryad')
@@ -614,9 +607,13 @@ There's nothing else for Rob to do this turn, as the unsuspending Ivory Giant wi
 
 ![](http://www.wizards.com/magic/images/mtgcom/fcpics/limited/nw37_A6a1.jpg)
 
-The first question is figuring out how I win this game. That's soon followed by figuring out how I lose this game. No matter what, there's going to be a morphed Fledgling Mawcor in play. Let's figure out the next step. Rob knows he can't leave any blockers back as Ivory Giant taps down everything else, even through Jolrael tricks. Therefore Rob will either be attacking with everything or using Jaya and attacking with everything else. The most damage he can deal is land + Jolrael for 13 points of attackers, minus Mawcor getting in the way equaling 10 points of life loss. That means, barring something bizarre, Rob can't kill me next turn. What can I do to Rob? There is a way I can win this game, if a few things fall the right way. Do you see it?
+The first question is figuring out how I win this game. That's soon followed by figuring out how I lose this game. No matter what, there's going to be a morphed Fledgling Mawcor in play. Let's figure out the next step. Rob knows he can't leave any blockers back as Ivory Giant taps down everything else, even through Jolrael tricks. Therefore Rob will either be attacking with everything or using Jaya and attacking with everything else. The most damage he can deal is land + Jolrael for 13 points of attackers, minus Mawcor getting in the way equaling 10 points of life loss. That means, barring something bizarre, Rob can't kill me next turn. What can I do to Rob? There is a way I can win this game, if a few things fall the right way. <a href="#reveal-1">Do you see it</a>?
 
-The three attacking white creatures deal 6 points to Rob, bringing him to 10. The following turn Ivory Giant comes down for another blocker-clearing, and 3 more points. Normally that would only be 9 damage; one short. However, if I draw a land the next turn, I'll have enough for Crookclaw Transmuter. The ability would let me switch the power and toughness of one Giant, making it a 4/3 and dealing exactly the ten points needed. 
+<div id="reveal-1" data-reveal="closed">
+
+The three attacking white creatures deal 6 points to Rob, bringing him to 10. The following turn Ivory Giant comes down for another blocker-clearing, and 3 more points. Normally that would only be 9 damage; one short. However, if I draw a land the next turn, I'll have enough for Crookclaw Transmuter. The ability would let me switch the power and toughness of one Giant, making it a 4/3 and dealing exactly the ten points needed.
+
+</div>
 
 There are a lot of ways this plan gets disrupted, the most obvious being if Rob kills any white creature, or if I fail to draw a land the next turn. However, what choice is there? Some chance is always better than none. With what's on the board, Rob can't kill me next turn. Between my hand and the board, I have a chance to kill Rob in two turns. With little choice but to cross my fingers, I start the play. In come the attackers, and following combat, down comes Fledgling Mawcor. 12-10.
 

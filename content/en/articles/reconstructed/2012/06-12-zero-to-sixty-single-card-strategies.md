@@ -105,14 +105,6 @@ render_recovery:
   - Sword of Feast and Famine
   - Sword of War and Peace
   occurrences: 59
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Yeva, Nature's Herald
-  - her forcemages
-  occurrences: 2
 - code: unsupported_embedded_media
   element: iframe
   target: ' /magic/flipcards/flip.html?ca=Huntmaster of the Fells&cb=Ravager of the
@@ -146,9 +138,12 @@ In *Avacyn Restored*, we printed Wolfir Avenger, a 3/3 flash regenerator for thr
 
 I wonder what happens, then, when you make it a 4/4 for four and trade off regeneration for something much more unique?
 
-Let's take a look at Yeva, Nature's Herald.
+<details class="reveal">
+<summary>Let's take a look at Yeva, Nature's Herald.</summary>
 
-![](https://i.ormos.uk/34/24/34241cc4009c324d9a7657c90ad553c907d6dac61e9c78ee32bce5803d43a944.jpg) 
+![](https://i.ormos.uk/34/24/34241cc4009c324d9a7657c90ad553c907d6dac61e9c78ee32bce5803d43a944.jpg)
+
+</details>
 
   
  
@@ -276,9 +271,12 @@ You could also go the Green Sun's Zenith route—but with only twenty-two lands,
 
 The play pattern of this deck is *usually* pretty simple: play creatures and attack! However, Yeva adds a wrinkle to everything. When do you flash her out? Once she's on the battlefield, which order do you flash out your other creatures in? She certainly adds some elements you wouldn't think about in a deck like this.
 
-There are also a couple other routes you could go with a deck like this. If soulbond isn't your thing, perhaps you want to stay local with Yeva and use some of her forcemages: 
+<details class="reveal">
+<summary>There are also a couple other routes you could go with a deck like this. If soulbond isn't your thing, perhaps you want to stay local with Yeva and use some of her forcemages:</summary>
 
-![](https://i.ormos.uk/52/a3/52a34d603eac97175c02cbe650aefbf64dad44aa4284ddef57e9f5c2b02b8d98.jpg) 
+![](https://i.ormos.uk/52/a3/52a34d603eac97175c02cbe650aefbf64dad44aa4284ddef57e9f5c2b02b8d98.jpg)
+
+</details>
 
   
  

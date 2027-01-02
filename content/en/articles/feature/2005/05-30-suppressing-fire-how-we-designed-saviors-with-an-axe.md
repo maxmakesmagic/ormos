@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-08-15 19:55:02+00'
   template: drupal
   sha256: b2d4cf361c465fa2b54ae3adf8ddfc236a8f79e7ad6c0f4b55d0bb922ff3921e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - '[reveal answer]'
-  occurrences: 9
+render_recovery: []
 ---
 [![Saviors of Kamigawa](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3)
 
@@ -144,7 +137,8 @@ We need a white common creature. Which one do we keep?
  2/2  
  At the beginning of your upkeep, if CARDNAME is in your graveyard, you may return CARDNAME to your hand. If you do, you can't play spells or attack until your next upkeep.
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **B** - Commons need to be simple and can't require too much attention during play.
 
@@ -155,6 +149,8 @@ Spirit Guard became [Torii Watchward](https://web.archive.org/web/20050530000000
  
 
 ![Torii Watchward](https://i.ormos.uk/b6/87/b6874be453e5e67ea35345a42e7479f4f28b94ee3bfa96ef4e3a905a0b704df7.jpg)
+
+</details>
 
 ### Question 2 of 9
 
@@ -183,7 +179,8 @@ We need a ‘hand size matters' card. Which one do we keep?
  Enchantment  
  During your upkeep, if any player has fewer cards than all other players, that player draws a card.
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **A** - Mechanical themes need to pick one direction and focus on it.
 
@@ -198,6 +195,8 @@ Growing Guy later became [Descendant of Masumaro](https://web.archive.org/web/20
  
 
 ![Descendant of Masumaro](https://i.ormos.uk/f2/f9/f2f983118c498a420f469d382a5fb98692fd347b8729a2e58b9ab69c28c5b95e.jpg)
+
+</details>
 
 ### Question 3 of 9
 
@@ -224,7 +223,8 @@ We need a blue rare. Which one do we keep?
  Sorcery  
  For each creature in play, put a token creature that's a copy of it into play under your control. Sacrifice those tokens at end of turn.
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **C** - Every card needs a reason to be in this set. Otherwise we can save it for a later set that wants it more.
 
@@ -235,6 +235,8 @@ Even though I'd love to see a card like Minds Into Balance printed, it's better 
 Twins Convention belongs in this set because it interacts with soulshift (it brings spirits back) and legends (it kills them all).
 
 Twins Convention made it in the set but was later cut when we created the cycle of [Kirins](https://web.archive.org/web/20050530000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=kirin&Field_Type=on&setfilter=KamigawaBlock&colorfilter=All&output=summary&sort=name&x=22&y=18). The others may or may not be rotting in Holding Cell gulag.
+
+</details>
 
 ### Question 4 of 9
 
@@ -264,7 +266,8 @@ We need a black uncommon creature. Which one do we keep?
  2/1  
  Target opponent loses 1 life for each damage dealt to CARDNAME.
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **A** - This set needs cards that can help players increase their hand sizes, especially in colors other than blue.
 
@@ -277,6 +280,8 @@ Kildebeest became [Skull Collector](https://web.archive.org/web/20050530000000/h
  
 
 ![Skull Collector](https://i.ormos.uk/77/41/7741cf5676ebb73f2bc41a1e1cc89aa4316b5e268fd5b0d3f67edb984610a8bc.jpg)
+
+</details>
 
 ### Question 5 of 9
 
@@ -304,7 +309,8 @@ Which one do we keep?
  Sorcery — Arcane  
  Return target creature in your graveyard to play. Sacrifice it at end of turn.
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **C** - We need cards that play well with the other cards in the set in limited, constructed, or both.
 
@@ -319,6 +325,8 @@ Corpse Tango became [Footsteps of the Goryo](https://web.archive.org/web/2005053
  
 
 ![Footsteps of the Goryo](https://i.ormos.uk/64/12/6412f0b19709cbe2cd82aa6b14e7f859e377aae2bfcc803ce9f0bb7435cae66b.jpg)
+
+</details>
 
 ### Question 6 of 9
 
@@ -351,13 +359,16 @@ We need a keyworded card. Which one do we keep?
  Possess ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): (Pay ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg): Target creature becomes possessed. CARDNAME can't attack, block, or activate abilities until its target leaves play.)  
  Possessed creature deals 3 damage to its controller during your upkeep.
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **B** - We need to make the channel, sweep, and epic mechanics robust rather than spend card space on past mechanics or new ones that don't fit as well.
 
 This question is about how many keywords to put in a set. The basic choice here is A) Keep doing keywords introduced in the previous expansion (ninjutsu), B) introduce two or three new keyword abilities while still supporting those from *Champions*, or C) introduce even more keywords in addition to sweep, channel, and epic.
 
 This was a tough choice to make since we could easily have done more ninja or additional keywords like “possess” (which would fit the set mostly based on flavor reasons.) It's a judgment call what the right level of keywords are in a given set. Too many old ones like ninja and you won't have enough room for interesting new ones. Too many in general, and each one starts to seem less important to the set. Too few keywords and players start to feel cheated. During *Champions* design we had a big debate about whether we should have keyworded the ‘whenever you play a spirit or arcane spell…” trigger that appears on so many cards. Maybe we should have. In the end we decided that channel, sweep, and epic were the correct new keyword abilities for this set and ninjutsu and other new keyword abilities would have to step aside to make room for them.
+
+</details>
 
 ### Question 7 of 9
 
@@ -390,7 +401,8 @@ Which one do we keep?
  CARDNAME deals X damage to each creature target player controls. CARDNAME deals X damage to that player for each creature damaged this way.  
  CARDNAME may not be played if there is another CARDNAME in any graveyard.
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **B** – Complex cards should generally be limited to either important story elements or to rare cards with especially interesting and unique effects.
 
@@ -403,6 +415,8 @@ Great Army of the North became [Rally the Horde](https://web.archive.org/web/200
  
 
 ![Rally the Horde](https://i.ormos.uk/9b/1c/9b1c2419d65344b899058dbf13b30830c9b37bd3a1096536ef3d60a9aa96b8c5.jpg)
+
+</details>
 
 ### Question 8 of 9
 
@@ -430,7 +444,8 @@ We need a ‘hand size matters' card. Which one do we keep?
  1/2  
  If you have more cards in hand than an opponent, CARDNAME has “![Tap](/assets/mana/tap.svg), ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg): return target permanent to owner's hand.”
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **A** \- Cards that support the set theme generally shouldn't compare unfavorably to well-known cards.
 
@@ -445,6 +460,8 @@ Fiery Ritual became [Inner Fire](https://web.archive.org/web/20050530000000/http
  
 
 ![Inner Fire](https://i.ormos.uk/84/d6/84d6e95754128ecfbc6e4d6e9beff3b82d53634174e91bcc439b6e051947ad93.jpg)
+
+</details>
 
 ### Question 9 of 9
 
@@ -471,7 +488,8 @@ We need a “bad rare”. Which one do we keep?
  Enchantment  
  Whenever an opponent splices a card, add ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) to your mana pool.
 
-Correct answer: \[reveal answer\]
+<details class="reveal">
+<summary>Correct answer: [reveal answer]</summary>
 
 **B** – “Bad” cards should still be interesting to someone.
 
@@ -514,6 +532,8 @@ Well, I guess I'm not perfect. Even I got this one wrong. Apparently the right a
 Hmm. Kinda sounds like they wanted to see me pound my head on the wall.
 
 In fact, I now believe that [One With Nothing](https://web.archive.org/web/20050530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+With+Nothing) is so bad it's good. Any Johnny who makes a deck with it will be a hero among Johnnies. And even if nobody plays it, it never fails to generate heated discussions whenever it comes up. So in the end, I'm actually glad it got printed. Even though I still had to pound my head.
+
+</details>
 
   
 *One With Cement.*

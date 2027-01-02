@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2010-04-08 01:58:59+00'
   template: aspx
   sha256: 2e8f20add68b7b481498db605773f34d4f54b7bbd8c122159e6dc49f2f91a91f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -83,6 +76,9 @@ Pretty neat, eh?
 
 ...oh. You don't know what you're looking at, do you? Well, that's fair. This is a word cloud (made at [wordle.net](http://www.wordle.net/)) showing the rules text of a single *Worldwake* card. We thought it would be a fun game to post this and let you dissect it to figure out what the card does! The bigger the word in the cloud, the more times it appears on the card.
 
-And then we thought "Hey, some people don't like jumping through hoops to see card previews. Maybe those people would prefer to just click here."
+<details class="reveal">
+<summary>And then we thought "Hey, some people don't like jumping through hoops to see card previews. Maybe those people would prefer to just click here."</summary>
 
 ![](https://i.ormos.uk/a7/f0/a7f09cb1c2c3ccb0b0a8e307a8b41f8a97a98735969b652a9b583ace2eda8190.jpg)
+
+</details>

@@ -85,13 +85,6 @@ render_recovery:
   - Copper Myr
   - Trinket Mage
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -161,9 +154,12 @@ Well, if you're looking for a card that will give your opponent some serious hea
 
 Think you're ready?
 
-Then click here!
+<details class="reveal">
+<summary>Then click here!</summary>
 
-![](http://media.wizards.com/images/magic/tcg/products/scarsofmirrodin/bafx12qcy8_en.jpg) 
+![](https://i.ormos.uk/11/3c/113c83c3ae3a70a04e896d9146992659493e45143dbfffdb5316eff96431aa12.jpg)
+
+</details>
 
   
  

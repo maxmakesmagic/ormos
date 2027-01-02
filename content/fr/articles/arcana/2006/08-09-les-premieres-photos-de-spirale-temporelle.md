@@ -58,17 +58,7 @@ archive_source:
   captured_at: '2007-09-30 03:49:56+00'
   template: classic_asp
   sha256: aefba54de2047d5ad721d5f0990bc5c2fcad72b501a433eb2a228055e0d34fb0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Allez zou
-  - on s’en fait une autre
-  - Elle est pas bonne celle là ?
-  - une dernière pour la route,
-  occurrences: 4
+render_recovery: []
 ---
 * * *
 
@@ -84,28 +74,40 @@ Soyez prêts
 
   
 
-Allez zou.
+<details class="reveal">
+<summary>Allez zou.</summary>
 
 ![](https://i.ormos.uk/7e/6d/7e6d740129ee073b100c2aaeefb520d63456b3c1bb8e4fa89351e2fc8de91137.jpg)
 
+</details>
+
 On souffle un grand coup. On se détend. Tu es détendu ? Profites, profites, tu verras, c’est juste une bonne journée…
 
-Et maintenant, on s’en fait une autre.
+<details class="reveal">
+<summary>Et maintenant, on s’en fait une autre.</summary>
 
 ![](https://i.ormos.uk/1c/42/1c4248f6481150c5fb3e2af05022668a825e95f3b0f462cd94314ff52f78dd30.jpg)
+
+</details>
 
 Allez, tout tranquillou maintenant hein, respiiiiiiiiire. Vala, là t’es pas bien ? 
 
 Bon t’es un gars sympa, on en reprend ?
 
-Elle est pas bonne celle là ?.
+<details class="reveal">
+<summary>Elle est pas bonne celle là ?.</summary>
 
 ![](https://i.ormos.uk/f4/3e/f43e639a35cc5bc6f5fe12d646f4749dadf3622c2483443bf1c7778509fbcd3a.jpg)
+
+</details>
 
 D’habitude nous en montrons 3 mais parce que c’est toi, on en montre 4. Alors tu te le grave bien dans la tête hein, parce qu’après c’est fini. 
 
 Au fait, *Spirale Temporelle* sortira le 6 octobre 2006. Les avant-premières, ce sera à partir du 23 septembre. On en dira plus d’ici 4 semaines, genre le 4 septembre. 
 
-Allez, une dernière pour la route, .
+<details class="reveal">
+<summary>Allez, une dernière pour la route, .</summary>
 
 ![](https://i.ormos.uk/cd/ae/cdaed8c5462af271466db5e283bd090fec6876e01ab9e322d011c521b23453f4.jpg)
+
+</details>

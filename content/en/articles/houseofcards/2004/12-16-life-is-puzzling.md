@@ -75,14 +75,6 @@ archive_source:
   template: classic_asp
   sha256: a83cfa01dace6b66e5c96291ff6798964b5e3970f0f686806ce080702804ab0a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Answer
-  - Hint
-  occurrences: 16
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Spelljack')
@@ -655,17 +647,23 @@ Later. As I mentioned earlier, I'm part of a team that's created puzzle events f
 
 ![](https://i.ormos.uk/6a/e5/6ae5e52848e642c394e273c2ef984f0187e1aa8ad69a6f3a92ff521739696489.jpg)
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Although the cards present a lot of information, very little of it is consistent. Some have subtypes, some have power and toughness, some have flavor text. But what do they *all* have in common? And why use only artifacts? The key is in the title line of the cards. Each one presents a word or words followed by a single number. Read that number not as a cost, but as an “index” into the card's name. For example, “Crystal Shard 3” means “take the 3rd letter of \[Crystal Shard\]”: Y. Continue doing that and you get the message “You're a genius.”
+
+</details>
 
 For the 2004 Gen Con Monster Hunt, I put together a puzzle that had two columns of images. The left-hand column contained pictures of **Magic** creatures. The right-hand column showed various random things. They weren't in order. You had to figure out what the relationship was between the two columns, and (in doing so) connect each left-hand picture to its corresponding right-hand picture.
 
 ![](https://i.ormos.uk/1f/36/1f365661c10b5a2924620e05b9a35baee7f36f230b83f40e0e904d99c7a97a22.jpg)
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 The pictures on the left contain creature types that are wholly contained within the items shown in the pictures on the right. IMP is within “chimpanzee,” TROLL is within “air-traffic controller,” and MYR is within “The Mummy Returns.” Others from this puzzle included Jade Monolith, carbohydrates, and cinematographer.
+
+</details>
 
 In closing out this section, I'd like to mention that the Indianapolis Convention Center is quite cavernous. (*CAVERNOUS is a word that contains no ascenders or descenders.*)
 
@@ -675,61 +673,91 @@ Yes, decks now. For the following decks, I have encoded the cards by doing nothi
 
 Let's look at some examples, keeping in mind that with no other context to go on, these can be very tough. Only one card in the history of **Magic** contains the consecutive letter sequence LLJ. Do you know what it is?
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Spelljack
 
+</details>
+
 How about STV?
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Uncle Istvan
 
+</details>
+
 Want to get a really weird letter seqence? Try RJH.
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Marjhan
 
+</details>
+
 The letters can appear at the very end (or beginning) of a card name: LKS
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Peace Talks
 
+</details>
+
 Let's go longer: FTBL.
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Deftblade Elite
 
+</details>
+
 Spaces, hyphens, and apostrophes *never* appear within the consonant sequence: TCHT
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Forbidding Watchtower
 
+</details>
+
 At this length, you know you're dealing with a compound word (and most likely a made-up one): NCHSN.
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Branchsnap Lorian
 
+</details>
+
 Two-letter ones are harder than five-letter ones: XF
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Foxfire
 
+</details>
+
 I guarantee you won't get this one: LMS
 
-Hint
+<details class="reveal">
+<summary>Hint</summary>
 
 Because I just challenged you into overthinking it. Puzzle solvers often leap over the simple answer to pursue wild geese running towards the horizon. That Occam was one smart dude. Get ready to kick yourself.
 
-Answer
+</details>
+
+<details class="reveal">
+<summary>Answer</summary>
 
 Alms
+
+</details>
 
 Didn't I say something earlier about good puzzlemakers not trying to stump the solvers? Huh. Anyway, there's tons of these, and each new set introduces some new ones and takes some old ones away. Here are three decks constructed out of only cards that have this property, as well as basic lands. Although some nonbasic lands fit the pattern, none of them worked for any decks. And none of those lands was a pain land. (*PAIN LAND is a phrase made entirely out of US state postal abbreviations.*)
 
@@ -739,9 +767,12 @@ I know that it's very difficult to solve these mini-puzzles in a vacuum. That's 
 
   
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Wing and a Prayer</b><br> Casual consonant deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>24 &#10;	<a>Island</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Aven Fogbringer</a><br>2 &#10;	<a>Coastal Hornclaw</a><br>3 &#10;	<a>Crookclaw Elder</a><br>4 &#10;	<a>Kingfisher</a><br>1 &#10;	<a>Mawcor</a><br>2 &#10;	<a>Slipstream Eel</a><br>2 &#10;	<a>Thornwind Faeries</a><br>3 &#10;	<a>Waterfront Bouncer</a><br><hr>21 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Bullwhip</a><br>1 &#10;	<a>Crawlspace</a><br>4 &#10;	<a>Exclude</a><br>1 &#10;	<a>Healer's Headdress</a><br>1 &#10;	<a>Neurok Stealthsuit</a><br>1 &#10;	<a>Thumbscrews</a><br>2 &#10;	<a>Thwart</a><br>4 &#10;	<a>Withdraw</a><br><hr>15 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+
+</details>
 
   
 
@@ -749,23 +780,32 @@ Answer
 
   
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Gobbodeath</b><br> Casual consonant deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;	<a>Swamp</a><br>12 &#10;	<a>Mountain</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Akki Rockspeaker</a><br>2 &#10;	<a>Earthblighter</a><br>2 &#10;	<a>Frightcrawler</a><br>2 &#10;	<a>Gloomdrifter</a><br>4 &#10;	<a>Goblin Sharpshooter</a><br>4 &#10;	<a>Moggcatcher</a><br>1 &#10;	<a>Patchwork Gnomes</a><br>2 &#10;	<a>Slingshot Goblin</a><br>4 &#10;	<a>Sparksmith</a><br>2 &#10;	<a>Warbreak Trumpeter</a><br><hr>24 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Afflict</a><br>2 &#10;	<a>Attrition</a><br>1 &#10;	<a>Blackmail</a><br>2 &#10;	<a>Skulltap</a><br>2 &#10;	<a>Soulshriek</a><br>1 &#10;	<a>Takklemaggot</a><br><hr>12 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+
+</details>
 
   
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><a id="phat_beetz"></a><b>Phat Beetz</b><br> Casual consonant deck<br>NaN cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>10 Mountain &#10;	<a></a><br>14 Forest &#10;	<a></a><br><hr>NaN land&#10;&#10; &#10;            </td>&#10;<td>2 &#10;	WNSTR<br>4 &#10;	RMH<br>3 &#10;	RHN<br>2 &#10;	DSCR<br>1 &#10;	LSDR<br>4 &#10;	TCHST<br>2 &#10;	CKSH<br>2 &#10;	RKC<br>1 &#10;	NGG<br>2 &#10;	PHR<br><hr>23 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	RTB<br>1 &#10;	LTD<br>1 &#10;	WNF<br>4 &#10;	SG<br>2 &#10;	NP<br>1 &#10;	RMB<br><hr>13 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Phat Beetz</b><br> Casual consonant deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>10 &#10;	<a>Mountain</a><br>14 &#10;	<a>Forest</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>2 &#10;	<a>Dawnstrider</a><br>4 &#10;	<a>Diligent Farmhand</a><br>3 &#10;	<a>Erhnam Djinn</a><br>2 &#10;	<a>Krosan Cloudscraper</a><br>1 &#10;	<a>Marhault Elsdragon</a><br>4 &#10;	<a>Pitchstone Wall</a><br>2 &#10;	<a>Rockshard Elemental</a><br>2 &#10;	<a>Sparkcaster</a><br>1 &#10;	<a>Stangg</a><br>2 &#10;	<a>Tephraderm</a><br><hr>23 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Heartbeat of Spring</a><br>1 &#10;	<a>Meltdown</a><br>1 &#10;	<a>Mercadia's Downfall</a><br>4 &#10;	<a>Misguided Rage</a><br>2 &#10;	<a>Pinpoint Avalanche</a><br>1 &#10;	<a>Stormbind</a><br><hr>13 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
+</details>
+
 And now that you're all experts, I've got one last puzzle for you. There is one **Magic** card that has an astounding six consecutive consonants. As before, there are no spaces, hyphens, or apostrophes breaking up these consonants, and Y counts as a vowel. Can you figure out what card it is?
 
-Answer
+<details class="reveal">
+<summary>Answer</summary>
 
 Frightshroud Courier
+
+</details>
 
 Until next year, have fun with puzzles! (I know I will.)  
  Mark

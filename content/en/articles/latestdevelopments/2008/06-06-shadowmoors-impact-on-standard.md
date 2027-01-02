@@ -91,13 +91,6 @@ archive_source:
   template: classic_asp
   sha256: 650d7e77ec8d80efdcf0435dd9c0a89b77283d1a832704aaae9617aa39f8e9a5
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Flame_Javelin')
@@ -741,17 +734,26 @@ Like *Iron Man* and the new *Indiana Jones*, *Shadowmoor* made its Hollywood deb
 
 </div>
 
-So I've got a quick quiz: name one red card from *Shadowmoor* that made Day 2. Can you think of one? Once you have your answer, click here to see if you're right. 
+<details class="reveal">
+<summary>So I've got a quick quiz: name one red card from <em>Shadowmoor</em> that made Day 2. Can you think of one? Once you have your answer, click here to see if you're right.</summary>
 
 <figure class="card-frame"><a><img alt="Flame Javelin" src="https://i.ormos.uk/33/1e/331e4885d2c46cfba1e189bd0a20cbf416916ac685d004aec7086f01637f41e5.jpg"></a><figcaption><i>A Day 2 sight at Pro Tour–Hollywood</i></figcaption></figure>
 
-Oh, and there was also this one: click here
+</details>
+
+<details class="reveal">
+<summary>Oh, and there was also this one: click here</summary>
 
 <figure class="card-frame"><a><img alt="Furystoke Giant" src="https://i.ormos.uk/c5/7d/c57d6bbbeab3ebd252763edbae6132d923da83d7683afa4e6ac217d4ed7a0969.jpg"></a><figcaption><i>Another Day 2 sight at Pro Tour–Hollywood</i></figcaption></figure>
 
-Oh right, and these *Shadowmoor* red cards placed in Day 2 of Pro Tour–Hollywood as well: click here. 
+</details>
+
+<details class="reveal">
+<summary>Oh right, and these <em>Shadowmoor</em> red cards placed in Day 2 of Pro Tour–Hollywood as well: click here.</summary>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/f8/79/f8799314a978cdcc7ea76b6baeba61e4b66be265b15fced75a04bd6332cb9eba.jpg"><br><i>An imposing Day 2 sight at Pro Tour–Hollywood</i></td></tr></tbody></table>
+
+</details>
 
 And that's just the red cards. The other colors of *Shadowmoor* had their standouts as well. You can glance through the [Day 2 Pro Tour decklists](/en/events/2008/pthol08/decklists-day-two-decklists) in the Pro Tour coverage, and I always find doing so to be a great way to get a sense of what decks and what cards are successful in the field, giving a wider and more complete picture of the metagame than just the Top 8. 
 

@@ -135,13 +135,6 @@ render_recovery:
   - Smallpox
   - Coffers
   occurrences: 103
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - hiding behind here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -157,9 +150,12 @@ You see, Grave Pact isn't like some of the other black cards I remembered seeing
 
 Of course, there is one thing about Grave Pact that I always felt was a drawback: it couldn't actually kill your opponent. Killing lots of creatures was generally a good thing, especially in the choatic multiplayer games I would join, but if I didn't have a creature myself it didn't really do much for me.
 
-If you're an astute reader you can probably guess at part of what's hiding behind here.
+<details class="reveal">
+<summary>If you're an astute reader you can probably guess at part of what's hiding behind here.</summary>
 
-![Butcher of Malakir](https://i.ormos.uk/91/54/9154c637c16c060733a8d7c183d03fbeadb898893879157c470ac325aab7c729.jpg "Butcher of Malakir") 
+![Butcher of Malakir](https://i.ormos.uk/91/54/9154c637c16c060733a8d7c183d03fbeadb898893879157c470ac325aab7c729.jpg "Butcher of Malakir")
+
+</details>
 
   
  

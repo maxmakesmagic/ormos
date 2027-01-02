@@ -55,14 +55,7 @@ archive_source:
   captured_at: '2010-01-16 04:56:00+00'
   template: aspx
   sha256: 31a3b80eab981fab4b28cfabc4d6aa20cffa6730c4897fdd939b5a7211fa662e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here!
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,6 +65,9 @@ Welcome back to the *Shards of Alara* Draft Viewer! Today, we've got the Top 8 d
 
 [![](https://i.ormos.uk/f4/d6/f4d64cbe5af49e75678f9f596e906c9b89c4e338f3833599f6d11ba67a4a182f.jpg)](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=ala168716) 
 
-(Want to see how the matches turned out? Click here!)
+<details class="reveal">
+<summary>(Want to see how the matches turned out? Click here!)</summary>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;        </td><td>Quarterfinals </td>&#10;        <td> </td>&#10;        <td>Semifinals </td>&#10;        <td> </td>&#10;        <td>Finals </td>&#10;        <td> </td>&#10;        <td>Champion </td>&#10;      </tr>&#10;      <tr>&#10;        <td>1</td>&#10;        <td>&#10;          Raigraz&#10;        </td>&#10;        <td rowspan="2"> </td>&#10;        <td rowspan="2">&#10;          Raigraz, 2-0&#10;        </td>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td rowspan="3"> </td>&#10;        <td rowspan="3"> </td>&#10;      </tr>&#10;      <tr>&#10;        <td>8</td>&#10;        <td>&#10;          TrogdortheBurninatore&#10;        </td>&#10;        <td rowspan="3"> </td>&#10;        <td rowspan="3">&#10;          Raigraz, 2-0&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;      </tr>&#10;      <tr>&#10;        <td>4</td>&#10;        <td>&#10;          draft_ah0lic&#10;        </td>&#10;        <td rowspan="2"> </td>&#10;        <td rowspan="2">&#10;          draft_ah0lic, 2-1&#10;        </td>&#10;        <td rowspan="5"> </td>&#10;        <td rowspan="5">&#10;          jacklee01, 2-1&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td>5</td>&#10;        <td>&#10;          AmadeusZeroX&#10;        </td>&#10;        <td rowspan="3"> </td>&#10;        <td rowspan="3"> </td>&#10;      </tr>&#10;      <tr>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;      </tr>&#10;      <tr>&#10;        <td>2</td>&#10;        <td>&#10;          jacklee01&#10;        </td>&#10;        <td rowspan="2"> </td>&#10;        <td rowspan="2">&#10;          jacklee01, 2-1&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td>7</td>&#10;        <td>&#10;          Jerret&#10;        </td>&#10;        <td rowspan="3"> </td>&#10;        <td rowspan="3">&#10;          jacklee01, 2-1&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;      </tr>&#10;      <tr>&#10;        <td>3</td>&#10;        <td>&#10;          dagil&#10;        </td>&#10;        <td rowspan="2"> </td>&#10;        <td rowspan="2">&#10;          dagil, 2-1&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td>6</td>&#10;        <td>&#10;          007650&#10;        </td>&#10;        <td> </td>&#10;        <td> </td>&#10;      </tr>&#10;    </tbody></table>
+
+</details>

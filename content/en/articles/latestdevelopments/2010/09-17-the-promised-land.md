@@ -91,13 +91,6 @@ render_recovery:
   - Birds of Paradise
   - Rootbound Crag
   occurrences: 10
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - one of them
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -197,9 +190,12 @@ Once again, we have a cycle of lands that always enters the battlefield tapped. 
 
 The common thread among all of these lands is that they can't cast colored spells for you on turn one. That's not a huge drawback for most decks, but turn one is one of the most important turns for aggressive decks that play lots of cheap creatures. Decks that want to cast creatures on the first turn have needed to be very careful about how many multicolor lands they play for a long while now, as their allied-color lands have been excluded from helping with that cause. This isn't a huge deal, but it has definitely changed my deck-building habits in the Future Future League and I've seen those same effects play out in the real world.
 
-By now, it shouldn't be a surprise to you that *Scars of Mirrodin* would have a cycle of dual lands too. It does. Here's one of them.
+<details class="reveal">
+<summary>By now, it shouldn't be a surprise to you that <em>Scars of Mirrodin</em> would have a cycle of dual lands too. It does. Here's one of them.</summary>
 
 ![](https://i.ormos.uk/fc/25/fc25be1f58b85a4b64598218e07cb7312b9338721c2a9b53b4e4f6574878d9a8.jpg)
+
+</details>
 
   
  

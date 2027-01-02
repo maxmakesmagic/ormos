@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-08-10 04:44:49+00'
   template: drupal
   sha256: aaa8fde1a78a220dd2da04f747e4468c99969f0f48aa7058424c21f577080747
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here for the answer.
-  occurrences: 7
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -105,7 +98,9 @@ Conservation means thinking of words as a resource and only using as much as nec
 > 
 > Destroy target artifact, creature, enchantment or land. Instead of putting it into a graveyard, remove it from the game.
 > 
-> Click here for the answer.
+> <a href="#reveal-q1">Click here for the answer.</a>
+
+<div id="reveal-q1" data-reveal="closed">
 
 >  
 > 
@@ -119,6 +114,8 @@ The idea here is to look for places where one word can replace multiple others. 
 
 How does Arcane excel here? Simple, it's one word. You can't get better than that. (I guess you could get fewer letters. But even then, Arcane only has six.)
 
+</div>
+
 **#2) Understand The Value of Placement** – What words you choose are important. But how you place them is equally important. Learn the natural rhythm of the cards. Some areas, such as the text box, simply have more weight than others.
 
 > Q2) Shorten the following:
@@ -130,7 +127,9 @@ How does Arcane excel here? Simple, it's one word. You can't get better than tha
 >  R, Sacrifice CARDNAME: CARDNAME deals 2 damage to target creature.  
 >  R, Sacrifice a goblin: CARDNAME deals 2 damage to target creature.
 > 
-> Click here for the answer.
+> <a href="#reveal-q2">Click here for the answer.</a>
+
+<div id="reveal-q2" data-reveal="closed">
 
 > A2) Here's what I did:
 > 
@@ -144,6 +143,8 @@ The trick here is recognizing the first line can be made repetitive if the creat
 
 Arcane shines here as well because it too lives on the card type line where it stays out of the majority of the public's eye. In fact, some players didn't even realize that Arcane was on the card until other cards told you to start looking for it.
 
+</div>
+
 **#3) Learn What Doesn't Need to Be Said** – One of the key components to conservation is learning when you are being needlessly repetitive. If an item can be removed from a card without changing the basic essence of the card, that item should be removed.
 
 > Q3) Apply this lesson to the following card:
@@ -156,7 +157,9 @@ Arcane shines here as well because it too lives on the card type line where it s
 >  T: Prevent the next 3 damage from any source to CARDNAME.  
 >  Whenever CARDNAME blocks, gain 3 life.
 > 
-> Click here for the answer.
+> <a href="#reveal-q3">Click here for the answer.</a>
+
+<div id="reveal-q3" data-reveal="closed">
 
 > A3) My answer:
 > 
@@ -170,6 +173,8 @@ The card has zero power and an ability that only works on defense. Does it reall
 
 Arcane in a vacuum is nothing. That is, without other cards that care about the quality, Arcane doesn't mean anything. That lack of substance can be very potent. For example, the first time a player sees Arcane on a spell, he's quite taken aback. What does it mean? He knows that within that card it doesn't do anything. But obviously it must do something. Thus, it's mere presence stirs up dreams of potential.
 
+</div>
+
 ![Cephalid Looter](https://i.ormos.uk/c9/9d/c99d921a561ce26f77ab3ecabba6f41845679de6f475227a3e4d20882d195dd1.jpg)
 
 **#4) Find Depth in Combinations** – Often times in art, it is not the pieces that speak the greatest volume but the combination of the pieces. Players don't look at abilities in isolation. If a card can do more than one thing, from the very start players are trying to find out how the multiple items work in conjunction. Be aware of the power of this connection. And remember this added bonus comes with zero words.
@@ -182,7 +187,9 @@ Arcane in a vacuum is nothing. That is, without other cards that care about the 
 >  1/4  
 >  T: Target player draws a card and discards a card.
 > 
-> Click here for the answer.
+> <a href="#reveal-q4">Click here for the answer.</a>
+
+<div id="reveal-q4" data-reveal="closed">
 
 > A4) There are obviously different good answers. Here's my best attempt:
 > 
@@ -197,6 +204,8 @@ The value of my suggestion is that it adds two important features to the card. F
 
 This quality is mostly irrelevant for Arcane as almost all Arcane spells don't care internally that they are Arcane spells. The biggest exception to this is the splice cards. Because all splice cards are Arcane, they allow players to splice one copy of a spell onto another copy.
 
+</div>
+
 ![Time Stop](https://i.ormos.uk/e2/9b/e29bc1935aba917df1618632b7dc9c254bc38d94f34458fb8f6819d9e2cc8b95.jpg)
 
 **#5) Hide Things In Plain Sight** – This is where reminder text shines. You see, italics is kind of invisible. Players past a certain level are trained to ignore it. This is why keywords are so valuable. One word can represent multiple sentences of text. How better to conserve words than create a word that encompasses the definition of whole sentences.
@@ -210,7 +219,9 @@ The other common use of this technique is to take a card that it easy to underst
 >  Sorcery  
 >  Gain control of all of target player's permanents. He or she gains control of all of your permanents. Exchange hands with that player. Each of you gains control of the other player's library and graveyard. You will draw and discard from them accordingly. Swap life totals. All of these effects are permanent.
 > 
-> Click here for the answer.
+> <a href="#reveal-q5">Click here for the answer.</a>
+
+<div id="reveal-q5" data-reveal="closed">
 
 > A5) My take:
 > 
@@ -223,6 +234,8 @@ The essence of Brain Exchange is,well, you're doing that body swap that popular 
 
 Arcane, being one word, doesn't really have the concern of hiding anything. The best way to think of Arcane is that it hides its value in the text of other cards.
 
+</div>
+
 **#6) Make Use of the Natural Flow of Abilities** – One of the advantages of having a game as complex as **Magic** is that over the years many shortcuts have been created. Make use of these shortcuts. If you need to have some effect happen, take a look around at what is already naturally going on. Often times, the cleanest thing to do is piggyback on other effects.
 
 > Q6) Shorten the following card's text using the natural flow of the game:
@@ -233,7 +246,9 @@ Arcane, being one word, doesn't really have the concern of hiding anything. The 
 >  1/1  
 >  0: Search your library for a basic land and put it into play tapped. Only use this ability any time you could use a sorcery and only use it once per turn.
 > 
-> Click here for the answer.
+> <a href="#reveal-q6">Click here for the answer.</a>
+
+<div id="reveal-q6" data-reveal="closed">
 
 > A6) Here's my fix:
 > 
@@ -247,6 +262,8 @@ The key to solving this problem was looking for a natural way to limit when and 
 
 The way Arcane takes advantage of this flow is that it sits on spells, instants and sorceries, that by their very nature are waiting to be played. And when that moment finally comes, Arcane is sitting there as a marker allowing other cards to respond to it or off of it.
 
+</div>
+
 **#7) Keep In Mind All Audiences** – One way to make a card have extra meaning is to make sure that the wording used takes advantage of as many formats as possible. Designers have to always remember that **Magic** is in many ways a myriad of games, connected but each with its own subtle differences. By keeping this in mind during design, it's possible to up the value of the card without adding many, and sometimes any, words.
 
 > Q7) Improve the value of this card in an additional format:
@@ -256,7 +273,9 @@ The way Arcane takes advantage of this flow is that it sits on spells, instants 
 >  Enchantment  
 >  Whenever you play a creature, draw a card.
 > 
-> Click here for the answer.
+> <a href="#reveal-q7">Click here for the answer.</a>
+
+<div id="reveal-q7" data-reveal="closed">
 
 > A7) Here's my improvement:
 > 
@@ -270,6 +289,8 @@ This test plays into the most common usage of this way of thinking, making cards
 In the card in question, I've turned the card from solely a card advantage card to a political card that allows me to befriend other players in a multi-player game. It still does everything the first card did but now adds an entire new aspect to another format. As an added bonus, the card also lets you do interesting things where giving cards to your opponent can prove beneficial (you have a [Black Vise](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise) in play, for example).
 
 R&D made a conscious effort to restrict most Arcane triggers to solely your own Arcane spells. We felt to do otherwise was to create a monster in team play. (At least team play where *Kamigawa* Block was a major presence.)
+
+</div>
 
 ### When Less Isn't More
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-01 14:06:32+00'
   template: drupal
   sha256: 658debee964e570af64c0b44a4cee62c5d247fb54cd05a5c8b7d91080be7b8ab
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 6
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -169,9 +162,12 @@ In the background, by the way, you can see where we shot the video for the *Shad
 
 This is also the first point in the tour where I didn't use a picture I took. I knew I wanted the column to be called something-thousand words so that meant I needed to have an increment of ten. This meant that I needed to shave off a few pictures that didn't do anything. I am going to show you all the photos that weren't used as this is the kind of bonus features one expects to get with the two disc DVD.
 
-Click here to see the first picture I took of the Fourth Floor lobby.
+<details class="reveal">
+<summary>Click here to see the first picture I took of the Fourth Floor lobby.</summary>
 
 ![](https://i.ormos.uk/43/27/4327d3978b6223f2cf70e8248a0eba428990d9af3eafae68b42c9076d6b6a1ee.jpg)
+
+</details>
 
 I cut this picture simply because I felt the other picture was both more dynamic and did a better job of introducing you to the lobby. This picture is taken as a straight-ahead shot right after I got off the elevator. If you turn left from there, you see the scene of the picture that was just replaced. The art behind me is an original piece of fantasy art used for a **Dungeons amp; Dragon** product. The artist? None other than **Magic**'s own Matt Cavotta.
 
@@ -241,15 +237,21 @@ This is the first picture we've come across that wasn't shot by Lora during my l
 
 Behind Elaine is a desk filled with numerous stuff, the vast majority of which is Wizards-related. On the shelf in the background are stuffed Neopets. That was a license that we based a TCG on many years back. Elaine and I were two of the four people on the design team. (See, another non-**Magic** design.) There are numerous pieces of **Magic** art. I see Summer Glau as River from *Firefly*. (Our geek blood runs strong at Wizards.) There's all sorts of goodies.
 
-So what did this replace? Two pictures, actually. First was this—click here.
+<details class="reveal">
+<summary>So what did this replace? Two pictures, actually. First was this—click here.</summary>
 
 ![](https://i.ormos.uk/e9/4c/e94cbc1d0a1731d0e824b0a4b56e744241c5c329eb2119870d62de46cd5238bb.jpg)
 
+</details>
+
 In my original jaunt around fourth floor, I held up a sign at every section of the company. When I had to reshoot Elaine's desk (I'm getting to it), I realized that I could include the intro about Brand in the same picture and thus shave a photo.
 
-Okay, now let's go look at the verboten picture—click here.
+<details class="reveal">
+<summary>Okay, now let's go look at the verboten picture—click here.</summary>
 
 ![](https://i.ormos.uk/34/44/344474715b98ef0ad8b6a7d6c2e8ae871af8f23a727a7b93a4679aad1512bed1.jpg)
+
+</details>
 
 This picture has a few differences. One, Elaine isn't in it. (She was, of course, at lunch.) Two, the vantage point is slightly different so you can see Elaine's extensive, and quite impressive, collection of Muppet figures. Finally, there were a bunch of **Magic** products on her desk. While it all seems quite innocent now as everything there has since been released, at the time some packaging wasn't public yet and I wasn't allowed to show it.
 
@@ -320,9 +322,12 @@ Rewriting a photo column is a little harder than rewriting a normal column. This
 
 Before I show you the first photo, I just want to say a few words about the Help Desk. There are very few extensions I have memorized. The Help Desk is one of them. When I have technical problems (most often with my computer), this is where I go for help. You might also notice that this part of the second floor really doesn't like having their lights on. It's probably the darkest part of the office.
 
-Click here to see the original photo.
+<details class="reveal">
+<summary>Click here to see the original photo.</summary>
 
 ![](https://i.ormos.uk/61/42/6142d0db4e9aab3f823636b406c4f28e3573591580599b40bb442e4036389d0d.jpg)
+
+</details>
 
 I'm not sure that I had to retake this photo but as I had to redo my joke I felt it made sense to give it a second take. In this first photo, I'm not really looking at the camera. My biggest regret is that Eugene is much more invested in this photo than the one we used.
 
@@ -330,9 +335,12 @@ I'm not sure that I had to retake this photo but as I had to redo my joke I felt
 
 As I was showing around the first draft of this column, people just weren't getting this joke, that I was asking the Help Desk to help me with my design. Since I had to reshoot I decided to rewrite and make the joke clearer. As I said above, while it is better, this is one of the jokes that falls the flattest in the column. 
 
-Click here for the earlier photo.
+<details class="reveal">
+<summary>Click here for the earlier photo.</summary>
 
 ![](https://i.ormos.uk/1b/42/1b42a21cb4cb878dfbaa2a34e9673e242781c89c5f3755c191b0d7e714f3c0a5.jpg)
+
+</details>
 
 Two things make me sad about losing this picture. One, I like my smile. Two, I like that Eugene is now on the phone. He's actually helping at his desk while I'm doing my tour.
 
@@ -352,9 +360,12 @@ While we tend to show off **Magic** on **magicthegathering.com**, our office has
 
 My question upon reviewing this photo is this: what's going on with my face? I think I was attempting fear. 
 
-Click here for the last photo I cut from the first half of the tour.
+<details class="reveal">
+<summary>Click here for the last photo I cut from the first half of the tour.</summary>
 
 ![](https://i.ormos.uk/4c/7a/4c7a5ef05c986e22c76350e27baa21319ea8157f964f94bb09e2b4d22662480c.jpg)
+
+</details>
 
 This picture got cut because it's doesn't really add anything. Yes, floor two has a kitchen, but it doesn't have anything remotely unique or **Magic**-y. As such, when I was axing photos, this ended on the cutting room floor.
 

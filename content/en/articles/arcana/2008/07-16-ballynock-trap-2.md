@@ -75,13 +75,6 @@ render_recovery:
   labels:
   - Ballynock Trapper
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Trip_Noose')
@@ -103,8 +96,11 @@ Clearly, she's setting a trap for something. But what kind of trap? Let's take a
 
  ![Ballynock_Trapper_640](https://i.ormos.uk/ab/e6/abe6f7e650c0a45c5585ae1beb3074326adbb7b753d3f89c5eaa3578d04ccb5c.jpg)
 
-Do you recognize the trap? Click here for the answer.
+<details class="reveal">
+<summary>Do you recognize the trap? Click here for the answer.</summary>
 
 It's our old friend Trip Noose!
 
  ![Trip Noose](https://i.ormos.uk/25/18/2518f8959124a9473fea5bb3af09005fe48eb8abbf916932c832a9b5ea7cd6af.jpg)
+
+</details>

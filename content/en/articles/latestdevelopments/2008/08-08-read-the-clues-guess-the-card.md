@@ -83,14 +83,6 @@ archive_source:
   template: classic_asp
   sha256: 9285015493f7d93194370a57fee9bd6a9a5f37b423734748395277725f75a2f1
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  - click here
-  occurrences: 6
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Crag_Puca')
@@ -299,7 +291,9 @@ Here's a lengthy cast of characters you'll encounter in the Multiverse comments.
 >  AJ 10/09: I don't read the 0/5 as having p/t swapping at all. (That is, I don't mentally place it in the same bucket as this ability.)  
 >  NH 10/26: I like this thing.
 
-I started with an easy one. There's more than enough information here to figure out which enemy-color *Eventide* card these comments match. Are you thinking of your answer? Click here to reveal the card.
+I started with an easy one. There's more than enough information here to figure out which enemy-color *Eventide* card these comments match. Are you thinking of your answer? <a href="#reveal-1">Click here</a> to reveal the card.
+
+<div id="reveal-1" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Crag Puca" src="https://i.ormos.uk/e4/a6/e4a6abb9b1db53692ce3e29be6b96bd7f828ddc6880c012629cb8e7d53d88c60.jpg"></a></figure>
 
@@ -308,6 +302,8 @@ If you know *Eventide* well, then once you know the card is a blue-red creature 
 Over time, other designers and developers convinced me that it was actually a benefit to have some light mechanical themes laid on top of the enemy-color hybrid pairs, to give the color pairs a little more sense of identity. In blue-red's case, it's the power/toughness switching cards. White-black intentionally has a lot of lifelink. Red-white in *Eventide* features a ton of power-pumping, first strike, and double strike. And so on.
 
 I also enjoy that early in the comments I alluded to Rosewater's dark presence lurking menacingly just out of sight, fiendishly designing tons of the power/toughness swapping cards he loves so much. Then in act two, the villain appears with a suitably diabolical laugh. I think he learned his sense of timing from *Roseanne*.
+
+</div>
 
 ### Multiverse Mystery #2
 
@@ -324,7 +320,9 @@ I also enjoy that early in the comments I alluded to Rosewater's dark presence l
 >  KEN 10/27: Tribal Instant - Archer? :D  
 >  Del 10/29: Can this please gain the word "target" or are you trying to do something unusual?
 
-There are tons of clues to this mystery card in these comments, as well as some good development notes, a few card changes, and a couple of wisecracks. In other words: your typical Multiverse comments field. Ok, time to guess. Can you figure out what this card is from the Multiverse comments before you click to reveal what it is? Last chance to guess before it gets revealed. Click here to show the answer.
+There are tons of clues to this mystery card in these comments, as well as some good development notes, a few card changes, and a couple of wisecracks. In other words: your typical Multiverse comments field. Ok, time to guess. Can you figure out what this card is from the Multiverse comments before you click to reveal what it is? Last chance to guess before it gets revealed. <a href="#reveal-2">Click here</a> to show the answer.
+
+<div id="reveal-2" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Fire at Will" src="https://i.ormos.uk/7f/2b/7f2b6ff3f39eddf0c5ee212d16fad7a4b314c6df81754ffb2183e7924d4cdbd7.jpg"></a></figure>
 
@@ -334,6 +332,8 @@ It's funny that Mark Rosewater wrote his last comment when he saw an empty DevCo
 
 The card's title reveals the source of Aaron Forsythe's faux-compassionate words... "Poor Will."
 
+</div>
+
 ### Multiverse Mystery #3
 
 > MP 7/3: Was a tap mage, now an enhanced spell.  
@@ -342,7 +342,8 @@ The card's title reveals the source of Aaron Forsythe's faux-compassionate words
 >  DAL 8/2: Nasty, fun surprise. Will be funny when people are like "I could have won by attacking with two creatures, why did I attack with all eight? Now I'm dead!"  
 >  KEN 8/18: This is great! I keep praying 'PLEASE attack with your whole team!' then 'Argh, I bet you'll swing with more next turn, better save it...'
 
-Can you guess the card from these clues? Once you have your guess, click here.
+<details class="reveal">
+<summary>Can you guess the card from these clues? Once you have your guess, click here.</summary>
 
 <figure class="card-frame"><a><img alt="Batwing Brume" src="https://i.ormos.uk/7a/47/7a470796c24740e2d480f5aa57404497c3d80b879dc5989ae5027ada585d1dfe.jpg"></a></figure>
 
@@ -353,6 +354,8 @@ Watch out for *The Brume!*
 This card creates a lot of fun moments, which led the development team to reduce its cost from four mana (at the time Mark Gottlieb made his comment about WWWW) to two mana in the final printed set. 
 
 **Magic** rules manager Mark Gottlieb and **Magic** senior editor Del Laugel each keep an eye out for unintended interactions on cards, and point out unexpected ramifications to the set's developers. In this case, the *Eventide* templating team tweaked the card to address Gottlieb's comment, changing it to avoid targeting anyone. (The change saves people from having to declare meaningless targets when they play the card with only white mana.)
+
+</details>
 
 ### Multiverse Mystery #4
 
@@ -369,7 +372,8 @@ This card creates a lot of fun moments, which led the development team to reduce
 >  Del 10/26: Rosheen Meanderer has found a friend!  
 >  Del 1/11: Last ability is now activated.
 
-What card are we talking about here? Once you have your guess in mind, click here to reveal it:
+<details class="reveal">
+<summary>What card are we talking about here? Once you have your guess in mind, click here to reveal it:</summary>
 
 <figure class="card-frame"><a><img alt="Rise of the Hobgoblins" src="https://i.ormos.uk/83/31/8331f97a6279d0dd98b1e4bbedba121b57466b7851021b2c6cd77b064b40367e.jpg"></a></figure>
 
@@ -378,6 +382,8 @@ I never thought I would see Hobgoblins in **Magic**... until they *rose*. Ken Na
 Del Laugel is right on too: Rosheen Meanderer finds a friend here in more ways than one. First Rosheen says "![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Add ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif) to your mana pool. Spend this mana only on costs that contain ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)." This doesn't just mean Blaze, Mind Shatter, and other spells with ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) in the mana cost in their upper right corner. Rosheen's four mana can go towards any kind of cost that contains ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif), including an activated ability cost, or a triggered ability cost like the token-making triggered ability on Rise of the Hobgoblins. 
 
 After Rosheen has helped you crank out nine Goblin tokens, the Rise of the Hobgoblins helps Rosheen in a second way: giving Rosheen first strike. When you read Rise of the Hobgoblins, your mind initially takes you to red-white creatures, mono-red creatures, and mono-white creatures, but red-green creatures like Rosheen get powered up too. It's especially funny to pull off this combo in a green-white deck. Your deck doesn't have any Mountains in it, but you get first strike because your green-red card and your red-white card share a color.
+
+</details>
 
 ### Multiverse Mystery #5
 
@@ -391,7 +397,8 @@ After Rosheen has helped you crank out nine Goblin tokens, the Rise of the Hobgo
 >  KEN 10/27: Delete 'attacking'! (I vote again...)  
 >  MP 10/30: To make sure every card is the best card in **Magic**, I have removed "attacking."
 
-This one might not be obvious right away, but there are enough clues there to guess it if you are careful. Once you have your guess, click here to reveal the answer:
+<details class="reveal">
+<summary>This one might not be obvious right away, but there are enough clues there to guess it if you are careful. Once you have your guess, click here to reveal the answer:</summary>
 
 <figure class="card-frame"><a><img alt="Double Cleave" src="https://i.ormos.uk/2c/b0/2cb0adce0f5d56622d7d11ef353d79b00219d5d81b52b5bcadea62945e58d076.jpg"></a></figure>
 
@@ -409,17 +416,23 @@ Battle Mastery is not as effective in a draft format as Double Cleave, but Battl
 
 Eventually, enough designers and developers requested that the attacking restriction be removed from Double Cleave that Matt Place relented and agreed to make the change. But even as he did so, Matt wrote his final comment to remind the rest of us to be cautious how often we ask for every little restriction to be removed and for every little facet of a card to be improved.
 
+</details>
+
 ### Multiverse Mystery #6
 
 > KEN 12/4: Sad that you can't put two of these on your creature.
 
-The final mystery. This one may be the most difficult to guess, because I'm giving you the least to go on. In fact, I'm only giving you one Multiverse comment from which to make your guess. This is not an easy mystery, but there is indeed enough information in that one comment to determine the answer, if you are careful and clever. Once you have your guess, click here to reveal the answer.
+The final mystery. This one may be the most difficult to guess, because I'm giving you the least to go on. In fact, I'm only giving you one Multiverse comment from which to make your guess. This is not an easy mystery, but there is indeed enough information in that one comment to determine the answer, if you are careful and clever. Once you have your guess, <a href="#reveal-6">click here</a> to reveal the answer.
+
+<div id="reveal-6" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Clout of the Dominus" src="https://i.ormos.uk/64/ae/64aead59a1ab462623f69f17b95531fce199daba214ad273d586361a98ede00d.jpg"></a></figure>
 
 What kinds of cards can you "put on your creature" as Ken writes in his comment? Auras and Equipment are the best answer. Of all the Auras and Equipment in *Eventide*, which one can't you put two of on your creature? Clout of the Dominus. If you put it on a blue-red creature like you are "supposed to," the first Clout gives your blue-red creature shroud, so you can't play a second Clout on the same creature. To get two Clout of the Dominus on the same permanent, you would have to get fancy with tricks like Swirling Spriggan in response or *Planar Chaos*' Retether (yup, Retether works).
 
 So why does Ken find it so sad that you can't put two Clout of the Dominus on your blue-red creature? Just ask a Somnomancer wearing two Steel of the Godheads. Since putting two *Shadowmoor*/*Eventide* hybrid auras on the same creature is usually so amazing, it dismayed Ken that blue-red couldn't build up a similarly super-giant, super-enchanted monster.
+
+</div>
 
 There you have it: Six Multiverse mysteries with behind-the-scenes card changes and development stories along the way. I hope you enjoyed them!
 

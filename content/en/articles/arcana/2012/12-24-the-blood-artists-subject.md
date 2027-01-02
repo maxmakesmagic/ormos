@@ -67,13 +67,6 @@ render_recovery:
   - Blood Artist
   - Curse of Oblivion
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 *This Arcana originally appeared on May 10, 2012.* 
 
@@ -95,7 +88,8 @@ Naturally, the first thing we're going to do is take a closer look at the art.
 
 Blood Artist | Art by [Johannes Voss](https://web.archive.org/web/20121224000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22johannes+voss%22])
 
-When it's that big, we can see the artist's painting pretty clearly. Does it look kind of familiar? Click here to see what's there!
+<details class="reveal">
+<summary>When it's that big, we can see the artist's painting pretty clearly. Does it look kind of familiar? Click here to see what's there!</summary>
 
 ![](https://i.ormos.uk/8c/13/8c1332154f16d9ac3aab7edf5c2d7aa042fbc5dd16957bd35413262655ce6641.jpg)
 
@@ -104,3 +98,5 @@ Curse of Oblivion | Art by [Jana Schirmer & Johannes Voss](https://web.archive.o
 Yes, the pose is flipped, but the Blood Artist is clearly working on Curse of Oblivion. Except that it's all done in red because that's what happens when you paint with blood.
 
  ![Curse of Oblivion](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Curse%20of%20Oblivion&options=)
+
+</details>

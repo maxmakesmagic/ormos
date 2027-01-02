@@ -142,13 +142,6 @@ render_recovery:
   - Fists of Ironwood
   - Mercy Killing
   occurrences: 114
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: ' /magic/flipcards/flipcard_big.html?ca=pl8kpaqt6o&cb=lgtxg8gphz&lang=en'
@@ -175,7 +168,8 @@ You see, I'm a tokens kind of guy. Managing multiples on mostly corporeal critte
 
 Today's trip to *Innistrad* shares something that feeds all those things *and more*. One feature of tokens that's often overlooked is the *sameness* of them. All those white Soldier tokens are just 1/1 dudes. All those green Wolf tokens are 2/2s. What if the same thing that helps tokens get better also homogenized creatures too?
 
-It's essential for you to click to see this:
+<details class="reveal">
+<summary>It's essential for you to click to see this:</summary>
 
 ![](https://i.ormos.uk/d9/28/d928ffb91a422dde8bf69d19c7bb279dd0230ea9ce6047faee686d3dfb1bb7bd.jpg) 
 
@@ -184,6 +178,8 @@ It's essential for you to click to see this:
 ![](https://i.ormos.uk/d2/d4/d2d47891c0c6b1620f57d8e1b989a1c1ff13cf444f2309ab6bf93941fbd1fb8a.jpg)
 
 Essence of the Wild | Art by [Terese Nielsen](https://web.archive.org/web/20110906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Terese+Nielsen%22])
+
+</details>
 
 Essence of the Wild isn't your average creature. While it hints at Mirror Entity and Humility in some ways, it's an entirely different card—a weird, wonderfully awesome card. Welcome to another day in *Innistrad*.
 

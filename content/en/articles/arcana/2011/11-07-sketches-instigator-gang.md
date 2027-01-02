@@ -67,14 +67,6 @@ archive_source:
   template: drupal
   sha256: 3332a310aa120cf866520e5fcf349c60020887487d6eab6487592b845b63db48
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Next
-  - Previous
-  occurrences: 4
 - code: unsupported_embedded_media
   element: iframe
   target: /sites/all/modules/custom/wiz_legacy_migration/flipcard/flipcard.html?ca=suiefvbimorwuertju3i&cb=nbwtuyebrhniuweyrj23&lang=en
@@ -109,13 +101,13 @@ The first step of the creation of a card's art is its art description. The art d
 
 At this point, the card's placeholder name was "Street Fighter." Here's Greg's first pass at a sketch:
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/836_sketch1.jpg)
+![](https://i.ormos.uk/60/84/6084e00335685c549a3548236f1d158076fb0cb3e53bc7fab33b4f37fcbf8575.jpg)
 
 Street Fighter | Sketch by [Greg Staples](https://web.archive.org/web/20111107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Greg+Staples%22%5D)
 
 The creative team had a few style guide notes and asked for another pass. Here's what Greg gave them:
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/836_sketch2.jpg)
+![](https://i.ormos.uk/ce/c6/cec6af39ed95fb7b0914a104410f0bae1a54ce3348b9c13276a807e6997b5778.jpg)
 
 Street Fighter | Sketch by [Greg Staples](https://web.archive.org/web/20111107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Greg+Staples%22%5D)
 
@@ -123,23 +115,35 @@ Street Fighter | Sketch by [Greg Staples](https://web.archive.org/web/2011110700
 
 According to the notes on that second sketch, the central character is a sailor, fighting off a bunch of dockworkers. That reflects the original concept, but the final piece didn't really separate the sailor from the other goons. The solution? Rebrand the piece as a group. And "[Instigator Gang](https://web.archive.org/web/20111107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instigator+Gang)" was born!
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/836_final.jpg)
+![](https://i.ormos.uk/cf/81/cf8178662371945fd5c158bc476ca0b74a591f85303c83a74f1d38324f204e31.jpg)
 
 [Instigator Gang](https://web.archive.org/web/20111107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instigator+Gang) | Art by [Greg Staples](https://web.archive.org/web/20111107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Greg+Staples%22%5D)
 
 Before we look at the final card, let's use the power of the internet to let you flip quickly between the different versions of this card!
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/836_sketch1.jpg)
+<div id="reveal-div1" data-reveal="open">
 
-Previous | Next
+![](https://i.ormos.uk/60/84/6084e00335685c549a3548236f1d158076fb0cb3e53bc7fab33b4f37fcbf8575.jpg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/836_sketch2.jpg)
+Previous | <a href="#reveal-div2" data-hide="reveal-div1">Next</a>
 
-Previous | Next
+</div>
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/836_final.jpg)
+<div id="reveal-div2" data-reveal="closed">
 
-Previous | Next
+![](https://i.ormos.uk/ce/c6/cec6af39ed95fb7b0914a104410f0bae1a54ce3348b9c13276a807e6997b5778.jpg)
+
+<a href="#reveal-div1" data-hide="reveal-div2">Previous</a> | <a href="#reveal-div3" data-hide="reveal-div2">Next</a>
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
+
+![](https://i.ormos.uk/cf/81/cf8178662371945fd5c158bc476ca0b74a591f85303c83a74f1d38324f204e31.jpg)
+
+<a href="#reveal-div2" data-hide="reveal-div3">Previous</a> | Next
+
+</div>
 
 ### Finished Card
 

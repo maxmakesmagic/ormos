@@ -69,11 +69,6 @@ archive_source:
   template: drupal
   sha256: ca9f82c942b2f88cdc86790cc5b55e912102d540e9be42ba926169124448e3ee
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,7 +89,9 @@ A [little over a month ago](https://web.archive.org/web/20070709000000/https://m
 
 Awesome right? We thought you'd see it that way. So, have fun, click any of the decks below to see what's in 'em, and we'll see you this weekend at [**Magic** Game Day](https://web.archive.org/web/20070709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/07gameday)!
 
-<table><tbody><tr><td><a><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/cc/23/cc233905a150c420e736011b248a00a0edc47a2ff5b9eb0c523597d66335dcf4.jpg"></a></td>&#10;			<td><a><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/31/aa/31aa5e1a0a3c04bb5a37e066b15106e865db46bee1e11c805b43479cd46b7b1b.jpg"></a></td>&#10;			<td><a><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/65/c0/65c04c261ffae902fdb6459130809e364ebd7189dda8225530c101d5c3ec423e.jpg"></a></td>&#10;			<td><a><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/0b/fe/0bfed48b22618bba68734e40e2bb770b756e45e4f576cdd23b067d3906618980.jpg"></a></td>&#10;			<td><a><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/56/e1/56e16ace6daa2835ec4f49d3725efd19df6868803101eb279c3dbe5aaed86cfa.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5"><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/cc/23/cc233905a150c420e736011b248a00a0edc47a2ff5b9eb0c523597d66335dcf4.jpg"></a></td>&#10;			<td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5"><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/31/aa/31aa5e1a0a3c04bb5a37e066b15106e865db46bee1e11c805b43479cd46b7b1b.jpg"></a></td>&#10;			<td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5"><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/65/c0/65c04c261ffae902fdb6459130809e364ebd7189dda8225530c101d5c3ec423e.jpg"></a></td>&#10;			<td><a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5"><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/0b/fe/0bfed48b22618bba68734e40e2bb770b756e45e4f576cdd23b067d3906618980.jpg"></a></td>&#10;			<td><a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4"><img alt="Click to see the contents of this deck!" src="https://i.ormos.uk/56/e1/56e16ace6daa2835ec4f49d3725efd19df6868803101eb279c3dbe5aaed86cfa.jpg"></a></td>&#10;		</tr></tbody></table>
+
+<div id="reveal-div1" data-reveal="closed">
 
 <section class="archive-deck" data-deck id="cho-mannos_resolve">
 <h2>Cho-Manno's Resolve</h2>
@@ -149,6 +146,10 @@ Awesome right? We thought you'd see it that way. So, have fun, click any of the 
 </div>
 </section>
 
+</div>
+
+<div id="reveal-div2" data-reveal="open">
+
 <section class="archive-deck" data-deck id="arcaniss_guile">
 <h2>Arcanis's Guile</h2>
 <div class="archive-deck-lists">
@@ -202,6 +203,10 @@ Awesome right? We thought you'd see it that way. So, have fun, click any of the 
 </div>
 </div>
 </section>
+
+</div>
+
+<div id="reveal-div3" data-reveal="open">
 
 <section class="archive-deck" data-deck id="evincars_tyranny">
 <h2>Evincar's Tyranny</h2>
@@ -265,6 +270,10 @@ Awesome right? We thought you'd see it that way. So, have fun, click any of the 
 </div>
 </section>
 
+</div>
+
+<div id="reveal-div4" data-reveal="open">
+
 <section class="archive-deck" data-deck id="kamahls_temper">
 <h2>Kamahl's Temper</h2>
 <div class="archive-deck-lists">
@@ -318,6 +327,10 @@ Awesome right? We thought you'd see it that way. So, have fun, click any of the 
 </div>
 </div>
 </section>
+
+</div>
+
+<div id="reveal-div5" data-reveal="open">
 
 <section class="archive-deck" data-deck id="molimos_might">
 <h2>Molimo's Might</h2>
@@ -377,3 +390,5 @@ Awesome right? We thought you'd see it that way. So, have fun, click any of the 
 </div>
 </div>
 </section>
+
+</div>

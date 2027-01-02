@@ -389,14 +389,6 @@ render_recovery:
   labels:
   - Sengir Vampire
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - see it
-  - What is 'What If?' Week?
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Seeker_of_Skybreak')
@@ -622,16 +614,20 @@ My hand: Swamp, Mogg Alarm
 
 I know what you're thinking: Two Treacherous Vampires? That's hard to do in OTJ, much less OTJMD5UUUTSECQIetc... And yes, things look pretty dire here. However, I did have a plan. I would swing in with all my guys. David would block the Percher with the Vampire (sadly he's threshed to hell), Wall on the Rats, the Askari takes an Incinerate and Bottle Gnomes comes in for a point. Then I'd play Mogg Alarm. David would swing back with his two guys and bring me to 2 with my Bottle Gnomes still around, which probably makes me safe for a turn. Even if David drew a creature or removal I'd still be in fine shape for the plan. The three one-power creatures would come in again, and hopefully deal at least a point. Then…
 
-I put things into motion. David did draw a creature, a Sengir Vampire (did he open the Baron too?), but hopefully it wouldn't matter. He went to 8 from the previous attack and I needed to find that card *right now*. David knew something was up with that last attack, but it's not like he had options. I grab the top card. David and I see it at the same time: 
+I put things into motion. David did draw a creature, a Sengir Vampire (did he open the Baron too?), but hopefully it wouldn't matter. He went to 8 from the previous attack and I needed to find that card *right now*. David knew something was up with that last attack, but it's not like he had options. I grab the top card. David and I <a href="#reveal-1">see it</a> at the same time:
 
   
   
+
+<div id="reveal-1" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Searing Flesh" src="https://i.ormos.uk/60/13/6013a47c64ebe5543350ad88771422c8bad3dacff975d0719b3fc9d030669988.jpg"></a></figure>
 
   
 
 **Searing Flesh!**
+
+</div>
 
 Sorry about that Davy! The last little token takes David exactly to 7, and the burn spell finishes the job. He's pretty mad, but admiring too on the way I played with the unknown. It doesn't happen too often in this game, but it's always exciting when you get a shot. Obviously that was a very long game - thirty-five minutes long, to be precise. With only that much time left in the round, could we finish the match?
 
@@ -713,7 +709,9 @@ For my top four finish, I earned a box of *Planar Chaos* and a special prize, Mi
   
   
 
-What is 'What If?' Week?  
-  
+<details class="reveal">
+<summary>What is 'What If?' Week?</summary>
 
 It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like this one, explain the premise up-front; others, Kelly Digges’s [feature article](/en/articles/feature/2007/02-26-space-academy-lesson-one), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
+
+</details>

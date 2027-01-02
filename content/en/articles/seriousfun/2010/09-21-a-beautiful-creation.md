@@ -127,13 +127,6 @@ render_recovery:
   - Looter il -Kor
   - Quest for Ula's Temple
   occurrences: 68
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Ready
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -171,9 +164,12 @@ Unsurprisingly, Chord of Calling is a card that seems to find its way into quite
 
 This week I have a card that is a bit different, but promises all the same feeling with an attenuated twist. While it won't be as ubiquitous as Chord of Calling, it promises to inspire a whole new slew of fun things.
 
-Ready?
+<details class="reveal">
+<summary>Ready?</summary>
 
-![](http://media.wizards.com/images/magic/tcg/products/scarsofmirrodin/az6lui4mal_en.jpg) 
+![](https://i.ormos.uk/53/03/530338b82a79395dc05a7c1faa86034ecf164051d18f7c8ea89cc9ea1f800c17.jpg)
+
+</details>
 
   
  

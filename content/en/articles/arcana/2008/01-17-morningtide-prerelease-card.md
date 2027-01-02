@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2012-02-29 19:05:11+00'
   template: aspx
   sha256: 0ce0145d35b5353cacff4f14063b1c9c5b164e10c453c132c0dd2e31ed1d08d4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -82,11 +77,19 @@ If you stopped by the [*Morningtide* Minisite](https://web.archive.org/web/20080
 
 </div>
 
+<div id="reveal-div1" data-reveal="open">
+
 ![Door of Destinies](https://i.ormos.uk/e2/00/e200f7b8b6a11e5df15dc743bc68933878dadd65bbe2e8185cfc158331649a07.jpg)  
-![Regular](https://i.ormos.uk/40/4b/404bcde2b3aa9367664fc2529e8c5642aa4a444bb48ff6fcbda6568bcec0c6c4.jpg)
+<a href="#reveal-div2" data-hide="reveal-div1">![Regular](https://i.ormos.uk/40/4b/404bcde2b3aa9367664fc2529e8c5642aa4a444bb48ff6fcbda6568bcec0c6c4.jpg)</a>
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![Door of Destinies!](https://i.ormos.uk/24/95/2495ba9d3fa179f73e4ab78269ca287555f6678ac624a1b0367effbc00ec1f0e.jpg)\
-![Promo!](http://www.wizards.com/magic/images/mtgcom/arcana1000/1506_dial_promo.jpg)
+<a href="#reveal-div1" data-hide="reveal-div2">![Promo!](https://i.ormos.uk/ce/22/ce22d87eb3a914bd17f224b86d1cb55338a46fc408e96a337256fc3e2ab405fe.jpg)</a>
+
+</div>
 
 That looks pretty cool. But Door of Destinies is also going to be the [*Morningtide* prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) promo card, which means you can pick one up this weekend simply by playing in the event. So we need to promo-ify that thing up several notches. Click on our patented Promocorder, to increase the promo count exponentially.
 

@@ -116,13 +116,6 @@ render_recovery:
   - Gather the Townsfolk
   - Lingering Souls
   occurrences: 104
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Lingering Souls
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -136,9 +129,12 @@ Sorin, Lord of Innistrad is very impressive. The new planeswalker conjures up fo
 
 Today's preview card will guarantee that Sorin, Lord of Innistrad sees Constructed play. Not just in Standard, but in Modern, and perhaps even Legacy.
 
-Enough hype, feast your eyes on Lingering Souls.
+<details class="reveal">
+<summary>Enough hype, feast your eyes on Lingering Souls.</summary>
 
-![](https://i.ormos.uk/e9/01/e901a4758b3c66c7645f68675161fc1b148b5dff36d092817c85abb4de0de0b1.jpg) 
+![](https://i.ormos.uk/e9/01/e901a4758b3c66c7645f68675161fc1b148b5dff36d092817c85abb4de0de0b1.jpg)
+
+</details>
 
   
  

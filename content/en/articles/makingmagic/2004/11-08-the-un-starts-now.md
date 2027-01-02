@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2022-10-06 17:41:21+00'
   template: drupal
   sha256: 281bd67a388bfb728251146b2bc513ed6ffc28949f09c4dc22d0e6786c0b8973
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Show me the card
-  occurrences: 1
+render_recovery: []
 display_title: The <i>Un</i> Starts Now
 ---
 <div class="drop-cap">
@@ -100,9 +93,12 @@ Welcome to the first *Unhinged* Preview Week! That felt good. Let's try that aga
 
 Often during preview columns, I wait to show you the preview card until deep into the article. Not today. I want to use the preview card today to set the tone for what *Unhinged* is going to be. If we'll print this card, who knows what else the set might contain. So without further ado:
 
-Show me the card  
+<details class="reveal">
+<summary>Show me the card</summary>
 
 ![Ass Whuppin](https://i.ormos.uk/b8/a9/b8a90d43449f656b8787722a8eb5ff1e07399c03a091e3e3f2f4849236960e38.jpg)
+
+</details>
 
 Bet you didn't see us breaking that rule. A quick aside – although I chose to use a card with a donkey theme, I want to stress that this theme is not as prevalent as our ad campaign might lead you to believe (the set has eight “ass” cards plus a few additional donkeyfolk that show up in illustrations). 
 

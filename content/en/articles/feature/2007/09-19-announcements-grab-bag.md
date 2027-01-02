@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2013-02-20 00:13:33+00'
   template: aspx
   sha256: 3b30933e895c7272d9a88d4d396c103ed4e16c1b2bde9c9a39b8b019d5ad5f64
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -117,13 +110,19 @@ Another new addition to the team is editor [Kelly Digges](/en/articles/arcana/20
 
 If you've made it this far, it only seems fair to reward you with some *Lorwyn* preview goodness. So far we've only revealed three of the planeswalkers, and since I'm in charge of the minisites and need to finish each of the planeswalkers' pages anyway, now seems like a great time to officially let you see the final two. 
 
-Click here to reveal Ajani Goldmane.
+<details class="reveal">
+<summary>Click here to reveal Ajani Goldmane.</summary>
 
-![Ajani Goldmane](https://i.ormos.uk/92/4f/924ffe6c7abaed71e6152ab374fea3e2d519ecbea251832ba24b3b45d47f0b9a.jpg) 
+![Ajani Goldmane](https://i.ormos.uk/92/4f/924ffe6c7abaed71e6152ab374fea3e2d519ecbea251832ba24b3b45d47f0b9a.jpg)
 
-Click here to reveal Jace Beleren.
+</details>
 
-![Jace Beleren](https://i.ormos.uk/15/11/1511ebc17ca92b5c4f95b7393abea39d5a1144b7751cae73c6174cf8039230e8.jpg) 
+<details class="reveal">
+<summary>Click here to reveal Jace Beleren.</summary>
+
+![Jace Beleren](https://i.ormos.uk/15/11/1511ebc17ca92b5c4f95b7393abea39d5a1144b7751cae73c6174cf8039230e8.jpg)
+
+</details>
 
 As I'm sure you'll find once you start playing with any of the planeswalkers, there are a *lot* of ways to go with each of them. For those of us here at Wizards, it'll be even more fun watching what crazy things you players come up with and manage to pull off. 
 

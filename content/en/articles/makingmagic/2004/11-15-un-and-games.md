@@ -83,13 +83,6 @@ archive_source:
   template: classic_asp
   sha256: 1fbc86b529cbe1705baa9e2806beaabfd6777469098ea1aa66c693fd29d3217d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Rocket-Powered_Turbo_Slug')
@@ -172,9 +165,13 @@ One of the most important rules about writing I learned was the â€œone freebieâ€
 
 Once you establish your premise, the audience expects things to make logical sense within that world. *Un* design has a similar principle. You can break any rule you want, but once you do, the rest of the card has to make sense. You want to make a creature and give it a crazy ability, like say super haste. More power to you, but make sure that the rest of the card is the kind of the thing you'd see in a normal set. 
 
-What's that? What's super haste? Oh, it's kind of like haste. But, you know, super. Super as in faster. Creatures with haste can attack the turn they're played. Well, a creature with super haste can attack the turn before you play it. Don't believe me? Would I make up an ability like super haste? Okay I would, but this time I'm being straight with you. Click here to see super haste in all its glory. 
+What's that? What's super haste? Oh, it's kind of like haste. But, you know, super. Super as in faster. Creatures with haste can attack the turn they're played. Well, a creature with super haste can attack the turn before you play it. Don't believe me? Would I make up an ability like super haste? Okay I would, but this time I'm being straight with you. <a href="#reveal-card">Click here</a> to see super haste in all its glory.
+
+<div id="reveal-card" data-reveal="closed">
 
 <figure class="card-frame" data-border="silver"><a><img alt="Rocket-Powered Turbo Slug" src="https://i.ormos.uk/2d/be/2dbe32c79ec0a6d30083bc590e1e1e798b78d7a2b8e0d1e405ee2d9abb1a0357.jpg"></a></figure>
+
+</div>
 
 When you look at individual *Unhinged* cards, you'll see that each card is very focused on doing one odd mechanical thing. Now that thing might be very odd, but it will be only one thing.
 

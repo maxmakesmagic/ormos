@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2021-10-17 09:54:59+00'
   template: drupal
   sha256: 1ec9d995db27c34f92de367ec5e73a68ce4a1c8a909574fae8b69e400394dc48
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -117,7 +110,8 @@ When you're ready, read the rules and guidelines, and then follow the directions
 
 Get creative, have fun, and check the thread on Tuesday in the special ["You Make the Comic!" forum](http://forums.gleemax.com/forumdisplay.php?f=905) to vote for your favorite!
 
-Click here to see the rules.
+<details class="reveal">
+<summary>Click here to see the rules.</summary>
 
 ### Submission Rules
 
@@ -156,3 +150,5 @@ All submissions must be emailed <a href="mailto:" data-archived-email="youmaketh
 *How do I create a comic?*
 
 Save a copy of the comic onto your computer (Windows example: right click on the comic and choose "Save Image As"). You can then add your own text to the comic using any graphic program like Adobe Photoshop or MS Paint. After adding text and/or dialogue balloons to the image, save it as a JPEG or GIF file. This image file should then be attached to your emailed submission.
+
+</details>

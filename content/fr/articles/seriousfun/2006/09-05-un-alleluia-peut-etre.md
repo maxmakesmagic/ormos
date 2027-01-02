@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 4c2e944b4da461cfdb8db6e43e03092410095b3320c884fefd32ac865d3c79b1
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Cliquez ici lorsque vous être prêts.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Preacher')
@@ -105,7 +98,8 @@ Efin, la dernière chose à analyser est *pourquoi* ce sort, en blanc, a Rappel.
 
 Certainement pas. Comme toute personne s’intéressant suffisamment à Magic pour connaître l’extension The Dark le sait, le blanc a déjà eu l’occasion d’ avoir cette capacité. Avant que je ne vous donne la réponse (et sans aller chercher sur l’incontournable base de donnée du Gatherer), pouvez-vous la deviner ?
 
-Cliquez ici lorsque vous être prêts.
+<details class="reveal">
+<summary>Cliquez ici lorsque vous être prêts.</summary>
 
 <figure class="card-frame"><a><img alt="Preacher" src="https://i.ormos.uk/5b/bd/5bbd62970f6e7581bddaa02450078455d3d22314d4305a124adf8673d664c902.jpg"></a></figure>
 
@@ -115,7 +109,9 @@ La deuxième carte est Dette de loyauté (qui a reçu d’importants errata, alo
 
 Enfin, le troisième candidat – et le seul qui corresponde vraiment à ce que l’on cherche – est l’évangéliste lui-même, Le Preacher. (Hmmm, on dirait que le nom donnait comme un indice, puisqu’il signifie Prêcheur (Ndt)). Ce gars charismatique a le don de convaincre votre adversaire de vous céder une créature. Le problème, c’est qu’il doit rester engagé pour conserver l’attention de la créature. Il ne sert qu’une fois. Maintenant, pour la première fois, Wizards a rendu possible un prosélytisme efficace et récurrent. Le Preacher n’est plus une créature. C’est vous. *Vous* êtes le Preacher. Et vous allez prêcher jusqu’à ce que l’intégralité de l’armée adverse soit convertie. Amen, mon frère. 
 
-Je reviendrai sur le gang des religieux. Pour l’instant, quelques considérations pour retirer toute la substantifique moelle de cette carte. 
+Je reviendrai sur le gang des religieux. Pour l’instant, quelques considérations pour retirer toute la substantifique moelle de cette carte.
+
+</details>
 
 ### Dépasser le libre arbitre
 

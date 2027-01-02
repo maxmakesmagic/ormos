@@ -299,13 +299,6 @@ render_recovery:
   labels:
   - Incinerate
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Cliquez ici pour dévoiler la carte.
-  occurrences: 1
 ---
 * * *
 
@@ -414,8 +407,11 @@ Comme l’a dit Aaron Forsythe [la toute première fois](/en/articles/selecting8
 
 Comme on vous l’a déjà dit, nous sommes déjà en train de préparer la version finale des images que vous avez choisies au cours des différents votes. Nous pouvons d’ores et déjà vous révéler la première aujourd’hui, c’est Fountain of Youth, de Dan Scott 
 
-Cliquez ici pour dévoiler la carte.
+<details class="reveal">
+<summary>Cliquez ici pour dévoiler la carte.</summary>
 
 ![](https://i.ormos.uk/47/50/47503773089212f0f3dae223b3c442386b285e895436082b0b490744dfd80fbf.jpg)
+
+</details>
 
 \- Scott Johns, **magicthegathering.com** Producer

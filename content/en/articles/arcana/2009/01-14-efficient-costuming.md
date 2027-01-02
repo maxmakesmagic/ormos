@@ -59,14 +59,6 @@ archive_source:
   template: aspx
   sha256: 4c009c2d81a35b43354ec467763156f623957ce9692f32c9cdef72c83c79af5d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  - Check it out
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Cardboard_Carapace')
@@ -82,16 +74,22 @@ We're always impressed by people who [make costumes](/en/articles/feature/2008/1
 
 Are you thinking what we're thinking? What if somehow someone could create a **Magic** costume *out of **Magic** cards*?
 
-Hmm. What card would lend itself to that? Well... click here.
+<details class="reveal">
+<summary>Hmm. What card would lend itself to that? Well... click here.</summary>
 
- ![Cardboard Carapace](https://i.ormos.uk/1c/2d/1c2d406657d1a99820d0475ba1c659bd2297b1c86f68a774dea07fcd5410cd2c.jpg) 
+![Cardboard Carapace](https://i.ormos.uk/1c/2d/1c2d406657d1a99820d0475ba1c659bd2297b1c86f68a774dea07fcd5410cd2c.jpg)
 
 Yes! Perfect! Now all we have to do is—wait. What?
 
-You'll never believe this, folks, but I've just been informed that someone at PAX 2008 beat us to it. Check it out!
+<details class="reveal">
+<summary>You'll never believe this, folks, but I've just been informed that someone at PAX 2008 beat us to it. Check it out!</summary>
 
 ![](https://i.ormos.uk/27/dd/27dda592950b69ac0ad611f7c441c649e52b63596f6fc08a2308788f85154c02.jpg) 
 
   
 
 Incidentally, we're impressed that this convention costume seamlessly incorporates the PAX badge. Too many times, you see someone with an incredibly elaborate outfit with a plasting badge holder hanging off in an unseemly manner.
+
+</details>
+
+</details>

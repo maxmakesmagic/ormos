@@ -59,13 +59,6 @@ archive_source:
   template: aspx
   sha256: a549383bfda97ad59d3c6f9d57a49d34be3f1acca1ac63ddc3d0522613319f4a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 4
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Carnophage')
@@ -105,17 +98,23 @@ On the wall next to the Pit hang three uncut **Magic** sheets: a Beta common she
 
 For those who like outtakes, here's the first photo Lora took.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
-![](https://i.ormos.uk/a4/c9/a4c9413079404e74e6fde7d7d7f90dd81c2f3f8c533e2bc56a300641344ad993.jpg) 
+![](https://i.ormos.uk/a4/c9/a4c9413079404e74e6fde7d7d7f90dd81c2f3f8c533e2bc56a300641344ad993.jpg)
+
+</details>
 
 That's why the shot we used has the camera slightly angled, to avoid the glare.
 
 I took one other picture because I wanted to explain that we had a sheet of each rarity, but the picture got cut when I was whittling down to eighty.
 
-Click here to see it.
+<details class="reveal">
+<summary>Click here to see it.</summary>
 
-![](https://i.ormos.uk/11/a1/11a12fc0fb6c2a7005bcc6d49617246d7992f2ab55e6a926292c858f9cade5eb.jpg) 
+![](https://i.ormos.uk/11/a1/11a12fc0fb6c2a7005bcc6d49617246d7992f2ab55e6a926292c858f9cade5eb.jpg)
+
+</details>
 
 ![](https://i.ormos.uk/c7/52/c75292fef86a515d750620a7f7865ba7bb25fbdd0866773ccfd9fd9134652161.jpg) 
 
@@ -131,9 +130,12 @@ My "take photos over lunch" plan worked great with one or two small hiccups. Thi
 
 Another thing I dislike about this shot is that it doesn't do a good job of showing off the Pit. My angle wasn't really good. Ironically since this picture was taken, the Pit has grown in size and now there is a much better vantage point to take the shot. I'll have to find a way to work it into a future article.
 
-Click here to see the even worse photo of the Pit.
+<details class="reveal">
+<summary>Click here to see the even worse photo of the Pit.</summary>
 
-![](https://i.ormos.uk/3f/b4/3fb4d883a8ee59bd31dcb8ca833bb007a9d6a335008e502522700e09cba94be1.jpg) 
+![](https://i.ormos.uk/3f/b4/3fb4d883a8ee59bd31dcb8ca833bb007a9d6a335008e502522700e09cba94be1.jpg)
+
+</details>
 
 ![](https://i.ormos.uk/c9/85/c985e232f26a8f86859fabaca9f2d2f90f9b00bb53613cd098b2fc6654635e9b.jpg) 
 
@@ -189,9 +191,12 @@ Other observations:
 
 #6) That green thing is a stuffed cactus plant (think teddy bear or pillow). It was in my house growing up and I've kept it ever since.
 
-Click here to see the version I didn't end up using.
+<details class="reveal">
+<summary>Click here to see the version I didn't end up using.</summary>
 
-![](https://i.ormos.uk/fd/31/fd314179252831ca112ba178b339e65f025c1c1e3298bf99ecaaca69144efc3d.jpg) 
+![](https://i.ormos.uk/fd/31/fd314179252831ca112ba178b339e65f025c1c1e3298bf99ecaaca69144efc3d.jpg)
+
+</details>
 
 I felt the other picture did a better job of giving you the essence of my desk. There are a few things to see here though:
 

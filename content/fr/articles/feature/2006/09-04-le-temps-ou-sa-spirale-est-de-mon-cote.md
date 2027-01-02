@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2008-02-20 20:33:32+00'
   template: classic_asp
   sha256: 064d67bcf4812ce45cec9ce6d586b68c254a9a4e4bf6d4ba80524d2450fad95f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - révéler un personnage en particulier
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -97,9 +90,13 @@ Compte tenu de son savoir et de sa puissance, il y a encore de l’espoir, mais 
 
 La situation de Dominaria et les événements que je viens de décrire ont fait de Spirale Temporelle un défi passionnant sur le plan créatif. Comme vous l’avez probablement deviné, le temps sera une notion fondamentale dans ce bloc, et cette première extension s’intéresse au passé de Dominaria. Les rides temporelles ont aspiré et transporté dans le présent des personnages et des choses qui n’avaient jamais été transposées sous forme de cartes jusque là. Mais ce n’est pas seulement de cette façon que le passé refera surface. Il y aura d’autres sortes de réminiscences. Par exemple, Urborg occupe toujours les ruines de la Forteresse de Wöhlrajh, ainsi que la Cité des Traîtres. Là-bas, les il-Kor, les il-Vec et les il-Dal arpentent toujours les rues en ruine, même si nombre d’entre eux se sont en partie rachetés au cours des longs siècles. Mais dans quelle mesure ont-ils changé depuis la dernière fois que nous les avons vus dans le bloc Tempête ? Simultanément, les derniers membres de la famille Capashen ont bataillé ferme pour garantir la survie des principes de Benalia. Dans les montagnes, même si le peuple kelde a été quasiment intégralement éradiqué, leur sang a survécu et coule dans les veines de Radha, un guerrier demi-elfe qui pourrait bien être le dernier espoir de Dominaria. Ceux d’entre vous qui ont joué et suivi le scénario de Magic durant ces années vont reconnaître bien des visages familiers parmi les nouveaux. 
 
-Sur ce, il est temps de parler de la carte preview ! Pour des raisons évidentes, toutes les cartes que j’ai présentées en preview sur Magicthegathering.com jusque là étaient des légendes, et cette carte ne sera pas une exception. Il y avait beaucoup de noms fameux, de visages familiers à propos desquels j’aurais pu écrire, mais compte tenu son rôle dans le bloc, je me devais de révéler un personnage en particulier :
+Sur ce, il est temps de parler de la carte preview ! Pour des raisons évidentes, toutes les cartes que j’ai présentées en preview sur Magicthegathering.com jusque là étaient des légendes, et cette carte ne sera pas une exception. Il y avait beaucoup de noms fameux, de visages familiers à propos desquels j’aurais pu écrire, mais compte tenu son rôle dans le bloc, je me devais de <a href="#reveal-1">révéler un personnage en particulier</a> :
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/16/c8/16c83203de0fe186cfbeb29400ebf8888fa7e28b1e399b838aad77cfdcb763d5.jpg)
+
+</div>
 
 Sans grande surprise, les trois nouveaux mots clefs introduits dans Spirale temporelle ont quelque chose à voir avec le temps ou la chronologie. Celui qui a le moins besoin d’explication apparaît sur la carte de Tefeiri : Flash. Il s’agit d’un mot clef désignant une capacité qui n’a, en réalité, rien de nouveau. Ainsi dénommé en l’honneur de la vieille carte de Mirage, Flash signifie simplement que vous pouvez jouer le sort à tout moment où vous pourriez jouer un éphémère. Cette capacité a transformé en Super Stars des cartes comme Grognards simiesques ou Meneuse de la griffe, mais Tefeiri avait besoin d’un peu plus de piment. Le moins qu’on puisse dire, c’est qu’il en a effectivement plus.
 

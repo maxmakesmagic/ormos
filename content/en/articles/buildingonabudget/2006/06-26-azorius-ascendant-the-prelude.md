@@ -141,13 +141,6 @@ render_recovery:
   labels:
   - Mana Leak
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Zvi's “The Solution” deck
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Coastal_Tower')
@@ -755,7 +748,9 @@ Welcome back to Building on a Budget! As you may have inferred from the title of
 
 </div>
 
-Blue/White historically has been the classic control combination. One of the earliest successful decks, entitled appropriately enough, “The Deck”, used a suite of Mana Drains, Counterspells, Jayemdae Tomes, Disrupting Scepters, Swords to Plowshares, and other control cards to lock down the board, ending the game with Serra Angel. Later successful U/W decks ranged from White Weenie splashing Blue for Sleight of Mind (and later Mana Leak), to Zvi's “The Solution” deck which won Pro Tour Tokyo in 1998. 
+Blue/White historically has been the classic control combination. One of the earliest successful decks, entitled appropriately enough, “The Deck”, used a suite of Mana Drains, Counterspells, Jayemdae Tomes, Disrupting Scepters, Swords to Plowshares, and other control cards to lock down the board, ending the game with Serra Angel. Later successful U/W decks ranged from White Weenie splashing Blue for Sleight of Mind (and later Mana Leak), to <a href="#reveal-1">Zvi's “The Solution” deck</a> which won Pro Tour Tokyo in 1998.
+
+<div id="reveal-1" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Zvi Mowshowitz</h2>
@@ -807,6 +802,8 @@ Blue/White historically has been the classic control combination. One of the ear
 </div>
 </div>
 </section>
+
+</div>
 
   
  

@@ -78,13 +78,6 @@ render_recovery:
   - Szadek, Lord of Secrets
   - Agrus Kos, Wojek Veteran
   occurrences: 10
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -106,7 +99,8 @@ Now, because this is Arcana, you may have already guessed that the actors are si
 
   
 
-Do you recognize them? Click here!
+<details class="reveal">
+<summary>Do you recognize them? Click here!</summary>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="89092" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=89092&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Agrus Kos, Wojek Veteran" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Agrus%20Kos,%20Wojek%20Veteran&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -121,3 +115,5 @@ Agrus Kos, Wojek Veteran | Art by [Donato Giancola](https://web.archive.org/web/
 ![](https://i.ormos.uk/79/be/79beb022c80231e99a0eb7e3984e1555a66f6b86dfef68e06ec6323bff891e44.jpg) 
 
 Szadek, Lord of Secrets | Art by [Donato Giancola](https://web.archive.org/web/20130131000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22donato%20giancola%22])
+
+</details>

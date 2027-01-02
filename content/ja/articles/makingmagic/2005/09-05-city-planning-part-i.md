@@ -71,13 +71,6 @@ render_recovery:
   labels:
   - Heroes' Reunion
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ここ
-  occurrences: 1
 ---
 * * *
 
@@ -153,9 +146,12 @@ render_recovery:
 
 　と、ここまできて、君たちの中には「はぁ？」って人が出てきてるだろう。それじゃ、これが何を意味するか、ぜひ見せてあげることにしよう。
 
-　ここをクリックすると、今日のプレビューカードがお目見えするよ。
+<details class="reveal">
+<summary>　ここをクリックすると、今日のプレビューカードがお目見えするよ。</summary>
 
 ![](https://i.ormos.uk/b3/77/b377b9a13d918b60f367c96f430d71c9e4033add68e631760eb2a24432ed1f03.jpg)
+
+</details>
 
 　このカードの新しいマナ・シンボルは、それぞれの色マナは緑マナか白マナで支払わなくちゃいけないことを意味している（私は“半分半分カード”って呼んでいた。後には正式に“混成”カードってことになった）。
 

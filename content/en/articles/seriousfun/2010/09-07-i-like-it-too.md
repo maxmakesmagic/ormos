@@ -152,13 +152,6 @@ render_recovery:
   - Rampant Growth
   - Sword of Vengeance
   occurrences: 111
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - today's preview card
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -178,9 +171,12 @@ When *Mirrodin* came out a few years back I wasn't playing **Magic**. However, d
 
 Cheap or potentially free creatures and effects? I signed up on the spot, grabbing copies of Broodstar, Qumulox, Frogmite and more. I've shared that my passion for blue took my decks to new places—and had unforeseen consequences—and I was one of many who scooped up a blue-based affinity deck. Between artifact lands and mana-makers, like Darksteel Citadel and Darksteel Ingot, which dodged destruction effects, I had a pretty slick deck of blue dudes and artifacts to back them up.
 
-So let's take a look at today's preview card:
+<details class="reveal">
+<summary>So let's take a look at today's preview card:</summary>
 
 ![](https://i.ormos.uk/bc/dc/bcdc5511aa6bbf2f10aae7ec46b599dcfcbc483586fc94c6c7870f8c26ba0c6c.jpg)
+
+</details>
 
   
  

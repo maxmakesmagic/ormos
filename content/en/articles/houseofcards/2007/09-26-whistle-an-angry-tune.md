@@ -83,13 +83,6 @@ render_recovery:
   labels:
   - Red Mana Battery
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Firebrand_Ranger')
@@ -587,9 +580,12 @@ Now, I think you'll agree when I say that that sounds much less dangerous, like 
 
 What does any of this have to do with my preview card, in this, the last week of *Lorwyn* previews? A lot, I assure you! Like the Belgian tennis superstar, this little guy packs a wallop (especially when he goes on vacation). Charge him up like a Red Mana Battery, fill him full of mana and he'll spit it all back out and then some. With enough juice, he'll start whistling like a kettle, except his tune is a little angrier. More seething, you might say. Check out this little powder house.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![Soulbright Flamekin](https://i.ormos.uk/87/80/878077fdc0b40b1e7179ef86d55c610e04c19c3c320b82d1517fa6c78bf2a2ef.jpg "Soulbright Flamekin")
+
+</details>
 
 If you are looking at this card and frequently asking questions, read this part:
 

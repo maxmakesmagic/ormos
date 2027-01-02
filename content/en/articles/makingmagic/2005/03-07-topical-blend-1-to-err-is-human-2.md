@@ -82,19 +82,7 @@ archive_source:
   captured_at: '2024-05-18 04:18:43+00'
   template: contentful
   sha256: ff58bc5bafc839ed65c0c28fdf5e9438c28b8aec88f60ff39ec83f2d257678bf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  - What do they they have in common?
-  - 'Here''s how:'
-  - Why?
-  - 'Find out:'
-  - click
-  occurrences: 10
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -126,7 +114,9 @@ That's the “girls” part. Here's the card:
 
 ![Fungus Elemental](https://i.ormos.uk/f5/6c/f56c2c1f009db7ecc6fc16db105fee0d8cec04774632aca8789600cc1b5823eb.jpg)
 
-I made the same mistake in the design of this card that I made in the situation above. What was it? Click here when you think you have the answer (or if you just want to see what it is).
+I made the same mistake in the design of this card that I made in the situation above. What was it? <a href="#reveal-mistake1">Click here</a> when you think you have the answer (or if you just want to see what it is).
+
+<div id="reveal-mistake1" data-reveal="closed">
 
 ### The Lesson – Don't Be Blinded By The Ideal
 
@@ -139,6 +129,8 @@ Anyway, I wanted to prove that I could make a better [Wood Elemental](https://we
 But I refused to see it. Playtesting, notes from other R&D members, common sense. Nothing could sway me in my desire to make the “new & improved” [Wood Elemental](https://web.archive.org/web/20050307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elemental). I was blind.
 
 The lesson here is that the mind can be blinded easily by the quest for the ideal (whether that ideal be a curvaceous co-ed or an intriguing design challenge). When you start hitting bumps in the road, don't rationalize them away. Actually look at what's going on. The truth is almost always there, if you're willing to look at it.
+
+</div>
 
 ### Mistake #2
 
@@ -162,7 +154,8 @@ The design where I made the same mistake?
 
 ![Ghost Town](https://i.ormos.uk/bb/12/bb12c0888fc1ba8f59a60e2b0376d32ad4683af8ce2b942be9379b2fcec92fc8.jpg)
 
-Click here to see how they intersect.
+<details class="reveal">
+<summary>Click here to see how they intersect.</summary>
 
 ### The Lesson – Learn When To Quit
 
@@ -183,6 +176,8 @@ I was a huge fan of *Ice Age*'s [Blinking Spirit](https://web.archive.org/web/20
 
 If I had been thinking clearly, I should have had the card killed. But I was in love with what I thought the card could have been. So much so that I wasn't processing the latest information, that the card needed the clunky text if it was to see print. Much like I wasn't able to see that my perfect plans for a relationship with Claire had vanished in the wind. Hopes and dreams are wonderful things but they have to adapt to incoming information. And when that information tells you that you aren't getting what you want, you have to examine what you have and decide if you're comfortable with as is. (As a quick side note – sticking around hoping time will change things is a bad, bad plan.)
 
+</details>
+
 ### Mistake #3
 
 As I explained earlier, my high school dating life was not exactly stellar. So when I got to college (at Boston University for those that care) I decided that I needed to take matters into my own hands. So the first month of my freshman year I concocted the “Bullseye Theory”. At the time I didn't have a lot of confidence in my dating skills, (By the way, the number one most important trait for successful dating by a large margin is confidence; If you don't believe, they're not going to believe) so I decided that I was going to find a way to get a date that took my inexperience into account.
@@ -193,7 +188,8 @@ Which leads us to our card:
 
 ![Magnify](https://i.ormos.uk/eb/b2/ebb2682c04e48d7679b296ea4b4034f32c93132671da5da0fd7adc8c125acd9e.jpg)
 
-And the lesson? Click here.
+<details class="reveal">
+<summary>And the lesson? Click here.</summary>
 
 ### The Lesson – You Have To Understand Why You're Doing Something
 
@@ -204,6 +200,8 @@ So what does this have to do with [Magnify](https://web.archive.org/web/20050307
 That's when I came up with the idea that *all* creatures get +1/+1. It was design space we'd never touched. And it kind of felt like a green common. Green shares its effects more than most colors. The problem was that I never took the time to step back and figure out what I wanted. I solved the immediate issue (fill the space) without addressing the larger more important issue (flesh out green commons to enhance the set). Much like I found a way to irrationalize (look, it can be a verb too) my doing something about my datelessness rather than actually finding a way to get a date.
 
 In love or design, you have to always take time to step back and look at the big picture. When you don't, you find yourself solving mini-problems that don't actually tie into your mega-problem. Don't just fill space, fill a purpose.
+
+</details>
 
 ### Mistake #4
 
@@ -217,7 +215,8 @@ And the card this relates to?
 
 ![Yawgmoth's Bargain](https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg)
 
-Click here to see how these connect.
+<details class="reveal">
+<summary>Click here to see how these connect.</summary>
 
 ### The Lesson – Don't Ignore the Obvious
 
@@ -234,6 +233,8 @@ The name Intolerance is a film school joke. The card is most similar to the card
 
 The point of this lesson is that in design and dating you have to take moments to step back and look at what's going on. Too often, people get so focused that they miss important things happening right in front of them. I kick myself every time I think of Kate or [Yawgmoth's Bargain](https://web.archive.org/web/20050307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain). Not just because they were colossal mistakes but avoiding the mistake would have been so easy if I had just taken the time to look at the obvious thing staring me in the face.
 
+</details>
+
 ### Mistake #5
 
 After college but before Wizards, I lived in Los Angeles. Let's just call this the “Roseanne” portion of my life. I spent six years in Los Angeles breaking into “the bizz”. During that time I began dating Susan. I met Susan at a party of a mutual friend. We hit it off immediately and spent the entire night hanging out talking to one another. At the night's end, I told her I'd be interested in taking her out to which she replied, “I'd better not. I'm kind of living with someone.”
@@ -246,7 +247,8 @@ And this ties into?
 
 ![Consuming Ferocity](https://i.ormos.uk/ca/b7/cab7896c0c97de38eab1a404cbc49d0f142afae12ef55404a544dbb1b1358ceb.jpg)
 
-What do they they have in common?
+<details class="reveal">
+<summary>What do they they have in common?</summary>
 
 ### The Lesson – Desire Isn't Enough
 
@@ -262,6 +264,8 @@ But I wouldn't let go of the card. I had such vision of what the card could pote
 
 People often talk about “the one that got away”. Ironically, little talk is made of “the one that should have gotten away sooner”.
 
+</details>
+
 ### Mistake #6
 
 During my adolescent years, my lack of confidence with women played out in many ways. The most embarrassing was what happened to my speech skills when in the presence of any girl I was attracted to. I wasn't one of those guys that couldn't talk around pretty girls. Oh no, I was the far worse kind. The one that can't shut up around pretty girls. When I'm nervous, I talk. (Of course, I also talk quite a bit when I'm not nervous.) So whenever I would meet a pretty girl I would jabber on and on about all sorts of inane topics. (For *Friends* fans think of Ross' “factoids about gas” flirting scene.) Only one girl ever brought me to silence. Her name was Rebecca.
@@ -274,7 +278,8 @@ The card that reflects this dilemma?
 
 ![Dead Ringers](https://i.ormos.uk/ba/c5/bac57332b45b28ebcb3e4a0e0cc7c8d2fc00891b92bbdf502bd49b918c30d072.jpg)
 
-Here's how:
+<details class="reveal">
+<summary>Here's how:</summary>
 
 ### The Lesson – Think Out Your Problems Far Enough To See Where Decisions Lead
 
@@ -293,6 +298,8 @@ Development understood this and decided to change the card so that the two creat
 
 The train wreck that the card became could have been visible to me at the design stage if I took into account where this card was going. But by not thinking it out I ended up creating a card that was doomed to failure. And that is bad design. There is a lot of talk about how ignoring the past causes problems. Equally problematic, though, is failing to anticipate the future.
 
+</details>
+
 ### Mistake #7
 
 In college I liked moving into the dorm at the beginning of the year as soon as possible. The key to doing this was to agree to help move in other students (especially freshmen). It was the start of my junior year (aka Bullseye Year Three). Now, I lived in a very nice dorm that was once a hotel (Myles Standish for any BU alum out there) in the center of Kenmore Square. Myles Standish was a nice dorm. And as such it was fun moving freshmen into the dorm as they were always so excited by their room. There was only one room that I feared. It was the smallest room in the building. A room so small that the bed and dresser only fit into the room in one configuration. Moving freshmen into this room was always a nightmare. The student was unhappy. The parents would lecture me about how much they were paying. Bad times.
@@ -305,7 +312,8 @@ The card that matches the problem I'd had?
 
 ![Cloud of Faeries](https://i.ormos.uk/77/8e/778e8cb366df824761e693040b8f1809bb42ac953995425461090f187ad986f1.jpg)
 
-Why?
+<details class="reveal">
+<summary>Why?</summary>
 
 ### The Lesson – Avoiding What You Want Causes Problems
 
@@ -319,6 +327,8 @@ This got me to thinking about what could replace cantrips. So I started examinin
 
 I like to imagine how different *Urza's Saga* block would have been if it had just had cantrips instead of the "free" spells. Imagine it. We only would have had to ban nine or ten cards. This lesson really advises taking a look at what you're rejecting. Quite often people shun things that will serve them well if they only took the time to examine them. I'm just happy that I figured it out before Yvonne stopped knocking.
 
+</details>
+
 ### Mistake #8
 
 Flash forward five years. I'm living in Los Angeles trying to live my dream of being a television writer (not yet aware yet that my real dream would be designing games for a living). Yvonne and I did the long distance for a few years (those shrewd with math might have deduced the two year age difference from my junior-freshman references), but after she graduated she moved out to LA to live with me.
@@ -331,7 +341,8 @@ What card cozies up with that story?
 
 ![Tinker](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)
 
-Huh? Find out:
+<details class="reveal">
+<summary>Huh? Find out:</summary>
 
 ### The Lesson –Harnessing the Past Can Be Dangerous
 
@@ -342,6 +353,8 @@ As they say, breaking up is hard to do. It's very easy to hold onto the past try
 That's how [Tinker](https://web.archive.org/web/20050307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) came into being. In trying to harness a love of the past I created a monster of the present. As with [Yawgmoth's Bargain](https://web.archive.org/web/20050307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) and [Necropotence](https://web.archive.org/web/20050307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), I had failed to really understand what the original designers (Skaff Elias, Jim Lin, Dave Pettey, Chris Page and Joel Mick) had done. What I thought of as clunky was actually an important balance to the card.
 
 That said, I have many positive examples of designs using the past as inspiration. The lesson here is that I need to do so with care.
+
+</details>
 
 ### Mistake #9
 
@@ -357,7 +370,8 @@ And this is connected to?
 
 ![Hint of Insanity](https://i.ormos.uk/fb/d9/fbd98a52d2fc2628825c35359c2b09a9effd16d2d6e700a971fcb174dd6cd8bd.jpg)
 
-Just click.
+<details class="reveal">
+<summary>Just click.</summary>
 
 ### The Lesson – Idealism Is Great, But At Some Point Realism Needs To Poke Its Head In
 
@@ -371,6 +385,8 @@ The problem was that I kept having the dream of catching the player with two cop
 
 The key to this lesson is that daters and designers need to take the big leaps now and again, but they need to do so knowing that more dependable approaches also have their place.
 
+</details>
+
 ### Mistake #10
 
 As I explained earlier, I found myself looking for dating prospects at work. One such girl was named Lucy. She worked the night shift at the Game Center (back then Wizards was testing its toe in retail and we had built a game center in our lobby). R&D liked the game center because it had a computer LAN (this was before R&D got our own computer lab). Most nights they would come and play some large group game for hours on end. The problem was that I've never been all that into computer games. I enjoy a good puzzle game as well as the next guy but real time strategy games aren't my cup of tea. So I spent my time talking to Lucy.
@@ -383,7 +399,8 @@ What **Magic** card lines up with my first kiss with my wife?
 
 ![Hand to Hand](https://i.ormos.uk/71/05/71050a58d661c9b426bc1ad97367fe69ebfd3f8d2f0ae9c7bba265e905cfd026.jpg)
 
-If only it was called Hand In Hand. Click here for the connection.
+<details class="reveal">
+<summary>If only it was called Hand In Hand. Click here for the connection.</summary>
 
 ### The Lesson – Not Every Mistake Is Actually A Mistake
 
@@ -396,6 +413,8 @@ Now this sounds nice and good, but what I found was that players tend to just pl
 But then something happened. I'm reading tournament reports and I start seeing [Hand to Hand](https://web.archive.org/web/20050307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+to+Hand) show up in sideboards. But it wasn't used to stop combat stuff. It was an answer to [Circle of Protection: Red](https://web.archive.org/web/20050307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red). If your opponent can't activate permanents during combat under pre-Sixth Edition rules, the Circles aren't so good.
 
 The point of this little story was that mistakes aren't always so bad. Penicillin, Post-It Notes, chocolate chip cookies. All these things were the result of an accident going right. Life and design isn't any difference.
+
+</details>
 
 ### Whew!
 

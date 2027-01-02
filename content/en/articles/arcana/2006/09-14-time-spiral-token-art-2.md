@@ -76,16 +76,7 @@ archive_source:
   captured_at: '2012-02-10 07:56:35+00'
   template: aspx
   sha256: 92ac4d4371618c45710cb09ef2ba861813bbb619e25bf2fa58cd06a646be09c5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - We begin with a reference to a recent card preview.
-  - How about another creature of the night?
-  - Ready to earn your Dominarian citizenship?
-  occurrences: 3
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -95,23 +86,32 @@ On [Monday](/en/articles/arcana/2006/09-11-time-spiral-token-art-1) we looked at
 
 Today’s tokens represent a slightly odder group of creature types from last time. As you’ll see at the [prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3), *Time Spiral* is bursting at the seams with its menagerie of creatures.
 
-We begin with a reference to a recent card preview. 
+<details class="reveal">
+<summary>We begin with a reference to a recent card preview.</summary>
 
 ![](https://i.ormos.uk/87/01/87019868019ec7dcce877d102a14283bb8614d578a2ed7667cd012467feff10e.jpg)  
  *Thrull token art by Mark Tedin* 
 
-Check out the art of [Endrek Sahr, Master Breeder](https://i.ormos.uk/ac/0b/ac0b4981b18566281f95164b206d0b15b74670be82009e8f4d0c6d76504594dd.jpg) in Jeff Till’s [preview puzzle solution](/en/articles/feature/2006/09-13-magic-the-puzzling-a-time-spiral-sneaky-preview-solutions). Endrek Sahr, courtesy of Dominaria’s thrashing temporal rifts, is back to his fleshcrafting ways once again. Mark Tedin painted the legend and the token he generates. Note the throwback look—these are not your [*Ravnica* thrulls](/en/articles/arcana/2006/02-09-the-return-of-thrulls). (By the way, Endrek Sahr isn’t the only card in *Time Spiral* that creates thrull tokens.) 
+Check out the art of [Endrek Sahr, Master Breeder](https://i.ormos.uk/ac/0b/ac0b4981b18566281f95164b206d0b15b74670be82009e8f4d0c6d76504594dd.jpg) in Jeff Till’s [preview puzzle solution](/en/articles/feature/2006/09-13-magic-the-puzzling-a-time-spiral-sneaky-preview-solutions). Endrek Sahr, courtesy of Dominaria’s thrashing temporal rifts, is back to his fleshcrafting ways once again. Mark Tedin painted the legend and the token he generates. Note the throwback look—these are not your [*Ravnica* thrulls](/en/articles/arcana/2006/02-09-the-return-of-thrulls). (By the way, Endrek Sahr isn’t the only card in *Time Spiral* that creates thrull tokens.)
 
-How about another creature of the night? 
+</details>
+
+<details class="reveal">
+<summary>How about another creature of the night?</summary>
 
 ![](https://i.ormos.uk/0f/b1/0fb11dee9f5afee68a8797528b2a13ce480506a0cb0763d17498a2dba22ebab9.jpg)  
  *Bat token art by Mark Poole* 
 
 There’s more to this bat than meets the eye. It may have something to do with somebody shown on one of the [*Time Spiral* booster packaging designs](/en/articles/arcana/2006/08-09-time-spiral-product-shots).
 
-Ready to earn your Dominarian citizenship? 
+</details>
+
+<details class="reveal">
+<summary>Ready to earn your Dominarian citizenship?</summary>
 
 ![](https://i.ormos.uk/ee/bb/eebbfc2cec3a4a0e00e60fa989620f576108a786b4b48efa9f6b04b71b2d28c5.jpg)  
  *Citizen token art by Michael Phillippi* 
 
 This poor soul has been displaced in time from his native Icatia, and he’s not happy to see the state of his surroundings. What has happened to his home? What has happened to the *plane*? Why was he summoned here? We can tell you that this fellow is depicted in the background of the *Time Spiral* card that does the summoning. Maybe you’ll open it up for use in your sealed deck at the [prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)!
+
+</details>

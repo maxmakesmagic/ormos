@@ -109,15 +109,6 @@ render_recovery:
   labels:
   - Fathom Seer
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - this
-  - this card
-  - here
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Naturalize')
@@ -775,9 +766,12 @@ If you don't know anything about Scott McCord, let me give you the crash course 
 
 For example, Scott was first picking Counsel of the Soratami in *Kamigawa*, and routinely elects to go second. As is probably obvious, he loves a card in hand, and the color blue more; Scott generally abhors, or at least scoffs at, green. Did you just get shipped a second-pick Spectral Force? Look to your right: If Scott is there, it's possible he just took a Think Twice... 8/8 for five? Bah! There's no way he would have let a Fathom Seer pass.
 
-*Without violating his NDA or anything*, what kind of knowledge would BDM have had to have to try to reverse his ten-beer deficit in this way? Check out this:
+<details class="reveal">
+<summary><em>Without violating his NDA or anything</em>, what kind of knowledge would BDM have had to have to try to reverse his ten-beer deficit in this way? Check out this:</summary>
 
 ![](https://i.ormos.uk/6d/0c/6d0c79999b217ca57a5034072a17c9bfe81baac0799d7914e0ba5bf3c18ed5fe.jpg)
+
+</details>
 
 You're not getting off that easy.
 
@@ -787,9 +781,12 @@ As **Magic** R&D has been defining and re-defining the color pie, tweaking the p
 
 Was and is green creeping, doppelganger-like, into the skin of the legendary maverick Brian Weissman?
 
-Is this card the next step?
+<details class="reveal">
+<summary>Is this card the next step?</summary>
 
 ![](https://i.ormos.uk/ba/8c/ba8c39293f1cf570828e771067e3743bf0010425c88b86a920635db3762353b5.jpg)
+
+</details>
 
 ### III.
 
@@ -807,9 +804,12 @@ The other day BDM and I were talking about Groundshaker. The original *red* Ball
 
 *What the!?!*
 
-Okay, okay already. No tricks this go around. Third time’s the Dawn Charm. Click here.
+<details class="reveal">
+<summary>Okay, okay already. No tricks this go around. Third time’s the Dawn Charm. Click here.</summary>
 
 ![](https://i.ormos.uk/f2/0f/f20f334d5dab5166fd3f4a765ee3f0a4cb94348c0f0c1db86bee4f1e99128957.jpg)
+
+</details>
 
 *Planar Chaos* describes a world where Wrath of God is black, Akroma is red, and apparently, Concentrate – like Ball Lightning – is green. 
 

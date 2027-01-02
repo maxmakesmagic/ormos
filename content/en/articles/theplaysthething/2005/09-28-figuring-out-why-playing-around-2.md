@@ -74,22 +74,7 @@ archive_source:
   captured_at: '2022-08-16 19:38:31+00'
   template: drupal
   sha256: a7639704ec0e66c89a96dcc33a26c2d1afb8b3c28afbdfb0f18f3f8f56815dce
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - What do you have to take into account before you decide how to block?
-  - What are the consequences of guessing wrong?
-  - Given that, what should you do?
-  - What is in his hand?
-  - What is the card in his hand that could single-handedly win him the game if you
-    don't realize it is there?
-  - What is your plan now?
-  - How big are those costs?
-  - What do you do now?
-  occurrences: 8
+render_recovery: []
 ---
 <table><tbody><tr><td><a href="https://web.archive.org/web/20050928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/play/zm12_play1-lg.jpg"><img src="https://i.ormos.uk/74/f3/74f30b4782285a7f94f592eeb7f3e88a32cd050e9124d4a265fc868705f8f77c.jpg"><br><i>Click to enlarge</i></a></td>&#10;		</tr></tbody></table>
 
@@ -104,7 +89,9 @@ It is his attack phase, your declare blockers step.
 ***OPP** (8 life): in play - [Gravedigger](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) (attacking), [Giant Cockroach](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Cockroach) (attacking), [Foul Imp](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul+Imp) (attacking), [Ravenous Rats](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats), Swamp x2 (1 tapped), Mountain x4 (1 tapped), Forest x2; in hand - 2 cards  
 **YOU** (8 life): in play - Plains x4, Island x4 (3 tapped), [Aven Flock](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Flock), [Tidal Kraken](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidal+Kraken) (tapped), [Crafty Pathmage](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crafty+Pathmage); in hand - no cards*
 
-Your opponent just cast [Ravenous Rats](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats), forcing you to discard the land you were holding back as a bluff. He then attacked with all of his other creatures. What do you have to take into account before you decide how to block?
+Your opponent just cast [Ravenous Rats](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats), forcing you to discard the land you were holding back as a bluff. He then attacked with all of his other creatures. <a href="#reveal-play1">What do you have to take into account before you decide how to block?</a>
+
+<div id="reveal-play1" data-reveal="closed">
 
 Your immediate reaction should be to ask the question: Why did he attack in this situation? There are several possible reasons.
 
@@ -132,15 +119,23 @@ In one case, he has a flyer in his hand you want to block with only [Aven Flock]
 
 That means you have to guess.
 
-What are the consequences of guessing wrong?
+</div>
+
+<details class="reveal">
+<summary>What are the consequences of guessing wrong?</summary>
 
 If you don't also block with Pathmage and he can kill you, you die. The only card he can plausibly have that can kill you if you don't block with Pathmage but can't kill you if you do block with Pathmage is [Lava Axe](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe). If you do block, he loses [Giant Cockroach](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Cockroach), you lose [Crafty Pathmage](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crafty+Pathmage), and you go down to six. If he plays a flyer then you are going to die, because he can attack next turn to get you down to five. If he has a removal spell in addition to [Lava Axe](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe), you have the same problem. However, if he has neither then you will win.
 
 If he has nothing and you block with both creatures, nothing happens. You still win on your next turn. If he has a flyer in hand, or a [Volcanic Hammer](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) that can now kill [Aven Flock](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Flock) given the damage on it, then you give him a turn to draw an out. This could potentially cost you the game, but has a low probability of happening since it requires multiple unlikely things to happen. He still needs help to win. You've given him another turn to find an answer and this is unfortunate but not all that bad.
 
-Given that, what should you do?
+</details>
+
+<details class="reveal">
+<summary>Given that, what should you do?</summary>
 
 The risk of not also blocking with the Pathmage is that you die. The risk of blocking is that you give him an extra turn. You don't get a bad trade overall, giving up a 1/1 to kill a 4/2 – you just give him another turn if he has something. One of these is a lot worse than the other. Therefore, you need to be very confident that his having a lesser answer than [Lava Axe](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) is far more likely than [Lava Axe](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe). I don't think that is the case, since [Lava Axe](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) is playable and your opponent could have had it in his opening hand. Most other answers would have to have been drawn recently. Therefore, the choice is clear: You block with both your creatures. You don't flat out know he has [Lava Axe](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe), but there's clearly a decent chance that he does and I would put him on this card instinctively. Not only is this the most likely situation, it's also one that we can play around reasonably and still be the favorite to take the game.
+
+</details>
 
  
 
@@ -161,13 +156,17 @@ At the time of the picture, it is your opponent's precombat main phase.
 
 Your opponent casts [Panic Attack](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panic+Attack) and attacks for eight with [Flowstone Crusher](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Crusher).
 
-What is in his hand?
+<details class="reveal">
+<summary>What is in his hand?</summary>
 
 Once again your opponent is making what seems like a poor trade. [Panic Attack](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panic+Attack) can prevent up to three creatures from blocking, so why would he burn it now instead of later? This could be a tempo thing, where he wants to get use out of his mana this turn, but he has plenty of time. It seems like giving up his trick here for just eight damage is terrible, giving you valuable information and not getting the most out of his cards when he has several more turns. Even if you play a third creature, [Panic Attack](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panic+Attack) is still a falter. He could just have a second [Panic Attack](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panic+Attack) in his hand, but most people won't play multiple copies of that card all that often.
 
 However, there is one very clever scenario that makes this play a potential game winner: He's trying to set something up with that [Panic Attack](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panic+Attack).
 
-What is the card in his hand that could single-handedly win him the game if you don't realize it is there?
+</details>
+
+<details class="reveal">
+<summary>What is the card in his hand that could single-handedly win him the game if you don't realize it is there?</summary>
 
 ![threaten](https://i.ormos.uk/47/6d/476dd60782922330e47376a7561f762b94b271598da2f12e74a407ab7d0c4087.jpg)
 
@@ -175,11 +174,17 @@ The key thing to realize is what your opponent's play does to your next turn. By
 
 If he casts [Threaten](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten), he takes your [Sea Monster](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Monster) and attacks with both it and [Flowstone Crusher](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Crusher). That is more than enough damage to kill you if you don't have a blocker. Alan says that he outright figured out that his opponent had it. We've all had games like that – suddenly everything falls into place. You have to be careful, because you can be wrong. Alan was right that [Threaten](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) had suddenly become far more probable. I would even call it a favorite against many opponents, but it takes a lot to outright know that someone has a card. I don't think that you outright know in this spot. I think it would be correct to put him on the card, but I wouldn't be married to that assumption.
 
-What is your plan now?
+</details>
+
+<details class="reveal">
+<summary>What is your plan now?</summary>
 
 The question now becomes, can you play around [Threaten](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) and if so what will it cost? For now, that means you need to keep a second creature untapped in addition to [Sea Monster](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Monster). That way, if he casts [Threaten](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) he can only hit you for eight. A second option is to leave two extra creatures back, which would let you instead lose both creatures and take no damage. Being at four life is dangerous against a red deck, but remember that you'll need to keep playing around whatever you choose to play around. Once you decide to hold back multiple creatures, you'll need to keep them in reserve for the rest of the game. In this case, that doesn't seem too bad. You likely will not get another chance to attack on the ground. You give up two damage from [Goblin Chariot](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chariot) and will have to cast Anarchist without a sorcery to get back, rather than only having to choose one of those two, which probably means you'll kill your opponent a turn later.
 
-How big are those costs?
+</details>
+
+<details class="reveal">
+<summary>How big are those costs?</summary>
 
 ![anarchist](https://i.ormos.uk/49/d8/49d88aa88a4fb7d43014c51cb2362dc5e20bbe9bbc45a54266742865f8a991b5.jpg)
 
@@ -187,11 +192,17 @@ Casting [Anarchist](https://web.archive.org/web/20050928000000/https://gatherer.
 
 Holding back [Goblin Chariot](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chariot) costs you two damage and that costs you a turn off of your damage clock. That is a much bigger cost in my mind than casting [Anarchist](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist). Those two damage could make a big difference. The question now becomes how bad is it for you if he casts [Threaten](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) and does eight more to you. There's also the danger that he also has removal and therefore can outright kill you if you don't save multiple extra creatures. [Threaten](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) is going to be frustrating to guard against but once you give up on attacking on the ground you become a lot less afraid of [Threaten](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten). For those reasons, my plan at this point if you draw an irrelevant card like a land is to cast [Anarchist](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) and hold back both creatures.
 
-You untap and draw [Volcanic Hammer](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer). What do you do now?
+</details>
+
+You untap and draw [Volcanic Hammer](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer). <a href="#reveal-play8">What do you do now?</a>
+
+<div id="reveal-play8" data-reveal="closed">
 
 Well that threw a monkey wrench into your plans. Before, there was no question that you played [Anarchist](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist). Now there is a big downside to casting [Anarchist](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) because you are giving up the chance to cast [Volcanic Hammer](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) a second time. At a minimum that is three damage to your opponent and there's a good chance this can kill an important creature later in the game. You don't want to waste it, but what would your plan be? You could cast [Volcanic Hammer](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) at his head this turn and hold [Goblin Chariot](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chariot) back, but the potential tempo loss alone probably makes this worse than casting Anarchist and attacking with [Goblin Chariot](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chariot). The only real option that opened is to fully expose yourself to [Threaten](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten), and that seems like a terrible decision.
 
 Therefore your move doesn't change. As weird as it looks, you cast [Anarchist](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) and attack with only [Wind Drake](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake), putting your opponent at ten. He has four turns to find an answer to [Wind Drake](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake), and [Volcanic Hammer](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) can probably remove the first one he draws even with [Glorious Anthem](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) on the table. Your chance of winning this game is now very high. [Volcanic Hammer](https://web.archive.org/web/20050928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) was a great card to draw, but it could be a disaster if it makes you forget what needs to be done.
+
+</div>
 
 I hope this provided a good counterpoint to my earlier column "[Playing Around](/en/articles/theplaysthething/2005/08-03-playing-around)" where you were considering playing around cards that your opponent had no particular reason to have in his hand. This time he has a reason, and that makes all the difference. It takes a strong incentive to go after phantoms: You need to be rewarded for being right a lot more than you are punished for being wrong. The more likely your opponent is to have the card you're worrying about, the more legitimate it is to adjust your play to be able to defeat that card. These types of decisions come up all the time, and I'm sure that I will be revisiting them again.
 

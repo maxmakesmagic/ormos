@@ -156,13 +156,6 @@ render_recovery:
   labels:
   - Damnation
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Greater_Gargadon')
@@ -218,9 +211,13 @@ Momentary Blink (Scintillement momentané) a exécuté tout un tas d’acrobatie
 
 Malgré tout ce que Momentary Blink (Scintillement momentané) sait faire, il y a clairement quelques trucs qui lui sont impossibles. Il ne peut pas sauver vos créatures de la Wrath of God (Colère de Dieu) ou de Pyroclasm (Pyroclasme), car votre créature revient toujours immédiatement, juste à temps pour mourir dans un renvoi en masse. Vous ne pouvez pas utiliser le Momentary Blink (Scintillement momentané) pour planquer votre créature assez longtemps pour dévaster la table de jeu avec un Jokulhaups (Jökulhlaups) et la faire ensuite revenir, car le scintillement ne le garde simplement pas assez longtemps à l’écart. Par contre, la Liberate (Libération) d’*Invasion* est une carte similaire qui vous permet de sortir votre créature du jeu pour le tour complet pendant que la Wrath (Colère de Dieu) ou la Damnation (Damnation) se résout, pour ensuite faire revenir la créature en jeu à la fin du tour.
 
-Mais dans *Sombrelande*, Liberate (Libération) se libère de toutes ces restrictions embêtantes, comme le mana blanc, être inhabituel et ne cibler que ses propres créatures. Cliquez ici pour le voir :
+Mais dans *Sombrelande*, Liberate (Libération) se libère de toutes ces restrictions embêtantes, comme le mana blanc, être inhabituel et ne cibler que ses propres créatures. Cliquez <a href="#reveal-1">ici</a> pour le voir :
+
+<div id="reveal-1" data-reveal="closed">
 
 ![Turn to Mist](https://i.ormos.uk/e8/a6/e8a69f458adee7de7fcc04ecadadb7acf9fcd61b69968be3e4712c4ddba0edf6.jpg "Turn to Mist")
+
+</div>
 
 La Transformation en brume est une carte commune de *Sombrelande* qui agit de façon similaire à Flicker (Clignotement), Liberate (Libération) ou Momentary Blink (Scintillement momentané) mais avec des différences fondamentales, abandonnant un flashback à quatre manas pour un coût moins restrictif en couleurs et une variété de nouvelles astuces que Momentary Blink (Scintillement momentané) ne peut pas exécuter et qui est basé sur la capacité de la Transformation en brume de cibler les créatures de l’adversaire. Le pouvoir de cibler les créatures de l’adversaire signifie que vous pouvez enlever leur aura et ceci peut s’avérer déterminant dans un monde d’auras multiples, puissantes et communes comme le [Shield of the Oversoul](/en/articles/makingmagic/2008/04-07-shadowmoor-than-meets-the-eye-part-ii) (Bouclier de la Gouve).
 
@@ -228,9 +225,13 @@ Vous pouvez éviter tous les dommages qu’un dragon ennemi allait vous infliger
 
 Comme la Transformation en brume ramène les créatures à la fin du tour plutôt qu’immédiatement, elle sauve aussi vos créatures d’un renvoi en masse comme la Wrath of God (Colère de Dieu), chose impossible avec Liberate (Libération) ou Momentary Blink (Scintillement momentané).
 
-Quelle sorte de Sorcier lance Transformation en brume ? À en juger par le texte d’ambiance, cela semble être ‘Olka, envoûteuse de Brumeprairie’ qui se moque des attaques maladroites de son adversaire scoriacé. Avec un tel courage, cette envoûteuse aura peut-être un jour droit à sa propre carte **Magic**. Et puis flûte ! Personne n’aime attendre. Et si on lui donnait sa propre carte maintenant, tout de suite ? Cliquez donc ici.
+Quelle sorte de Sorcier lance Transformation en brume ? À en juger par le texte d’ambiance, cela semble être ‘Olka, envoûteuse de Brumeprairie’ qui se moque des attaques maladroites de son adversaire scoriacé. Avec un tel courage, cette envoûteuse aura peut-être un jour droit à sa propre carte **Magic**. Et puis flûte ! Personne n’aime attendre. Et si on lui donnait sa propre carte maintenant, tout de suite ? Cliquez donc <a href="#reveal-2">ici</a>.
+
+<div id="reveal-2" data-reveal="closed">
 
 ![Mistmeadow Witch](https://i.ormos.uk/ec/01/ec01d3e5c086b0d518440605bf78004d101003b342a09e0538a931f6de113b27.jpg "Mistmeadow Witch")
+
+</div>
 
 Houla ! Si la Transformation en brume et le Momentary Blink (Scintillement momentané) peuvent faire tout ça, pouvez-vous imaginer ce que vous pouvez faire avec une Transformation en brume ou deux gratuites chaque tour ? Tous les tours que vous effectuez avec Momentary Blink (Scintillement momentané), vous pouvez les exécuter encore et encore avec l’Envoûteuse de Brumeprairie. Regardons les astuces de scintillement mentionnées plus haut. Utiliser l’Envoûteuse de Brumeprairie pour transformer à chaque tour vos Avalanche Riders (Chevaucheurs d’avalanche) en brume ? Pas mal. Un Flicker (Clignotement) qui fait disparaître votre Mulldrifter (Vagabond des pensées) chaque tour, incluant celui durant lequel vous l’invoquez ? Pas mal. Permettre à toute votre équipe d’esquiver une Incinerate (Incinération) et faire muer un Akroma, Angel of Fury (Akroma, ange de la Fureur) à n’importe quel moment ? Ça n’a pas l’air mal non plus.
 

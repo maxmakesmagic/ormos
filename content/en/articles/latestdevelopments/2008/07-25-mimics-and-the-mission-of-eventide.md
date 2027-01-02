@@ -189,13 +189,6 @@ render_recovery:
   labels:
   - Beckon Apparition
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 * * *
 
@@ -353,8 +346,11 @@ Development put a lot of power into *Eventide*‘s hybrid cards, including (even
 
 Mimic Week is over! Did you guess who wrote this article?
 
-Click here to find out if you're right.
+<details class="reveal">
+<summary>Click here to find out if you're right.</summary>
 
 ![Kenneth Nagle](https://i.ormos.uk/36/ec/36ec6013327716582eaca4dccd0e02a5ff23310016e218e4b883d659190f9844.jpg "Kenneth Nagle")
 
 This article was written by Taste the Magic author Doug Beyer!
+
+</details>

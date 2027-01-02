@@ -346,13 +346,6 @@ render_recovery:
   labels:
   - Mana Skimmer
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - perishes
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Undertaker')
@@ -545,9 +538,13 @@ I believe giving up every permanent and every card in hand counts as all-in. How
 
 ![](https://i.ormos.uk/7d/d0/7dd02e39dbac001ad1866b81ff0c6e12bfd10ebd06affdaa8b88d1cb5c4f04c9.jpg)
 
-This is a pretty positive spot actually. If Mike has no removal or bounce, I crash through X chumping creatures then kill him. I know he's playing black-blue, the “removal and bounce” colors, but what else is there to do? Hopefully that Sage gave him four lands to choose from. Heck, he can have four Mana Skimmers as long as they all chump away before Mike perishes. 
+This is a pretty positive spot actually. If Mike has no removal or bounce, I crash through X chumping creatures then kill him. I know he's playing black-blue, the “removal and bounce” colors, but what else is there to do? Hopefully that Sage gave him four lands to choose from. Heck, he can have four Mana Skimmers as long as they all chump away before Mike <a href="#reveal-1">perishes</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/22/f7/22f72cc24c0c3eda0403fa26ad216fb785d5b6734f228a7ba36386eda5de5c67.jpg)
+
+</div>
 
 Noooooooo! 
 

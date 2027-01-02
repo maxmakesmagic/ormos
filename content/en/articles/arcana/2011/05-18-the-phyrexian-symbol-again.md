@@ -80,11 +80,6 @@ render_recovery:
   - Norn's Annex
   - Kiln Walker
   occurrences: 10
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 4
 ---
 <div class="drop-cap">
 
@@ -114,12 +109,20 @@ See? The fence is made up of a lot of Phyrexian symbols!
 
 ...Okay, some of you aren't impressed. "We saw that right away," you say. Try this on for size:
 
-![](https://i.ormos.uk/38/f5/38f5bbfd78927b5373d7130d2ff577999fc729494fc8d8fa1ff1c5a17a3412bc.jpg) 
+<div id="reveal-div1" data-reveal="open">
+
+<a href="#reveal-div2" data-hide="reveal-div1" title="Switch illustrations">![](https://i.ormos.uk/38/f5/38f5bbfd78927b5373d7130d2ff577999fc729494fc8d8fa1ff1c5a17a3412bc.jpg)</a>
 
  Kiln Walker | Art by [Volkan Baga](https://web.archive.org/web/20110518000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22volkan+baga%22])
 
-![](https://i.ormos.uk/18/97/18979f460d6401f6007bf7de81e362f752ec1a00295f447bb46c27a641faac38.jpg) 
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2" title="Switch illustrations">![](https://i.ormos.uk/18/97/18979f460d6401f6007bf7de81e362f752ec1a00295f447bb46c27a641faac38.jpg)</a>
 
  Kiln Walker | Art by [Volkan Baga](https://web.archive.org/web/20110518000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22volkan+baga%22])
+
+</div>
 
 That, of course, is Kiln Walker. Oh, what's that? You don't see the hidden Phyrexian symbol? You've come crawling back in apology? Okay, then. To see the symbol, go ahead and click the picture. There you go!

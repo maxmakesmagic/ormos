@@ -203,20 +203,6 @@ render_recovery:
   labels:
   - Force of Will
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - How do you evaluate this board position, and what do you do?
-  - Would you cast Force of Will?
-  - What's my best choice?
-  - Is anything else?
-  - which choice will he make?
-  - Now what?
-  - 'Here''s what happened in the game:'
-  - Is there any evidence that your opponent may have messed this game up?
-  occurrences: 8
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Shatter')
@@ -515,11 +501,15 @@ Now, on to the examples:
 
 > <table><tbody><tr><td><p><b>Opponent (13 life)</b></p>&#10;<p><i>in play:</i><br> 7 Mountain (4 tapped, 3 untapped)<br> 1 <a>Bloodrock Cyclops</a> (tapped)</p>&#10;<p><i>in hand:</i><br> 2 unknown cards</p>&#10;</td>&#10;<td><p><b>You (4 life)</b></p>&#10;<p><i>in play:</i><br> 5 Island<br> 2 <a>Stalking Stones</a></p>&#10;<p><i>in hand: </i><br> 1 <a>Nevinyrral's Disk</a><br> 1 <a>Force of Will</a></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 > 
-> It's your precombat main phase. How do you evaluate this board position, and what do you do?
+> It's your precombat main phase. <a href="#reveal-1">How do you evaluate this board position, and what do you do?</a>
 
 * * *
 
+<div id="reveal-1" data-reveal="closed">
+
 <table><tbody><tr><td><p><figure class="card-frame"><a><img alt="Stalking Stones" src="https://i.ormos.uk/b4/65/b46536d997d48a767e749e1f839ecc918360602283fd73b17d0822e5c6228755.jpg"></a></figure>Things do not look good. You're down to four life and your opponent is actually ahead of you on cards. At this point in the game decks as controlling as this one (Buehler's deck had the most counterspells and least amount of offense of any competitive deck I can think of) expects to at least have generated some card advantage. Right now your main advantage is your pair of <a>Stalking Stones</a> where your opponent has extra basic lands. </p>&#10;<p>The key piece of information in this example is that your opponent is playing a red burn deck. If your opponent was playing a deck full of red creatures, you could consider plays that brought you down to one life point. Against a burn deck that is suicide. You're turning every burn spell in your opponent's deck into an automatic win, and without even the ability to pitch a card to <a>Force of Will</a> (since that would kill you) you have very little chance to win even if you manage to stabilize. If he can stop you from blocking or can burn you out from four life then you had even less hope. </p>&#10;<p>It might cause you to wince but you have only one play. You must activate the <a>Stalking Stones</a> and attempt to block <a>Bloodrock Cyclops</a>. If he burns the <a>Stalking Stones</a> then you have lost nothing. Most scenarios where he burns you out were also unwinnable any other way for the reasons described above. You need to take a chance. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</div>
 
 That's exactly what the player decided to do, but he started doubting himself after his opponent played an unexpected card.
 
@@ -531,9 +521,12 @@ That's exactly what the player decided to do, but he started doubting himself af
 
 * * *
 
-That's the thinking of a man who just lost, but suppose you did agree to go down to one life and your opponent tried to cast Goblin Lackey. Would you cast Force of Will?
+<details class="reveal">
+<summary>That's the thinking of a man who just lost, but suppose you did agree to go down to one life and your opponent tried to cast Goblin Lackey. Would you cast Force of Will?</summary>
 
 <table><tbody><tr><td><p>If you don't counter <a>Goblin Lackey</a> then you're going to have to activate <a>Stalking Stones</a>, untap, activate another <a>Stalking Stones</a> and double block. That means you either have to draw another land and prey your opponent has nothing at all – no burn, no other creature this turn, no <a>Shatter</a>, no nothing – or draw a card that gets you out of it. This deck's core design doesn't have anything that will get you out of it, so your best chance of survival is to counter the Lackey. That is a strong argument for not holding back <a>Force of Will</a> at all. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 I find the next situation rather neat because it involves the interactions of two game altering effects: Endless Swarm and Choice of Damnations. There are a few things that need to be noted here. First, there is the type of situation that rapidly grows too complex to fully analyze over the board. I could attempt to consider every possibility, but that is not a realistic option for the players involved. Instead, I will reason out how I would consider the situation if I had a decent but finite chunk of time. 
 
@@ -596,37 +589,57 @@ The second thing to note is that I am fully aware that this is probably not goin
 
 > He plays Choice of Damnations and I lose 1 for Thief of Hope.  
 >  He will surely play the other right away.  
-> What's my best choice?
+> <a href="#reveal-3">What's my best choice?</a>
 
 * * *
+
+<div id="reveal-3" data-reveal="closed">
 
 <table><tbody><tr><td><p>You're going to face <a>Choice of Damnations</a> this turn and then again on your next turn, so you need to plan your response to both of them. You can pay a bunch of life for the first one but that will leave you permanents that you will lose to the second one. Your opponent is at twenty-five, but you have <a>Endless Swarm</a> going along with <a>Epic Struggle</a> so I see no need to be concerned with hitting him for damage in the interim. I see no need to pay life to keep a snake around if you're going to have to lose it next time – and with so many coming each turn, this turn's snakes are going to be surplus when he casts the second <a>Choice of Damnations</a>. Extras are nice, but they are expendable. </p>&#10;<p>The first step is, which permanents need to be kept? <a>Epic Struggle</a> is worth keeping for obvious reasons. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Is anything else? 
+</div>
+
+<details class="reveal">
+<summary>Is anything else?</summary>
 
 <table><tbody><tr><td><p><figure class="card-frame"><a><img alt="Blood Clock" src="https://i.ormos.uk/df/b0/dfb04d6cd505496fe38fe8ccdd007bc44a9532cfa6188a28afddf05b44990026.jpg"></a></figure><a>Blood Clock</a> is going to make you pay two life if you can't return a permanent to your hand, so you'll want to keep a permanent around to return to your hand. A card is better than a token in order to get you an extra snake, so that means you'll want to keep a non-token card, so if you won't have any tokens around to give away you'll have to keep a card for this purpose. Are any Snakes worth keeping? <a>Thief of Hope</a> will attack you for two if you don't keep any of them, so you'll need to keep at least one. If you keep two he can't attack at all, letting you keep both and giving you a buffer. </p>&#10;<p>If you need to get aggressive you can say three and still have all the tools you need, or say two knowing that you'll be losing two life from <a>Blood Clock</a> or <a>Thief of Hope</a>. You can also play it safe with your permanents and say four. If you say three, a <a>Horobi's Whisper</a> could cost you both tokens when you double block and then you would lose two life to <a>Blood Clock</a> while he kept the <a>Thief of Hope</a>. Other than that risk, all you're giving him is a little extra time. His unknown card isn't random due to the Top, but the odds are still against him having any particular card.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-It's time to turn things around: If you take a minimalist approach, which choice will he make?
+</details>
+
+<details class="reveal">
+<summary>It's time to turn things around: If you take a minimalist approach, which choice will he make?</summary>
 
 <table><tbody><tr><td><p><figure class="card-frame"><a><img alt="Choice of Damnations" src="https://i.ormos.uk/09/4d/094d07e4848261109419c9db5fb21899390ad63a7d0e9eddc836b8ee3ee1f075.jpg"></a></figure>From his perspective, he needs to kill you before he is overwhelmed by <a>Endless Swarm</a>. You are going to get eight Snakes per turn if he doesn't bounce the <a>Blood Clock</a>, seven if he does (but he probably isn't considering this option, and he also likely needs the <a>Blood Clock</a> to re-trigger <a>Thief of Hope</a>), or less if he throws discard into the mix. He might have some, chances are he doesn't and he can't cast it this turn if he casts both copies of <a>Choice of Damnations</a>. Right now you have twelve, which means you can swing for eleven on your next turn and eighteen on the turn after that. He can't make you lose life twice if it doesn't kill you by the end of his next turn. Right now you're at fifteen, but counting the point from the second <a>Choice of Damnations</a> you're really at fourteen and there's a good chance he can find another arcane spell to put you are at thirteen. In his best-case scenarios he can do a lot of damage, but with no graveyard you're relatively safe.</p>&#10;<p>If the number chosen is four, he can make you lose four life. At this point, you can safely say any number you can live through when he casts the second Damnation. You don't know your true life total, so you would like to assume that he can do a decent amount of damage to you with <a>Thief of Hope</a> tricks. That lets you say four again, which forces him to either say permanents or try and generate a close to perfect hand. This is no worse than if he had forced you to sacrifice all but four permanents, since you could have chosen four again and would be even better off choosing three. </p>&#10;<p>The question is, can you say five or six in this spot? If you do say six, he will almost certainly make you lose six life and hope he can draw the right cards off the top. That seems like an unnecessary risk to me as there are several ways he can get you to zero. Five is less risky, but he still has realistic outs because he can start with <a>Thief of Hope</a>. Also note that if he has the goods he would undoubtedly make you lose life from the first choice. He doesn't have a third <a>Choice of Damnations</a> in his deck (if he's playing the exact JMS listing), so I'd probably want to play it safe. Being willing to go too low seems like opening a window you don't need to open.</p>&#10;<p>If you choose four, you'll probably end up losing four life from the first <a>Choice of Damnations</a> and having four or five permanents if you say four again on the second one. That leaves you with everything vital to your success at minimal life cost, but you still paid costs that you'd like to avoid. The alternative is to say three. If he says life then this is better than saying four, so let's assume for now that he makes you go down to three permanents. At this point, casting the second <a>Choice of Damnations</a> at all seems bad for him – he can do more to you next turn, but the question assumed he would cast both. In that case, you obviously say two or three. If you say two, you lose two life from being unable to return a land but that's still only two life lost. That means you can safely say two. You lose a net of two life from <a>Blood Clock</a> but otherwise pay nothing. If he is determined to cast both copies of <a>Choice of Damnations</a> this turn the way Mark Justice used two <a>Demonic Consultation</a>s at the same time to get two <a>Dark Ritual</a>s in <a href="/en/events/2004/ptsea04/live-coverage-of-2004-pro-tour-seattle-58#1996">a famous mistake</a> at Worlds '96, the correct answer seems to me to be 'three,' then (unless he says life on the first one) 'two.' </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Let's question the assumption that he's casting both copies this turn. Suppose he will (correctly) wait if you go down to almost no permanents. Now what? 
+</details>
+
+<details class="reveal">
+<summary>Let's question the assumption that he's casting both copies this turn. Suppose he will (correctly) wait if you go down to almost no permanents. Now what?</summary>
 
 <table><tbody><tr><td><p>You say three, then he attacks for two, uses the Top and probably says go. You can then untap, return Forest, make eight Snakes, replay Forest and pass the turn. If he is smart, he'll continue to wait in the hopes of finding a second <a>Thief of Hope</a> with the Top or other similarly useful stuff. Any creature in his deck will increase the pressure on you when he plays the second <a>Choice of Damnations</a> and he's not going to take much damage here. The problem with waiting a second turn is that he will be facing down enough snakes that you'll be only two turns off of triggering <a>Epic Struggle</a>. That means he is under a ton of pressure to make you sacrifice permanents and you have a lot of life to play with. You can safely say a number like five or six if you need to at this point, and he'll have to make you sacrifice permanents. He needs a miracle off the top to come back, but it's still better than his alternative. </p>&#10;<p>The question for you then becomes whether he has a better shot making you go down to three permanents and waiting to cast the second <a>Choice of Damnations</a>, giving him more time before he runs out of cards but giving you more life points, or paying four life points and going down to four or five permanents right away, giving him a fixed clock and a fixed target. From my point of view, his likely ways to win involve a second <a>Thief of Hope</a> and he would have already cast it (and waited on the second Choice) if it were in the top two cards. The other big danger is that you'll have to face <a>Hideous Laughter</a>. If he starts splicing <a>Hideous Laughter</a>, he could lock you out of the game. For those reasons, I'd want to wrap things up quickly and would say four rather than three but I consider both valid choices. If you know both copies are coming, you should say three. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 Unless you hand your opponent more life than you should, you're going to force your opponent to come up with multiple good draws off the top of his deck in order to beat you. When players need multiple cards, you want to try and finish them off quickly and therefore I would want to force him to burn the second Choice of Damnations as soon as possible. I would therefore say four – I know that saying more than four is risky for little gain, but that saying less leads to a scenario that gives my opponent more time than I want him to have. He could make either choice here, either saying permanents and waiting or saying life and casting both, but his previous play indicates he will cast both this turn. 
 
-Here's what happened in the game:
+<a href="#reveal-7">Here's what happened in the game:</a>
 
 * * *
+
+<div id="reveal-7" data-reveal="closed">
 
 <table><tbody><tr><td><blockquote><p>The game went this way:</p>&#10;<p>I chose 9. He chose life and I went down to 6. Then he played the second. I went to 5 and chose 2 and he chose permanents. I kept my <a>Epic Struggle</a> and a Forest to pay for <a>Blood Clock</a>. He swung <a>Thief of Hope</a> at me and I dropped to 3. Then he passed and I returned a Forest to hand, dropped 8 Snakes, drew a card (<a>Kodama's Reach</a>), dropped a land and passed discarding a nonland (<a>Kodama's Reach</a>). He paid life for the Clock, drew and played <a>Sensei's Divining Top</a> and <a>Kemuri-Onna</a>. I dropped to 2 and discarded <a>Soul Warden</a>. He passed.I paid for <a>Blood Clock</a> with my Forest, dropped 7 more Snakes, drew a <a>Cloudpost</a>, re-played the Forest, attacked with 8 Snakes (the non-sickened), blocked 2 and I passed. Again he paid with life and drew a <a>Swallowing Plague</a>, targeted a Snake with X=1, returned <a>Kemuri-Onna</a> to hand and re-played it, and <a>Thief of Hope</a> ended my misery.Did I make the right choices (of damnations)?</p>&#10;<p>Later on I was thinking about this situation and I think I should have chosen 2 and 1. He would choose permanents both times (his best choice). That way I'd keep <a>Epic Struggle</a> and be at 14 life. I would then pay 2 for <a>Blood Clock</a> and put 7 Snakes. He couldn't kill me the next two turns. I lost because I made the wrong choice.</p>&#10;</blockquote>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</div>
+
 * * *
 
-A final note: Is there any evidence that your opponent may have messed this game up?
+<details class="reveal">
+<summary>A final note: Is there any evidence that your opponent may have messed this game up?</summary>
 
 <table><tbody><tr><td><p>I believe that there is, although it is possible that his mana requirements and the need to shuffle in order to see more cards with the Top have combined to force his hand. By revealing the existence of the second <a>Choice of Damnations</a>, he is giving you a ton of information and committing himself to a course of action when neither action is required. I would much prefer in his spot to cast the first Choice and hope that you choose a number that is too high, allowing him to then force you into the type of disaster that occurred in the game when the Epic player picked nine. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 That's it for this week, and for this year! Have a fun break and at least one happy holiday, and we'll see you in January with new content. In the meantime, have fun on the message boards. 
 

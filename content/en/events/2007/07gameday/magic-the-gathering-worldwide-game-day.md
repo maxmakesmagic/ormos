@@ -58,20 +58,12 @@ archive_source:
   captured_at: '2013-06-05 17:19:34+00'
   template: aspx
   sha256: 803b90c4c09279112c781eb6a7c6767ed5b25ee5dd859add7a1151197f217786
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - North America
-  - Latin America
-  - Europe
-  - Asia Pacific/Australia/New Zealand
-  occurrences: 4
+render_recovery: []
 ---
-**CHOOSE YOUR REGION:** **North America** | **Latin America** | **Europe** | **Asia Pacific/Australia/New Zealand**  
+**CHOOSE YOUR REGION:** **<a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4">North America</a>** | **<a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4">Latin America</a>** | **<a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4">Europe</a>** | **<a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3">Asia Pacific/Australia/New Zealand</a>**
   
+
+<div id="reveal-div1" data-reveal="open">
 
 ![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
 
@@ -127,8 +119,12 @@ Players attending **Magic** Game Day in North America can enter a sweepstakes to
 
 Participate in the **Magic** Game Day Scavenger Hunt at North America locations to win a cool **Magic**-themed backpack. [Click here](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday-hunt) for more information and official rules.
 
+</div>
+
   
  
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
 
@@ -172,10 +168,14 @@ The 1st Annual **Magic** Game Day takes place on July 14, 2007 at many locations
 
 ### Prizes
 
-Participants will receive a special commemorative foil card of Reya Dawnbringer, while supplies last. Additional prizes may be awarded at the discretion of the event organizers and vary by location. 
+Participants will receive a special commemorative foil card of Reya Dawnbringer, while supplies last. Additional prizes may be awarded at the discretion of the event organizers and vary by location.
+
+</div>
 
   
  
+
+<div id="reveal-div3" data-reveal="closed">
 
 ![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
 
@@ -232,8 +232,12 @@ Starting at **Magic** Game Day, every player will receive a participation card. 
 
 For more information about the Summer of **Magic**, [click here](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07summerofmagic-eu).
 
+</div>
+
   
  
+
+<div id="reveal-div4" data-reveal="closed">
 
 ![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
 
@@ -281,3 +285,5 @@ Participants will receive a special commemorative foil card of Reya Dawnbringer,
  
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>What is the DCI?</h3>&#10;      <p>The DCI is the worldwide organization that handles tournaments and organized play for Wizards of the Coast and Avalon Hill games. If you are not already a DCI member, you can get more information about the various programs of the DCI <a href="/en/articles/event-coverage/2002/12-29-dci-homepage">here</a>.</p>&#10;      <p>Getting a DCI membership is free and easy. You can participate in any DCI Sanctioned event (such as <b>Magic</b> Game Day) and get a DCI number there. </p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+</div>

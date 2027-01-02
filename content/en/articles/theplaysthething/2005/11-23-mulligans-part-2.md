@@ -283,15 +283,6 @@ render_recovery:
   labels:
   - Scrubland
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Would you keep this hand?
-  - How about this one?
-  - 'Now how about this hand, from a Ravnica draft:'
-  occurrences: 8
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Engineered_Plague')
@@ -1141,30 +1132,42 @@ Let's look at a few sample hands from this deck. One of the biggest advantages o
 ![](https://i.ormos.uk/a9/de/a9de7e27554fa5b00c46e1aed876653964d3e1d46a6186910a7e826cbf4f5713.jpg)  
 *Nantuko Shade, Nantuko Shade, Dark Confidant, Sinkhole, Tainted Field, Scrubland, Swamp*
 
-Would you keep this hand?
+<details class="reveal">
+<summary>Would you keep this hand?</summary>
 
 <table><tbody><tr><td><p>A good mix of land and spells, good things to do on turns two, three and four. This hand is a keeper.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 ![](https://i.ormos.uk/c1/1f/c11fad062e51548375053fef12b30410cd337fa797f109fdea4893f7753c35df.jpg)  
 *Engineered Plague, Duress, Dark Ritual, Hymn to Tourach, Vindicate, Wasteland, Wasteland*
 
-Would you keep this hand?
+<details class="reveal">
+<summary>Would you keep this hand?</summary>
 
 <table><tbody><tr><td><p>If you had a Swamp you would have a strong hand but you won't be casting any spells if one doesn't show up. Even if playing <a>Wasteland</a>s will postpone the disaster, you can't take that risk. I would mulligan this one. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 ![](https://i.ormos.uk/e3/78/e37885808b1649fcbf670960d0c24caa8bcdfd7064d702e3924dc1b9234f5daa.jpg)  
 *Scrubland, Dark Ritual, Dark Ritual, Dark Confidant, Dark Confidant, Nantuko Shade, Duress*
 
-How about this one?
+<details class="reveal">
+<summary>How about this one?</summary>
 
 <table><tbody><tr><td><p>You only have one land, but you have plenty of mana. Your plan is to open <a>Dark Ritual</a>, <a>Dark Ritual</a>, <a>Duress</a>, <a>Dark Confidant</a> and <a>Dark Confidant</a>. That gives you three cards every turn and four points of pressure along with the disruption from <a>Duress</a>. Even without a second land this is an excellent hand. I would definitely keep it. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 ![](https://i.ormos.uk/22/ab/22abe1f233c332a2a03f4e0704bef9af8a0182c3b86d325a63495ba307136636.jpg)  
 *Swamp, Dark Ritual, Hypnotic Specter, Hymn to Tourach, Hymn to Tourach, Cursed Scroll, Gerrard's Verdict*
 
-Would you keep this hand?
+<details class="reveal">
+<summary>Would you keep this hand?</summary>
 
 <table><tbody><tr><td><p>&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/b4/c0/b4c068c298f1eb0fd33997a1326a6ca1a7b432c613efbdc769186157f3a69939.gif"><br><i>Bringing dread to opponents since 1993</i></td></tr></tbody></table><a>Dark Ritual</a> and <a>Hypnotic Specter</a> is the most famous turn one play in <b>Magic</b> that doesn't involve Vintage cards. You've put your opponent to the test: If they don't have a solution on the spot you're going to start taking cards out of their hand at random. You could take out their land drops or the removal spell they were planning to use to deal with the Specter – few things are more nerve wracking than having to prey that they don't nail your <a>Wrath of God</a> or lands long enough to get four mana onto the table. Even if they do stabilize later, they're often down multiple cards. This is the first turn you want, and a second turn <a>Hymn to Tourach</a> is a great follow up. The problem with this hand is that you don't have a second land. If your opponent has one of the more common solutions to this problem like <a>Swords to Plowshares</a>, <a>Lightning Bolt</a> or <a>Force of Will</a> then you're going to be deep in a hole without a quick second land. In my mind you still have to gamble. You can win games with first turn <a>Hypnotic Specter</a> even if you have to wait for your second land and it's rather hard to lose with this hand if you draw a Swamp. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 After writing that, I drew the top two cards with the 'Draw a Card' button: Two Swamps. The hand is now a monster, clearing the opponent's entire hand and then mopping up the ground with Cursed Scroll. I feel good, because I know I made a good decision. 
 
@@ -1174,14 +1177,18 @@ Never look.
 
 If you decide to take a mulligan, resist the temptation to find out what would have happened. Shuffle the top of your library away and never look back. That lets you analyze and learn from your decision later without being distracted by what was on top of your library. I've known players who end up keeping or throwing away hands because of what was on top of their libraries after previous mulligans; some of them didn't realize that was why they were doing it, but even when it is unconscious it is hard not to let such things get to you. Almost no one looks when they throw back an automatic mulligan; when you throw back one that was a difficult decision resist the temptation. Do make a mental note of what your hand was, and do talk it over with your friends (and when he's friendly, your opponent) after the match. Analyzing your decisions objectively is the best way to get better.
 
-Now how about this hand, from a *Ravnica* draft:
+<a href="#reveal-hand5">Now how about this hand, from a *Ravnica* draft</a>:
 
 ![](https://i.ormos.uk/f7/a1/f7a1bb95c49119eb1afb40574cab2ec7892fa233072e0bdc3ed899ebc55bbdb6.jpg)  
 *Forest, Forest, Civic Wayfinder, Gaze of the Gorgon, Golgari Brownscale, Golgari Rotwurm, Strands of Undeath*
 
   
 
+<div id="reveal-hand5" data-reveal="closed">
+
 <table><tbody><tr><td><p>Here's how I go about thinking about a hand like this. This is a hand with one missing piece. If I draw any third land then I will be able to get the mana I need to cast <a>Civic Wayfinder</a> and go get a Swamp. That buys me two more turns in which to draw the fifth mana to cast <a>Golgari Rotwurm</a>. Even if you miss you still have four mana and both colors. The risk is that you miss that third land drop and as a result are unable to cast any spells at all, but the upside is a wonderful hand. This is when I ask myself the question: Am I playing first or drawing first?</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</div>
 
 ### Playing First versus Drawing First
 
@@ -1278,9 +1285,12 @@ You are playing Geoffrey Siron's deck from the top eight of [Pro Tour: London](/
 ![](https://i.ormos.uk/95/de/95deeb9dfbf712dd6e630a832d9da29918f5085d6036c3a7118b8730e561f10e.jpg)  
 Akki Underling, Frostling, Sokenzan Spellblade, Undying Flames, Plains, Plains, Captive Flame
 
-Would you keep this hand?
+<details class="reveal">
+<summary>Would you keep this hand?</summary>
 
 <table><tbody><tr><td><p>If I don't draw a Mountain quickly, I'm dead. Even if I do, the hand is nothing special. Going first, you've already missed out on playing the turn one <a>Frostling</a> and I only have a one in three shot at that. Even if I do peel the Mountain off the top I'm not that happy. I can't keep this hand. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 Now let's move into the modern era: This is using Scott Wills' draft deck from [his last Limited Information column](/en/articles/limitedinformation/2005/11-15-attack-of-the-flying-wurms).
 
@@ -1342,16 +1352,22 @@ Now let's move into the modern era: This is using Scott Wills' draft deck from [
 ![](https://i.ormos.uk/0d/3d/0d3d279efd813fae533d4e33686a8cbd14623a59439c55d892fc61a71ffd9869.jpg)  
 *Forest, Forest, Forest, Selesnya Signet, Seeds of Strength, Gaze of the Gorgon, Golgari Rotwurm*
 
-Would you keep this hand?
+<details class="reveal">
+<summary>Would you keep this hand?</summary>
 
 <table><tbody><tr><td><p>Four mana sources isn't bad, the problem is that this is two tricks and a creature I can't cast without drawing a black source. I have a decent number of those and if I draw any creature I can cast then the hand becomes good. This should work out fine, I can keep it.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 ![](https://i.ormos.uk/ec/9d/ec9d35b257ffac418c0a6c0c6cee87a728325803f318e8f27e8ba90e62039a8a.jpg)  
 *Siege Wurm, Swamp, Golgari Signet, Pollenbright Wings, Forest, Plains, Gaze of the Gorgon*
 
-Would you keep this hand?
+<details class="reveal">
+<summary>Would you keep this hand?</summary>
 
 <table><tbody><tr><td><p>That's a great long term hand but its short term is non-existent aside from a second turn Signet. It's hard for the hand not to either let me cast <a>Siege Wurm</a> or give me other creatures worth casting and I have all three colors of mana. However, this is the second out of three test draws (the other one wasn't interesting) with this same problem. Is this deck creature light? Looking back at the article, it is clear that it is. Given that I'm running eleven creatures, two of which are <a>Elves of Deep Shadow</a> and two of which cost six and seven mana respectively I certainly can't be complaining about a draw like this one. It's an important point: the better you know your deck, the better you know what expectations are reasonable. For other decks this hand <i>might</i> be a mulligan, but for this deck it's going to be a pretty typical hand. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 That expectation game is crucial. You need to know what you have a 'right to expect' out of your deck. If your expectations are too high, you'll end up throwing a ton of hands back. There are decks where aggressive mulligans are part of their strategy – for example, there was a deck based around Hermit Druid that would throw away any hand that couldn't put one on the table by turn two. In the extreme, there was a deck I built during the brief time Yawgmoth's Bargain was legal that would mulligan any hand that couldn't outright kill the opponent on turn one. Generally these decks don't care about a mulligan that much because they don't plan to be around long enough for the missing card to matter: They either do their thing or they don't. If they don't pull it off they lose, if they do pull it off they tend to win. Most decks don't work that way, and you'll need to adjust your mulligans accordingly. It's just one more reason that, even though many players take them for granted, how well you make your mulligan decisions will make a significant difference in your results. 
 

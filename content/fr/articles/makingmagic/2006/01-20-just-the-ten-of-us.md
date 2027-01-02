@@ -213,13 +213,6 @@ render_recovery:
   labels:
   - Dimir Guildmage
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - cliquiez ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mirari')
@@ -337,9 +330,13 @@ Les artefacts de guilde ont été conçu pour qu'ils aient une capacité de base
 
 Enfin, nous arrivons au cycle de dix cartes principal de *Ravnica*, les ghildmages. En dehors des cycles de cartes identiques, les ghildmages ont la construction la plus parallèle. Voilà ce que doit faire chaque ghildmage. D'abord, il doit coûter deux (exactement) manas hybrides des couleurs appropriées. Deuxièmement, c'est une 2/2. Troisièmement, la créature a exactement deux capacités activées de coût identique, excepté que l'une utilise la première couleur et l'autre, la deuxième. Quatrièmement, les deux capacités doivent capturer l'essence de la guilde. Et enfin, ces deux capacités doivent avoir un lien esthétique.
 
-Cette dernière condition peut être obtenue de différentes manières. D'abord, les deux capacités peuvent avoir une utilité commune. Le Selesnya Guildmage est un bon exemple – il crée des créatures et il accorde à toutes vos créatures +1/+1, ce qui renforce leur fonction. Ensuite, les deux capacités peuvent fonctionner sur deux aspects similaires du jeu. Le Dimir Guildmage est un excellent exemple de cette catégorie – piocher une carte et forcer une défausse ont un même objectif utilisant deux moyens différents. Autrement, les deux capacités peuvent fonctionner en parallèle. Malheureusement, aucun des ghildmages de *Ravnica* ne fait ce que je vous raconte. Pourtant, j'aurai bien voulu vous donner un exemple. Oh, oui, j'oubliais que je peux invoquer la puissance de la carte en avant-première. Ô puissants dieux de l'avant-première, faites apparaître une carte qui puisse me servir d'exemple pour éduquer mes lecteurs. (Les dieux de l'avant-première ont beau être très puissants, il faut encore que vous cliquiez ici pour voir la carte en avant-première.)
+Cette dernière condition peut être obtenue de différentes manières. D'abord, les deux capacités peuvent avoir une utilité commune. Le Selesnya Guildmage est un bon exemple – il crée des créatures et il accorde à toutes vos créatures +1/+1, ce qui renforce leur fonction. Ensuite, les deux capacités peuvent fonctionner sur deux aspects similaires du jeu. Le Dimir Guildmage est un excellent exemple de cette catégorie – piocher une carte et forcer une défausse ont un même objectif utilisant deux moyens différents. Autrement, les deux capacités peuvent fonctionner en parallèle. Malheureusement, aucun des ghildmages de *Ravnica* ne fait ce que je vous raconte. Pourtant, j'aurai bien voulu vous donner un exemple. Oh, oui, j'oubliais que je peux invoquer la puissance de la carte en avant-première. Ô puissants dieux de l'avant-première, faites apparaître une carte qui puisse me servir d'exemple pour éduquer mes lecteurs. (Les dieux de l'avant-première ont beau être très puissants, il faut encore que vous <a href="#reveal-1">cliquiez ici</a> pour voir la carte en avant-première.)
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/4b/7b/4b7ba426c450c33278269d1b87fb7dbaf252a05524a3a9e4b9a310653bd42395.jpg)
+
+</div>
 
 Si ce bonhomme ne vous impressionne pas, je vous recommande d'éviter de jouer Izzet parce que les fans d'Izzet sont probablement en train de danser la gigue. C'est ce que je suis en train de faire. (Je suis un fan d'Izzet. Qui l'eut cru ? Bonjour, bienvenue dans ma colonne.)
 

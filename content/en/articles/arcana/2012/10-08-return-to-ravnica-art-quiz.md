@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2022-07-02 13:39:42+00'
   template: drupal
   sha256: 2ae676b5ad192f9e6e306bb2ae8aae020b930beb7a07f498f67fba70687e5ea7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -82,34 +77,54 @@ Now that *Return to Ravnica* is on shelves, it's time to see if you can recogniz
 
 </div>
 
-<table><tbody><tr><td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_1.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_2.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_3.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_4.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_5.jpg"></a>&#10;					</td>&#10;				</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td></tr></tbody></table>
+<table><tbody><tr><td>&#10;						<a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5"><img alt="Click to see!" src="https://i.ormos.uk/38/1a/381ae6b174bbf72127ad2bf8b75c3d8c7b68fd9f20d133f93fd02d72b876c73b.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5"><img alt="Click to see!" src="https://i.ormos.uk/0b/ab/0babc19e65c286440a7d3281c6ee18f5a392b6de934c0fb719146204ea3452f1.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5"><img alt="Click to see!" src="https://i.ormos.uk/be/c2/bec2d938f691dc0c3d710c7bd23657f3417171d58d5f3b8cc019729eb5d4d93c.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5"><img alt="Click to see!" src="https://i.ormos.uk/dc/9f/dc9fc39b61c30cdf601b43648d734b5c70dd3e289db3082fffebf046bf6c9812.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4"><img alt="Click to see!" src="https://i.ormos.uk/30/2e/302eae72fb001100d7f1cde13484da5bbd510c9bd1fe39c3e9e02ef495a68e80.jpg"></a>&#10;					</td>&#10;				</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td></tr></tbody></table>
 
-![Growing Ranks](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_growingranks.jpg)
+<div id="reveal-div1" data-reveal="closed">
+
+![Growing Ranks](https://i.ormos.uk/02/b1/02b111ea295eabd0744a5ff1e0a57aa67f308b1822309a98eeb8fba583e85fea.jpg)
 
 [Growing Ranks](https://web.archive.org/web/20121008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Growing+Ranks) | Art by [Seb McKinnon](https://web.archive.org/web/20121008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Seb%20McKinnon%22%5D)
 
 ![Growing Ranks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Growing+Ranks)
 
-![Hussar Patrol](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_hussarpatrol.jpg)
+</div>
+
+<div id="reveal-div2" data-reveal="open">
+
+![Hussar Patrol](https://i.ormos.uk/0f/2d/0f2dd3041d4e1d0bd460a5b610c623776b67bb5658acd7acf28adaf3ee28b2c5.jpg)
 
 [Hussar Patrol](https://web.archive.org/web/20121008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hussar+Patrol) | Art by [Seb McKinnon](https://web.archive.org/web/20121008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Seb%20McKinnon%22%5D)
 
 ![Hussar Patrol](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hussar+Patrol)
 
-![Destroy the Evidence](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_destroytheevidence.jpg)
+</div>
+
+<div id="reveal-div3" data-reveal="open">
+
+![Destroy the Evidence](https://i.ormos.uk/6f/06/6f06c185928fcb01a8c6baf1a5291ab05f5892635fd3f6f3e6729342b9567970.jpg)
 
 [Destroy the Evidence](https://web.archive.org/web/20121008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destroy+the+Evidence) | Art by [Clint Cearley](https://web.archive.org/web/20121008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Clint%20Cearley%22%5D)
 
 ![Destroy the Evidence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Destroy+the+Evidence)
 
-![Chaos Imps](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_chaosimps.jpg)
+</div>
+
+<div id="reveal-div4" data-reveal="open">
+
+![Chaos Imps](https://i.ormos.uk/16/df/16dfb24a6e228cb0d988f534230fef3dffc737c031f2084d36f37a694c8e100b.jpg)
 
 [Chaos Imps](https://web.archive.org/web/20121008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Imps) | Art by [Tyler Jacobson](https://web.archive.org/web/20121008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Tyler%20Jacobson%22%5D)
 
 ![Chaos Imps](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chaos+Imps)
 
-![Seller of Songbirds](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1076_sellerofsongbirds.jpg)
+</div>
+
+<div id="reveal-div5" data-reveal="open">
+
+![Seller of Songbirds](https://i.ormos.uk/24/7f/247f6d350991f01ecc3550a9bfbbe457155b193f5dcca585c35a620d00f640da.jpg)
 
 [Seller of Songbirds](https://web.archive.org/web/20121008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seller+of+Songbirds) | Art by [Christopher Moeller](https://web.archive.org/web/20121008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Christopher%20Moeller%22%5D)
 
 ![Seller of Songbirds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seller+of+Songbirds)
+
+</div>

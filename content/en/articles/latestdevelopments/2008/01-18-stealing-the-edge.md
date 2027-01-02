@@ -99,13 +99,6 @@ archive_source:
   template: classic_asp
   sha256: 1629e37f5e7b1b068cbc9c28e8952200c676da51b1afa92fdf43a45b72234313
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - this
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Dragonstorm')
@@ -282,11 +275,12 @@ If you were a powerful planeswalker in a magical duel, and you could summon any 
 
 </div>
 
-To sum it up, I'd want a Rogue exactly like this:
-
-  
+<details class="reveal">
+<summary>To sum it up, I'd want a Rogue exactly like this:</summary>
 
 ![Grimoire Thief](https://i.ormos.uk/67/6b/676b89dd172b35e48f789cee4c8c28caa8d8519345e376914b4e85df3fed9b25.jpg)
+
+</details>
 
 ### Piece by Piece
 

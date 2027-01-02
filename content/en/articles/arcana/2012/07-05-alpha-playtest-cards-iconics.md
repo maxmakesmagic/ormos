@@ -64,13 +64,6 @@ render_recovery:
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to see the playtest version
-  occurrences: 5
 ---
 <div class="drop-cap">
 
@@ -92,20 +85,20 @@ That doesn't count the times [Mark Rosewater](/en/articles/feature/2010/03-08-ra
 
 Today, we're going to look at iconic **Magic** cards (a couple of which are in ***Magic** 2013*) and then show the original version. Don't be confused by the mana costs; during playtesting, "4RR" would mean that a card cost a total of four mana, of which two had to be red.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="190552" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=190552&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <a>Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div id="hidden1">&#10;        <div>&#10;          <img src="https://i.ormos.uk/4e/9b/4e9b5167a635b80386375f412b4cd8c3858d34e2f93ed3551b25a0450bd42f7a.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="190552" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=190552&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <a href="#hidden1">Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="hidden1">&#10;        <div>&#10;          <img src="https://i.ormos.uk/4e/9b/4e9b5167a635b80386375f412b4cd8c3858d34e2f93ed3551b25a0450bd42f7a.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6b/e1/6be1b6ac954ed22a11ce8bb95a17dbf5461c759ea6086aab96452e1e38c0840f.jpg">&#10;      </div>&#10;      <a>Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div id="hidden2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/70/60/70605dc669c8a17ae00f7657646900dd603d5b4ae594889bfd29293273bab205.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6b/e1/6be1b6ac954ed22a11ce8bb95a17dbf5461c759ea6086aab96452e1e38c0840f.jpg">&#10;      </div>&#10;      <a href="#hidden2">Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="hidden2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/70/60/70605dc669c8a17ae00f7657646900dd603d5b4ae594889bfd29293273bab205.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="129586" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=129586&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <a>Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div id="hidden3">&#10;        <div>&#10;          <img src="https://i.ormos.uk/28/bc/28bc1dd402463f1f82c10a26bf09b256ee304452ca1be60804ab732dd57e00d1.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="129586" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=129586&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <a href="#hidden3">Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="hidden3">&#10;        <div>&#10;          <img src="https://i.ormos.uk/28/bc/28bc1dd402463f1f82c10a26bf09b256ee304452ca1be60804ab732dd57e00d1.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/m13/us5et83jpv_en.jpg">&#10;      </div>&#10;      <a>Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div id="hidden4">&#10;        <div>&#10;          <img src="https://i.ormos.uk/bf/12/bf126ccf59befbd25cc2e5c28019232d6f050170f0ba6edc220dcdea93ba36ae.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/tcg/products/m13/us5et83jpv_en.jpg">&#10;      </div>&#10;      <a href="#hidden4">Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="hidden4">&#10;        <div>&#10;          <img src="https://i.ormos.uk/bf/12/bf126ccf59befbd25cc2e5c28019232d6f050170f0ba6edc220dcdea93ba36ae.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="205227" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=205227&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <a>Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div id="hidden5">&#10;        <div>&#10;          <img src="https://i.ormos.uk/b7/cf/b7cf07af062b7c120ba4fe41b98637b1f698abba7a3641432d2a9dc52d696b68.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="205227" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=205227&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <a href="#hidden5">Click here to see the playtest version</a>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="hidden5">&#10;        <div>&#10;          <img src="https://i.ormos.uk/b7/cf/b7cf07af062b7c120ba4fe41b98637b1f698abba7a3641432d2a9dc52d696b68.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

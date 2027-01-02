@@ -202,13 +202,6 @@ render_recovery:
   - Moan of the Unhallowed
   - Parallel Lives
   occurrences: 225
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Deathrite Shaman
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -222,9 +215,12 @@ Today's card is nowhere near as obvious. It's a jack-of-all-trades with plenty o
 
 Are you up to the challenge?
 
-Presenting: Deathrite Shaman
+<details class="reveal">
+<summary>Presenting: Deathrite Shaman</summary>
 
-![Deathrite Shaman](https://i.ormos.uk/87/9d/879d936fe5ef12c12971ac357557ca4921cf54b6e40ab31363c819931d5a2bb4.jpg "Deathrite Shaman") 
+![Deathrite Shaman](https://i.ormos.uk/87/9d/879d936fe5ef12c12971ac357557ca4921cf54b6e40ab31363c819931d5a2bb4.jpg "Deathrite Shaman")
+
+</details>
 
   
  

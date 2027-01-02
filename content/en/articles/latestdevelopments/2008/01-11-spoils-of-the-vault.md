@@ -238,13 +238,6 @@ render_recovery:
   labels:
   - Imperious Perfect
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Spellstutter_Sprite')
@@ -609,9 +602,12 @@ Mike Turian, a strong champion for the fast fun gameplay of aggressive creature 
 
 > "2: CARDNAME becomes a 1/1 creature"
 
-to become this, the final version in *Morningtide*. Just click here:
+<details class="reveal">
+<summary>to become this, the final version in <em>Morningtide</em>. Just click here:</summary>
 
 ![Mutavault](https://i.ormos.uk/e0/d7/e0d70494353d676d355d236fe3bcc138501ed432b5268a21f900cb8ce9dac56e.jpg)
+
+</details>
 
 Now think again about pumping it up with Mad Auntie, except that now that the land only costs 1 mana to animate, you can easily animate two of them at once. And now that it starts as a printed 2/2, Mad Auntie would make each of the Mutavaults 3/3s. And since they still have all creature types while they're awake, whichever 3/3 Goblin land your opponent blocks, Mad Auntie can just regenerate it. Not a bad 8 power regenerating army for just having one creature out.
 

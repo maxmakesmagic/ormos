@@ -93,13 +93,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 27
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Red_elemental_blast','1e')
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -732,7 +725,8 @@ I will ask one question for each **Magic** set that's been released to date. Bec
 
 What Alpha card was considered misprinted back in 1993 yet was later errattaed back to its Alpha functionality?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Red Elemental Blast.
 
@@ -740,11 +734,14 @@ Red Elemental Blast.
 
 The original card was an interrupt but was mistakenly printed with the card type instant. It later become an instant when *Sixth Edition* rules eradicated the interrupt card type.
 
+</details>
+
 ### Question #2 (*Arabian Nights*)
 
 The original *Arabian Nights* Aladdin's Lamp had two of what?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Colorless mana circles in its cost.
 
@@ -752,11 +749,14 @@ Colorless mana circles in its cost.
 
 At the time, the colorless mana bubble was too small to hold a ten (modern layouts have since solved this problem) so they put two five-cost mana bubbles instead. And yes, this caused a lot of confusion back in the day, mostly because people thought the extra five was a typo.
 
+</details>
+
 ### Question #3 (*Antiquities*)
 
 How many cards in *Antiquities* do not have the word "artifact" or "artifacts" appear anywhere on the card?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Three: Strip Mine, Urza's Mine, and Urza's Tower.
 
@@ -766,11 +766,14 @@ If you think sets are heavily themed now, check out the dedication Antiquities h
 
 ![Urza's Power Plant](https://i.ormos.uk/a7/fd/a7fdf5a95343e6f9bf88f17197430f4d98c06c9a173fc3ad3191c299e8e0b025.jpg)
 
+</details>
+
 ### Question #4 (*Legends*)
 
 What ability appears for the first time in **Magic** in *Legends* on one creature, yet there are two other cards in the set that neutralize the ability?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Plainswalk.
 
@@ -784,11 +787,14 @@ And this is counting a *Portal Three Kingdoms* card and an *Unhinged* card with 
 
 <table><tbody><tr><td><figure class="card-frame" data-border="silver"><a><img alt="Greater Morphling" src="https://i.ormos.uk/44/2c/442c37b287ee1bc5581c82fadca99c769367b6c3abca7194c518fec9ecc96579.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Illusionary Presence" src="https://i.ormos.uk/a9/a6/a9a6b4717d4fcb87c17f646b3c8d7db2e8d9fbda2877305bb1aa54904afe384f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question #5 (*The Dark*)
 
 This set includes one of only two cards in existence where the same person designed the card, named the card, wrote the flavor text, and illustrated the card. What is it?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Elves of Deep Shadow
 
@@ -796,15 +802,18 @@ Elves of Deep Shadow
 
 Jesper Myrfors was the lead designer for *The Dark* as well as being the art director of **Magic** at the time. The other card?
 
-<figure class="card-frame" data-border="silver"><a><img alt="LOOK AT ME, I'M THE DCI" src="http://www.wizards.com/global/images/magic/general/LOOK_AT_ME_IM_THE_DCI.jpg"></a></figure>
+<figure class="card-frame" data-border="silver"><a><img alt="LOOK AT ME, I'M THE DCI" src="https://i.ormos.uk/0b/8b/0b8baeb525dcfd37e146194041300e81cfecf57200fcb729af764bbe8470c9f7.jpg"></a></figure>
 
 Okay, that's the last trivia question where I invoke myself in the answer. (Well, at least in Part I.)
+
+</details>
 
 ### Question #6 (*Fallen Empires*)
 
 How many cards in *Fallen Empires* either naturally have flying or have the ability to grant a creature flying?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Two. Kites and Knights (aka Goblin Kites and Vodalian Knights).
 
@@ -816,11 +825,14 @@ The only creature to have the ability doesn't even have it outright. It needs to
 
 You see, it is powerless against an activated Knights or a creature who's been tossed in the air by the Kites.
 
+</details>
+
 ### Question #7 (*Ice Age*)
 
 There were five different *Ice Age* booster pack images, one of which pictured a creature in the art that isn't the creature represented by the card it comes from. What is the card?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Karplusan Yeti.
 
@@ -828,11 +840,14 @@ Karplusan Yeti.
 
 Look in the background. See that creature behind the couple. That's the Yeti. Somehow he wasn't good enough to make the flow wrap.
 
+</details>
+
 ### Question #8 (*Homelands*)
 
 Who are the planeswalker lovers of the *Homelands* story? (Hint: Both their names appear in card titles in the set.)
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Serra (yes, of Angel fame) and Feroz.
 
@@ -848,11 +863,14 @@ Can you tell who got more of the limelight? It's also interesting to note that "
 
 This isn't as unconnected as it seems, as Richard Garfield got the name Serra from the word "serrated" as he was trying to evoke a sense of toughness for the angel.
 
+</details>
+
 ### Question #9 (*Alliances*)
 
 What *Alliances* card was nicknamed "Good Buddy"?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Lord of Tresserhorn.
 
@@ -860,11 +878,14 @@ Lord of Tresserhorn.
 
 For those that might not know the expression. A way to say goodbye in CB slang (CBs were a type of radio used by truckers back in the 70s) was "10-4, good buddy." "10-4" was a way to say "okay" that you heard the other speaker. "Good buddy," at the time, was a term for a friend. The card was actually designed as a 9/4 but the development team (my first as a fresh young developer) changed it to 10/4 because we specifically thought it would be funny to refer to him as Good Buddy.
 
+</details>
+
 ### Question #10 (*Mirage*)
 
 Waiting in the Weeds had the creature type of its tokens changed when the art came back showing different creatures in the art than were referenced in the rules text. What creature type was supposed to be premiered in **Magic** on this card?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Squirrels.
 
@@ -876,11 +897,14 @@ Called Unseen Wildlife in design, the card was given the following art descripti
 
 The art director at the time didn't understand that having the creature represented in the art would functionally change what the card did and thus didn't have the artist change it. Squirrels would have to wait for another day. For the full squirrel story, check out my column on the subject, [Squirrel Of My Dreams](/en/articles/makingmagic/2002/07-22-squirrel-of-my-dreams).
 
+</details>
+
 ### Question #11 (*Visions*)
 
 What staple design convention started in *Visions* (on four cards)?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Creatures with "comes-into-play" effects.
 
@@ -890,27 +914,36 @@ While there were creatures that had effects that happen when they came into play
 
 If you ever want to win a **Magic**-themed bet, by the way, ask someone to name all the "comes-into-play" creatures in *Visions*. Man-o'-War, Nekrataal, and Uktabi Orangutan are a famous trio. Everyone seems to forget poor Knight of the Mists.
 
+</details>
+
 ### Question #12 (*Portal*)
 
 What was blocking called in *Portal*?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Intercepting. It was thought at the time that it was an easier word to help beginners grasp the concept. It became quickly apparent, though, that having different terms for basic actions really got in the way of a smooth transition from the introductory game to the real one. The term was changed back for *Portal Second Age*.
+
+</details>
 
 ### Question #13 (*Weatherlight*)
 
 *Weatherlight*'s name was what first for a **Magic** expansion?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 It was the first **Magic** expansion name that was not an English word. (Okay, it was a made-up compound word of two English words.) The reason the decision was made was that this was the starting point of the *Weatherlight* Saga and it was decided that the name should reflect the big push towards story. For a lot more on this topic join me next week.
+
+</details>
 
 ### Question #14 (*Tempest*)
 
 *Tempest*'s Dirtcowl Wurm is a famous first. What was it the first card to ever do?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Be a Prerelease card.
 
@@ -918,11 +951,14 @@ Be a Prerelease card.
 
 While Prereleases started in full force during *Mirage* block (*Ice Age*, *Homelands*, and *Alliances* each had one Prerelease), it wasn't until *Tempest* that the idea of a Prerelease card was introduced.
 
+</details>
+
 ### Question #15 (*Stronghold*)
 
 For the first time ever during *Stronghold*, the flavor text of one card got carried over onto the flavor text of a second card. (One word—"Charge!"—was repeated between the two pieces of flavor text.) What were the two cards?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Awakening and Primal Rage.
 
@@ -930,31 +966,40 @@ Awakening and Primal Rage.
 
 The scene showed Eladamri leading his people on an attack on Volrath's Stronghold. It didn't end well.
 
+</details>
+
 ### Question #16 (*Exodus*)
 
 What did the *Exodus* expansion symbol do that had never been done before?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 It came in three colors denoting rarity. *Exodus* was also the beginning of collector numbers. These steps were taken by the brand team at the time to make collecting the cards easier.
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Carnophage" src="https://i.ormos.uk/68/b1/68b1b9b5275f2fb6bb0a77f370ce64811c9798ae54f3d97ae7375e602db6c917.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Dauthi Warlord" src="https://i.ormos.uk/ab/9e/ab9ed60fec5d9ae3278ce5b2b2ea0a7409d33ba88c575165bc9805f9e80a77a0.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Entropic Specter" src="https://i.ormos.uk/59/90/59907812aee0d6096e07eb25f4050c1f0d8777a25ab762833af94935c2fa18d6.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question #17 (*Portal Second Age*)
 
 What real-world item appears in numerous *Portal Second Age* illustrations but never in the art of another **Magic** expansion?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Guns. Rifles to be exact. It was decided after this product that firearms were a poor fit for the **Magic** multiverse, and they've never returned. (Yes, Urza block did feature mechs—same creative team for both sets, by the way.)
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Prowling Nightstalker" src="https://i.ormos.uk/b1/1d/b11d6bdd4b11eeaeca084a93375a652fbc6232d23d14bb8345dc1a33d14b8008.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Bloodcurdling Scream" src="https://i.ormos.uk/f6/23/f623759197780877727cd1f08fb300566d078cdb0e95c90d31cb57c1e303d446.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question #18 (*Unglued*)
 
 What is the converted mana cost of B.F.M. (Big Furry Monster)?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Fifteen.
 
@@ -962,11 +1007,14 @@ Fifteen.
 
 Why fifteen? Because that's how many black mana symbols could fit on the right side of the card. I thought it would be cooler to have the name on one half and the mana cost on the other. One other bit of trivia about the card. In design, the card was a 100/100. Bill Rose, then the Head Designer, forced me, as lead designer of *Unglued*, to change it to a 99/99 to save the specialness of a three-digit power / toughness. No, really. We haven't yet found the right place to use it.
 
+</details>
+
 ### Question #19 (*Urza's Saga*)
 
 In *Urza's Saga*, R&D tried to repeat a popular old card but was unable to find a workable template (or workable rules; you say potato, I say potahto). Because this happened last-minute during templating, we were forced to create a new design that matched the existing art. This went on to be one of the many powerful cards from *Urza's Saga*. What card did we try to print and what card got made in its stead?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 We were trying to repeat Clone. We ended up with Morphling.
 
@@ -974,11 +1022,14 @@ We were trying to repeat Clone. We ended up with Morphling.
 
 Wait, didn't we reprint Clone in *Onslaught*? Yeah, we did. The copying rules got cleaned up making templating rather easy.
 
+</details>
+
 ### Question #20 (*Urza's Legacy*)
 
 The woman pictured in the art of Tinker would many years later get her own legendary creature card. Who is it?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 It's the artificer Jhoira.
 
@@ -986,11 +1037,14 @@ It's the artificer Jhoira.
 
 She was a student at the Tolarian Academy during the *Urza's Legacy* story, before the explosion of the academy I believe.
 
+</details>
+
 ### Question #21 (*Urza's Destiny*)
 
 Masticore was an attempt to make an improved version of what card?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Mishra's War Machine from *Antiquities*.
 
@@ -998,11 +1052,14 @@ Mishra's War Machine from *Antiquities*.
 
 Mission accomplished. It turns out discarding a card a turn isn't too costly an upkeep if the card in question will win the game for you.
 
+</details>
+
 ### Question #22 (*Portal Three Kingdoms*)
 
 *Portal Three Kingdoms* has the record for the largest number to ever appear in a **Magic** title. What is the number?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 100,000 from the card Borrowing 100,000 Arrows.
 
@@ -1012,11 +1069,14 @@ Del, **Magic** Senior Editor, tells me that under current editing rules the name
 
 <figure class="card-frame"><a><img alt="THEFT OF DREAMS" src="https://i.ormos.uk/18/90/1890123c4bfcbdc81a375e725bdcd090372b9d8b446c0d13f79206b361542a96.jpg"></a></figure>
 
+</details>
+
 ### Question #23 (*Mercadian Masques*)
 
 In the art of Unmask, we learn that archvillain Volrath, a shapeshifter, has been aboard the *Weatherlight* disguised as whom?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Takara, Starke's daughter. If you look at the art you can see that Volrath's features have been pulled away to show Takara. Yeah, a little backwards, I know.
 
@@ -1026,11 +1086,14 @@ Gerrard and company rescued "Takara" from Volrath's Stronghold when they rescued
 
 <figure class="card-frame"><a><img alt="HEAT OF BATTLE" src="https://i.ormos.uk/83/9d/839d6387f472e8244546738f31128255ac9fb089cdacf35ee287d3d872cf7ebe.jpg"></a></figure>
 
+</details>
+
 ### Question #24 (*Nemesis*)
 
 What *Nemesis* creature would later go on to star in a **Magic: The Gathering** commercial? (Hint: He hates focus groups.)
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Rhox. The commercial is available on [YouTube](https://web.archive.org/web/20071126000000/http://www.wizards.com/leaving.asp?url=http://youtube.com/watch?v=19t2vJo9Z_I&origin=mtgcom_daily_mr307).
 
@@ -1038,11 +1101,14 @@ Rhox. The commercial is available on [YouTube](https://web.archive.org/web/20071
 
 After the one with "[Bob from Accounting](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting)" this is my second favorite ever **Magic** ad.
 
+</details>
+
 ### Question #25 (*Prophecy*)
 
 The *Mirage* story involved four Wizards, none of which ended up as legendary creature cards in the block. Three—Teferi, Kaervek, and Mangara—later ended up with legendary creature cards during the *Time Spiral* block. The fourth had her legendary card in *Prophecy*. Who is it?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Jolrael, Empress of Beasts.
 
@@ -1052,11 +1118,14 @@ Why did they take so long? I honestly don't know.
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Kaervek the Merciless" src="https://i.ormos.uk/89/45/8945d16cdea0fc22f1b9e4517967ec5f73e3895c062599e977974aaf8ece0989.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Mangara of Corondor" src="https://i.ormos.uk/cb/e2/cbe200973623acb3b105ee57944fa88dbe4de41fa752cff33f29362da8061e1e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question #26 (*Invasion*)
 
 Fires of Yavimaya was part of a five-card cycle. Name the other four.
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Angelic Shield, Seer's Vision, Smoldering Tar, and Sterling Grove.
 
@@ -1068,15 +1137,20 @@ Angelic Shield, Seer's Vision, Smoldering Tar, and Sterling Grove.
 
 The cycle was all allied-color gold enchantments each with a static ability and a sacrifice effect. The two were designed to be synergistic with one another. It's interesting how cycles like this can be rather tight yet overlooked by the majority of the player base.
 
+</details>
+
 ### Question #27 (*Planeshift*)
 
 What was the official nickname for the largest new mechanic in *Planeshift*?
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 Gating. These were the permanents that required bouncing a permanent of the same type that shared a color with the card. The idea was that you were using a new way to summon the creatures. Gating is a term for teleporting items magically. Examples of gating cards below:
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Doomsday Specter" src="https://i.ormos.uk/9e/78/9e7884d23f99fb7d9b217fb28020d7d85bdd4677a00c69ed3a142cb226ec0fe8.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Shivan Wurm" src="https://i.ormos.uk/b5/80/b580eda3065ca880802b42ebfee9e43ef78d8243c876750f2168d082968f3c18.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Silver Drake" src="https://i.ormos.uk/23/65/2365e688fe5226c886973ac7e6e1c092437a82a235082e6dc79658c5413a9245.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 ### Halftime
 

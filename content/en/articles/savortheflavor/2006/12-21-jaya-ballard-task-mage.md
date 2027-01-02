@@ -139,13 +139,6 @@ render_recovery:
   labels:
   - Sizzle
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 5
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Borborygmos')
@@ -191,13 +184,19 @@ So back to Jaya Ballard—when the magic mirror breaks and releases its power, J
 
 That last one really sums up Jaya’s modus operandi pretty well.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/54/fe/54feb388fa2815cbfa4426a64c8b65bc2afcfe1c496dd010fa0131a8a1feebdf.jpg">&#10;    </td>&#10;    <td>&#10;      <p>At this point, many of you may be wondering what this history lesson has to do with a card preview. Allow me a moment to explain how it means everything to this card preview and to this entire new set of cards. <i>Time Spiral</i> is a set of new cards whose eyes are all on <b>Magic’s</b> history. You won’t need to be a history expert to master play with <i>Time Spiral</i> cards, or even to be a true fan of their flavor. But a little knowledge about the past will unlock layer after layer of extra special goodness in just about every <i>Time Spiral</i> card out there. Jaya Ballard, Task Mage is a great example of this. This is why I am going to reveal her to you one layer at a time.</p>&#10;      <p>Here’s layer 1. No real news here except we get to see that she is (no big surprise) a Red card and that she costs <img alt="1 Mana" src="https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif">. I, for one, am happy to see the double <img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"> in her casting cost. If this sizzler doesn’t demand a commitment to Red, then I am a stone-faced Spike.</p>&#10;      <p>Click <a>here</a> to see layer 2.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/54/fe/54feb388fa2815cbfa4426a64c8b65bc2afcfe1c496dd010fa0131a8a1feebdf.jpg">&#10;    </td>&#10;    <td>&#10;      <p>At this point, many of you may be wondering what this history lesson has to do with a card preview. Allow me a moment to explain how it means everything to this card preview and to this entire new set of cards. <i>Time Spiral</i> is a set of new cards whose eyes are all on <b>Magic’s</b> history. You won’t need to be a history expert to master play with <i>Time Spiral</i> cards, or even to be a true fan of their flavor. But a little knowledge about the past will unlock layer after layer of extra special goodness in just about every <i>Time Spiral</i> card out there. Jaya Ballard, Task Mage is a great example of this. This is why I am going to reveal her to you one layer at a time.</p>&#10;      <p>Here’s layer 1. No real news here except we get to see that she is (no big surprise) a Red card and that she costs <img alt="1 Mana" src="https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif">. I, for one, am happy to see the double <img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"> in her casting cost. If this sizzler doesn’t demand a commitment to Red, then I am a stone-faced Spike.</p>&#10;      <p>Click <a href="#reveal-2">here</a> to see layer 2.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4c/e6/4ce6d14feca504f152ab6806db13e4721cb1acea6af538a675fe949fc19af675.jpg">&#10;      </td>&#10;      <td>&#10;        <p>Ah yes, the all-important layer 2. My favorite layer. </p>&#10;        <p>All that babbling I just blew out should give you a bit more appreciation for this illustration. It should tell you that the brassy pose and sassy smirk are probably the look you’ll see last before she burns your retinas out. It was a foregone conclusion that there would be fire in the illustration, but I did not want it to be big, fat, clunky fire. The thin, almost calligraphic line of flame that she has effortlessly spun shows off her virtuosity and pyromancer’s knack. The tight clothing…well, that’s just her style. The fact that they’re tattered and she sports goggles speaks to the conditions of <i>Time Spiral’s</i> post-apocalyptic conditions. It’s harsh out there, with roiling time rifts, blasting salt storms, and desiccated terrain all around. But is that enough to wipe the smile off Jaya’s face. No way—she’s happy to use salt in her cooking!</p>&#10;        <p>Click <a>here</a> to see layer 3</p>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<div id="reveal-2" data-reveal="closed">
+
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4c/e6/4ce6d14feca504f152ab6806db13e4721cb1acea6af538a675fe949fc19af675.jpg">&#10;      </td>&#10;      <td>&#10;        <p>Ah yes, the all-important layer 2. My favorite layer. </p>&#10;        <p>All that babbling I just blew out should give you a bit more appreciation for this illustration. It should tell you that the brassy pose and sassy smirk are probably the look you’ll see last before she burns your retinas out. It was a foregone conclusion that there would be fire in the illustration, but I did not want it to be big, fat, clunky fire. The thin, almost calligraphic line of flame that she has effortlessly spun shows off her virtuosity and pyromancer’s knack. The tight clothing…well, that’s just her style. The fact that they’re tattered and she sports goggles speaks to the conditions of <i>Time Spiral’s</i> post-apocalyptic conditions. It’s harsh out there, with roiling time rifts, blasting salt storms, and desiccated terrain all around. But is that enough to wipe the smile off Jaya’s face. No way—she’s happy to use salt in her cooking!</p>&#10;        <p>Click <a href="#reveal-3">here</a> to see layer 3</p>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</div>
 
   
+
+<div id="reveal-3" data-reveal="closed">
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/0b/77/0b771cb439d96c3c627edb9209ddfa013b6aae5097473f3a009302555386e936.jpg">&#10;      </td>&#10;      <td>&#10;        <p>Layer 3 is more revealing than it may at first appear. What is no big surprise is the fact that Jaya is a legend and that she is human. Both of those things could have been deduced from information already revealed. The news is Spellshaper and Creature.</p>&#10;        <p>Easy part first - As I said earlier, <i>Time Spiral</i> has an eye on <b>Magic</b> history, and the sub-type Spellshaper is a part of that history. The depth of that history is further plumbed in layers 4 and below…</p>&#10;        <p>“Creature” is news? Of course she’s a creature card. How is this news? Well, as it was laid out earlier, Jaya Ballard is a Planeswalker. Check out this excerpt from last week’s article, “Parlez Vous Vorthos”:</p>&#10;        <blockquote>&#10;          <p>Planeswalkers are all-powerful beings, too omnipotent to represented on cards as mere creatures. This is why we’ve never seen any Teferi, Freyalise, or Leshrac cards. It’s just too much of a stretch.</p>&#10;        </blockquote>&#10;        <p>That it is—so what gives here? To explain, we’ll have to pan out a bit and look at what’s going on in <i>Time Spiral</i>. In a nutshell, the multiverse is cracked and riddled with time rifts—rips in the fabric of time and space. The time rifts give mages access to creatures and spells from other times and places! This Jaya Ballard, the one pulled through a time rift into <i>Time Spiral</i>, is a younger Jaya who has not yet ignited her Planeswalker spark. This is why she gets to light up a <b>Magic</b> card.</p>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -205,15 +204,27 @@ Layer 4 requires a little set-up. Take a look back at some of Jaya’s famous qu
 
 > *"Just the thing for those pesky water mages."*
 
-Combine that quote with the fact that Jaya is a spellshaper and you can get an idea of what layer 4 has to offer. Click here to reveal layer 4.
+Combine that quote with the fact that Jaya is a spellshaper and you can get an idea of what layer 4 has to offer. Click <a href="#reveal-4">here</a> to reveal layer 4.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ef/46/ef46d06aa4886c169d68cfaeb737f5b7768ba9ddfb4784cc0058f08fb893c638.jpg">&#10;      </td>&#10;      <td>&#10;        <p>Jaya Ballard is a Pyroblasting machine! No, nitpickers, she does not counter blue spells. Remember, “you fight everything with fire.” Countering spells is for people who don’t have the stomach to look at smoldering remains.</p>&#10;        <p>If you ask me, combining the old Spellshaper sub-type with a kick fish-ass old spell is a nifty way to make a new card. Hmm… Jaya has been quoted a lot. I wonder if she has any more related tricks up her sleeve?</p>&#10;        <p>Click <a>here</a> to see layer 5</p>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+</div>
+
+<div id="reveal-4" data-reveal="closed">
+
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ef/46/ef46d06aa4886c169d68cfaeb737f5b7768ba9ddfb4784cc0058f08fb893c638.jpg">&#10;      </td>&#10;      <td>&#10;        <p>Jaya Ballard is a Pyroblasting machine! No, nitpickers, she does not counter blue spells. Remember, “you fight everything with fire.” Countering spells is for people who don’t have the stomach to look at smoldering remains.</p>&#10;        <p>If you ask me, combining the old Spellshaper sub-type with a kick fish-ass old spell is a nifty way to make a new card. Hmm… Jaya has been quoted a lot. I wonder if she has any more related tricks up her sleeve?</p>&#10;        <p>Click <a href="#reveal-5">here</a> to see layer 5</p>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</div>
 
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/02/a1/02a113b0a54c034f0c990bbab6fde8114dadad443ef7b4da15ad6bb51f98dfbe.jpg">&#10;      </td>&#10;      <td>&#10;        <p>Stop your chuckling, White Weenie, she can roast you on a stick too! Take a look back, Jaya has something to say about <a>Incinerate</a> as well. </p>&#10;        <blockquote>&#10;          <p>&#10;            <i>&quot;Yes, I think ‘toast' is an appropriate description.&quot;</i>&#10;          </p>&#10;        </blockquote>&#10;        <p>The cook is in the kitchen, and you’ve got to have a pretty fat rump to stay off the menu at this rump roast. Only the fatties with toughness 4 or greater get to rest easy when Chef Ballard is in town.</p>&#10;        <p>Let’s see what her flavor text has to say about all this cookin’:</p>&#10;        <p>Click <a>here</a> to see layer 6</p>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<div id="reveal-5" data-reveal="closed">
+
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/02/a1/02a113b0a54c034f0c990bbab6fde8114dadad443ef7b4da15ad6bb51f98dfbe.jpg">&#10;      </td>&#10;      <td>&#10;        <p>Stop your chuckling, White Weenie, she can roast you on a stick too! Take a look back, Jaya has something to say about <a>Incinerate</a> as well. </p>&#10;        <blockquote>&#10;          <p>&#10;            <i>&quot;Yes, I think ‘toast' is an appropriate description.&quot;</i>&#10;          </p>&#10;        </blockquote>&#10;        <p>The cook is in the kitchen, and you’ve got to have a pretty fat rump to stay off the menu at this rump roast. Only the fatties with toughness 4 or greater get to rest easy when Chef Ballard is in town.</p>&#10;        <p>Let’s see what her flavor text has to say about all this cookin’:</p>&#10;        <p>Click <a href="#reveal-6">here</a> to see layer 6</p>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</div>
 
   
+
+<div id="reveal-6" data-reveal="closed">
 
 ![](https://i.ormos.uk/a8/98/a898c3b373f2a7e23a6f9fee676d448b9a8f64939adbb89db54015b832b91593.jpg) 
 
@@ -224,3 +235,5 @@ Flavor text - bah! We’re torching everyone half a sandwich short of Borborygmo
 Is there any task this Task Mage can’t do? There might be a couple, but the ones she does do are more fun. 
 
 I find it a little ironic that the character whose infamy was stoked through flavor text ends up with none. But, in the interest of properly portraying her character, I think 3 different levels of flat-out burning do her great justice. After all, she has already been quoted on 20 cards, but this card is her one chance to shine—or should I say, burn!
+
+</div>

@@ -77,13 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - atop the standings
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -101,11 +94,15 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-Heading into the second Pro Tour of the 2007 season, who would you guess sits atop the standings for the Player of the Year race?
+Heading into the second Pro Tour of the 2007 season, who would you guess sits <a href="#reveal-hidden1">atop the standings</a> for the Player of the Year race?
 
 </div>
 
+<div id="reveal-hidden1" data-reveal="closed">
+
 <table id="generic_table">&#10;    <tbody><tr>&#10;      <td>&#10;        <a href="/en/articles/theweekthatwas/2007/04-13-the-legend-of-kenji">&#10;          <b>First</b>&#10;        </a>&#10;      </td>&#10;      <td>&#10;        <a href="/en/articles/theweekthatwas/2007/04-13-the-legend-of-kenji">&#10;          <b>Last</b>&#10;        </a>&#10;      </td>&#10;      <td>&#10;        <a href="/en/articles/theweekthatwas/2007/04-13-the-legend-of-kenji">&#10;          <b>Country</b>&#10;        </a>&#10;      </td>&#10;      <td>&#10;        <a href="/en/articles/theweekthatwas/2007/04-13-the-legend-of-kenji">&#10;          <b>2007 Pro Points</b>&#10;        </a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kenji</td>&#10;      <td>Tsumura</td>&#10;      <td>Japan</td>&#10;      <td>26</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Mike</td>&#10;      <td>Hron</td>&#10;      <td>United States</td>&#10;      <td>25</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Shingou</td>&#10;      <td>Kurihara</td>&#10;      <td>Japan</td>&#10;      <td>24</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Takuya</td>&#10;      <td>Oosawa</td>&#10;      <td>Japan</td>&#10;      <td>23</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Raphael</td>&#10;      <td>Levy</td>&#10;      <td>France</td>&#10;      <td>21</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Tomoharu</td>&#10;      <td>Saitou</td>&#10;      <td>Japan</td>&#10;      <td>15</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ervin</td>&#10;      <td>Tormos</td>&#10;      <td>United States</td>&#10;      <td>14</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Jim</td>&#10;      <td>Herold</td>&#10;      <td>Germany</td>&#10;      <td>14</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Olivier</td>&#10;      <td>Ruel</td>&#10;      <td>France</td>&#10;      <td>14</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Paul</td>&#10;      <td>Cheon</td>&#10;      <td>United States</td>&#10;      <td>14</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Antoine</td>&#10;      <td>Ruel</td>&#10;      <td>France</td>&#10;      <td>12</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Marijn</td>&#10;      <td>Lybaert</td>&#10;      <td>Belgium</td>&#10;      <td>12</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Willy</td>&#10;      <td>Edel</td>&#10;      <td>Brazil</td>&#10;      <td>12</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Koutarou</td>&#10;      <td>Ootsuka</td>&#10;      <td>Japan</td>&#10;      <td>11</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Amiel</td>&#10;      <td>Tenenbaum</td>&#10;      <td>France</td>&#10;      <td>10</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Katsuhiro</td>&#10;      <td>Mori</td>&#10;      <td>Japan</td>&#10;      <td>10</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Shuuhei</td>&#10;      <td>Nakamura</td>&#10;      <td>Japan</td>&#10;      <td>10</td>&#10;    </tr>&#10;  </tbody></table>
+
+</div>
 
 I guess it is not that much of a shocker considering the title of this week's column, but let's face it...you would have probably gotten it right anyway. Pro Tour–Geneva winner Mike Hron did not get very far at the one Grand Prix he attended in the intervening months while Kenji was being Kenji. 
 

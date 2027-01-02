@@ -66,22 +66,6 @@ archive_source:
   template: aspx
   sha256: 6835f917be1632440c55c9ef19d5707369c423c7ddefcb9b8db1150e2c813849
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Jeff Cunningham 6.51%
-  - Evan Erwin 27.64%
-  - Gerard Fabiano 14.57%
-  - Mike Flores 2.45%
-  - Craig Jones 12.18%
-  - Stephen Menendian 19.22%
-  - Cedric Phillips 2.33%
-  - Jeroen Remie 1.19%
-  - John F. Rizzo 9.79%
-  - Kyle Sanchez 4.12%
-  occurrences: 10
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Lightning_Helix')
@@ -201,11 +185,13 @@ But rather than trying to sum up their impact and catalog of work in a one-parag
 
 Click on the names below to see each entry, and then click on the image in the upper right to vote in the poll and share your thoughts on our forums. New account registration has been temporarily disabled due to maintenance, but the Wizards Community Team hopes to have it restored by Tuesday. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/9c/6b/9c6b3b074a661c8c4549ec2456aa7087df62f01f35ac9a49bdcd05b6638c7f2c.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Jeff Cunningham</b>&#10;        <br>6.51%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7d/85/7d8506b3f9142734e2c8bbdff2ce78067399b826e2a857a962ce3527dacd33e4.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Evan Erwin </b>&#10;        <br>27.64%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fb/e6/fbe685e3f22a03d20ea8606636b7ecb91380218b3b7819132d93f8bbd6601e97.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Gerard Fabiano </b>&#10;        <br>14.57%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/5d/ae/5dae840f6a634b82a29930b2fa21e4a7d0f13ea73f946d5bf39666edfa4b2d5a.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Mike Flores </b>&#10;        <br>2.45%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/92/ec/92ec020c3cb0e472e10012365779d56adabff89a60465c79197c306440fca0b5.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Craig Jones </b>&#10;        <br>12.18%</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/9c/6b/9c6b3b074a661c8c4549ec2456aa7087df62f01f35ac9a49bdcd05b6638c7f2c.jpg">&#10;      <br>&#10;      <a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5 reveal-div6 reveal-div7 reveal-div8 reveal-div9 reveal-div10">&#10;        <b> Jeff Cunningham</b>&#10;        <br>6.51%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7d/85/7d8506b3f9142734e2c8bbdff2ce78067399b826e2a857a962ce3527dacd33e4.jpg">&#10;      <br>&#10;      <a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5 reveal-div6 reveal-div7 reveal-div8 reveal-div9 reveal-div10">&#10;        <b> Evan Erwin </b>&#10;        <br>27.64%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fb/e6/fbe685e3f22a03d20ea8606636b7ecb91380218b3b7819132d93f8bbd6601e97.jpg">&#10;      <br>&#10;      <a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5 reveal-div6 reveal-div7 reveal-div8 reveal-div9 reveal-div10">&#10;        <b> Gerard Fabiano </b>&#10;        <br>14.57%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/5d/ae/5dae840f6a634b82a29930b2fa21e4a7d0f13ea73f946d5bf39666edfa4b2d5a.jpg">&#10;      <br>&#10;      <a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5 reveal-div6 reveal-div7 reveal-div8 reveal-div9 reveal-div10">&#10;        <b> Mike Flores </b>&#10;        <br>2.45%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/92/ec/92ec020c3cb0e472e10012365779d56adabff89a60465c79197c306440fca0b5.jpg">&#10;      <br>&#10;      <a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4 reveal-div6 reveal-div7 reveal-div8 reveal-div9 reveal-div10">&#10;        <b> Craig Jones </b>&#10;        <br>12.18%</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cd/48/cd482d62431280589154f3ba2f5a47153c8b7fc9d1680b732b152f2a1f2ab574.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Stephen Menendian </b>&#10;        <br>19.22%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/09/37/0937ba5b0b500f02cb7196d8ebeb3ba1b7e83d347cc23cea07220059cb0d94eb.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Cedric Phillips </b>&#10;        <br>2.33%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ee/ec/eeec4f3fe2886a491f85c42aa47daf98d340d5cf8965c17a3aba22c0e8dbb1cf.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Jeroen Remie </b>&#10;        <br>1.19%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1a/38/1a3857de691ca0f9396eacdeb99e8d050ebee19d9000061254b9df0c5ca9b58a.jpg">&#10;      <br>&#10;      <a>&#10;        <b> John F. Rizzo </b>&#10;        <br>9.79%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/06/6b/066be19060be4377ae5aa4f3cb1432f25df871cf6bd8d4152bb3c27ba7b4f3c8.jpg">&#10;      <br>&#10;      <a>&#10;        <b> Kyle Sanchez </b>&#10;        <br>4.12%</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cd/48/cd482d62431280589154f3ba2f5a47153c8b7fc9d1680b732b152f2a1f2ab574.jpg">&#10;      <br>&#10;      <a href="#reveal-div6" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4 reveal-div5 reveal-div7 reveal-div8 reveal-div9 reveal-div10">&#10;        <b> Stephen Menendian </b>&#10;        <br>19.22%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/09/37/0937ba5b0b500f02cb7196d8ebeb3ba1b7e83d347cc23cea07220059cb0d94eb.jpg">&#10;      <br>&#10;      <a href="#reveal-div7" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4 reveal-div5 reveal-div6 reveal-div8 reveal-div9 reveal-div10">&#10;        <b> Cedric Phillips </b>&#10;        <br>2.33%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ee/ec/eeec4f3fe2886a491f85c42aa47daf98d340d5cf8965c17a3aba22c0e8dbb1cf.jpg">&#10;      <br>&#10;      <a href="#reveal-div8" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4 reveal-div5 reveal-div6 reveal-div7 reveal-div9 reveal-div10">&#10;        <b> Jeroen Remie </b>&#10;        <br>1.19%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1a/38/1a3857de691ca0f9396eacdeb99e8d050ebee19d9000061254b9df0c5ca9b58a.jpg">&#10;      <br>&#10;      <a href="#reveal-div9" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4 reveal-div5 reveal-div6 reveal-div7 reveal-div8 reveal-div10">&#10;        <b> John F. Rizzo </b>&#10;        <br>9.79%</a>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/06/6b/066be19060be4377ae5aa4f3cb1432f25df871cf6bd8d4152bb3c27ba7b4f3c8.jpg">&#10;      <br>&#10;      <a href="#reveal-div10" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4 reveal-div5 reveal-div6 reveal-div7 reveal-div8 reveal-div9">&#10;        <b> Kyle Sanchez </b>&#10;        <br>4.12%</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+<div id="reveal-div1" data-reveal="closed">
 
 ### Jeff Cunningham
 
@@ -227,17 +213,29 @@ Jeff Cunningham
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
 ### Evan Erwin
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=SVpRUm8jyDg">Magic Show Invitational Bid Video</a>
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
+
 ### Gerard Fabiano
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=5WtqcZv0GUg">Magic the Gathering Gerard</a>
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
+
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
 
 ### Mike Flores
 
@@ -295,6 +293,10 @@ The sad part of the story is that, clever as his plan was, Pops ended up on a lo
 At my daughter's birthday party last year, Joshua Ravitz ran over my wife's big toe. "It was an accident!" he pleaded. "I mean, if I were trying to run you over, I would have gotten the other four."
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
+
+</div>
+
+<div id="reveal-div5" data-reveal="closed">
 
 ### Craig Jones
 
@@ -369,6 +371,10 @@ Prof
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
+</div>
+
+<div id="reveal-div6" data-reveal="closed">
+
 ### Stephen Menendian
 
 *Imagine, if you will, a bright plane of existence. Imagine a place of boundless, ambient light that pervades the realm. It's a place of light without form, without contour—like a white room without walls. 
@@ -434,6 +440,10 @@ Art by Josh Silvestri
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
+</div>
+
+<div id="reveal-div7" data-reveal="closed">
+
 ### Vote for Me! by Cedric A. Phillips
 
 Vote for me! I want to be on your next **Magic** card.  
@@ -488,6 +498,10 @@ And vote for Cedric Phillips!
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
+</div>
+
+<div id="reveal-div8" data-reveal="closed">
+
 ### Jeroen Remie
 
 When I heard I was going to be on the Storyteller ballot, I was pretty surprised. I haven’t been a pro since the start of the current season, fell of the gravy train, and despite playing the 2HG Pro Tour and qualifying for the next one, I am mostly playing for fun these days. So what was I going to write for the ballot? It took me a while to figure it out, but finally I decided on doing a “100 things you need to know about me” article. This got cut short because of the allowed word count, but we’ll see how far we get huh.
@@ -528,12 +542,22 @@ Jeroen.
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
 
+</div>
+
+<div id="reveal-div9" data-reveal="closed">
+
 ### John. F. Rizzo
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
+
+</div>
+
+<div id="reveal-div10" data-reveal="closed">
 
 ### Kyle Sanchez
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=pEiLdDGM5bM">Storytime With Sanchez</a>
 
 [**Click here**](http://forums.gleemax.com/showthread.php?t=903223) to vote!
+
+</div>

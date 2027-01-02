@@ -76,13 +76,6 @@ render_recovery:
   labels:
   - Nath of the Gilt-Leaf
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - un elfe rare de Sombrelande
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Glorious_Anthem')
@@ -215,9 +208,12 @@ Voici venu le moment de faire un exemple. Jetons un œil à un elfe rare de *Lor
 
 Les elfes étaient d’alignement vert et noir dans Lorwyn. Ils étaient les tyrans hautains de ce royaume, si beaux qu’ils considéraient toute créature plus laide comme étant indigne de vivre. 
 
-Maintenant jetons un œil à un elfe rare de *Sombrelande*.
+<details class="reveal">
+<summary>Maintenant jetons un œil à un elfe rare de <em>Sombrelande</em>.</summary>
 
 ![Noble féale de Feuilleterne](https://i.ormos.uk/fa/c9/fac95baa808a97091c5f3fc855fc86aa95077140d82808994adf97b86d549d56.jpg "Noble féale de Feuilleterne")
+
+</details>
 
 Les elfes sont d’alignement vert et blanc sur le plan de Sombrelande, ayant changé d’ambiance par rapport à leurs alter egos de Lorwyn. Mais l’*extensionSombrelande* a pour l’un de ses thèmes le mana hybride, signifiant que la blancheur et la verdeur de la Noble Féale de Feuilleterne sont exprimées en mana *hybride*, et pas en tant que multicolore ‘doré’ comme Nath of the Gilt-Leaf (Narth de Feuilledor) – d'où ma mise en garde sur le fait que les elfes ont ‘en quelque sorte’ changé de couleur d’affiliation. Vous pouvez lancer la Noble féale de Feuilleterne pour ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif), ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), ou ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) - et ce dernier coût signifie que Narth et la Noble féale de Feuilleterne peuvent être joués dans le même deck bicolore. 
 

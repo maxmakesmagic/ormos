@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2021-07-26 06:24:28+00'
   template: drupal
   sha256: d7ae713f580e64299a53ea50b9789c7b8db72c440f8774dd8fe016344a827a7b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 ### June 30, 2006
 
@@ -406,9 +399,12 @@ Marc,
 
 It's actually a prerequisite for the job. In R&D we demand that designers and developers have at least an undergraduate degree, that they have a signifcant breadth of game knowledge, that they have strong commnication and analytical skills, and, of course, that they are deeply, deeply sarcastic. The last quality makes interviewing far harder than it might be somewhere else. I don't want to name names but after hiring several candidates, we learned things like they don't actually have mind control skills and the "scarily accurate" crystal ball was just a paperweight. Hopefully, this answer has been sarcastic enough to answer your question. I do realize that sarcasm is hard to read in print, so I've decided to also include a translated version for those out there that might be sarcasm-impaired. It will follow this paragraph. Note that in it every word that holds any sarcasm will be bolded. That said, thanks for writing in.
 
-Click here to reveal the sarcasm-impaired version:
+<details class="reveal">
+<summary>Click here to reveal the sarcasm-impaired version:</summary>
 
 **It's actually a prerequisite for the job. In R&D we demand that designers and developers have at least an undergraduate degree, that they have a signifcant breadth of game knowledge, that they have strong commnication and analytical skills, and, of course, that they are deeply, deeply sarcastic. The last quality makes interviewing far harder than it might be somewhere else. I don't want to name names but after hiring several candidates, we learned things like they don't actually have mind control skills and the "scarily accurate" crystal ball was just a paperweight. Hopefully, this answer has been sarcastic enough to answer your question. I do realize that sarcasm is hard to read in print, so I've decided to also include a translated version for those out there trhat might be sarcasm-impaired. It will follow this paragraph. Note that in it ever word that holds any sarcasm will be bolded. That said, thanks for writing in.**
+
+</details>
 
   
 

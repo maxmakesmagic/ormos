@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Goblin King
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Goblin_Bomb')
@@ -120,9 +113,12 @@ One of my favorite things about the murals (besides that they look cool) is that
 
 If I told you one picture had more trouble than any other, would you have guessed this one? Well, rather than tell you why don't I start by showing you. Here's the original photo, we took during the initial walk through. 
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
-![](https://i.ormos.uk/5d/0b/5d0ba686e19dddab2db7e87dbca30d2e84713e7d7f545da9db8b972412f324d8.jpg) 
+![](https://i.ormos.uk/5d/0b/5d0ba686e19dddab2db7e87dbca30d2e84713e7d7f545da9db8b972412f324d8.jpg)
+
+</details>
 
 Can you spot the difference? Yes, I incorrectly identified the statue as Goblin Bomb rather than Goblin Grenade.
 
@@ -130,9 +126,12 @@ Can you spot the difference? Yes, I incorrectly identified the statue as Goblin 
 
 I knew that the card was the red card from *Fallen Empires* but when I plucked the name out of my head somehow I went to Bomb rather than Grenade. When you think of it, isn't it really more of a Goblin Bomb? Anyway, Monty pointed out to me that I had named the wrong card. So I went back and took another picture.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
-![](https://i.ormos.uk/25/4d/254d80d96a7bd9c9aad020e6ead8082084d1c4194ea0178166d59a622eb5925b.jpg) 
+![](https://i.ormos.uk/25/4d/254d80d96a7bd9c9aad020e6ead8082084d1c4194ea0178166d59a622eb5925b.jpg)
+
+</details>
 
 But this isn't the photo that ended up in the final article. Can you spot the difference?
 

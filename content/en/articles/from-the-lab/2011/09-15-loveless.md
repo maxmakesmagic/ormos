@@ -70,13 +70,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -155,9 +148,13 @@ There comes a moment in every young mage's life when he or she puts forth a buil
 
 </div>
 
-Lucky me, though. I've been given a preview card that's basically a snapshot of that first sentence in **Magic** form. Therefore, I get to dwell on what looks more and more like my dark, sad future all column! Okay, not really. There are times, though, where my mental state is such that all I want to do is build decks around Heartless Summoning. Hopefully, when you click here and check out this card, you'll see why.
+Lucky me, though. I've been given a preview card that's basically a snapshot of that first sentence in **Magic** form. Therefore, I get to dwell on what looks more and more like my dark, sad future all column! Okay, not really. There are times, though, where my mental state is such that all I want to do is build decks around Heartless Summoning. Hopefully, when you <a href="#reveal-hidden1">click here</a> and check out this card, you'll see why.
 
-![](https://i.ormos.uk/b1/48/b1482634ebe55cd37dc6d92017edec202caf80398f8095437d21410d26077da4.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/b1/48/b1482634ebe55cd37dc6d92017edec202caf80398f8095437d21410d26077da4.jpg)
+
+</div>
 
   
  

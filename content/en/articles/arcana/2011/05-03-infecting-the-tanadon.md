@@ -61,15 +61,7 @@ archive_source:
   captured_at: '2022-08-08 07:21:31+00'
   template: drupal
   sha256: c11060f6988ff9a0eef016feb5f85157c338b7e6f442bd879d764584ad04ca29
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Next
-  - Previous
-  occurrences: 8
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -85,9 +77,21 @@ Now, perhaps you're wondering exactly what it looks like when a Tanadon undergoe
 
  
 
-Previous | Next ![](https://i.ormos.uk/49/df/49dfffa272977abb0feae4a1afa010d670d2a11b8cc0009a9e0152329d18a0d7.jpg) Previous | Next
+<div id="reveal-div1" data-reveal="open">
 
-Previous | Next ![](https://i.ormos.uk/61/8c/618c810a9c62334f74d56cd663ab70426cee78e6fdca21691219e59c45e2e03f.jpg)Previous | Next
+Previous | <a href="#reveal-div2" data-hide="reveal-div1">Next</a> ![](https://i.ormos.uk/49/df/49dfffa272977abb0feae4a1afa010d670d2a11b8cc0009a9e0152329d18a0d7.jpg) Previous | <a href="#reveal-div2" data-hide="reveal-div1">Next</a>
 
-Previous | Next ![](https://i.ormos.uk/41/f0/41f0c0863ec5b0e2d91d0092be523778d8b373b54b000559cffbe1144ec5d9ed.jpg)  
-Previous | Next
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2">Previous</a> | <a href="#reveal-div3" data-hide="reveal-div2">Next</a> ![](https://i.ormos.uk/61/8c/618c810a9c62334f74d56cd663ab70426cee78e6fdca21691219e59c45e2e03f.jpg)<a href="#reveal-div1" data-hide="reveal-div2">Previous</a> | <a href="#reveal-div3" data-hide="reveal-div2">Next</a>
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
+
+<a href="#reveal-div2" data-hide="reveal-div3">Previous</a> | Next ![](https://i.ormos.uk/41/f0/41f0c0863ec5b0e2d91d0092be523778d8b373b54b000559cffbe1144ec5d9ed.jpg)\
+<a href="#reveal-div2" data-hide="reveal-div3">Previous</a> | Next
+
+</div>

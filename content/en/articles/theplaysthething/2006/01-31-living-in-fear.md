@@ -91,14 +91,6 @@ render_recovery:
   labels:
   - Paladin en-Vec
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Is that a good idea?
-  - what are the possibilities
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Magnivore')
@@ -162,15 +154,21 @@ render_recovery:
 
 </div>
 
-Is that a good idea?
+<details class="reveal">
+<summary>Is that a good idea?</summary>
 
 <table><tbody><tr><td><p><figure class="card-frame" data-border="white"><a><img alt="Magnivore" src="https://i.ormos.uk/ad/31/ad31e12fe3d5329221256a25eaad8d3eacee39e2c38fb63e61bc8cba46a5a34c.jpg"></a></figure>When I heard that suggestion, I realized that I hadn't adequately considered it. The play does something that no other reasonable play does, which is to guard you against <a>Volcanic Hammer</a> followed by <a>Magnivore</a>. It does that by doing something else that no other reasonable play does, which is to make it very hard to get hit by <a>Magnivore</a> at all. He can still do it with <a>Eye of Nowhere</a> together with <a>Magnivore</a>, but you even have a decent shot at surviving that. It's a stronger move than attacking in any scenario where they have either <a>Magnivore</a> or <a>Eye of Nowhere</a>, both of which would otherwise force you to take a <a>Magnivore</a> hit.</p>&#10;<p>The problem with not attacking, of course, is that you give up two damage and that damage could make a difference. Or could it? There's nearly always a chance, since both players are going to have draw steps and you can't be certain you know the contents of his deck. There are plenty of scenarios where two damage matters a few turns down the line, but are they plausible enough to take the risk of being attacked? </p>&#10;<p>This game, your goal is to win by attacking with Paladins and finishing him off with Jitte counters and/or <a>Lightning Helix</a>. As long as you have mana, you have that three damage in your pocket putting your opponent at an effective eight. By putting your opponent at an effective six, you plan to finish the game off safely two turns from now: Next turn you can attack him down to four, winning without needing to ever use the Jitte. That lets you leave up the mana for <a>Lightning Helix</a> or <a>Devouring Light</a>, which in turn means that next turn Wildfire is no longer a threat to you. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 If you leave both Paladins back to block, that means you're going to have to do a little more to finish the job. You clearly won't be attacking with both Paladins at the same time unless you're confident you have the kill, as that would undermine the whole point of leaving both Paladins back to guard against a second Magnivore. Once you start down a road like this, you generally need to keep going down it. There's nothing worse than sacrificing to avoid losing to a card only to realize that to make up for what you've sacrificed you need to lose to the card anyway. 
 
-The key question is, can your opponent set up a plausible enough scenario where you lose the game because you didn't attack, and if so what are the possibilities? 
+<details class="reveal">
+<summary>The key question is, can your opponent set up a plausible enough scenario where you lose the game because you didn't attack, and if so what are the possibilities?</summary>
 
 <table><tbody><tr><td><p>If he casts a <a>Magnivore</a> on his turn, you're very happy that you held back so those scenarios are out. There are two categories of games where this move could backfire. Either you're hit by <a>Wildfire</a>, or you're hit by something because he had an extra turn. A <a>Wildfire</a> this turn puts you behind by two life points and that's potentially an extra turn that your opponent will have to answer your threats or kill you. Until you draw land you'll be essentially helpless, and your opponent will get to keep a minimum of two lands. That gives him mana for <a>Eye of Nowhere</a>, which alone is enough to turn the game in his favor. You don't want to be messing around in this spot, and this scenario is quite likely. It's easy to see you losing the game because you can't quite finish him off.</p>&#10;<p>The other question is whether there's a realistic chance that he can draw a solution without starting with <a>Wildfire</a> and cause the two life to matter. The problem for him is that he can't start with <a>Eye of Nowhere</a>, <a>Magnivore</a> or <a>Wildfire</a>. What does he start with instead? If he starts with nothing, that indicates he has none of these cards and you are in great shape. As noted last week, these scenarios are extremely hard to lose and two life is unlikely to matter. Your opponents' deck is no longer all that dangerous to you if you play conservatively. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 It seems like it now comes down to which of these concerns is more important. In the Wildfire scenario you change the size of the window by a turn and make the game significantly more difficult to win. In the Magnivore scenario, you can turn what would have been a precarious position (or in the nightmare scenario even an outright loss), into a game that probably favors you as long as your opponent doesn't have another big weapon in reserve, although you'll likely lose to any serious follow-up. Wildfire is more likely than Magnivore, but there seems to be a strong argument for hanging back. I certainly can't fault anyone for that decision. 
 

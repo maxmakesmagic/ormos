@@ -101,13 +101,6 @@ render_recovery:
   labels:
   - Stinkweed Imp
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mountain')
@@ -548,7 +541,8 @@ The other dash of verisimilitude was the inclusion of Mike Smetana. Mike Smetana
 
 Again, the point of this exercise was not to “win the draft” but to “learn things to win future drafts”. Mike Smetana learned a ton, and had a good time besides. He's since bought a number of packs on ***Magic** Online* and is now as big a fan of RGD as you'll ever see.
 
-From the draft viewer, can you determine who had the winningest deck? Click here to see the player and his final build:
+<details class="reveal">
+<summary>From the draft viewer, can you determine who had the winningest deck? Click here to see the player and his final build:</summary>
 
 <section class="archive-deck" data-deck>
 <h2>Adam Strong</h2>
@@ -600,6 +594,8 @@ From the draft viewer, can you determine who had the winningest deck? Click here
 </div>
 </div>
 </section>
+
+</details>
 
 This was actually a very helpful deck to construct, because it featured one of the best archetypes from RGD draft: R/B/W. This color scheme utilizes all a guild from each booster, as well as offering a lot of removal and efficient creatures. Adam's deck was somewhat more controlling than most versions of this stripe, but with Brightflame and Faith's Fetters, he had reasons to be. The double Mortify is of course an amazing addition as well, but the real value to this deck was the removal combined with the quality creature base.
 

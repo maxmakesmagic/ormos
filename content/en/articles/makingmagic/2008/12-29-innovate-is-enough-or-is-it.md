@@ -77,11 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -103,9 +98,17 @@ render_recovery:
 
 *One last thing before we get to the article. I started a tradition last year of using my last column of each year to share with all of you my family's holiday card. As I'm a sucker for tradition, here is this year's card. Enjoy and happy holidays!* 
 
-![](https://i.ormos.uk/61/c1/61c130de70a0ee8adb7a801e933d92d131d6db789884811b8b04a5a56b08b602.jpg) 
+<div id="reveal-opencard" data-reveal="closed">
 
-![](https://i.ormos.uk/11/a8/11a8044443e3b61b9dc202186976723cab2aa21320f5d159f98de5eae7e627fe.jpg) 
+![](https://i.ormos.uk/61/c1/61c130de70a0ee8adb7a801e933d92d131d6db789884811b8b04a5a56b08b602.jpg)
+
+</div>
+
+<div id="reveal-closedcard" data-reveal="open">
+
+<a href="#reveal-opencard" data-hide="reveal-closedcard" title="Open the holiday card">![](https://i.ormos.uk/11/a8/11a8044443e3b61b9dc202186976723cab2aa21320f5d159f98de5eae7e627fe.jpg)</a>
+
+</div>
 
  
 

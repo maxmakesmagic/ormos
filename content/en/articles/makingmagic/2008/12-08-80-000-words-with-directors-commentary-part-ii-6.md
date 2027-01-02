@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2008-12-11 06:14:51+00'
   template: aspx
   sha256: 50181723c65173a9da03674f4d1116142f5e63de59e90fc4415ef2280959f251
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/7c/86/7c86e57ad9f26af9f18715ddc83acfe5beaa9f3bde9b6f827bf250b9c945c9dd.jpg) 
 
@@ -99,13 +92,16 @@ And "until then..." What, by the way, is going on with my face in this shot?
 
 For most of the pictures I just had Lora take one shot but since we knew we were at the end, she took several pictures for the last one. Yes, this was the best one. 
 
-Here's the other two. Click here.
+<details class="reveal">
+<summary>Here's the other two. Click here.</summary>
 
 ![](https://i.ormos.uk/22/9f/229f801fe91cb5b8b65692ad97e77cc184022e80d4e6fa12cec1c1fd55be89c1.jpg) 
 
   
 
-![](https://i.ormos.uk/c7/2f/c72fa57302260b66389dc536ba46e05b99df1d54a29dbf9de79646079c608070.jpg) 
+![](https://i.ormos.uk/c7/2f/c72fa57302260b66389dc536ba46e05b99df1d54a29dbf9de79646079c608070.jpg)
+
+</details>
 
 See, I said it was the best of the three. In the last picture I look constipated.
 

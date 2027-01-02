@@ -95,13 +95,6 @@ render_recovery:
   - Life
   - Spite
   occurrences: 53
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to reveal
-  occurrences: 11
 ---
 ![](https://i.ormos.uk/6e/ca/6eca2f3ee62e8dae13592166c3d3dab94599011590160fddd9e17641d805bff0.jpg)  
 
@@ -206,45 +199,75 @@ Of course, it's not only possible that probably that players will be sideboardin
 
 For years, Mark Rosewater would run the Question Mark game at every Pro Tour stop. He was good enough to provide some fun trivia for all of you to do while waiting for the next feature match to start.
 
-1\. How many formats were played at the first Invitational? Click here to reveal
+<details class="reveal">
+<summary>1. How many formats were played at the first Invitational? Click here to reveal</summary>
 
-Answer – Six, there were three Constructed formats (3 rounds each) and three Limited formats (two rounds each). 
+Answer – Six, there were three Constructed formats (3 rounds each) and three Limited formats (two rounds each).
 
-2\. What player had the widest gap between Invitationals? Click here to reveal
+</details>
 
-Answer – Scott Johns. He played in the first Invitational in Hong Kong and the sixth in Cape Town. 
+<details class="reveal">
+<summary>2. What player had the widest gap between Invitationals? Click here to reveal</summary>
 
-3\. The first Invitational was played in Asia. Other than Antarctica, which continent was the last to have the Invitational hosted there? Click here to reveal
+Answer – Scott Johns. He played in the first Invitational in Hong Kong and the sixth in Cape Town.
 
-Answer – North America didn't have an Invitational within its borders until number seven. 
+</details>
 
-4\. What format has been played at the most Invitationals? Click here to reveal
+<details class="reveal">
+<summary>3. The first Invitational was played in Asia. Other than Antarctica, which continent was the last to have the Invitational hosted there? Click here to reveal</summary>
 
-Answer – Duplicate Limited was played in seven of the ten. 
+Answer – North America didn't have an Invitational within its borders until number seven.
 
-5\. Which winner's card took the longest to see print after their win? Click here to reveal
+</details>
 
-Answer – Olle Råde's Sylvan Safekeeper was printed after the fifth Invitational, even though Olle had won the first ever Invitational. 
+<details class="reveal">
+<summary>4. What format has been played at the most Invitationals? Click here to reveal</summary>
 
-6\. Where was the first Invitational originally planned to take place? Click here to reveal
+Answer – Duplicate Limited was played in seven of the ten.
 
-Answer – San Diego, because of budget constraints. 
+</details>
 
-7\. What players have played in the finals of two Invitationals? Click here to reveal
+<details class="reveal">
+<summary>5. Which winner's card took the longest to see print after their win? Click here to reveal</summary>
 
-Answer – Mike Long and Jon Finkel, They have each won one. 
+Answer – Olle Råde's Sylvan Safekeeper was printed after the fifth Invitational, even though Olle had won the first ever Invitational.
 
-8\. Of the nine printed winners' card, how many have the creature type Wizard? Click here to reveal
+</details>
+
+<details class="reveal">
+<summary>6. Where was the first Invitational originally planned to take place? Click here to reveal</summary>
+
+Answer – San Diego, because of budget constraints.
+
+</details>
+
+<details class="reveal">
+<summary>7. What players have played in the finals of two Invitationals? Click here to reveal</summary>
+
+Answer – Mike Long and Jon Finkel, They have each won one.
+
+</details>
+
+<details class="reveal">
+<summary>8. Of the nine printed winners' card, how many have the creature type Wizard? Click here to reveal</summary>
 
 Answer – 6, Sylvan Safekeeper, Meddling Mage, Shadowmage Infiltrator, Voidmage Prodigy, Dark Confidant, Rakdos Augermage.
 
-9\. What person has attended the most Invitationals? Click here to reveal
+</details>
 
-Answer – Mark Rosewater has been to all ten Invitationals but has never played in one. Jon Finkel played in six and attended a seventh in Rio, where he won the accompanying Grand Prix. 
+<details class="reveal">
+<summary>9. What person has attended the most Invitationals? Click here to reveal</summary>
 
-10\. What printed card was the closest to the card submitted by the player? Click here to reveal
+Answer – Mark Rosewater has been to all ten Invitationals but has never played in one. Jon Finkel played in six and attended a seventh in Rio, where he won the accompanying Grand Prix.
 
-Answer – While Jon Finkel originally submitted Wrath of Leknif, when he submitted Shadowmage Infiltrator it was printed exactly as Jon had given it over. 
+</details>
+
+<details class="reveal">
+<summary>10. What printed card was the closest to the card submitted by the player? Click here to reveal</summary>
+
+Answer – While Jon Finkel originally submitted Wrath of Leknif, when he submitted Shadowmage Infiltrator it was printed exactly as Jon had given it over.
+
+</details>
 
 **Match the Collector Number** 
 
@@ -252,10 +275,10 @@ With only the collector's number of the Invitational card, can you match the car
 
 <table>&#10;  <tbody><tr>&#10;    <td> 74 </td>&#10;    <td> Rakdos Augermage </td>&#10;  </tr>&#10;  <tr>&#10;    <td> 245 </td>&#10;    <td> Dark Confidant </td>&#10;  </tr>&#10;  <tr>&#10;    <td> 40 </td>&#10;    <td> Solemn Simulacrum </td>&#10;  </tr>&#10;  <tr>&#10;    <td> 81 </td>&#10;    <td> Meddling Mage </td>&#10;  </tr>&#10;  <tr>&#10;    <td> 116 </td>&#10;    <td> Voidmage Prodigy </td>&#10;  </tr>&#10;  <tr>&#10;    <td> 127 </td>&#10;    <td> Shadowmage Infiltrator </td>&#10;  </tr>&#10;  <tr>&#10;    <td> 133 </td>&#10;    <td> Avalanche Riders </td>&#10;  </tr>&#10;  <tr>&#10;    <td> 294 </td>&#10;    <td> Sylvan Safekeeper </td>&#10;  </tr>&#10;  <tr>&#10;    <td> 120 </td>&#10;    <td> Rootwater Thief </td>&#10;  </tr>&#10;</tbody></table>
 
-Click here to reveal 
+<details class="reveal">
+<summary>Click here to reveal</summary>
 
-  
- 127. Rakdos Augermage  
+127. Rakdos Augermage
  81. Dark Confidant  
  245. Solemn Simulacrum  
  116. Meddling Mage  
@@ -264,6 +287,8 @@ Click here to reveal
  74. Avalanche Riders  
  133. Sylvan Safekeeper  
  40. Rootwater Thief
+
+</details>
 
   
 

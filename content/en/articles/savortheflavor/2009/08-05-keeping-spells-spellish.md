@@ -77,13 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click to reveal answer.
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -121,9 +114,12 @@ An artistic crusade of **Magic** art director Jeremy Jarvis is to make sure that
 
   
 
-Click to reveal answer. 
+<details class="reveal">
+<summary>Click to reveal answer.</summary>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <div>&#10;              <a>&#10;                <img alt="Coils of the Medusa" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Coils%20of%20the%20Medusa&amp;options=">&#10;              </a>&#10;            </div>&#10;          </div>&#10;        </td>&#10;        <td>&#10;          <div>&#10;            <div>&#10;              <a>&#10;                <img alt="Infernal Medusa" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Infernal%20Medusa&amp;options=">&#10;              </a>&#10;            </div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+
+</details>
 
 Try another one. Which is the spell and which is the creature here?
 
@@ -131,9 +127,12 @@ Try another one. Which is the spell and which is the creature here?
 
   
 
-Click to reveal answer. 
+<details class="reveal">
+<summary>Click to reveal answer.</summary>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <div>&#10;              <a>&#10;                <img alt="Crimson Hellkite" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Crimson%20Hellkite&amp;options=">&#10;              </a>&#10;            </div>&#10;          </div>&#10;        </td>&#10;        <td>&#10;          <div>&#10;            <div>&#10;              <a>&#10;                <img alt="Firebolt" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Firebolt&amp;options=">&#10;              </a>&#10;            </div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+
+</details>
 
 The closer that creatures and spells look to each other, the less variety there is in card art, and the trickier it is to tell the two apart at a glance. So we endeavor to keep these kinds of art distinct from each other. Today we take a look at spell art concepts, and how we strive to keep them "spellish."
 

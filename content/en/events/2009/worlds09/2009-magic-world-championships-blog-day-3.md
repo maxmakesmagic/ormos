@@ -205,13 +205,6 @@ render_recovery:
   - Spectral Procession
   - Trinket Mage
   occurrences: 250
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'here:'
-  occurrences: 1
 ---
 Welcome to [the 2009 **Magic** World Championships](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china)! The crack reporting squad of Bill Stark, Rich Hagon, Dave Guskin, Tim Willoughby, and Craig Gibson are combing the halls of the Palazzo Dei Congressi for all the inside information.
 
@@ -396,7 +389,8 @@ For the final question, worth 1,000 rares, there are no options. You either know
 
 15\. Spain, Great Britain, Denmark, and Portugal all have the same number of Grand Prix titles. How many?
 
-So how many rares would you have walked away with? To save you trying to find your way through Gatherer to the answers, click here:
+<details class="reveal">
+<summary>So how many rares would you have walked away with? To save you trying to find your way through Gatherer to the answers, click here:</summary>
 
 1.   Magic
 2.   1990s
@@ -413,6 +407,8 @@ So how many rares would you have walked away with? To save you trying to find yo
 13.  29
 14.  Portal Three Kingdoms
 15.  3
+
+</details>
 
 If you want a crack at winning a thousand rares yourself, you’ll just have to join us at the next **Magic** Game Show. Until next time, I’m your host Richard Hagon saying, er, bye!
 

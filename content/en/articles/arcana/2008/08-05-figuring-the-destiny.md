@@ -83,15 +83,6 @@ render_recovery:
   labels:
   - Figure of Destiny
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Sketch Two
-  - Final
-  - Sketch One
-  occurrences: 6
 ---
 * * *
 
@@ -112,29 +103,41 @@ Cool illustrations like the one on Figure of Destiny don't just happen, you know
 
 Now, let's work through the process.
 
+<div id="reveal-div1" data-reveal="open">
+
 ![Figure of Destiny, Round One](https://i.ormos.uk/32/f3/32f3fb35c87159778d3213b0c1ec04519f648bb8c6fe704cb0e8c39260a9e8d6.jpg "Figure of Destiny, Round One")
 
 *Figure of Destiny sketch by Scott M. Fischer*  
   
 
-<table><tbody><tr><td><b>Sketch One</b></td>&#10;<td><a>Sketch Two</a></td>&#10;<td><a>Final</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><b>Sketch One</b></td>&#10;<td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3">Sketch Two</a></td>&#10;<td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2">Final</a></td>&#10;</tr>&#10;</tbody></table>
 
 Here's the first sketch. It's interesting, but the creative team wanted to see the giant ghost avatar in there somewhere to contrast with the regular-sized kithkin. Scott made a few changes, and handed in a second sketch incorporating the changes.
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![Figure of Destiny, Round Two](https://i.ormos.uk/04/a7/04a781bc0c114759046b42b732b55edc6d7569dcfbc424d93194c03273ee7fae.jpg "Figure of Destiny, Round Two")
 
 *Figure of Destiny sketch by Scott M. Fischer*  
   
 
-<table><tbody><tr><td><a>Sketch One</a></td>&#10;<td><b>Sketch Two</b></td>&#10;<td><a>Final</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3">Sketch One</a></td>&#10;<td><b>Sketch Two</b></td>&#10;<td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2">Final</a></td>&#10;</tr>&#10;</tbody></table>
 
 For the second sketch, Scott replaced the eyeballs of the Kithkin (because these are Kithkin are from *Shadowmoor*, not *Lorwyn*) and added a giant flying avatar in the background. It's closer to what the creative team had in mind, but the background image looks more like a dragon than a ghost. A few changes were still required.
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
 
 ![Figure of Destiny, Final](https://i.ormos.uk/fb/a2/fba25e03bde7228b6a339e8678606ed6a047dffbe17ed774983d3ce7b0260647.jpg "Figure of Destiny, Final")
 
 *Figure of Destiny art by Scott M. Fischer*  
   
 
-<table><tbody><tr><td><a>Sketch One</a></td>&#10;<td><a>Sketch Two</a></td>&#10;<td><b>Final</b></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3">Sketch One</a></td>&#10;<td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3">Sketch Two</a></td>&#10;<td><b>Final</b></td>&#10;</tr>&#10;</tbody></table>
 
 In the final version, you've got all three versions of the Figure, and each of them is holding a sword. As the figures fade into the background, they get more ghostlike and also bigger and more powerful. And that's how the card got made!
+
+</div>

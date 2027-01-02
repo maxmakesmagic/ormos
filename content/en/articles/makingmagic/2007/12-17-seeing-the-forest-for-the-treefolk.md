@@ -243,13 +243,6 @@ render_recovery:
   labels:
   - Armageddon
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Coalition_Victory')
@@ -329,11 +322,6 @@ render_recovery:
     card text.
   labels:
   - a Treefolk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
 * * *
@@ -449,9 +437,12 @@ If Boom // Bust was Plan B, here's Plan A:
 
 When it's time to attack, this was often the Treefolk to do it. He has the ability to grow very large once my deck starts pouring out Treefolk, and he has trample built-in. With Timber Protector giving him back-up he's hard to stop and with a Loxodon Warhammer he also helps build up a healthy buffer of life. Of course, he wasn't my MVP. That honor went to my *Morningtide* preview card, a little shapeshifter known as Chameleon Colossus.
 
-Click here to see it.
+<details class="reveal">
+<summary>Click here to see it.</summary>
 
 ![Chameleon Colossus](https://i.ormos.uk/b2/ea/b2ea1ac61cd6443584862277c5a71fb87a31031aea3b907eddca148f1bcf6882.jpg)
+
+</details>
 
 Yeah, he doesn't have trample built-in, meaning I was reliant on Warhammering him up, but with a healthy amount of mana, this guy can go large. (Very, very large, as my story will show.) 
 
@@ -523,7 +514,15 @@ Second, I wanted to start a new holiday tradition for Making Magic. I talk a lot
 
 Happy holidays everyone! 
 
+<div id="reveal-div1" data-reveal="closed">
+
 ![](https://i.ormos.uk/ca/5b/ca5bdffdcb398e515b3ada03e180420fe8dd566a0d7965174c1beec6d708cd35.gif)
 
-![](https://i.ormos.uk/81/bb/81bbcb5f3f099a3f0017b5712d07c612704f80834c5cbd12f2131f969a73a9f4.gif)  
+</div>
+
+<div id="reveal-div2" data-reveal="open">
+
+<a href="#reveal-div1" data-hide="reveal-div2" title="Open the holiday card">![](https://i.ormos.uk/81/bb/81bbcb5f3f099a3f0017b5712d07c612704f80834c5cbd12f2131f969a73a9f4.gif)</a>\
 *Click image to open*
+
+</div>

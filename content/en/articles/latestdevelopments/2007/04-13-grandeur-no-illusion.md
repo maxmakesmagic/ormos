@@ -98,13 +98,6 @@ render_recovery:
   - Rorix Bladewing
   - Seething Song
   occurrences: 10
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - A card we all can love
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -136,9 +129,13 @@ I believe Bill's plan was to save the mechanic for the next time we did a block 
 
 Designing them was fun and pretty easy as design tasks go. You start with a base body that is derivative of a popular legend from **Magic** that isn't dead in the storyline and therefore theoretically capable of having offspring. Then you think of the exact thing the card would need to make it as over-the-top good as it could be and make that the ability you get by discarding another copy of itself—what we called the "legendary force" abilities while we were working on the set. The "legendary force" abilities are all free to play from a mana standpoint; the real cost is finding and ditching another copy of the card, which statistically won't happen enough on a game-by-game basis for us to need to control it with less aggressive costing. Of course, there are always ways to manipulate how many copies of a card you draw and how often, and that's half (if not more) of the fun.
 
-Let's look at a concrete example. This particular guy isn't one of the two I designed, but he is a savage beating and really does his "daddy" justice. So we start with a body reminiscent of an old favorite... let's pick *Onslaught*'s constructed powerhouse Dragon Rorix Bladewing. Rorix was a ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) 6/5 flyer with haste, so his offspring should look similar but be a tad cheaper and smaller (being the kid and all). So we'll go with ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) 4/3 flying haste. Then we figure out what this guy wants to do most—I think that, being smaller than dear old dad, Li'l Rorix dreams of hitting for *more* damage than Big Rorix does, perhaps by essentially doubling in size. So we'll throw on a "legendary force" ability that mimics doubling the little guy's size and, Voila! A card we all can love:
+Let's look at a concrete example. This particular guy isn't one of the two I designed, but he is a savage beating and really does his "daddy" justice. So we start with a body reminiscent of an old favorite... let's pick *Onslaught*'s constructed powerhouse Dragon Rorix Bladewing. Rorix was a ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) 6/5 flyer with haste, so his offspring should look similar but be a tad cheaper and smaller (being the kid and all). So we'll go with ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) 4/3 flying haste. Then we figure out what this guy wants to do most—I think that, being smaller than dear old dad, Li'l Rorix dreams of hitting for *more* damage than Big Rorix does, perhaps by essentially doubling in size. So we'll throw on a "legendary force" ability that mimics doubling the little guy's size and, Voila! <a href="#reveal-hidden1">A card we all can love</a>:
 
-![Tarox Bladewing](https://i.ormos.uk/78/2f/782fd88abdba10f12b79972e03dec4c18af7c8afe9dce9c4666628f2a94ba0d6.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![Tarox Bladewing](https://i.ormos.uk/78/2f/782fd88abdba10f12b79972e03dec4c18af7c8afe9dce9c4666628f2a94ba0d6.jpg)
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>FAQ Entry for Tarox Bladewing:</b>&#10;        <ul>&#10;          <li>The grandeur ability can be played only while the creature that has it is in play. To play the ability, a different card with the same name must be discarded.<br><br></li>&#10;          <li>The +X/+X bonus is based on Tarox Bladewing's power at the time the ability resolves. It won't change if Tarox's power changes later in the turn.</li>&#10;        </ul>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

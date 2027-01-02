@@ -74,13 +74,6 @@ render_recovery:
   labels:
   - Sol Ring
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -92,12 +85,15 @@ Sol Ring goes in every Commander deck.
 
 Some people modify that rule to allow for people who have more decks than Sol Rings. But we're Wizards of the Coast. We have as many Sol Rings as we want to have. So with that in mind...
 
-Click here to see a card that is in all five ***Magic: The Gathering** Commander* decks!
+<details class="reveal">
+<summary>Click here to see a card that is in all five <em><strong>Magic: The Gathering</strong> Commander</em> decks!</summary>
 
 ![](https://i.ormos.uk/b2/f6/b2f66a20de6fd21a3813c2328f29e29f5f79ff2989ab65f456a5cd12d062bf94.jpg) 
 
   
 
 That's right. Whichever Commander deck you buy, there will be a Sol Ring in it.
+
+</details>
 
 They come out on June 17, and the MSRP is $29.99. Our previews of the new cards start on Monday, June 6. We'll see you there!

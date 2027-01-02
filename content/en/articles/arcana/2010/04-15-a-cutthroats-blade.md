@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Nirkana Cutthroat
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Blade_of_the_Bloodchief')
@@ -101,12 +94,15 @@ Nirkana Cutthroat | Art by [Erica Yang](https://web.archive.org/web/201004150000
 
 Do you see it? Something that would help a young vampire, just starting out on the path to high-level awesomeness?
 
-Click here for the grand revealing.
+<details class="reveal">
+<summary>Click here for the grand revealing.</summary>
 
 The cutthroat is carrying a version of the Blade of the Bloodchief!
 
-![](http://www.wizards.com/mtg/images/daily/arcana/429_bladeofthebloodchief.jpg) 
+![](https://i.ormos.uk/37/04/370464403b393d7e5f26ca8e75cf265b396a9b338b57f5a05e19c86100ebd93f.jpg)
 
 Nirkana Cutthroat | Art by [Erica Yang](https://web.archive.org/web/20100415000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22erica+yang%22])
 
  ![Blade of the Bloodchief](https://i.ormos.uk/80/87/80876e4c91cb389698bed6312c8ef3a389ef087179d61c43784f0a5162f6497b.jpg)
+
+</details>

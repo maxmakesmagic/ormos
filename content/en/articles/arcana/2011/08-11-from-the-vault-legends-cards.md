@@ -76,13 +76,6 @@ render_recovery:
   labels:
   - Sun Quan, Lord of Wu
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -130,6 +123,9 @@ Now, let's run down most of the rest of the cards, but we'll leave a special sur
 
 ### The Final Card
 
-That's only fourteen. The fifteenth card is an *Innistrad* preview! Already, this tells you something about *Innistrad*: it contains at least one legend! To see it, click here!
+<details class="reveal">
+<summary>That's only fourteen. The fifteenth card is an <em>Innistrad</em> preview! Already, this tells you something about <em>Innistrad</em>: it contains at least one legend! To see it, click here!</summary>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/a6/6d/a66d2cf92fe51a23efd2cfe6e4dd0d66867dad7878d3f058096229e999affe70.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Mikaeus, the Lunarch</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+
+</details>

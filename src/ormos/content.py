@@ -135,7 +135,16 @@ _BODY_CLEANER = nh3.Cleaner(
     clean_content_tags={"script", "style", "iframe", "object", "svg", "template"},
     attributes={
         "*": {"id", "lang"},
-        "a": {"data-coords", "data-random-branch", "download", "href", "name", "title"},
+        "a": {
+            "data-coords",
+            "data-hide",
+            "data-random-branch",
+            "data-show",
+            "download",
+            "href",
+            "name",
+            "title",
+        },
         "abbr": {"title"},
         "audio": {"aria-label", "controls", "src"},
         "details": {"name"},
@@ -152,8 +161,9 @@ _BODY_CLEANER = nh3.Cleaner(
     tag_attribute_values={
         "a": {"class": {"archive-deck-card-name", "youtube-video"}},
         "audio": {"preload": {"none", "metadata"}},
-        "details": {"class": {"picture-puzzle"}},
+        "details": {"class": {"picture-puzzle", "reveal"}},
         "div": {
+            "data-reveal": {"open", "closed"},
             "class": {
                 "archive-image-links",
                 "archive-note",
@@ -170,7 +180,7 @@ _BODY_CLEANER = nh3.Cleaner(
                 "image-map-pair",
                 "image-reveals",
                 "story-art",
-            }
+            },
         },
         "figure": {
             "class": {

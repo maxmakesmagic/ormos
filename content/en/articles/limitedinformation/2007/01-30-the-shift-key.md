@@ -113,13 +113,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'Verdict:'
-  occurrences: 5
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Tromp_the_Domains')
@@ -794,11 +787,14 @@ Welcome yet again to another round of Limited Information. We ended last week wi
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Island" src="https://i.ormos.uk/d1/c7/d1c70165a3420baa6d5dba26f6a2d1309941487ce680d2ae84547d857263e898.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Island" src="https://i.ormos.uk/d1/c7/d1c70165a3420baa6d5dba26f6a2d1309941487ce680d2ae84547d857263e898.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Looter il-Kor" src="https://i.ormos.uk/6f/1c/6f1c3cb6f02c30d1144e0fe5d9f5698336b4974821f468c5ea8e18f695e577dd.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Nightshade Assassin" src="https://i.ormos.uk/01/d7/01d74cf0c172f95d5c098bb93adf158cb36593b03df1a1d98fc386cb52773019.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Think Twice" src="https://i.ormos.uk/de/22/de22f2ea28ee8fbf3b3db69f8dd48b97a48fd0ac988d8c06916da1983a0a3b2a.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Tendrils of Corruption" src="https://i.ormos.uk/66/0b/660bdfd143f93584c6a45e705a7c731be1ffd5d84f48df4de0b66c59925db87e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Liege of the Pit" src="https://i.ormos.uk/45/92/4592c6449e00d085d7a7d26795ee07de22c80354d389f48c0e0bda0ed4deae56.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td>&#10;<table><tbody><tr><td colspan="3"><b>Would you mulligan this hand?</b></td>&#10;</tr>&#10;<tr><td>No</td>&#10;<td>10012</td>&#10;<td>78.6%</td>&#10;</tr>&#10;<tr><td>Yes</td>&#10;<td>2720</td>&#10;<td>21.4%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>12732</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Verdict:
+<details class="reveal">
+<summary>Verdict:</summary>
 
 **Keep**
 
 This seems like a popular hand to stick with, and no wonder. This hand has everything you're looking for in an opening seven. We've got early plays, defense, card advantage; the whole package. While repeated Looter hits would be ideal, it's not *required* for the hand to function, and that's the key. Think Twice shores up a lot of holes, as well as a throw away morph card. Eventually Assassin and Tendrils will get online, or better, thrown to Looter. Either way you should be in good shape against a variety of opponents. It's not perfect, but requiring better cards in a starting hand is just greedy.
+
+</details>
 
   
 
@@ -806,13 +802,16 @@ This seems like a popular hand to stick with, and no wonder. This hand has every
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Tromp the Domains" src="https://i.ormos.uk/60/e5/60e517b24dcdf7da738ad90bfdbf9b3cdd922f7aaea3c4bd35ec86c964761a69.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Savage Thallid" src="https://i.ormos.uk/2c/42/2c42e53a21d4fd23fb2efd7075fd976efcb001e4e5264f828e8fc4bee8711645.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Forest" src="https://i.ormos.uk/3c/82/3c82f99c3217e4f6a818b4dc7cbf0a6cda64c8b88f2aead0f64131fe3ac8142a.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Forest" src="https://i.ormos.uk/3c/82/3c82f99c3217e4f6a818b4dc7cbf0a6cda64c8b88f2aead0f64131fe3ac8142a.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Sulfurous Blast" src="https://i.ormos.uk/81/37/813714bf6ba31dbb4c7c48c4d83aa3eecb02dcc6be7ad4f80d01adef18011d62.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ironclaw Buzzardiers" src="https://i.ormos.uk/c6/7e/c67eae2853aab494d0db0eaabf027f8111c239476bc95056fe2158bdffb40fd8.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Empty the Warrens" src="https://i.ormos.uk/16/f0/16f0d30152bc25e3d589fe4b2598b757b0a1057a57a0f04f59ca2cae234315b2.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td>&#10;<table><tbody><tr><td colspan="3"><b>Would you mulligan this hand?</b></td>&#10;</tr>&#10;<tr><td>Yes</td>&#10;<td>9687</td>&#10;<td>90.1%</td>&#10;</tr>&#10;<tr><td>No</td>&#10;<td>1069</td>&#10;<td>9.9%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>10756</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Verdict:
+<details class="reveal">
+<summary>Verdict:</summary>
 
 **Mulligan**
 
 This hand is awful for so many reasons, as the readers clearly indicated by their voting. For the rare folk who liked this hand, let's go over the key points on why it should be sent back. First of all, you've got nothing and YOU'RE GOING TO DIE ARE YOU INSANE KEEPING THAT?! Er, I mean with these starting seven cards you have zero plays to make with your current mana. If you draw one Mountain you can play the Buzzardiers, a creature famously bad at defense. Inevitably you're going to need to cast Sulfurous Blast, causing you to lose said creature. Your follow up, assuming you've found these Mountains of course, is Empty the Warrens for two goblins (why would they play spells on your turn? You've got nothing to target) and/or a 5/2 for five mana. It is possible by this point they've got some choice removal for the so-called Savage Thallid, as once again you've played nothing else worth killing.
 
-But what if you drew those Mountains straight and didn't play the Buzzardiers; saving it for post-Blast? If your opponent is like me, and I know I am, he's going to sniff out your Wrath effect a mile away. After the Blast, assuming it does what you want it to do, you *still* have the infinitely fragile 2/2 and 5/2s left over. How precisely do you win this game? Send this clunker back to mama. 
+But what if you drew those Mountains straight and didn't play the Buzzardiers; saving it for post-Blast? If your opponent is like me, and I know I am, he's going to sniff out your Wrath effect a mile away. After the Blast, assuming it does what you want it to do, you *still* have the infinitely fragile 2/2 and 5/2s left over. How precisely do you win this game? Send this clunker back to mama.
+
+</details>
 
   
 
@@ -820,7 +819,8 @@ But what if you drew those Mountains straight and didn't play the Buzzardiers; s
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Plains" src="https://i.ormos.uk/a9/cb/a9cbce640ae3bd99d1206828d6cf9d1b2ef82b302565a27b5b2145d480e1bd55.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ivory Giant" src="https://i.ormos.uk/1b/40/1b40f7c5c76352a3078ffaaef6ff5f07eb04ea1fa86cd15232acaec090b533e0.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ivory Giant" src="https://i.ormos.uk/1b/40/1b40f7c5c76352a3078ffaaef6ff5f07eb04ea1fa86cd15232acaec090b533e0.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Plains" src="https://i.ormos.uk/a9/cb/a9cbce640ae3bd99d1206828d6cf9d1b2ef82b302565a27b5b2145d480e1bd55.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Thrill of the Hunt" src="https://i.ormos.uk/04/7a/047a458bf67ddc0e12903fc43b472c89eea2e5dc445253b7d4941dbf07df8bf2.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Thrill of the Hunt" src="https://i.ormos.uk/04/7a/047a458bf67ddc0e12903fc43b472c89eea2e5dc445253b7d4941dbf07df8bf2.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Sporesower Thallid" src="https://i.ormos.uk/8b/a8/8ba868639f8fbc278479ba468966b31408a43758d7586a2a1c9b7fc58c427e1c.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td>&#10;<table><tbody><tr><td colspan="3"><b>Would you mulligan this hand?</b></td>&#10;</tr>&#10;<tr><td>No</td>&#10;<td>5194</td>&#10;<td>53.6%</td>&#10;</tr>&#10;<tr><td>Yes</td>&#10;<td>4499</td>&#10;<td>46.4%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>9693</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Verdict:
+<details class="reveal">
+<summary>Verdict:</summary>
 
 **Keep**
 
@@ -830,7 +830,9 @@ People pointed to Sporesower Thallid as the reason to toss it. Being on the play
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Plains" src="https://i.ormos.uk/a9/cb/a9cbce640ae3bd99d1206828d6cf9d1b2ef82b302565a27b5b2145d480e1bd55.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ivory Giant" src="https://i.ormos.uk/1b/40/1b40f7c5c76352a3078ffaaef6ff5f07eb04ea1fa86cd15232acaec090b533e0.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ivory Giant" src="https://i.ormos.uk/1b/40/1b40f7c5c76352a3078ffaaef6ff5f07eb04ea1fa86cd15232acaec090b533e0.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Plains" src="https://i.ormos.uk/a9/cb/a9cbce640ae3bd99d1206828d6cf9d1b2ef82b302565a27b5b2145d480e1bd55.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Thrill of the Hunt" src="https://i.ormos.uk/04/7a/047a458bf67ddc0e12903fc43b472c89eea2e5dc445253b7d4941dbf07df8bf2.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Thrill of the Hunt" src="https://i.ormos.uk/04/7a/047a458bf67ddc0e12903fc43b472c89eea2e5dc445253b7d4941dbf07df8bf2.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
 
-I would, and it's not even a tough decision. I bet most of you would keep this over going to five. The original seven cards might be a natural mulligan, but it's pretty good mulligan for all that. Throwing it away is asking for a hand *as good* as the hand you're tossing, and of course there's no guarantee you'll receive it. By keeping the seven, you've effectively mulliganed, and by effectively I mean mulliganed pretty well with a (small) bonus of perhaps being able to cast a 4/4 someday. Frankly I don't think the hand is that bad anyway. Double Ivory Giant is tough for a lot of decks to deal with. The mana distribution indicates, if not cheap white creatures, certainly a preponderance towards them. This hand would like a forest to cast the Thrills, or a white creature to enhance the giants, or more plains to cast said white creatures. The worst case scenario are green spells, but considering the mana and what we've already drawn, that seems like the least likely outcome. Enough of your draw steps *should* be in your favor that those plus the Giants plus maybe a Thrill or two will be enough. Nothing's guaranteed, but I do like these seven cards over a random six. 
+I would, and it's not even a tough decision. I bet most of you would keep this over going to five. The original seven cards might be a natural mulligan, but it's pretty good mulligan for all that. Throwing it away is asking for a hand *as good* as the hand you're tossing, and of course there's no guarantee you'll receive it. By keeping the seven, you've effectively mulliganed, and by effectively I mean mulliganed pretty well with a (small) bonus of perhaps being able to cast a 4/4 someday. Frankly I don't think the hand is that bad anyway. Double Ivory Giant is tough for a lot of decks to deal with. The mana distribution indicates, if not cheap white creatures, certainly a preponderance towards them. This hand would like a forest to cast the Thrills, or a white creature to enhance the giants, or more plains to cast said white creatures. The worst case scenario are green spells, but considering the mana and what we've already drawn, that seems like the least likely outcome. Enough of your draw steps *should* be in your favor that those plus the Giants plus maybe a Thrill or two will be enough. Nothing's guaranteed, but I do like these seven cards over a random six.
+
+</details>
 
   
 
@@ -838,7 +840,8 @@ I would, and it's not even a tough decision. I bet most of you would keep this o
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Swamp" src="https://i.ormos.uk/c2/d2/c2d22affef8c393649845bf4f34581dc8969ac26fb127ae686392384e98783d3.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Strangling Soot" src="https://i.ormos.uk/da/95/da95dd59b94f6c4827bd85da0994eca773e98d37d4336a1884aa24cd07b42ebd.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Midnight Charm" src="https://i.ormos.uk/f3/df/f3df7139ddf43c82735340afa45e2c11d6fbe805ce9e6f3713b30b1fcffb0d81.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Swamp" src="https://i.ormos.uk/c2/d2/c2d22affef8c393649845bf4f34581dc8969ac26fb127ae686392384e98783d3.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Needlepeak Spider" src="https://i.ormos.uk/ff/25/ff25d30af5a237486e937539d321545eb848aa75a14ba1e7ee60faefa7c8db5f.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Hammerheim Deadeye" src="https://i.ormos.uk/1d/a5/1da589127c62f97900653237d03a07df6bc08c0a0a3ccf19773f5465e5929ff0.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Pyrohemia" src="https://i.ormos.uk/44/e0/44e0a67977fcb029bed42a7606a688ede6378dc32b6e6617441f3dea6298de05.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td>&#10;<table><tbody><tr><td colspan="3"><b>Would you mulligan this hand?</b></td>&#10;</tr>&#10;<tr><td>Yes</td>&#10;<td>5352</td>&#10;<td>60.5%</td>&#10;</tr>&#10;<tr><td>No</td>&#10;<td>3499</td>&#10;<td>39.5%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>8851</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Verdict:
+<details class="reveal">
+<summary>Verdict:</summary>
 
 **Mulligan**
 
@@ -846,17 +849,22 @@ The other particularly close hand, and I'm happy to agree with the majority. I l
 
 I have just a few problems with that analysis. First off, you have no reliable creatures. One's a 4/2 for 4, and only if you find two more lands, and only if one is red producing. The second creature is a Hill Giant with a nice ability, except for needing six mana to stay in play. Whether they're playing fliers or not, and you really have no idea at this point, he's not going to stay in play for a long time. That lack of stability means Pyrohemia isn't long for this world. Your hand is full of removal. How many creatures do you expect them to have in play? Your creatures are fragile and/or self-destructive, so how many creatures do you expect to have in play? Even making the very large assumptions, that Midnight Charm kills something and Needlepeak Spider comes down on turn four, your plays stop there. Either they have removal or they have bigger creatures. Either way your hand doesn't go far enough. That much internal conflict is too grueling to overcome. Send it back and try again with six.
 
+</details>
+
   
 
 * * *
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Plains" src="https://i.ormos.uk/a9/cb/a9cbce640ae3bd99d1206828d6cf9d1b2ef82b302565a27b5b2145d480e1bd55.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Island" src="https://i.ormos.uk/d1/c7/d1c70165a3420baa6d5dba26f6a2d1309941487ce680d2ae84547d857263e898.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Mountain" src="https://i.ormos.uk/1e/7a/1e7a371f49c83459d013c00619f6527775becf579366453686afc190265ea9a9.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Island" src="https://i.ormos.uk/d1/c7/d1c70165a3420baa6d5dba26f6a2d1309941487ce680d2ae84547d857263e898.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Triskelavus" src="https://i.ormos.uk/59/91/59919fd7936991180542bf331dc9698a37c7a4d47efeaff0a72f9803f274b898.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Plains" src="https://i.ormos.uk/a9/cb/a9cbce640ae3bd99d1206828d6cf9d1b2ef82b302565a27b5b2145d480e1bd55.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Island" src="https://i.ormos.uk/d1/c7/d1c70165a3420baa6d5dba26f6a2d1309941487ce680d2ae84547d857263e898.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td>&#10;<table><tbody><tr><td colspan="3"><b>Would you mulligan this hand?</b></td>&#10;</tr>&#10;<tr><td>Yes</td>&#10;<td>7072</td>&#10;<td>70.5%</td>&#10;</tr>&#10;<tr><td>No</td>&#10;<td>2965</td>&#10;<td>29.5%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>10037</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Verdict:
+<details class="reveal">
+<summary>Verdict:</summary>
 
 **Game Over**
 
 For some reason, six lands and one card looks better than six cards and one land. In a way it is better, as decks have a higher spell than land count. You're more likely to draw what you're looking for with the first version over the second. On the other hand, in either case *not* drawing what you're looking for is fatal. Flood hands, besides the unpleasant capacity to continue to draw lands despite themselves, also forgo mana curve hopes. With a hand like this, not only are you risking drawing non-lands, you need to draw cards alongside their appropriate mana cost. If your next draw step is a Castle Raptors, you're happy it's not a land, but it's likely too slow to save you from an early rush. Needing to draw a two drop, three drop, and four drop *in order* is way too many ducks in a row for my liking. This of course assumes Triskelavus is worth taking all this risk for, which is a big assumption. The card is certainly fine, but it still dies to plenty of removal. Putting yourself in front of a speeding luck train, just for the chance to cast Triskelavus, means either your opponents are slower than molasses or you're Mark Zug. Otherwise, there's no reason to ask that much from a deck when the option to toss it all back is so available. Try again with six. You can do better.
+
+</details>
 
   
 

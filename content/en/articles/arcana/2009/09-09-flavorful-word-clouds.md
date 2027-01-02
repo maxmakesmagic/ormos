@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2010-01-17 13:50:24+00'
   template: aspx
   sha256: 8897fa6f4bb11158fc9c9a498fb7de679f9304e811d34bfdc36c0ce5669ce46f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 4
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -77,28 +70,36 @@ Here's how this works. We went to [Wordle](https://web.archive.org/web/200909090
 
 ![](http://www.wizards.com/mtg/images/daily/arcana/273_FE.jpg) 
 
-Click here to see what set this is!  
-  
+<details class="reveal">
+<summary>Click here to see what set this is!</summary>
 
 It's *Fallen Empires*, of course! The various volumes of *Sarpadian Empires* contribute quite a lot of that set's flavor text.
 
+</details>
+
 ![](http://www.wizards.com/mtg/images/daily/arcana/273_CSP.jpg) 
 
-Click here to see what set this is!  
-  
+<details class="reveal">
+<summary>Click here to see what set this is!</summary>
 
 The prominence of "Rimewind" can mean only one thing: this is the flavor text of *Coldsnap*!
 
+</details>
+
 ![](http://www.wizards.com/mtg/images/daily/arcana/273_ALA.jpg) 
 
-Click here to see what set this is!  
-  
+<details class="reveal">
+<summary>Click here to see what set this is!</summary>
 
 This one was kind of a surprise. Who knew that the flavor text of *Shards of Alara* had so much more Grixis and Esper than Naya and Bant?
 
+</details>
+
 ![](http://www.wizards.com/mtg/images/daily/arcana/273_ZEN.jpg) 
 
-Click here to see what set this is!  
-  
+<details class="reveal">
+<summary>Click here to see what set this is!</summary>
 
 What set could this be? Some of those words look completely unfamiliar! But if you explore the lower left quadrant, one word does kind of jump out at you: *Zendikar*!
+
+</details>

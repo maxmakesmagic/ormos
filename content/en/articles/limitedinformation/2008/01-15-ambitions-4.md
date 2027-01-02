@@ -83,13 +83,6 @@ render_recovery:
   labels:
   - Vivid Creek
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - final deck
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Island')
@@ -299,7 +292,9 @@ My goals for the walkthrough were simple: Discuss thoughts and plans as they occ
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=0rm-BB_tSbE">Limited Information: Lorwyn Draft Walkthrough, Pack 3</a>
 
-There were some individual card choices that were definitely judgment calls in the draft, but I like the way options were kept open as long as possible. Admittedly a lot of the cards fell into our lap, and there wasn't a *great* time to color-shift, but there were concentrated efforts to stay receptive. In particular, knowledge on how distasteful black-white was as a color combination contributed greatly to the odd-but-effective double splash note the deck ended on. A third pick Vivid Creek is fairly unusual, but given the circumstances it seemed like the right call, and it worked out. Here's the final deck. 
+There were some individual card choices that were definitely judgment calls in the draft, but I like the way options were kept open as long as possible. Admittedly a lot of the cards fell into our lap, and there wasn't a *great* time to color-shift, but there were concentrated efforts to stay receptive. In particular, knowledge on how distasteful black-white was as a color combination contributed greatly to the odd-but-effective double splash note the deck ended on. A third pick Vivid Creek is fairly unusual, but given the circumstances it seemed like the right call, and it worked out. Here's the <a href="#reveal-1">final deck</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Video Walkthrough Draft Deck</h2>
@@ -351,5 +346,7 @@ There were some individual card choices that were definitely judgment calls in t
 </div>
 </div>
 </section>
+
+</div>
 
 Solid enough. Weak in tribal synergies, but with enough power elements to put it in the "above average" camp. How did it perform? [See for yourself](/en/articles/limitedinformation/2008/01-15-ambitions-3).

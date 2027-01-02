@@ -58,16 +58,7 @@ archive_source:
   captured_at: '2008-05-19 08:03:54+00'
   template: classic_asp
   sha256: cc500d0369db32e3d86df5e5ec09521210a2147e7726703c924a6673f2d1e904
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Comment Ben doit-il bloquer ?
-  - comment allez-vous bloquer cette fois-ci ?
-  - Comment allez-vous bloquer ?
-  occurrences: 4
+render_recovery: []
 ---
 * * *
 
@@ -103,11 +94,15 @@ Ben est de nouveau engagé en combat contre Opie pour la suprématie totale sur 
 ![](https://i.ormos.uk/40/2c/402ca91631b3d8ccfe4e7ea7bda7dd5a36ab53133c372dbfa310871101105f5d.jpg)  
 **Ben** Dégagées dans la zone verte : 1 Garde de Lumengrid, 1 Sorcier fugitif, 1 Zombies dévastateurs 
 
-Opie a 20 points de vie et Ben en a 13. Puisque c’est un autre scénario de base, nous imaginerons qu’aucun joueur n’a de carte en main pour se concentrer uniquement sur les créatures en jeu. Encore une fois, la question est simple: Comment Ben doit-il bloquer ??
+Opie a 20 points de vie et Ben en a 13. Puisque c’est un autre scénario de base, nous imaginerons qu’aucun joueur n’a de carte en main pour se concentrer uniquement sur les créatures en jeu. Encore une fois, la question est simple: <a href="#reveal-1">Comment Ben doit-il bloquer ?</a>?
+
+<div id="reveal-1" data-reveal="closed">
 
 Ce problème est aussi simple que le précédent et il est prévu pour tester vos capacités à utiliser les ressources dont vous disposez. Ben a la supériorité numérique mais Opie a les créatures les plus puissantes. Bien que le total de points de vie de Ben ne l’oblige pas à bloquer, je le recommanderais pourtant. Il peut effectuer d’excellents blocs, il ne lui reste plus qu’à les trouver.
 
 Dans ce cas, Ben doit non seulement définir les blocs pour ce tour-ci mais imaginer ce qu’il va faire au prochain tour si le tableau reste identique. En bloquant l’Armodon avec Zombies dévastateurs et Garde de Lumengrid et en laissant passer Grizzlis, il échange ses zombies 2/2 contre le 3/3 de Opie. De plus, s’il le désire, il se donne également l’occasion de tuer les Grizzlis au prochain tour en bloquant avec Sorcier fugitif et le garde. Même si les créatures de Ben sont plus faibles que celles d’Opie, il peut tout de même effectuer de bons blocs et obtenir des échanges acceptables, ce qu’il ne pourrait espérer s’il était le joueur attaquant.
+
+</div>
 
 ### Scénario 3
 
@@ -123,7 +118,8 @@ Le tableau ressemble à ça :
 **Ben** Dégagées: 1 Jury d’âmes assermentées, 1 Niv-Mizzet, le cérébropyre  
  Engagées : 3 Îles, 2 Montagnes, 1 Cachet de Boros 
 
-(Prenez une seconde pour relire Niv-Mizzet et Cours de pensées si nécessaire.) Sachant que Niv-Mizzet peut dominer la partie, comment allez-vous bloquer cette fois-ci ?
+<details class="reveal">
+<summary>(Prenez une seconde pour relire Niv-Mizzet et Cours de pensées si nécessaire.) Sachant que Niv-Mizzet peut dominer la partie, comment allez-vous bloquer cette fois-ci ?</summary>
 
 La première question à se poser est de savoir si nous avons besoin de bloquer pour éviter de mourir. Notre adversaire ne peut nous infliger que 6 points de dégâts et nous avons 8 points de vie : il n’est donc pas nécessaire de bloquer. Mais sachant qu’il a des sorts de brûlures dans son deck, c’est tout de même conseillé. Si vous choisissez de ne pas bloquer et qu’il a soit Feux pyromatiques, soit Hélice d’éclairs, vous venez de vous suicider. Dommage. De plus, nos créatures ont peu de chances d’être détruites par leurs adversaires seuls, nous avons donc tout intérêt à en bloquer au moins une.
 
@@ -133,6 +129,8 @@ Bien qu’on puisse imaginer utiliser Niv-Mizzet pour bloquer et tuer une des cr
 
 Avec ceci à l’esprit, je me contenterai de bloquer avec Jury d’âmes assermentées, tombant à 5 points de vie après la résolution des dégâts. Oui, on approche du seuil critique mais Opie aurait besoin de tirer ou d’avoir en main les deux cartes Hélice d’éclairs et Feux pyromatiques pour tuer Ben, alors que Ben a complété sa main avec Cours de pensées et que le temps est compté pour Opie à cause de Niv-Mizzet. En définitive, c’est une stratégie risquée mais je ferai ce qu’il faut pour garder en vie le gros dragon le temps qu’il soit opérationnel.
 
+</details>
+
 En devenant de plus en plus expert dans le jeu, il vous faudra apprendre à savoir quand vous devrez risquer vos meilleures créatures et quand vous devrez les mettre à l’abri pour qu’elles puissent s’imposer dans les tours suivants. Ce n’est pas une chose aisée à apprendre et même les meilleurs joueurs peuvent se tromper mais il est certain qu’en s’entraînant, cela devient plus facile.
 
 ### Variations sur un même thème
@@ -141,7 +139,9 @@ En devenant de plus en plus expert dans le jeu, il vous faudra apprendre à savo
 
 ![](https://i.ormos.uk/ea/bf/eabfacc64728995cf1832adf9fa524ee8084516fe8da867c46ea28ccaccfec96.jpg)
 
-Très bien, reprenons exactement le même scénario que celui de la semaine dernière et modifions une seule variable pour voir en quoi cela peut affecter notre raisonnement. Toutes les créatures sur le tapis sont identiques et les joueurs ont le même nombre de points de vie. La seule différence est que, cette fois-ci, Opie a deux cartes en main, plein de mana non engagé et, comme dans la vraie vie, vous ignorez quelles sont ces cartes mais vous avez l’intuition que l’une d’elles pourrait être Croissance gigantesque. Comment allez-vous bloquer ?
+Très bien, reprenons exactement le même scénario que celui de la semaine dernière et modifions une seule variable pour voir en quoi cela peut affecter notre raisonnement. Toutes les créatures sur le tapis sont identiques et les joueurs ont le même nombre de points de vie. La seule différence est que, cette fois-ci, Opie a deux cartes en main, plein de mana non engagé et, comme dans la vraie vie, vous ignorez quelles sont ces cartes mais vous avez l’intuition que l’une d’elles pourrait être Croissance gigantesque. <a href="#reveal-3">Comment allez-vous bloquer ?</a>
+
+<div id="reveal-3" data-reveal="closed">
 
 Comme certains l’ont peut-être remarqué la semaine dernière, cette attaque semble mal partie pour Opie. Sans carte en main, c’est nettement une mauvaise attaque, mais tout le monde ne joue pas toujours bien à **Magic**. Il est donc certain que vous assisterez à de telles offensives. Cependant, dès que votre adversaire a une carte en main quand il fait son attaque, vous devez vous muer en un véritable Amiral Ackbar et sentir venir le danger. Si ça ressemble à un piège et que ça a l’odeur d’un piège, il se peut que cela en soit un.
 
@@ -159,6 +159,8 @@ Je vois deux possibilités qui peuvent avoir un sens. Premièrement, si vous pen
 
 Cependant, il existe une autre manière de faire qui est certainement le meilleur choix. Si vous voulez juste obtenir l’avantage en terme de cartes, bloquer toutes les créatures 2/2 de votre adversaire est la chose à faire. Dans ce cas, vous subirez 5 points de dégâts mais votre adversaire devra utiliser Croissance gigantesque pour sauver un 2/2 et tuer une seule de vos créatures. Il vous restera donc deux cartes Géant des collines et un Arodon contre son Crocodile, ses Grizzlis et sa carte Elfes de Llanowar. Vous perdez une carte et lui en perd trois et vous restez en bonne position pour vous occuper des créatures de votre adversaire au prochain tour.
 
+</div>
+
 *Variante B*
 
 **Opie** Engagées et à l’attaque dans la zone rouge : Guivre à piquants, Chariot Gobelin, 2 Grizzlis.  
@@ -166,9 +168,13 @@ Cependant, il existe une autre manière de faire qui est certainement le meilleu
 ![](https://i.ormos.uk/c9/e3/c9e381a1363ca8380e70586c605d5ed2f299ceca4f79d5efd149f7945a7acfc9.jpg)  
 **Ben** Dégagées : 2 Armodon Dressé, 2 Géant des collines 
 
-Maintenant, supposons que vous affrontiez la même situation que dans la *variante A*, mais cette fois-ci, Opie a une carte Guivre à piquants à la place de Crocodile Empereur et vous avez Obscur Bannissement en main, ainsi que du mana dégagé pour le lancer.Comment allez-vous bloquer ? (Rappelez-vous que votre adversaire a du mana en réserve et qu’il a deux cartes en main, dont l’une peut s’avérer être Croissance gigantesque.)
+Maintenant, supposons que vous affrontiez la même situation que dans la *variante A*, mais cette fois-ci, Opie a une carte Guivre à piquants à la place de Crocodile Empereur et vous avez Obscur Bannissement en main, ainsi que du mana dégagé pour le lancer.<a href="#reveal-4">Comment allez-vous bloquer ?</a> (Rappelez-vous que votre adversaire a du mana en réserve et qu’il a deux cartes en main, dont l’une peut s’avérer être Croissance gigantesque.)
+
+<div id="reveal-4" data-reveal="closed">
 
 Dans ce cas, je reviendrais à la manière dont nous avons bloqué dans le scénario de base, un double-bloc contre le Guivre à piquants et un Armodon contre chaque Grizzlis. Pourquoi ? Parce qu’avec en main de quoi contrer Croissance gigantesque, il faut pousser votre adversaire à utiliser sa carte Croissance gigantesque. Le meilleur moyen d’y parvenir est de faire croire à votre adversaire qu’il va pouvoir tuer deux de vos créatures avec une misérable Croissance gigantesque. Vous allez presque le forcer à jouer comme vous voulez qu’il joue. Une fois que c’est fait, vous utilisez Sombre bannissement et vous éliminez une bonne partie de son escouade. Il y a de fortes chances que vous remportiez la partie peu de temps après.
+
+</div>
 
 Ces scénarios, simples pour les premiers, plus complexes pour les derniers, ont pour objectif de vous montrer que bloquer peut s’avérer assez compliqué et qu’il faut prendre en compte un grand nombre de paramètres. Puisque cet article s’adresse à des débutants, nous devons souvent concevoir des scénarios peu réalistes mais notre objectif est de vous pousser à disputer de vraies parties pour que vous puissiez comprendre vous-même comment réagir. Notre objectif n’est pas de vous plonger dans une partie et vous dire comment jouer (en jouant à **Magic**, vous acquerrez vous-même cette expérience). Non, notre objectif est de développer votre sens critique afin que vous puissiez résoudre le nombre infini de situations auxquelles vous serez confrontées en jouant à **Magic** et comment il convient de les résoudre au mieux.
 

@@ -652,13 +652,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Untapped and played…
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Blinding_Angel','9e')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -1137,9 +1130,12 @@ Then...
 
 My opponent... 
 
-Untapped and played…
+<details class="reveal">
+<summary>Untapped and played…</summary>
 
 <figure class="card-frame" data-border="white"><a><img src="https://i.ormos.uk/7f/f4/7ff4e80d89dd52214d82e07c195af6d034586522ad6d3a035db28279139d08f8.jpg"></a></figure>
+
+</details>
 
 Ouch. I got in one more big swing to take him down to single digits, privately hoping he would block something big with his Angel. It didn't happen, and I got into a lock, backed up by an Icy Manipulator. I conceded after four turns, but I shouldn't have since there was a possibility I could have drawn one of my two Sandsowers for the victory. Dang me and my beatdown impatience.
 

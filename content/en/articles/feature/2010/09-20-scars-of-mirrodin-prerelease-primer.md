@@ -77,13 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - preview
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -152,9 +145,12 @@ Finally, it is worth noting that while cards in *Scars of Mirrodin* have the fac
 
 Given that I have spoken already of how the lure of the Prerelease is seeing new cards, it would be churlish of me not to part the veil just slightly, and allow you to see one more card to aid you in your preparation for the event. There have already been lots of powerful cards previewed, the likes of which would be excellent to win games on their own. My little common will not, itself, win the game, but it is well set up to ensure that whatever big threat you have can get the job done.
 
-Click here to see the preview.
+<details class="reveal">
+<summary>Click here to see the preview.</summary>
 
-![](https://i.ormos.uk/ec/ad/ecad6a3e64d3574e71ddfb0b01154d7ccb6e82f6d9e8d5dd3fe9557ff5701f46.jpg) 
+![](https://i.ormos.uk/ec/ad/ecad6a3e64d3574e71ddfb0b01154d7ccb6e82f6d9e8d5dd3fe9557ff5701f46.jpg)
+
+</details>
 
   
  

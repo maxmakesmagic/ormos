@@ -74,15 +74,7 @@ archive_source:
   captured_at: '2022-08-19 13:26:21+00'
   template: drupal
   sha256: 0707c70d1ee0d5a93a50257c11f2fc37db5b69b30b65be49a54c6fe2870481f3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  - What's your play?
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -94,7 +86,9 @@ The goal of this column is to make you a better **Magic** player. You need to kn
 
 Let's get started!
 
-For the first position in The Play's The Thing, I thought I'd prove that everyone screws up. They make mistakes, and they make them for various reasons. Sometimes they misunderstand strategic principles. Other times they're moving too fast, or miscalculate or otherwise just flat out mess up. Sometimes they don't take full advantage of their opportunities to mess with their opponent's head or realize what must be in their opponent's hand. Many matches come down to one play: Find it and make it and you win. Miss it and you lose. It often really is that simple, but only if you notice when the time comes! This was the first match I played in order to find a good situation to write about and right on cue this one came up. Of course, I blew it. Take a look at that board again, and see if you can figure out the best play for your side. When you're ready, click here to move on.
+For the first position in The Play's The Thing, I thought I'd prove that everyone screws up. They make mistakes, and they make them for various reasons. Sometimes they misunderstand strategic principles. Other times they're moving too fast, or miscalculate or otherwise just flat out mess up. Sometimes they don't take full advantage of their opportunities to mess with their opponent's head or realize what must be in their opponent's hand. Many matches come down to one play: Find it and make it and you win. Miss it and you lose. It often really is that simple, but only if you notice when the time comes! This was the first match I played in order to find a good situation to write about and right on cue this one came up. Of course, I blew it. Take a look at that board again, and see if you can figure out the best play for your side. When you're ready, <a href="#reveal-play1">click here</a> to move on.
+
+<div id="reveal-play1" data-reveal="closed">
 
 The play:
 
@@ -103,6 +97,8 @@ Sacrifice [Rootrunner](https://web.archive.org/web/20050713000000/https://gather
 What I did, because I was playing too fast and not thinking straight:
 
 Attack with both creatures. He didn't block, going to one life. I cast [Kami of the Waning Moon](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Waning+Moon) to block [Gibbering Kami](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami). He cast a second [Ember-Fist Zubera](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember-Fist+Zubera) and passed the turn. I drew a land, called myself an idiot and lost the game.
+
+</div>
 
 No one is perfect, not even the great Kai Budde or Jon Finkel and most certainly not me. We all make mistakes. In this case, I didn't see the play and as a result I lost the game and later the match. By the time during his turn that I realized what I could have done, it was too late. I spent some time thinking about why I missed my chance to win this game to try and prevent myself from making the same mistake again and I figured out exactly what went wrong. My mistake was that I didn't even realize that I should be looking for a way to kill my opponent this turn.
 
@@ -125,7 +121,8 @@ Your opponent just cast [Ambition's Cost](https://web.archive.org/web/2005071300
   
 *8th Edition Limited* 
 
-What's your play?
+<details class="reveal">
+<summary>What's your play?</summary>
 
 Do absolutely nothing. Say go.
 
@@ -134,6 +131,8 @@ If your opponent knows to attack you, you have lost this game. He turns his crea
 Now, the [Air Elemental](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental) is the way you hope to win the game. That [Air Elemental](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental) will be able to do a lot more damage when it is in play rather than sitting in your hand. While it is in your hand it can't attack, it can't block and you might be forced to discard it. But none of that matters, because right now it is far more valuable in your hand than it is in play. What that is so important turns out to be the key to the whole thing.
 
 In play it is a five turn clock, but that would only serve to shock your opponent into realizing the obvious: If he turns all his creatures sideways, he wins. You are at four life, and even with the [Air Elemental](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental) you can't block enough of them to stay alive. The attack that would kill you requires him to use all his creatures even though he will lose many of them with little or no compensation and be vulnerable to a counterattack, which is why his attack is called an Alpha Strike. None of that matters if your hand is empty, because there is no risk to your opponent: No matter what you do, he wins. However, if you have a card in your hand then you could conceivably show him [Holy Day](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Day), [Blessed Reversal](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Reversal), [Chastise](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise) or even [Healing Salve](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healing+Salve). If you have any of these cards, his attack loses him the game. Two of these cards are common, so there is a decent chance that he might not attack even if he notices that he could kill you. His chance of noticing also goes up dramatically if your hand is empty, because it acts as a trigger in his mind: My opponent has no hand. Can I win? By waiting a turn to cast [Air Elemental](https://web.archive.org/web/20050713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental), you are making it far harder for your opponent to attack you, while also getting the best chance to draw more answers every time your opponent doesn't kill you when he could have.
+
+</details>
 
 The two situations are opposite sides of the same coin. The first is one of the most basic principles of **Magic**: If you have a play that always wins the game, take it. There is no reason not to make a play that always wins the game; what could be better than winning the game? For the same reason, you should take the time to look and see if there might be a way to win the game whenever there's a chance that you have the tools to do it. If you have a creature that can grow whenever cast a spell, see how many spells you can cast. If you can give your creatures fear, see how much power you can force through. Make sure to look at everything your cards can do; even abilities that didn't seem relevant last turn might make the difference now, especially abilities that require you to make large long term sacrifices for small short term gains. When there is no long term, who cares what you have to sacrifice?
 

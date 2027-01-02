@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-01-20 18:18:35+00'
   template: drupal
   sha256: 12474418ba003fbce65853eeb055de30ea522b39c240e14d66ba589c4a29aa66
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -117,9 +110,13 @@ Finally, you also get card pools like the one I discussed last week. You will ge
 
 ### Auras in Ravnica
 
-I mentioned earlier the various Enchant Creature Auras that have built-in effects that counteract their inherent card disadvantage. *Ravnica* has plenty to offer in this regard and the Wizards developers are really pushing some of the Auras for limited play. Click here to see today's preview cards that demonstrate this:
+I mentioned earlier the various Enchant Creature Auras that have built-in effects that counteract their inherent card disadvantage. *Ravnica* has plenty to offer in this regard and the Wizards developers are really pushing some of the Auras for limited play. <a href="#reveal-card">Click here</a> to see today's preview cards that demonstrate this:
+
+<div id="reveal-card" data-reveal="closed">
 
 ![](https://i.ormos.uk/5e/82/5e825e66b43ae6ec1780927818564e8da57d5982e6a1a99936e656d0d2aa39be.jpg)
+
+</div>
 
 Now just ignoring the creature abilities these cards grant, the actual CIP ("comes into play") effects of these two cards are both solid for limited. Three damage for three mana, or two cards for four is comparable to what you would expect in limited play. The red CIP ability is the better of the two, but this is balanced by Flight of Fancy giving a much better ability to the creature it's attached to.
 

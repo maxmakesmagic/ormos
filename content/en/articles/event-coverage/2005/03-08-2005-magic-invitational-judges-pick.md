@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-08-09 03:57:45+00'
   template: drupal
   sha256: 46234e79585e7e670141b671ff1654e3745fbcd27587ca9e453e08204b9f411a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - the winner of the Judges' vote is...
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/68/b7/68b7f09b5bda563c13948cc1fb7972d015a698785b982da353c94d823676d09f.jpg)](https://web.archive.org/web/20050308000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi05/voting)
 
@@ -66,7 +59,8 @@ Taking the top seven names from the nomination process, we then asked the same b
 *   Antoine Ruel
 *   Olivier Ruel
 
-And without further ado, the winner of the Judges' vote is...
+<details class="reveal">
+<summary>And without further ado, the winner of the Judges' vote is...</summary>
 
 ### Eugene Harvey
 
@@ -84,3 +78,5 @@ And without further ado, the winner of the Judges' vote is...
 Said one judge: "*Eugene Harvey doesn't normally take up a lot of judges' time because he's an excellent player and a good sportsman. This is our opportunity to let him (and others) know that we do notice the 'good guys' out there."*
 
 Thanks to all the judges who participated, and congratulations Eugene!
+
+</details>

@@ -68,13 +68,6 @@ render_recovery:
   - Nicol Bolas, Planeswalker
   - Pools of Becoming
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -92,9 +85,11 @@ Think about Gem of Becoming.
 
 Gem of Becoming | Art by [Jack Wang](https://web.archive.org/web/20120823000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jack+wang%22])
 
-It's not exactly the thing hanging between the horns of Nicol Bolas, Planeswalker, but it's certainly the same sort of thing. So here's the question: why is it a Gem of *Becoming* exactly? Click here for the answer!
+It's not exactly the thing hanging between the horns of Nicol Bolas, Planeswalker, but it's certainly the same sort of thing. So here's the question: why is it a Gem of *Becoming* exactly? <a href="#reveal-hidden1">Click here</a> for the answer!
 
- ![Pools of Becoming](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Pools%20of%20Becoming&options=) 
+ <div id="reveal-hidden1" data-reveal="closed">
+
+![Pools of Becoming](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Pools%20of%20Becoming&options=)
 
   
 
@@ -103,3 +98,5 @@ Because it's from the Pools of Becoming on Nicol Bolas's private meditation plan
 ![](https://i.ormos.uk/97/c0/97c05a45aa9a3f4ea9a6d3ea3831a456f36c72f00df4033af3ecb3be49263d79.jpg) 
 
 Pools of Becoming | Art by [Jason Chan](https://web.archive.org/web/20120823000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jason+chan%22])
+
+</div>

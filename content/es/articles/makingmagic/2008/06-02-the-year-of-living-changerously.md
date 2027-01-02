@@ -59,15 +59,7 @@ archive_source:
   captured_at: '2008-07-02 04:07:13+00'
   template: classic_asp
   sha256: b7f86a3a10d640870619859b5675de03f0a28d78f4dc3f149f1a658ec6e7da7a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - aquí
-  - Haz clic aquí
-  occurrences: 2
+render_recovery: []
 ---
 * * *
 
@@ -101,11 +93,19 @@ Con eso ya resuelto, vayamos al grano de esta sección. Comenzando con el año d
 
 (Algunas notas técnicas sobre este gráfico porque se que voy a recibir demasiados emails sobre este artículo tal como está: Sí, estoy contando a *Tierras Natales* como parte del año de *Era Glacial* en este caso, no estoy contando tierras básicas para ninguno de estos, estoy contando la rareza del "Starter" de*Octava* y *Novena Edición*, y no estoy contando las colecciones *Un*\- o las colecciones de principiantes como *Portal*. Por último, *sí* estoy contando las tierras básicas nevadas de *Ola de frío* pero no de *Era Glacial*. ¿Por qué? Porque las tierras nevadas de *Ola de frío* estaban en el lugar de una común en los sobres.)
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/af/8e/af8ecb46d035d76106b0a9e5894158df75b7fa0a9a254f39b61d08348cb53db3.gif)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/d5/63/d563aba7ec040114cf6a0aa1b8eb053d6a3a30545bda66e4cc0082374ec81605.gif)
 
-Ahora veamos el año siguiente. Haz clic aquí para agregarlo a la imagen de arriba.
+</div>
+
+Ahora veamos el año siguiente. Haz clic <a href="#reveal-div2" data-hide="reveal-div1">aquí</a> para agregarlo a la imagen de arriba.
 
 Sin contar la colección básica, imprimiremos menos cartas durante el año de *Fragmentos de Alara* de lo que hemos impreso antes en cualquier año de **Magic**: 519. Incluso contando la colección básica, son más de cien cartas menos que el año anterior. Hay dos razones para este cambio. Primero, mientras analizamos las barreras de ingreso al juego, nos dimos cuenta que la velocidad de lanzamiento de nuevas cartas era lo principal. Si los nuevos jugadores se ven rápidamente sobrepasados suelen alejarse, y no volver. Un jugador nuevo hoy intentando entrar al juego tiene las mismas dificultades que todos los nuevos jugadores han tenido históricamente, pero uno que comience en julio, por ejemplo, verá un entorno estándar con más de 2.100 cartas. Una de las maneras más simples de simplicar esto es imprimir menos cartas.
 
@@ -204,9 +204,12 @@ Ahora es su turno. Queremos escuchar qué piensan de todos estos cambios. Por fa
 
 Vuelvan la semana que viene, cuando hablaré de algo menos trascendente.
 
-Un momento...tengo la sensación de que me estoy olvidando de algo. Ah, sí. Haz clic aquí para ver cómo se ve el símbolo de expansión de una rara mítica. 
+<details class="reveal">
+<summary>Un momento...tengo la sensación de que me estoy olvidando de algo. Ah, sí. Haz clic aquí para ver cómo se ve el símbolo de expansión de una rara mítica.</summary>
 
 ![Sarkhan Vol](https://i.ormos.uk/1d/0f/1d0f2cb56b4d05bef7d842629120cb96460f58c3b0e64a845a3886be40cf0cec.jpg "Sarkhan Vol")
+
+</details>
 
 Bien, ahora sí terminé.
 

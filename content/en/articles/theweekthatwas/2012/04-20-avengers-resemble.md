@@ -146,13 +146,6 @@ render_recovery:
   - Ancestral Recall
   - Shivan Dragon
   occurrences: 84
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - get a look at the card in its full glory
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -250,9 +243,12 @@ Obviously, creatures have gotten better in the half decade since this deck earne
 
 Have you ever played an Ambush Viper during combat to trade with a creature? Now imagine that it lived. 
 
-Even against a creature that is dealing 3, it is possible for your Avenger to live. Let's get a look at the card in its full glory and see everything it does. 
+<details class="reveal">
+<summary>Even against a creature that is dealing 3, it is possible for your Avenger to live. Let's get a look at the card in its full glory and see everything it does.</summary>
 
-![](https://i.ormos.uk/4f/38/4f385f40dbcd8ec87f7a90871ca5881ae7ccf7ad21d7f8bf25d59df78cbd9537.jpg) 
+![](https://i.ormos.uk/4f/38/4f385f40dbcd8ec87f7a90871ca5881ae7ccf7ad21d7f8bf25d59df78cbd9537.jpg)
+
+</details>
 
   
  

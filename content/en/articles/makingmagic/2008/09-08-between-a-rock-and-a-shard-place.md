@@ -90,13 +90,6 @@ render_recovery:
   labels:
   - looter
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -274,9 +267,12 @@ It was this idea that led us to create the keyword mechanic native to Bant. (Not
 
 Okay, enough of my teasing, let's get to the cards. Yes, card*s*. I have my preview card plus I am going to be showing you the foil rare from the Bant intro pack. Both of these cards use the exalted mechanic. Let me show them to you, and then I'll talk a bit about exalted.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img alt="Sigiled Paladin" src="https://i.ormos.uk/26/3c/263c55120190c3267ae94a4c22d92c2791060e7af73082070cd23adb2daa4845.jpg" title="Sigiled Paladin">&#10;          </div>&#10;        </td>&#10;        <td>&#10;          <div>&#10;            <img alt="Battlegrace Angel" src="https://i.ormos.uk/ec/6f/ec6f805e9a77d61be197fe96006d858d1664deb46baa648e864e222bfbf6ab95.jpg" title="Battlegrace Angel">&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+
+</details>
 
 I guess I'll just start by showing you the rules for exalted:
 

@@ -648,13 +648,6 @@ render_recovery:
   labels:
   - Kranioceros
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 6
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Telemin_Performance')
@@ -745,14 +738,6 @@ render_recovery:
   labels:
   - Sokenzan Spellblade
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click to see the card!
-  - Click to see just the number!
-  occurrences: 10
 ---
 <div class="drop-cap">
 
@@ -1008,14 +993,17 @@ Finally, there was a full-blown uncommon cycle of "CE" activations for better up
 >  CBD 7/29/08: Okay.  
 >  RW 7/29/08: good
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
- ![Telemin Performance](https://i.ormos.uk/31/a7/31a715928899e02d30210da60c62b696740b66390576c9fd4732a8f93ae88c8d.jpg) 
+![Telemin Performance](https://i.ormos.uk/31/a7/31a715928899e02d30210da60c62b696740b66390576c9fd4732a8f93ae88c8d.jpg)
 
   
   
 
-![](https://i.ormos.uk/f4/c2/f4c2acf33d54843cd0b5744d7dd8f382a965b2fbcce087f5365a59705f7de864.jpg) 
+![](https://i.ormos.uk/f4/c2/f4c2acf33d54843cd0b5744d7dd8f382a965b2fbcce087f5365a59705f7de864.jpg)
+
+</details>
 
   
  
@@ -1032,14 +1020,17 @@ Click here for the answer.
 >  DB 7/14/08: Hard to see the bodies in there! That's a shame. Okay otherwise.  
 >  CBD 7/15/08: Okay.
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
- ![Gluttonous Slime](https://i.ormos.uk/06/84/0684c415272760d0f166c44d090fc01ca91809d96a004a0bf9be93f8887726e6.jpg) 
+![Gluttonous Slime](https://i.ormos.uk/06/84/0684c415272760d0f166c44d090fc01ca91809d96a004a0bf9be93f8887726e6.jpg)
 
   
   
 
-![](https://i.ormos.uk/f3/9d/f39dd1c4a1780a801cb0a41adbf4541882f0508a7dd7dd225955c7a6a4c08d3e.jpg) 
+![](https://i.ormos.uk/f3/9d/f39dd1c4a1780a801cb0a41adbf4541882f0508a7dd7dd225955c7a6a4c08d3e.jpg)
+
+</details>
 
   
  
@@ -1056,9 +1047,12 @@ Click here for the answer.
 >  Del 8/13: MLG's concerns about the name have been passed along to creative.  
 >  Del 8/14: Name changed.
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
- ![Fiery Fall](https://i.ormos.uk/a8/46/a84688ac24a6c5e8ae1014beb9ab07b92748af8ce7429939de6f7ad8738ad003.jpg) 
+![Fiery Fall](https://i.ormos.uk/a8/46/a84688ac24a6c5e8ae1014beb9ab07b92748af8ce7429939de6f7ad8738ad003.jpg)
+
+</details>
 
   
  
@@ -1081,13 +1075,16 @@ Click here for the answer.
  DB 7/8/08: Zombifying... pending Brady's okay.  
  Grave Baron 07/08/08: ty
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
- ![Rotting Rats](https://i.ormos.uk/28/24/282434116706be57e467e8a76407fc7802b1124f9f4156f91833c8a28c85c621.jpg) 
+![Rotting Rats](https://i.ormos.uk/28/24/282434116706be57e467e8a76407fc7802b1124f9f4156f91833c8a28c85c621.jpg)
 
   
 
 "DoD" and "DotD" are abbreviations for "Dawn of the Dead," the playtest name for unearth. "ROC" is short for "Rock," *Shards of Alara*'s codename.
+
+</details>
 
 * * *
 
@@ -1104,9 +1101,12 @@ Click here for the answer.
 >  KEN 4/22: Often when I cast this, I end up decking myself. Am I doing something wrong...or doing something SO VERY VERY RIGHT?!! :D  
 >  sw 7/1: I really love this card, it can backfire if they have instant removal, but still great fun. It can draw a ton of cards though.
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
- ![Soul's Majesty](https://i.ormos.uk/4d/64/4d64b57b890ee4826b928334496137433e2f83a12d52d2af35e59c29d342e4dd.jpg) 
+![Soul's Majesty](https://i.ormos.uk/4d/64/4d64b57b890ee4826b928334496137433e2f83a12d52d2af35e59c29d342e4dd.jpg)
+
+</details>
 
   
  
@@ -1121,9 +1121,12 @@ Click here for the answer.
 >  BR 4/28: Like at 3 toughness for domain. Domain deck needs to work for this card. Opponent should need to use something of value to trade.  
 >  AJ 5/8: Pointing out that we have multi-pump power here, and multi-pump toughness (nondomain) at CR02.
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
- ![Wandering Goblins](https://i.ormos.uk/1c/3c/1c3c02e2b9f33ec18f55ee3316ac9b064671ae6abece1cdbeddfd4625e74cd9b.jpg) 
+![Wandering Goblins](https://i.ormos.uk/1c/3c/1c3c02e2b9f33ec18f55ee3316ac9b064671ae6abece1cdbeddfd4625e74cd9b.jpg)
+
+</details>
 
   
  
@@ -1134,6 +1137,6 @@ CR02 is the card that would later become Kranioceros.
 
 Nagle-designed. Nagle-tested. Nagle-approved.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div id="div1clip">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/0a/80/0a80d6dcfd3706996eebcd01c6825dd9825d04d0ef7094d35613c4fba30332ce.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div id="div1full">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/94/b3/94b3cc03280e34e60679b2d75ae44b083e5cba4134e679cde5900fb720bbd9d5.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="div2clip">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/e6/98/e698a9e7c8db8a56ab9ac1125388117f7b71e34431f4c606196d1268d4f7825e.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div id="div2full">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/e0/78/e078ad93d21fb1a679f13709435392b09dd9db7c21a9ee0aa327fa188d456843.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div id="div3clip">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/34/86/34862794578408809dcfe59056c6d182a9224ec4ed41d0dc86bdf7ed1d556641.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div id="div3full">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/0e/41/0e41a7e191af9d02e0e866cf18e0ffe2a30e2760ff5dddc00c8a719963785c06.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="div4clip">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/a6/b0/a6b0cc4c8b871f807702eaa97043f41ec1685366e9b229dd19eb208a2e9a3aed.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div id="div4full">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/20/18/2018e4021e63b2f65e75ca001060cb92103851f4e9d7f8b8b1dd69ad8020ed90.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div id="div5clip">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/d4/e1/d4e1456a2c1012c1685fac6bc97f30d8f5e7593a0b66bfe67bdeb44913c3827b.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div id="div5full">&#10;        <a>&#10;          <div>&#10;            <img src="https://i.ormos.uk/29/40/29403352b058106755014e6b88b94b620ec78bd3849d591d9825c47f43e55674.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div data-reveal="open" id="div1clip">&#10;        <a href="#div1full" data-hide="div1clip">&#10;          <div>&#10;            <img src="https://i.ormos.uk/0a/80/0a80d6dcfd3706996eebcd01c6825dd9825d04d0ef7094d35613c4fba30332ce.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div1full">&#10;        <a href="#div1clip" data-hide="div1full">&#10;          <div>&#10;            <img src="https://i.ormos.uk/94/b3/94b3cc03280e34e60679b2d75ae44b083e5cba4134e679cde5900fb720bbd9d5.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="open" id="div2clip">&#10;        <a href="#div2full" data-hide="div2clip">&#10;          <div>&#10;            <img src="https://i.ormos.uk/e6/98/e698a9e7c8db8a56ab9ac1125388117f7b71e34431f4c606196d1268d4f7825e.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div2full">&#10;        <a href="#div2clip" data-hide="div2full">&#10;          <div>&#10;            <img src="https://i.ormos.uk/e0/78/e078ad93d21fb1a679f13709435392b09dd9db7c21a9ee0aa327fa188d456843.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div data-reveal="open" id="div3clip">&#10;        <a href="#div3full" data-hide="div3clip">&#10;          <div>&#10;            <img src="https://i.ormos.uk/34/86/34862794578408809dcfe59056c6d182a9224ec4ed41d0dc86bdf7ed1d556641.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div3full">&#10;        <a href="#div3clip" data-hide="div3full">&#10;          <div>&#10;            <img src="https://i.ormos.uk/0e/41/0e41a7e191af9d02e0e866cf18e0ffe2a30e2760ff5dddc00c8a719963785c06.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="open" id="div4clip">&#10;        <a href="#div4full" data-hide="div4clip">&#10;          <div>&#10;            <img src="https://i.ormos.uk/a6/b0/a6b0cc4c8b871f807702eaa97043f41ec1685366e9b229dd19eb208a2e9a3aed.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div4full">&#10;        <a href="#div4clip" data-hide="div4full">&#10;          <div>&#10;            <img src="https://i.ormos.uk/20/18/2018e4021e63b2f65e75ca001060cb92103851f4e9d7f8b8b1dd69ad8020ed90.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div data-reveal="open" id="div5clip">&#10;        <a href="#div5full" data-hide="div5clip">&#10;          <div>&#10;            <img src="https://i.ormos.uk/d4/e1/d4e1456a2c1012c1685fac6bc97f30d8f5e7593a0b66bfe67bdeb44913c3827b.jpg">&#10;          </div>Click to see the card!</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div5full">&#10;        <a href="#div5clip" data-hide="div5full">&#10;          <div>&#10;            <img src="https://i.ormos.uk/29/40/29403352b058106755014e6b88b94b620ec78bd3849d591d9825c47f43e55674.jpg">&#10;          </div>Click to see just the number!</a>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 That concludes today's peek inside **Magic** R&D!

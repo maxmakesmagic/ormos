@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2009-06-04 05:58:16+00'
   template: aspx
   sha256: aa151c1a1051a266fa2ddf65bf76b77d5ebc4b51783af2ce6fd4130cb881b3dc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - the winner of the Judges' vote is...
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/68/b7/68b7f09b5bda563c13948cc1fb7972d015a698785b982da353c94d823676d09f.jpg)](/en/events/2005/mi05/event-coverage-daily-mtg-magic-the-gathering) 
 
@@ -75,7 +68,8 @@ Taking the top seven names from the nomination process, we then asked the same b
 *   Antoine Ruel
 *   Olivier Ruel
 
-And without further ado, the winner of the Judges' vote is...
+<details class="reveal">
+<summary>And without further ado, the winner of the Judges' vote is...</summary>
 
 ### Eugene Harvey
 
@@ -93,3 +87,5 @@ And without further ado, the winner of the Judges' vote is...
 Said one judge: "*Eugene Harvey doesn't normally take up a lot of judges' time because he's an excellent player and a good sportsman. This is our opportunity to let him (and others) know that we do notice the 'good guys' out there."*
 
 Thanks to all the judges who participated, and congratulations Eugene!
+
+</details>

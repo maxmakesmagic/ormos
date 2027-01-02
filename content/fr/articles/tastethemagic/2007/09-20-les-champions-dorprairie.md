@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 9292477c587ae288d5f9dd4c9c5c4561e87acbfdd38c74d6e44bba3874913250
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Voyez par vous-même
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Wrath_of_God')
@@ -123,12 +116,12 @@ L’heure de l’avant-première
 
 Ce n’est pas une surprise si l’extension *Lorwyn* contient des cartes sangamies imbibées de l’ambiance de la tramepensée, et de l’idée proche de sangamis venant à l’aide d’autres sangamis. En fait, il y a une mécanique tribale dans l’extension qui, bien qu’apparaissant dans toutes les tribus, se sent chez elle, en termes Vorthos, ici parmi les sangamis. Elle est nommée ‘appui’. 
 
-Voyez par vous-même.
-
-  
-  
+<details class="reveal">
+<summary>Voyez par vous-même.</summary>
 
 ![Trio tramepensée](https://i.ormos.uk/34/fc/34fc89cfa77c2e5ad284427283e97e0ab2529ef515ac3a9631699bb853021c11.jpg "Trio tramepensée")
+
+</details>
 
 O-k! Bien. Note personnelle : ne pas ennuyer les p’tits sangamis, parce qu’ils deviennent très, très mécontents. Observons cette carte petit bout par petit bout. 
 

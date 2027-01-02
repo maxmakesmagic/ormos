@@ -43,20 +43,14 @@ archive_source:
   captured_at: '2008-04-28 23:41:17+00'
   template: classic_asp
   sha256: 46fd68f7bfdc9ea9531517940b119bee21d3c8d2a13fb9b8e4e363f4fa1f3e0a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Latin America
-  - Europe
-  occurrences: 2
+render_recovery: []
 ---
 * * *
 
-**CHOOSE YOUR REGION:** **Latin America** | **Europe**  
+**CHOOSE YOUR REGION:** **<a href="#reveal-div1" data-hide="reveal-div2">Latin America</a>** | **<a href="#reveal-div2" data-hide="reveal-div1">Europe</a>**
   
+
+<div id="reveal-div1" data-reveal="open">
 
 ![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
 
@@ -92,9 +86,13 @@ O 1º **Magic** Game Day Anual realiza-se em 14 de Julho de 2007 em muitos locai
 
 ### Prémios
 
-Os participantes receberão uma carta foil comemorativa especial de Reya Dawnbringer, enquanto durarem as existências. Prémios adicionais podem ser concedidos de acordo com a vontade dos organizadores de eventos e variam consoante o local. 
+Os participantes receberão uma carta foil comemorativa especial de Reya Dawnbringer, enquanto durarem as existências. Prémios adicionais podem ser concedidos de acordo com a vontade dos organizadores de eventos e variam consoante o local.
+
+</div>
 
   
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
 
@@ -139,3 +137,5 @@ Os participantes receberão uma carta foil comemorativa especial de Reya Dawnbri
 O Summer of **Magic** vai começar na semana do Game Day e durar até 16 de Setembro de 2007. Durante essas 10 semanas, vai haver **Magic** a ser jogado em lojas perto de ti todos os dias da semana. Estes torneios de formato limitado (incluindo torneios com Theme Deck e Gateway) vai dar-te maneiras simples e divertidas de ganhares óptimos prémios apenas com a tua participação.
 
 Começando no **Magic** Game Day, cada jogador vai receber uma carta de participação. No fim do Summer of **Magic**, os jogadores entregam a sua carta naloja onde jogaram para receber prémios de Summer of **Magic**! Se jogares em 10 partidas, receberás uma caixa para baralho de *Décima Edição* e uma carteira. Joga em 20 partidas e os teus prémios aumentam para uma caixa de baralhos longa de *Décima Edição* e três carteiras. Adicionalmente os jogadores podem ganhar óculos de sol de **Magic** (enquanto durarem as existências).
+
+</div>

@@ -547,13 +547,6 @@ render_recovery:
   labels:
   - Myr Enforcer
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - This
-  occurrences: 1
 ---
 * * *
 
@@ -760,11 +753,14 @@ But how likely is that to win us the game? Remember that our opponent drew three
 
 To summarize, if we would go Balancing Act plus Terravore this turn, then we will have a pretty good chance of winning the game on the spot (I was sprouting some worst case scenarios). The problem is just that there is a non-insignificant chance that he will come back. And there may be an alternative play that gives us an even better chance of winning. It has something to do with Insidious Dreams. Do you see a good play? Think of all the options! We are still in our upkeep, so if we cast Insidious Dreams now, we will draw the card we put on the very top right away, ready for use.
 
-This is my play:
+<details class="reveal">
+<summary>This is my play:</summary>
 
 No matter what, we will still have to play Balancing Act this turn somehow. I don't see an alternative. But instead of just drawing our card for the turn, then playing Balancing Act with four cards left I think there is a better option. There is a play that will leave our opponent without any cards in hand and it is basically the same idea as Balancing Act plus Terravore, just a tad slower. We should sacrifice both our Ancient Springs in our upkeep and cast Insidious Dreams. We discard Insidious Dreams and Terravore, and search our library for Lotus Bloom and Terravore. We put Lotus Bloom on top and Terravore just below that. Then we proceed to our draw step and main phase and suspend the Lotus Bloom we just drew. We then play Archeological Dig and sacrifice the Lotus Bloom we still have in play along with Archeological Dig for four white and cast Balancing Act.
 
 The end result is no permanents and no hands for both players. I, however, have a suspended Lotus Bloom and a Terravore on top of my library, which gives me a 6/6 Terravore in three turns. Our opponent will have to actually topdeck great cards now, as he has nothing in hand, and we still have our Terravore coming in. I feel this play looks slightly better than the alternative. So that's what we do. Our opponent ends up discarding Seat of the Synod, Tormod's Crypt, Shrapnel Blast, and Great Furnace. Good thing we made the play we did, otherwise Tormod's Crypt plus Shrapnel Blast might have wrecked us.
+
+</details>
 
 So now we're in a winning position. We just have to cross our fingers and hope that our opponent doesn't topdeck the nuts. Fortunately, for three turns he just draws and passes without even playing a land. We, in the meantime, get there with Lotus Bloom and Terravore, drawing Insidious Dreams and Balancing Act as well.
 

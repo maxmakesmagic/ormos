@@ -77,13 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -133,9 +126,12 @@ That simple statement is as cool as I can get when it comes to the release I've 
 
 Why am I so sure? Other than the obvious "You write about and play **Magic**, duh!" grab, it's a well-known fact that I am a huge Commander-format fanatic. Part of the reason it won me over is that multiplayer games with big, splashy creatures and spells create some very interesting situations. I've seen some of the strangest and awe-inspiring plays happen as the result of multiplayer interaction, and it's that unique intersection of political intrigue and player pleasures that I'd like to show you today.
 
-Click here to check out today's preview card from the "Heavenly Inferno" deck:
+<details class="reveal">
+<summary>Click here to check out today's preview card from the "Heavenly Inferno" deck:</summary>
 
-![](https://i.ormos.uk/18/11/181169304af4f6c1de58c0b2bcb78cfd514574d126f9401978889085e5d2a7aa.jpg) 
+![](https://i.ormos.uk/18/11/181169304af4f6c1de58c0b2bcb78cfd514574d126f9401978889085e5d2a7aa.jpg)
+
+</details>
 
   
  

@@ -1366,13 +1366,6 @@ render_recovery:
   labels:
   - Unyaro Bees
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Spectral Force
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Spectral_Force')
@@ -1728,9 +1721,13 @@ These days, we are slowly updating our curves to match more correctly what we ju
 
 I hope you enjoyed this walk through how R&D is trying to love the Fat in return, saucing up Green Fat creatures in important ways without outright power creep across the game. The new crop of green fat creatures in RAV Block already demonstrate our new green fat philosophy, and TSP even more so. Remember that Unsolvability means a creature that is not “totally solved” by Terminate, meaning that the green player ends up a little bit ahead on the deal when he plays the creature (often with extra mana up) and then the creature gets terminated. Even though Terminate kills Yavimaya Dryad, Terminate does not perfectly “solve” the Dryad because the Dryad player still ends up ahead one forest. There is really a huge amount of Unsolvability in TSP's green creatures of all sizes and rarities. The list is just incredibly long: Nantuko Shaman, Penumbra Spider, Spike Tiller, Thelon of Havenwood, Thelonite Hermit, Wurmcalling, Yavimaya Dryad, Harmonic Sliver, Weatherseed Totem, Call of the Herd, Hunting Moa, Spike Feeder, Thornscape Battlemage, Verdeloth the Ancient, and Mystic Snake. 15 unsolvable green creatures all in one set. And on the reasoning that you probably won't have mana up to sacrifice it after hitting them, I even left off Unyaro Bees.
 
-I just wanted to give a final nod to one powerful green creature in TSP who isn't “Unsolvable” like those on the previous list, but does combine a classic green drawback with sheer vanilla-ish size to create a very compelling monster with some interesting ways to build around it: Spectral Force. 
+I just wanted to give a final nod to one powerful green creature in TSP who isn't “Unsolvable” like those on the previous list, but does combine a classic green drawback with sheer vanilla-ish size to create a very compelling monster with some interesting ways to build around it: <a href="#reveal-1">Spectral Force</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/d0/d0/d0d08f23eaaec8569002836cd50956d37c5df8459f56d06dec75c344a167ffc9.jpg)
+
+</div>
 
 Tune in next week, when you finally get Aaron back.
 

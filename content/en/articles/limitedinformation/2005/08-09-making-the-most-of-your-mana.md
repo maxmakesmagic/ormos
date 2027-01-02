@@ -74,17 +74,7 @@ archive_source:
   captured_at: '2022-01-19 16:04:38+00'
   template: drupal
   sha256: f566b2e6f9a04e8990d1e6f2c8b2d98c56153d0f37f84cbf36986b48b9ede928
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - How many mana generators would you run?
-  - So, how many lands would you run?
-  - Which cards do you chose to fill out the deck?
-  - What balance of forests and swamps do you go with, given the above choices?
-  occurrences: 5
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -178,31 +168,44 @@ So there are several questions here that need considering:
 
 Before I tell you my answers, have a look at the cards above and think about how you would finish the deck with that pool of cards. Once you've decided what you'd go for, click on the links below to see my own answers.
 
-How many mana generators would you run?
+<details class="reveal">
+<summary>How many mana generators would you run?</summary>
 
 In this deck I think I'd actually run all of them. With the [Force of Nature](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Nature) in there and the other high casting cost spells I think you want all of the [Overgrowth](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrowth)s and [Wood Elves](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves). This deck is also lacking second turn plays and the [Rampant Growth](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) and [Fellwar Stone](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fellwar+Stone) fit into the curve nicely there. If there was a third [Overgrowth](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrowth) I'm not sure I'd include that but two seems good for this deck. This takes the deck up to a total of 22 cards now.
 
+</details>
+
 Now that you know how many mana generators you're running it's time to decide how many lands you want to run.
 
-So, how many lands would you run?
+<details class="reveal">
+<summary>So, how many lands would you run?</summary>
 
 In this deck I'd go with 18 normally, if there were no additional mana generators. We have access to up to five additional mana generators and there's already a [Llanowar Elves](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) in the deck. If the mana curve were a little lower here we could consider dropping three lands as there are six mana generators in total, but with this deck the mana curve is very high and I think you can only realistically drop to 16 lands. We also want to make sure we hit three mana to be able to cast the [Overgrowth](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrowth)s and [Wood Elves](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) and 16 lands helps.
 
+</details>
+
 So now the quantity of the mana in the deck is set. The next thing is to finalise the remaining cards you want in the deck as they will probably impact the number of swamps and forests you want to run.
 
-Which cards do you chose to fill out the deck?
+<details class="reveal">
+<summary>Which cards do you chose to fill out the deck?</summary>
 
 ![scaled wurm](https://i.ormos.uk/6e/34/6e34a036701909532770d994bd83489fdfd385404801057cd8b632f9c78d0d94.jpg)
 
 There are a number of alternatives in this deck. I'd relegate the [Naturalize](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) to the sideboard initially. As the deck is a little slow early on, I wouldn't want to suffer the life loss of the [Serpent Warrior](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+Warrior) and so I wouldn't include that either. This deck does have a lot of mana available to it, and if it happened to draw one of the [Overgrowth](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrowth)s alongside another of the mana generators it would only need to see five lands to be able to cast the [Scaled Wurm](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Wurm). That seems achievable to me and I think I'd include the Wurm as a late game card. The next choice is between the three black cards. [Highway Robber](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highway+Robber) is an average card but in this deck finding the ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) mana to cast it might be difficult. [Enfeeblement](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enfeeblement) has the same problem of course but that is an automatic inclusion because it's a cheap removal spell, but the Robbers are a four mana 2/2 which isn't great at all. [Consume Spirit](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) is the best card by a long way but that has an even bigger problem when it comes to black mana. It requires ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) to do anything and ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) at least to be useful against most creatures. Even though that is a big problem, it is still a removal spell and with [Rampant Growth](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) and the possibility of the [Fellwar Stone](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fellwar+Stone) generating black mana I think it's still a better choice than the [Spineless Thug](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spineless+Thug). I'd round out the deck with [Scaled Wurm](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Wurm) and [Consume Spirit](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit), which takes the total spell count to 24.
 
+</details>
+
 The land count and the spells are finalised. All that's left now is to decide on the appropriate balance of the land types.
 
-What balance of forests and swamps do you go with, given the above choices?
+<details class="reveal">
+<summary>What balance of forests and swamps do you go with, given the above choices?</summary>
 
 There are 16 lands to decide on. Green mana is obviously extremely important to this deck as not only does it aid the casting of most of the creatures in the deck it's also a requirement to cast almost all of the mana generators. I think ideally you'd want to see ten Forests in this deck, as you also want to be able to cast the [Elvish Warrior](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) on turn two. Including ten Forests leaves room for only six Swamps and I don't think that's enough. There are two double-black spells in the deck and they are important as they are both removal spells. There's also the consideration of the two [Razortooth Rats](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razortooth+Rats) as these will often be the three-drop of choice. As a result I think the deck really needs that seventh Swamp. This leaves room for nine Forests which I think is acceptable as just one will allow the casting of [Llanowar Elves](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), [Overgrowth](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrowth) and [Wood Elves](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) and any of those will give access to at least ![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) which allows the casting of everything except the [Force of Nature](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Nature).
 
-So that's everything completed. 
+</details>
+
+<details class="reveal">
+<summary>So that's everything completed. Click here</summary>
 
 **Lands (16):**  
  9 Forest  
@@ -233,6 +236,8 @@ So that's everything completed.
  1 [Coercion](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coercion)  
  1 [Dark Banishing](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Banishing)  
  1 [Consume Spirit](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit)
+
+</details>
 
 I've separated the deck out like this so you can see that it only really contains 19 ‘real' spells. The [Wood Elves](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) might possibly trade with a [Goblin Piker](https://web.archive.org/web/20050809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker) or something but in general this sort of deck has a lower number of spells than the standard '17 land/23 spell' deck. That's just something that comes with the territory – one thing it does have on it's side is much more powerful creatures. You won't see a standard draft deck playing multiple five, six and eight casting cost creatures like this one does.
 

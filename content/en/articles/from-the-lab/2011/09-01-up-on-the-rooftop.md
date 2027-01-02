@@ -79,13 +79,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -150,9 +143,12 @@ Out on the slicked rooftop, an unholy sight welcomes any daring opponent. A writ
 
 A LOT less.
 
-Click here to check out Rooftop Storm.
+<details class="reveal">
+<summary>Click here to check out Rooftop Storm.</summary>
 
-![](https://i.ormos.uk/38/99/38990579dcd7c83172b7ed4727af5d41187529e89505760a124b4d10044fc6b7.jpg) 
+![](https://i.ormos.uk/38/99/38990579dcd7c83172b7ed4727af5d41187529e89505760a124b4d10044fc6b7.jpg)
+
+</details>
 
   
  

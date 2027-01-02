@@ -67,13 +67,6 @@ render_recovery:
   - Metallic Mastery
   - Ratchet Bomb
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -87,13 +80,16 @@ Let's talk for a second about Metallic Mastery, which represents the Phyrexians'
 
 Metallic Mastery | Art by [Erica Yang](https://web.archive.org/web/20110405000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22erica+yang%22])
 
-The art showcases a Phyrexian furnace worker holding a familiar-looking artifact from *Scars of Mirrodin*. If you don't recognize it, click here.
+<details class="reveal">
+<summary>The art showcases a Phyrexian furnace worker holding a familiar-looking artifact from <em>Scars of Mirrodin</em>. If you don't recognize it, click here.</summary>
 
- ![Ratchet Bomb](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ratchet%20Bomb&options=) 
+![Ratchet Bomb](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ratchet%20Bomb&options=)
 
 ![](https://i.ormos.uk/0b/4b/0b4bed43cb1e8cc591a6dff1f22518e59c1ad87e65d5a180506c69c96d412c80.jpg) 
 
 Ratchet Bomb | Art by [Austin Hsu](https://web.archive.org/web/20110405000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22austin+hsu%22])
+
+</details>
 
 Now that that's out of the way, let's look a little more closely at the rest of the card. The furnace worker, and even the furnace background, were taken from concepts in the *Mirrodin Besieged* style guide. Observe!
 

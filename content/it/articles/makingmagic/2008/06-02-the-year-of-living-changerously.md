@@ -59,15 +59,7 @@ archive_source:
   captured_at: '2008-07-02 04:07:23+00'
   template: classic_asp
   sha256: fee3239bdb8f545da83195e6281d365917870428e8a8890a40cd24151ae6c5bf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - qui
-  - Cliccate qui
-  occurrences: 2
+render_recovery: []
 ---
 * * *
 
@@ -101,11 +93,19 @@ Di cosa stiamo parlando, più nel dettaglio? Per cominciare, diamo un'occhiata a
 
 (Alcune veloci note tecniche sul grafico, prima che in molti mi chiediate spiegazioni via e-mail: sì, sto considerando *Origini* parte dell'anno di *Era Glaciale*; non sto considerando le terre base di nessuno di questi set; sto considerando le carte con rarità "starter" dell'*Ottava Edizione* e della *Nona Edizione*; e non sto considerando le espansioni *Un*\- o le varie espansioni introduttive come *Portale*. Infine, sto considerando le terre neve base di *Ondata* *Glaciale* ma non quelle di *Era Glaciale*. Perché? Perché le terre neve di *Ondata Glaciale* potevano essere trovate nelle buste al posto di una carta comune.)
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/af/8e/af8ecb46d035d76106b0a9e5894158df75b7fa0a9a254f39b61d08348cb53db3.gif)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/d5/63/d563aba7ec040114cf6a0aa1b8eb053d6a3a30545bda66e4cc0082374ec81605.gif)
 
-Guardiamo adesso il prossimo anno. Clicca quiper aggiungerlo all'immagine precedente.
+</div>
+
+Guardiamo adesso il prossimo anno. Clicca <a href="#reveal-div2" data-hide="reveal-div1">qui</a>per aggiungerlo all'immagine precedente.
 
 Senza considerare il set base, durante l'anno di *Frammenti di Alara* saranno prodotte molte meno carte di quante ne sono state realizzate in qualsiasi altro anno di **Magic**: 519. Anche considerando il set base, sono sempre cento carte in meno di quelle prodotte nell'anno precedente. Ci sono due ragioni che giustificano questo cambio di rotta. Prima di tutto, quando abbiamo esaminato gli ostacoli iniziali di Magic ci siamo accorti che la velocità di distribuzione delle nuove carte era in prima linea. Se i nuovi giocatori vengono subito sopraffatti si sentiranno frustrati e probabilmente si allontaneranno dal gioco per non farvi più ritorno. I principianti di oggi si trovano di fronte agli stessi ostacoli che hanno affrontato tutti i giocatori di Magic, ma quelli che iniziano a luglio, per esempio, si trovano ben 2100 carte da poter utilizzare nel formato Standard. Una delle strade più semplici per facilitare le cose era quella di stampare meno carte.
 
@@ -205,9 +205,12 @@ Adesso è il vostro turno. Ci piacerebbe sapere cosa ne pensate di tutte queste 
 
 Vi aspetto la prossima settimana, quando parleremo di qualcosa di meno complesso e vitale.
 
-Aspettate però... Ho come il presentimento di essermi dimenticato qualcosa. Ah, già. Cliccate qui per scoprire come sarà il nuovo simbolo per le carte rare mitiche dell'espansione. 
+<details class="reveal">
+<summary>Aspettate però... Ho come il presentimento di essermi dimenticato qualcosa. Ah, già. Cliccate qui per scoprire come sarà il nuovo simbolo per le carte rare mitiche dell'espansione.</summary>
 
 ![Sarkhan Vol](https://i.ormos.uk/1d/0f/1d0f2cb56b4d05bef7d842629120cb96460f58c3b0e64a845a3886be40cf0cec.jpg "Sarkhan Vol")
+
+</details>
 
 Ok, stavolta ho davvero concluso.
 

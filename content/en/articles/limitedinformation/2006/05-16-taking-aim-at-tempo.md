@@ -83,13 +83,6 @@ render_recovery:
   labels:
   - Goblin Chariot
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - The Hammer
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Caustic_Rain')
@@ -287,9 +280,12 @@ Let's assume for the sake of argument that the cards in each player's deck all h
 
 There are many ways to accomplish this. You can simply out-draft or out-open the competition and bury them under a wave of excellence. You can also go the classic and popular card advantage route; draw more cards --> play more cards. These are fine methods of achieving some type of advantage, but they're worth their own articles. For Tempo, it's about removing your opponent the mana to play all their cards. Now this does not mean Land Destruction, no no no. Land Destruction is intrinsically flawed in Limited 90% of the time. You spend mana to play a card, but LD neither produces a threat on your side nor removes a threat on theirs. Sometimes you can get lucky with it, but that's not why you're here, is it? Frankly, I don't like any card that *rewards* an opponent for a mana flood. And if they're screwed, then a credible threat will do the job you're looking for, with the added benefit of not sucking after turn 5. However, when it works, it is great tempo.
 
-There you are laying threat after threat, maybe offing a few of theirs, when suddenly you drop The Hammer:
+<details class="reveal">
+<summary>There you are laying threat after threat, maybe offing a few of theirs, when suddenly you drop The Hammer:</summary>
 
 **Caustic Rain!**
+
+</details>
 
 Now he's in for it. Your poor opponent has a hand full of ultra-powerful cards, but he just doesn't have the mana to cast them. If only he had a little more time - I mean a little more mana or a few more life points. Something! But no, your teched out four-mana sorcery worked its **Magic** and took away too many clicks of the clock. Well played!
 

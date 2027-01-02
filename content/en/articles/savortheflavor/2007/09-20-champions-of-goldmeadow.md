@@ -75,13 +75,6 @@ archive_source:
   template: classic_asp
   sha256: 97be327ee7dd07352e5cc8d67fcc94f44cbcb6901aae0946818ac9bbc7f073d4
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Have a look
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Wrath_of_God')
@@ -139,12 +132,12 @@ Preview Time
 
 It's no surprise that *Lorwyn* features kithkin cards that are chock-full of thoughtweft flavor, and the related flavor of kithkin coming to the aid of other kithkin. In fact, there's a tribal mechanic in the set that, while actually showing up across all the tribes, feels most at home, Vorthos-wise, here among the kith. It's called "champion."
 
-Have a look.
-
-  
-  
+<details class="reveal">
+<summary>Have a look.</summary>
 
 ![Thoughtweft Trio](https://i.ormos.uk/34/fc/34fc89cfa77c2e5ad284427283e97e0ab2529ef515ac3a9631699bb853021c11.jpg)
+
+</details>
 
 Ho-kay! Right. Note to self: Do not bother the leetle kithkins, for they get very, very angry. Let's look at this card part by part.
 

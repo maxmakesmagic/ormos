@@ -59,15 +59,7 @@ archive_source:
   captured_at: '2008-07-02 04:07:18+00'
   template: classic_asp
   sha256: 52bbafaa7934374aa10a548264106e2dfa3f89b8f328f4c3dced3d88390c1661
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  - Cliquez ici
-  occurrences: 2
+render_recovery: []
 ---
 * * *
 
@@ -97,11 +89,19 @@ Maintenant que c'est clair, concentrons-nous sur le point important de cette par
 
 (Autant vous glisser tout de suite quelques notes techniques sur ce tableau parce que je sais que je vais déjà suffisamment recevoir de courrier sur cet article : oui, je considère *Terres natales* comme faisant partie de l'année *Ère glaciaire* pour ce décompte ; non, je ne compte pas les terrains de base pour toutes ces extensions ; oui, je compte la rareté « jeu de découverte » de la *Huitième* et de la *Neuvième édition* ; et non, je ne compte pas les extensions *Un*\- ou les jeux de découverte pour les débutants comme *Portal*. Enfin, je *compte* les terrains de base neigeux de *Souffle glaciaire*, mais pas ceux d'*Ère glaciaire*. Pourquoi ? Parce que les terrains de base neigeux de *Souffle glaciaire* sont considérés comme des cartes courantes dans les boosters.)
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/af/8e/af8ecb46d035d76106b0a9e5894158df75b7fa0a9a254f39b61d08348cb53db3.gif)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/d5/63/d563aba7ec040114cf6a0aa1b8eb053d6a3a30545bda66e4cc0082374ec81605.gif)
 
-Maintenant, comparons avec l'année prochaine. Cliquez ici pour l'ajouter à l'image ci-dessus.
+</div>
+
+Maintenant, comparons avec l'année prochaine. Cliquez <a href="#reveal-div2" data-hide="reveal-div1">ici</a> pour l'ajouter à l'image ci-dessus.
 
 Sans compter l'édition de base, nous allons publier moins de cartes pendant l'année *Les éclats d'Alara* que dans les années **Magic** précédentes – 519. Même en comptant l'édition de base, cela représente une bonne centaine de cartes de moins que l'année précédente. Cette décision a deux raisons. Tout d'abord, dans notre étude des obstacles qui limitent l'accès au jeu, la rapidité de publication des nouvelles cartes jouait un rôle important. Si un nouveau joueur se sent vite submergé, il abandonne et ne retente pas l'expérience. Un débutant a toujours du affronter un certain nombre d'obstacles, et ce depuis les débuts de **Magic**, mais aujourd'hui, si par exemple il découvre le jeu au mois de juillet de cette année, il se retrouve face à un environnement en Standard représentant plus de 2 100 cartes. Publier moins de cartes est tout simplement un des moyens les plus faciles de lui faciliter l'accès au jeu.
 
@@ -201,9 +201,12 @@ Maintenant, c'est votre tour. Nous aimerions avoir vos avis. Utilisez la page de
 
 Retrouvez-moi la semaine prochaine. Nous aborderons un sujet un peu moins substantiel.
 
-Attendez une minute... J'ai comme l'impression que j'oublie quelque chose. Oh, oui. Cliquez ici pour voir ce à quoi le symbole d'extension de la rare mythique va ressembler. 
+<details class="reveal">
+<summary>Attendez une minute... J'ai comme l'impression que j'oublie quelque chose. Oh, oui. Cliquez ici pour voir ce à quoi le symbole d'extension de la rare mythique va ressembler.</summary>
 
 ![Sarkhan Vol](https://i.ormos.uk/1d/0f/1d0f2cb56b4d05bef7d842629120cb96460f58c3b0e64a845a3886be40cf0cec.jpg "Sarkhan Vol")
+
+</details>
 
 Bien, cette fois, j'ai vraiment terminé.
 

@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Sol'Kanar the Swamp King
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here for the answer.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Troll_Ascetic')
@@ -100,8 +93,11 @@ But others are more subtle. Where have you seen this squiggle before?
 
 Hint: it's a card that will be in *Tenth Edition*.
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 It's Puddnhead's artist signature, buried in the art of Troll Ascetic! Mouse over the art below to see the hidden signature.
 
 [![](https://i.ormos.uk/bb/67/bb6744d1069e331d9046d22f9ffceef1c655a8f62d9a0a6b492fd0d006afda75.jpg)](#)
+
+</details>

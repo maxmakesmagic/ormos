@@ -197,13 +197,6 @@ render_recovery:
   labels:
   - Fire Whip
   occurrences: 9
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 21
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Errant_Ephemeron')
@@ -1946,7 +1939,8 @@ I have a special guest with us this week. I am still stuck in Asia and cannot dr
 
 [![Pack 1 -- Click to enlarge](https://i.ormos.uk/75/29/7529bdf52c575adf27f0fdc51704bb940b402f5d370a83500bcb1d34aa57d592.jpg "Pack 1 -- Click to enlarge")](https://i.ormos.uk/ba/36/ba366c70d15f887543078b6d30339fbb48225580e8a36d0965eb4530f7131fc2.jpg)Goblin Skycutter, Crookclaw Transmuter, Strength in Numbers, Zealot *il*-Vec, Urborg Syphon-Mage, Screeching Sliver, Momentary Blink, Ancient Grudge, Greenseeker, Foriysian Interceptor, Faceless Devourer, Foriysian Totem, Haunting Hymn, Lim-Dûl the Necromancer, Fire Whip
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This pack is incredibly deep, so one of the first things both Rich and I did was to examine what cards we thought would wheel. They would probably be the Zealot *il*-Vec, the Greenseeker and one of the black cards, I suspect the Faceless Devourer. This doesn't give us as much information as I would like, because upon first examination it looked like more than one black card would table, suggesting going black in the picks ahead; this is still fairly likely as Haunting Hymn is still underrated. 
 
@@ -1956,11 +1950,14 @@ Luckily for us, it is not a void, as the Fire Whip is still present. The Whip is
 
 Pick: Fire Whip
 
+</details>
+
 **Pack 1, Pick 2**
 
 Errant Ephemeron, Strangling Soot, Gemhide Sliver, Mindstab, Gaze of Justice, Wormwood Dryad, Mystical Teachings, Two-Headed Sliver, Prismatic Lens, Clockspinning, Stormcloud Djinn, Volcanic Awakening, Thick-Skinned Goblin, Wall of Roots
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Again, we have a very deep pack with plenty of good playables. Unfortunately, none of them can be guaranteed to wheel, so we will just be looking at the decision we have to make. Narrowing our choice down is easy as nothing in the pack comes close in power to the Errant Ephemeron and the Strangling Soot.
 
@@ -1979,11 +1976,14 @@ Here our drafts diverge. For the second pack, it should be noted that Rich passe
 Rich's Pick: Strangling Soot  
  Q's Pick: Errant Ephemeron
 
+</details>
+
 **Pack 1, Pick 3**
 
 Coal Stoker, Durkwood Baloth, Coral Trickster, Ivory Giant, Deathspore Thallid, Sidewinder Sliver, Viscid Lemures, Mwonvuli Acid-Moss, Two-Headed Sliver, Brine Elemental, Assembly-Worker, Celestial Crusader, Evil Eye of Orms-by-Gore
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This pack comes down to whether to pick the Coal Stoker, the Durkwood Baloth or the Brine Elemental. Out of these cards, the Briney is far superior to the others, and for my pick is the easy option. Rich has a tougher path to take. 
 
@@ -1992,11 +1992,14 @@ Dipping into green here for the Baloth is a fine option, and does not abandon ei
 Rich's Pick: Coal Stoker  
  Q's Pick: Brine Elemental
 
+</details>
+
 **Pack 1, Pick 4**
 
 Temporal Isolation, Empty the Warrens, Strength in Numbers, Errant Doomsayers, Foriysian Interceptor, Aetherflame Wall, Detainment Spell, Thallid Shell-Dweller, Bewilder, Vampiric Sliver, Haunting Hymn, Evil Eye of Orms-by-Gore
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 More packs with a higher than average quality, providing yet another choice for us. Here we have to decide between Temporal Isolation, Strength in Numbers, Empty the Warrens and Vampiric Sliver. The Isolation is still a very tempting pick for both of us. For me, I can happily abandon the Fire Whip for the Isolation. That the Isolation is still here in the pack after two picks is indicative that white is open and it is normally best to follow the signals you receive third/fourth pick than the earlier ones. I agreed with Rich that the Strength really wasn't an option here, as we had passed too much good green already and we are both in two colours already and feel that if we were to take a third colour it would be white from this pack. 
 
@@ -2005,11 +2008,14 @@ For Rich, the Vampiric Sliver is also an option, as solid, sizeable guys are har
 Rich's Pick: Empty the Warrens  
  Q's Pick: Temporal Isolation
 
+</details>
+
 **Pack 1, Pick 5**
 
 Temporal Eddy, Mogg War Marshal, Drudge Reavers, Screeching Sliver, Psychotic Episode, Jedit's Dragoons, Sprout, Basalt Gargoyle, Dreadship Reef, Auratog, Ophidian Eye
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Dreadship Reef, Temporal Eddy, Mogg War Marshal and Basalt Gargoyle are the options here. For Rich the pick is simple; the Reef can be discounted because there is little reason to splash blue in red-black, and the Gargoyle is way superior to the Goblin.
 
@@ -2018,22 +2024,28 @@ For me, a similar process of elimination is at work. The Reef is a great card. I
 Rich's Pick: Basalt Gargoyle  
  Q's Pick: Basalt Gargoyle
 
+</details>
+
 **Pack 1, Pick 6**
 
 Flowstone Channeler, Trespasser *il*-Vec, Blazing Blade Askari, Shadow Sliver, Ophidian Eye, Watcher Sliver, Thrill of the Hunt, Barbed Shocker, Return to Dust, Forest
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Flowstone Channeler, Trespasser *il*-Vec, and Blazing Blade Askari is a choice that gives me pause. For Rich, the Trespasser is by far the stronger card, and I always feel that the Channeler is better than the Askari, although this is often because I tend to draft more controlling decks than aggressive ones. The Watcher Sliver is tempting, and probably stronger in power than my other options, but I have yet to see a good on-colour Sliver, meaning I don't really have any reason to place my trust in a Sliver plan. I will keep going red and see what happens.
 
 Rich's Pick: Trespasser *il*-Vec   
  Q's Pick: Flowstone Channeler
 
+</details>
+
 **Pack 1, Pick 7**
 
 Tolarian Sentinel, Benalish Cavalry, Clockspinning, Bogardan Rager, Sangrophage, D'Avenant Healer, Aspect of Mongoose, Quilled Sliver, Ghostflame Sliver
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 It is unusual to get decisions this late in, but here we are faced by the Tolarian Sentinel, Bogardan Rager and Ghostflame Sliver. Unless I have already picked up some neat tricks with the Sentinel I tend to pick the Rager, although I think it is a really close pick. If I know a Dream Stalker or another Sentinel will wheel, then I opt for the flyer because I think, in blue-red, that there are too many combos to pass up—Subterranean Shambler, Stingscourger, Shaper Parasite, Flowstone Embrace, and Fatal Attraction, to mention but a few. However, I think the Rager is a large enough body that hits hard and causes problems when it holds or smashes the ground. Interestingly, had I taken the Watcher Sliver, I would've followed it with the Quilled Sliver, but it still isn't enough of an engine yet.
 
@@ -2041,6 +2053,8 @@ For Rich, red-black really needs its aggressive solid two-drops, which is exactl
 
 Rich's Pick: Ghostflame Sliver  
  Q's Pick: Bogardan Rager
+
+</details>
 
 **Pack 1, Pick 8**
 
@@ -2095,74 +2109,95 @@ The late-pick Foriysian Totem was a steal, as well as the Thick-Skinned Goblin. 
 
 [![Pack 2 -- Click to enlarge](https://i.ormos.uk/09/5b/095bddfac8f47b0c0f67edc9b81872bf156fbf630e03ad078571d660169de81a.jpg "Pack 2 -- Click to enlarge")](https://i.ormos.uk/9c/73/9c737a76066de0d7be35df4a36fca57ab6cb82c19364c399b5d0375b53ce3e6d.jpg)Erratic Mutation, Cradle to Grave, Reflex Sliver, Blightspeaker, Aquamorph Entity, Evolution Charm, Pallid Mycoderm, Brain Gorgers, Rathi Trapper, Primal Plasma, Skirk Shaman, Aether Membrane, Kavu Predator, Hedge Troll, Aeon Chronicler
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is a very easy pick for both of us. Rich only has a single card to take—the Rathi Trapper—and for me the choice of Erratic Mutation versus Aeon Chronicler is no choice at all. 
 
 Rich's Pick: Rathi Trapper  
  Q's Pick: Aeon Chronicler
 
+</details>
+
 **Pack 2, Pick 2**
 
 Saltfield Recluse, Veiling Oddity, Midnight Charm, Shaper Parasite, Battering Sliver, Reality Acid, Blightspeaker, Evolution Charm, Vampiric Link, Gossamer Phantasm, Prodigal Pyromancer, Big Game Hunter, Keen Sense, Roiling Horror
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 For Rich, it is an easy choice between Big Game Hunter and Prodigal Pyromancer, with the pinger winning by a long way. I have a much more difficult pick to make—the Shaper Parasite or the Pyromancer. If I have more ping effects to go with the Fire Whip, like Fledgling Mawcor or Grapeshot, then I am more tempted by the Pyromancer. Likewise, if I have ways of reusing the Parasite, I prefer it. However, I have no real other factors to take into account, so I opt for the naturally better morph.
 
 Rich's Pick: Prodigal Pyromancer  
  Q's Pick: Shaper Parasite
 
+</details>
+
 **Pack 2, Pick 3**
 
 Stingscourger, Synchronous Sliver, Utopia Vow, Wistful Thinking, Dash Hopes, Reality Acid, Pallid Mycoderm, Prodigal Pyromancer, Vampiric Link, Piracy Charm, Sulfur Elemental, Riftmarked Knight, Null Profusion
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 For me, Pyromancer is far superior to Stingscourger, leaving me with an easy pick. Rich's is also easy but might not appear so. It might be tempting to pick the second Pyromancer, to give him three ping effects that can add up and will probably win at least a third of his draft for him. However, Null Profusion is so powerful that if you are in black, it is virtually impossible to pass up. It will single-handedly win the game, as you generate more card advantage than Santa Claus.
 
 Rich's Pick: Null Profusion  
  Q's Pick: Prodigal Pyromancer
 
+</details>
+
 **Pack 2, Pick 4**
 
 Ridged Kusite, Saltfield Recluse, Needlepeak Spider, Poultice Sliver, Firefright Mage, Blightspeaker, Ghost Tactician, Brute Force, Seal of Primordium, Dismal Failure, Life and Limb, Dismal Failure
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Blightspeaker is far from strong for Rich as he only has one Trapper so far; it is also likely that one of them will wheel later. This leaves him with what he wants out of the pack—the Brute Force. He needs it because it is a very strong combat trick in red-black, and is also cheap enough to help storm up an Empty the Warrens. My decision is a little easier as, great though Dismal Failure is, it is not as good as Brute Force for the previously mentioned reasons. I also think that one of the Failures might wheel, although I'm not holding my breath.
 
 Rich's Pick: Brute Force  
  Q's Pick: Brute Force
 
+</details>
+
 **Pack 2, Pick 5**
 
 Dawn Charm, Spitting Sliver, Aven Riftwatcher, Keldon Marauders, Dust Corona, Uktabi Drake, Essence Warden, Gossamer Phantasm, Venarian Glimmer, Treacherous Urge, Temporal Extortion
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Rich's Pick: Treacherous Urge  
  Q's Pick: Gossamer Phantasm
+
+</details>
 
 **Pack 2, Pick 6**
 
 Utopia Vow, Shade of Trokair, Fury Charm, Vitaspore Thallid, Deadly Grub, Aquamorph Entity, Seal of Primordium, Mana Tithe, Rathi Trapper, Psychotrope Thallid
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Rich's Pick: Rathi Trapper  
  Q's Pick: Aquamorph Entity
+
+</details>
 
 **Pack 2, Pick 7**
 
 Dreamscape Artist, Fury Charm, Reality Acid, Deadly Grub, Melancholy, Gossamer Phantasm, Hammerheim Deadeye, Mycologist, Radha, Heir to Keld
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Rich can only really pick the Hammerheim Deadeye here. I have a trickier choice between it and Dreamscape Artist. The Deadeye is not quite as good as he looks, and I personally think the Dreamscape Artist is overrated. I play him almost all the time in a three-colour deck, but seldom in a more streamlined one. However, with Errant Ephemeron, Brine Elemental, Bogardan Rager, and Aeon Chronicler, I feel the deck will need mana.
 
 Rich's Pick: Hammerheim Deadeye  
  Q's Pick: Dreamscape Artist
+
+</details>
 
 **Pack 2, Pick 8**
 
@@ -2222,76 +2257,97 @@ Rich was gifted with a very late Rebel chain and matches my Aeon Chronicler with
 
 [![Pack 3 -- Click to enlarge](https://i.ormos.uk/97/b0/97b02bf3e27bd3d894bce25b1c87b9341a37b92db742d15c6789f6a7ff088912.jpg "Pack 3 -- Click to enlarge")](https://i.ormos.uk/b0/f4/b0f481aa3ff80c20b3d17f0b6f93cd969070288c3de18edadf3d33924fa8165d.jpg)Cutthroat *il*-Dal, Gift of Granite, Quiet Disrepair, Foresee, Rift Elemental, Nessian Courser, Grave Scrabbler, Henchfiend of Ukor, Whip-Spine Drake, Lymph Sliver, Homing Sliver, Char-Rumbler, Llanowar Mentor, Sword of the Meek, Magus of the Vineyard
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A fairly empty booster for both of us. I have a slight choice between Foresee and Whip-Spine Drake, but both of us pick the easily more powerful cards.
 
 Rich's Pick: Henchfiend of Ukor  
  Q's Pick: Foresee
 
+</details>
+
 **Pack 3, Pick 2**
 
 Augur *il*-Vec, Llanowar Empath, Grave Peril, Marshaling Cry, Kavu Primarch, Foresee, Sporoloth Ancient, Grave Scrabbler, Lumithread Field, Mesmeric Sliver, Deepcavern Imp, Spirit en-Dal, Cryptic Annelid, Pooling Venom
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Rich faces a depressing second pick between Deepcavern Imp and Grave Scrabbler. As he only has one madness outlet so far, the Imp is an easy pick. He can Rebel it up and use it as a madness outlet for any future cards. I face the classic decision between Foresee and Cryptic Annelid. I don't think the pick is even close, as they both dig through about the same number of cards, but Annelid provides you three insane cards almost every time and a very crucial 1/4 blocker; add to this the fact that he can be bounced and reused and you'll see why the pick isn't close.
 
 Rich's Pick: Deepcavern Imp  
  Q's Pick: Cryptic Annelid
 
+</details>
+
 **Pack 3, Pick 3**
 
 Llanowar Empath, Marshaling Cry, Unblinking Bleb, Lost Hours, Wrap in Vigor, Mass of Ghouls, Lucent Liminid, Thornweald Archer, Flowstone Embrace, Dryad Arbor, Bonded Fetch, Snake Cult Initiation, Cloud Key
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Flowstone Embrace is the only card for Rich, but I have a much tighter option of Embrace versus Bonded Fetch. Normally, the Fetch is the stronger card, but I really need removal (as all I have is Parasite, Pyromancer, Fire Whip and Flowstone Channeler). I already have Foresee, Annelid and Aeon Chronicler for card advantage and for this pick I will help round the deck off rather than pick the most powerful card.
 
 Rich's Pick: Flowstone Embrace  
  Q's Pick: Flowstone Embrace
 
+</details>
+
 **Pack 3, Pick 4**
 
 Saltskitter, Unblinking Bleb, Llanowar Augur, Venser's Diffusion, Deepcavern Imp, Fomori Nomad, Logic Knot, Lucent Liminid, Vedalken Aethermage, Virulent Sliver, Haze of Rage, Riftsweeper
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Rich's Pick: Fomori Nomad  
  Q's Pick: Fomori Nomad
+
+</details>
 
 **Pack 3, Pick 5**
 
 Emberwilde Augur, Putrid Cyclops, Augur *il*-Vec, Petrified Plating, Flowstone Embrace, Sarcomite Myr, Death Rattle, Homing Sliver, Keldon Megaliths, Sparkspitter, Riftsweeper
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Keldon Megaliths is a card I always find hard to rate. It really is awesome, but for this pick neither of us will take it. For Rich, Death Rattle is just a much stronger card, and for my deck, I doubt I will be hellbent often enough to make the Megaliths worth picking over the much needed Flowstone Embrace.
 
 Rich's Pick: Death Rattle  
  Q's Pick: Flowstone Embrace
 
+</details>
+
 **Pack 3, Pick 6**
 
 Petrified Plating, Leaden Fists, Quiet Disrepair, Blind Phantasm, Lumithread Field, Grinning Ignus, Edge of Autumn, Delay, Festering March, Soultether Golem
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Festering March is a card I need to play more with. In 2HG it is really powerful because it has twice as many creatures to kill, and by itself in normal draft, I think it is a fine card. I seldom maindeck it unless I have lots of ping effects that I can combo with it, but I often sideboard it in against decks with multiple one-toughness guys. I disagree with Rich's pick here.
 
 Rich's Pick: Grinning Ignus  
  Q's Pick: Leaden Fists
 
+</details>
+
 **Pack 3, Pick 7**
 
 Lost Hours, Frenzy Sliver, Mesmeric Sliver, Patrician's Scorn, Sarcomite Myr, Henchfiend of Ukor, Thornweald Archer, Skizzik Surger, Chronomantic Escape
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Skizzik Surger is a very underrated card. That late in the game, two lands is a trifling thing to pay for such a large body, and that is if it survives till your upkeep. It will often win the game the turn you play him. It will often get cut from decks in favour of other heavy drops but he should be considered far more often than he currently is. Rich is correct to pick the Henchfiend here because it has more of an impact on the game and is a very similar creature any way.
 
 Rich's Pick: Henchfiend of Ukor  
  Q's Pick: Skizzik Surger
+
+</details>
 
 **Pack 3, Pick 8**
 

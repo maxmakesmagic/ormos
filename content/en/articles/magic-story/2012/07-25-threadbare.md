@@ -90,32 +90,9 @@ archive_source:
   captured_at: '2024-05-18 04:09:16+00'
   template: contentful
   sha256: 2c006fbfe8b7a9bceb78c6e8d2f434b8c4ef5fc2d0b526c13a8a18eee2743a17
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Was I made to suffer
-  occurrences: 2
+render_recovery: []
 ---
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stuffy+Doll)](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll)
-
-<div class="drop-cap">
-
-Can you see it? That red dot high in the night sky? It's a harbinger of destruction. There's not much in this mad world you can rely on. But if I am certain about one thing, that red dot is headed straight for me.
-
-</div>
-
-I am an emissary of pain. I've survived countless battles, seen generations pass into dust, and watched mighty kings tumble into history. I have been tortured and cursed... yet I have survived. I have experienced things that would make most fall to their knees weeping in despair. Yes, I have endured.
-
-Not long ago, in the midst of the Slaughter of the Arches, I had a revelation. I was knee deep in the blood and muck of a rain-soaked battlefield. For hours, men and beasts had raged against each other in furious combat. Thunder crashed around me, nearly drowning out the howls of pain and fury. Suddenly, I was overcome with an overwhelming sense of unfairness. If I had a mouth, I would have screamed to the heavens: "Absurdity! Is it all vain absurdity?"
-
-In that instant, a golden blade pierced my belly. Staring down at the gilded sword in my gullet, I was struck by a moment of clarity in an insane world. Suddenly, I had to know: Was I made to suffer?
-
-![](https://i.ormos.uk/74/6d/746d234dbc51e97004351d7a15555250578b0629cceb96aea75372a09daace28.jpg)
-
-[Stuffy Doll](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll) | Art by [David Rapoza](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22David+Rapoza%22%5D)
+<div id="reveal-div1" data-reveal="open">
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stuffy+Doll)](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll)
 
@@ -129,11 +106,35 @@ I am an emissary of pain. I've survived countless battles, seen generations pass
 
 Not long ago, in the midst of the Slaughter of the Arches, I had a revelation. I was knee deep in the blood and muck of a rain-soaked battlefield. For hours, men and beasts had raged against each other in furious combat. Thunder crashed around me, nearly drowning out the howls of pain and fury. Suddenly, I was overcome with an overwhelming sense of unfairness. If I had a mouth, I would have screamed to the heavens: "Absurdity! Is it all vain absurdity?"
 
-In that instant, a golden blade pierced my belly. Staring down at the gilded sword in my gullet, I was struck by a moment of clarity in an insane world. Suddenly, I had to know: Was I made to suffer?
+In that instant, a golden blade pierced my belly. Staring down at the gilded sword in my gullet, I was struck by a moment of clarity in an insane world. Suddenly, I had to know: <a href="#reveal-div2" data-hide="reveal-div1">Was I made to suffer</a>?
 
 ![](https://i.ormos.uk/74/6d/746d234dbc51e97004351d7a15555250578b0629cceb96aea75372a09daace28.jpg)
 
 [Stuffy Doll](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll) | Art by [David Rapoza](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22David+Rapoza%22%5D)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stuffy+Doll)](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll)
+
+<div class="drop-cap">
+
+Can you see it? That red dot high in the night sky? It's a harbinger of destruction. There's not much in this mad world you can rely on. But if I am certain about one thing, that red dot is headed straight for me.
+
+</div>
+
+I am an emissary of pain. I've survived countless battles, seen generations pass into dust, and watched mighty kings tumble into history. I have been tortured and cursed... yet I have survived. I have experienced things that would make most fall to their knees weeping in despair. Yes, I have endured.
+
+Not long ago, in the midst of the Slaughter of the Arches, I had a revelation. I was knee deep in the blood and muck of a rain-soaked battlefield. For hours, men and beasts had raged against each other in furious combat. Thunder crashed around me, nearly drowning out the howls of pain and fury. Suddenly, I was overcome with an overwhelming sense of unfairness. If I had a mouth, I would have screamed to the heavens: "Absurdity! Is it all vain absurdity?"
+
+In that instant, a golden blade pierced my belly. Staring down at the gilded sword in my gullet, I was struck by a moment of clarity in an insane world. Suddenly, I had to know: <a href="#reveal-div1" data-hide="reveal-div2">Was I made to suffer</a>?
+
+![](https://i.ormos.uk/74/6d/746d234dbc51e97004351d7a15555250578b0629cceb96aea75372a09daace28.jpg)
+
+[Stuffy Doll](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll) | Art by [David Rapoza](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22David+Rapoza%22%5D)
+
+</div>
 
 After I slogged my way to higher ground, I set out on a quest to find answers. I sought out great mages in illustrious academies of learning. I implored monks in their stark towers to share their hidden knowledge. I fell at the feet of philosophers debating the foundations of life itself. None had answers for a doll in the midst of an existential crisis... just more questions and, inevitably, attempts to harness me for their personal ambitions.
 

@@ -59,13 +59,6 @@ archive_source:
   template: aspx
   sha256: 60c97ceed723f61061ea8b582cec93d3da6dca227e10b44e0bdad66a97464986
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Shivan_Dragon')
@@ -109,9 +102,12 @@ In the background, by the way, you can see where we shot the video for the *Shad
 
 This is also the first point in the tour where I didn't use a picture I took. I knew I wanted the column to be called something-thousand words so that meant I needed to have an increment of ten. This meant that I needed to shave off a few pictures that didn't do anything. I am going to show you all the photos that weren't used as this is the kind of bonus features one expects to get with the two disc DVD.
 
-Click here to see the first picture I took of the Fourth Floor lobby.
+<details class="reveal">
+<summary>Click here to see the first picture I took of the Fourth Floor lobby.</summary>
 
-![](https://i.ormos.uk/43/27/4327d3978b6223f2cf70e8248a0eba428990d9af3eafae68b42c9076d6b6a1ee.jpg) 
+![](https://i.ormos.uk/43/27/4327d3978b6223f2cf70e8248a0eba428990d9af3eafae68b42c9076d6b6a1ee.jpg)
+
+</details>
 
 I cut this picture simply because I felt the other picture was both more dynamic and did a better job of introducing you to the lobby. This picture is taken as a straight-ahead shot right after I got off the elevator. If you turn left from there, you see the scene of the picture that was just replaced. The art behind me is an original piece of fantasy art used for a **Dungeons & Dragon** product. The artist? None other than **Magic**'s own Matt Cavotta.
 

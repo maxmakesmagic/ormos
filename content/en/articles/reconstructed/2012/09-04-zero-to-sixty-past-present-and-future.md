@@ -70,13 +70,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Are you ready to be among the first of those affected?
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -182,9 +175,12 @@ After twelve years, a fully printed piece of cardboard with a **Magic** back—D
 
 There's something remarkable, and a little odd, about knowing I was responsible for writing down words that later caused a separate artist to create a piece of artwork based on my idea, and then yet another person to write flavor text for it. And soon enough, these words I just wrote down one day by happenstance will be affecting thousands of players around the globe.
 
-Are you ready to be among the first of those affected? 
+<details class="reveal">
+<summary>Are you ready to be among the first of those affected?</summary>
 
-![Havoc Festival](https://i.ormos.uk/a7/f2/a7f273268fdf5161888551165ed500225fcabe4e64a467d201d12c6ad90674d4.jpg "Havoc Festival") 
+![Havoc Festival](https://i.ormos.uk/a7/f2/a7f273268fdf5161888551165ed500225fcabe4e64a467d201d12c6ad90674d4.jpg "Havoc Festival")
+
+</details>
 
   
  

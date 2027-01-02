@@ -62,17 +62,6 @@ archive_source:
   template: classic_asp
   sha256: 76f55cd54c7bb7146b8371ec5fa0318fc46b635106620015cd7681783bdd3690
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Card A
-  - Card B
-  - Card C
-  - Card D
-  - Card E
-  occurrences: 5
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mistbind_Clique')
@@ -148,15 +137,35 @@ Today we take a look at a few art descriptions of *Lorwyn* cards. But like [last
 
 ### Answers
 
-Card A | Card B | Card C | Card D | Card E\
+<a href="#reveal-carda" data-hide="reveal-cardb reveal-cardc reveal-cardd reveal-carde">Card A</a> | <a href="#reveal-cardb" data-hide="reveal-carda reveal-cardc reveal-cardd reveal-carde">Card B</a> | <a href="#reveal-cardc" data-hide="reveal-carda reveal-cardb reveal-cardd reveal-carde">Card C</a> | <a href="#reveal-cardd" data-hide="reveal-carda reveal-cardb reveal-cardc reveal-carde">Card D</a> | <a href="#reveal-carde" data-hide="reveal-carda reveal-cardb reveal-cardc reveal-cardd">Card E</a>\
 
+
+<div id="reveal-carda" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Mistbind Clique" src="https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg"></a></figure>
 
+</div>
+
+<div id="reveal-cardb" data-reveal="closed">
+
 <figure class="card-frame"><a><img alt="Pollen Lullaby" src="https://i.ormos.uk/96/aa/96aab90fe249c78c9786af1b3c50b941f55e8feeb7b8b6bb5998975943c3f202.jpg"></a></figure>
+
+</div>
+
+<div id="reveal-cardc" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Brion Stoutarm" src="https://i.ormos.uk/67/57/67570ac167c03d68f9754f821abaf036ce3f1a3a530b561934c12eaf82e326c8.jpg"></a></figure>
 
-<figure class="card-frame"><a><img alt="Deeptread Merrow" src="http://www.wizards.com/global/images/magic/general/Deeptread_Merrow.jpg"></a></figure>
+</div>
+
+<div id="reveal-cardd" data-reveal="closed">
+
+<figure class="card-frame"><a><img alt="Deeptread Merrow" src="https://i.ormos.uk/66/76/6676bf323ec1852f77ce1604bec20862f4c4a52f94d0e8f2eeddeac2cbf12d57.jpg"></a></figure>
+
+</div>
+
+<div id="reveal-carde" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Flamekin Harbinger" src="https://i.ormos.uk/96/12/9612daf9c0d6376e32a20c26e5b4cd3310e0e6c356896e8a017d58f7885f2a6a.jpg"></a></figure>
+
+</div>
