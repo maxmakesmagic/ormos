@@ -6,7 +6,9 @@ title: ROUND 6 PAIRINGS
 published: '2016-06-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcol16/round-6-pairings-2016-06-11
     captured_at: '2016-08-15 02:56:27+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1028436
+    lang_detected: en
+    capture_id: 2477996
+    url: http://magic.wizards.com/en/node/1028436
+    captured_at: '2016-06-21 18:52:08+00'
+    rule: drupal.div_author
 sources:
 - document_id: b6awpd0t
   url: http://magic.wizards.com/en/events/coverage/gpcol16/round-6-pairings-2016-06-11
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-15 02:56:27+00'
   capture_id: 37730
   wayback_url: https://web.archive.org/web/20160815025627id_/http://magic.wizards.com/en/events/coverage/gpcol16/round-6-pairings-2016-06-11
+  sha256: 6e5da157e4af000bdca50b3ce1a1331bc2fe7052f47da183be7c422c19e37476
+- document_id: tmyrdnby
+  url: http://magic.wizards.com/en/node/1028436
+  page_key: magic.wizards.com/en/node/1028436
+  lang: en
+  template: drupal
+  captured_at: '2016-06-21 18:52:08+00'
+  capture_id: 2477996
+  wayback_url: https://web.archive.org/web/20160621185208id_/http://magic.wizards.com/en/node/1028436
+  sha256: 96ef6e3370ac5cc4df4882108d3ddb6534222453a5c37361540689aa54a73f56
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b6awpd0t

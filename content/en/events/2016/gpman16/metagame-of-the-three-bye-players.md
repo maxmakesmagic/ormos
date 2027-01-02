@@ -6,7 +6,9 @@ title: Metagame of the Three-Bye Players
 published: '2016-05-28'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: frankkarsten
+  name: Frank Karsten
 event_code: gpman16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpman16/metagame-three-bye-players-2016-05-28
     captured_at: '2022-10-06 13:57:36+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1025646
+    lang_detected: en
+    capture_id: 2477670
+    url: http://magic.wizards.com/en/node/1025646
+    captured_at: '2016-06-02 13:01:07+00'
+    rule: drupal.div_author
 sources:
 - document_id: q689qqr5
   url: https://magic.wizards.com/en/events/coverage/gpman16/metagame-three-bye-players-2016-05-28
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-10-06 13:57:36+00'
   capture_id: 77092
   wayback_url: https://web.archive.org/web/20221006135736id_/https://magic.wizards.com/en/events/coverage/gpman16/metagame-three-bye-players-2016-05-28
+  sha256: 0403910890f880b6fadfa5c6c4915903c2845635819563bda2c95c011bc8bccf
+- document_id: ng4gv53j
+  url: http://magic.wizards.com/en/node/1025646
+  page_key: magic.wizards.com/en/node/1025646
+  lang: en
+  template: drupal
+  captured_at: '2016-06-02 13:01:07+00'
+  capture_id: 2477670
+  wayback_url: https://web.archive.org/web/20160602130107id_/http://magic.wizards.com/en/node/1025646
+  sha256: 58c993297ad1c0fab86b509478f79470888780d21eecca18724fbc99f2f836f9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q689qqr5

@@ -6,7 +6,9 @@ title: 'Quick Question: Favorite Eternal Masters Cards'
 published: '2016-05-28'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: tobi-henke-411929ab
+  name: Tobi Henke
 event_code: gpman16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpman16/quick-question-favorite-eternal-masters-cards-2016-05-28
     captured_at: '2016-08-03 02:19:14+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1025691
+    lang_detected: en
+    capture_id: 2477678
+    url: http://magic.wizards.com/en/node/1025691
+    captured_at: '2016-06-12 17:40:01+00'
+    rule: drupal.div_author
 sources:
 - document_id: c03y0hgk
   url: http://magic.wizards.com/en/events/coverage/gpman16/quick-question-favorite-eternal-masters-cards-2016-05-28
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-03 02:19:14+00'
   capture_id: 77144
   wayback_url: https://web.archive.org/web/20160803021914id_/http://magic.wizards.com/en/events/coverage/gpman16/quick-question-favorite-eternal-masters-cards-2016-05-28
+  sha256: 3570ba0b6208d8d637d079581f807dbdf61031e0aaea09a121f18eb467853e35
+- document_id: qhk4z9z9
+  url: http://magic.wizards.com/en/node/1025691
+  page_key: magic.wizards.com/en/node/1025691
+  lang: en
+  template: drupal
+  captured_at: '2016-06-12 17:40:01+00'
+  capture_id: 2477678
+  wayback_url: https://web.archive.org/web/20160612174001id_/http://magic.wizards.com/en/node/1025691
+  sha256: 4dd773ac22dac9eff06cb22db446d7b69988856d9d6845faafc1103684bdfd56
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c03y0hgk

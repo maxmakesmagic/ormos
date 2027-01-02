@@ -6,7 +6,9 @@ title: ROUND 7 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpdet15/round-7-green-results-2015-08-15
     captured_at: '2022-10-06 10:56:44+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/458466
+    lang_detected: en
+    capture_id: 2514436
+    url: http://magic.wizards.com/en/node/458466
+    captured_at: '2016-06-04 14:50:15+00'
+    rule: drupal.div_author
 sources:
 - document_id: pj3zb467
   url: https://magic.wizards.com/en/events/coverage/gpdet15/round-7-green-results-2015-08-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-10-06 10:56:44+00'
   capture_id: 46633
   wayback_url: https://web.archive.org/web/20221006105644id_/https://magic.wizards.com/en/events/coverage/gpdet15/round-7-green-results-2015-08-15
+  sha256: 689175b4c7a5bbeac00937c7ffeec0e9e729ce6e122e2c0bc9eac8ddda0776a0
+- document_id: yqza37mc
+  url: http://magic.wizards.com/en/node/458466
+  page_key: magic.wizards.com/en/node/458466
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:50:15+00'
+  capture_id: 2514436
+  wayback_url: https://web.archive.org/web/20160604145015id_/http://magic.wizards.com/en/node/458466
+  sha256: 1c4e5fc1ae60e9fbcd3c18a9c37105751578000cf26a8e5c8c7a9cba2acdd88a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pj3zb467

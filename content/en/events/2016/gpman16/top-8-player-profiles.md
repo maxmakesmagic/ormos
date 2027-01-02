@@ -6,7 +6,9 @@ title: TOP 8 PLAYER PROFILES
 published: '2016-05-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: tobi-henke-411929ab
+  name: Tobi Henke
 event_code: gpman16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpman16/top-8-player-profiles-2016-05-29
     captured_at: '2016-08-23 22:47:46+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1025966
+    lang_detected: en
+    capture_id: 2477716
+    url: http://magic.wizards.com/en/node/1025966
+    captured_at: '2016-06-24 03:42:03+00'
+    rule: drupal.div_author
 sources:
 - document_id: jk49tmam
   url: http://magic.wizards.com/en/events/coverage/gpman16/top-8-player-profiles-2016-05-29
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-23 22:47:46+00'
   capture_id: 77819
   wayback_url: https://web.archive.org/web/20160823224746id_/http://magic.wizards.com/en/events/coverage/gpman16/top-8-player-profiles-2016-05-29
+  sha256: 018fa18c869a21576a31fecf1fcb9afa077a55ba4784a242ebed627cde7c6c28
+- document_id: 2b8mr4ga
+  url: http://magic.wizards.com/en/node/1025966
+  page_key: magic.wizards.com/en/node/1025966
+  lang: en
+  template: drupal
+  captured_at: '2016-06-24 03:42:03+00'
+  capture_id: 2477716
+  wayback_url: https://web.archive.org/web/20160624034203id_/http://magic.wizards.com/en/node/1025966
+  sha256: fdf136d8c09743038b73951e739a860dd8e0dbd39c45e7ade0bed5fe9e5d49a1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jk49tmam

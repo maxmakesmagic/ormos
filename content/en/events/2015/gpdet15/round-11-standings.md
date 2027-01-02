@@ -6,7 +6,9 @@ title: ROUND 11 STANDINGS
 published: '2015-08-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpdet15/round-11-standings-2015-08-16
     captured_at: '2016-05-11 15:41:52+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/458611
+    lang_detected: en
+    capture_id: 2514492
+    url: http://magic.wizards.com/en/node/458611
+    captured_at: '2016-06-04 14:47:38+00'
+    rule: drupal.div_author
 sources:
 - document_id: qk6315gd
   url: http://magic.wizards.com/en/events/coverage/gpdet15/round-11-standings-2015-08-16
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-11 15:41:52+00'
   capture_id: 46387
   wayback_url: https://web.archive.org/web/20160511154152id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-11-standings-2015-08-16
+  sha256: 223f8cf313f16e5e11b1ff56f0e87f8694042761a365dd7b5d7e36210144cd34
+- document_id: b3pxpthd
+  url: http://magic.wizards.com/en/node/458611
+  page_key: magic.wizards.com/en/node/458611
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:47:38+00'
+  capture_id: 2514492
+  wayback_url: https://web.archive.org/web/20160604144738id_/http://magic.wizards.com/en/node/458611
+  sha256: 45e1f956d256a25136f028c78744adf4356fdb09c1e4039c846110cd286f063c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qk6315gd

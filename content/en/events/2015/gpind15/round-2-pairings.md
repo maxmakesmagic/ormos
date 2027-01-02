@@ -6,7 +6,9 @@ title: Round 2 Pairings
 published: '2015-10-31'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpind15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpind15/round-2-pairings-2015-10-31
     captured_at: '2022-05-18 06:26:33+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/819571
+    lang_detected: en
+    capture_id: 2529061
+    url: http://magic.wizards.com/en/node/819571
+    captured_at: '2016-06-04 20:37:06+00'
+    rule: drupal.div_author
 sources:
 - document_id: d3tbwae4
   url: https://magic.wizards.com/en/events/coverage/gpind15/round-2-pairings-2015-10-31
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-05-18 06:26:33+00'
   capture_id: 53410
   wayback_url: https://web.archive.org/web/20220518062633id_/https://magic.wizards.com/en/events/coverage/gpind15/round-2-pairings-2015-10-31
+  sha256: 7e2c917acff8973d01078901b33c62475710d2e1c1579b6323054549fb21cd16
+- document_id: vhg2bqvt
+  url: http://magic.wizards.com/en/node/819571
+  page_key: magic.wizards.com/en/node/819571
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 20:37:06+00'
+  capture_id: 2529061
+  wayback_url: https://web.archive.org/web/20160604203706id_/http://magic.wizards.com/en/node/819571
+  sha256: 1106dfd35f11d97b19c34fc706772b6cc23b534caa008f48a2b6d952d896eac5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d3tbwae4

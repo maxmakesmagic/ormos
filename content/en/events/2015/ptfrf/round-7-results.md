@@ -6,7 +6,9 @@ title: ROUND 7 RESULTS
 published: '2015-02-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: ptfrf
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/ptfrf/round-7-results
     captured_at: '2016-05-10 17:58:50+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/343941
+    lang_detected: en
+    capture_id: 2508585
+    url: http://magic.wizards.com/en/node/343941
+    captured_at: '2016-06-24 03:20:44+00'
+    rule: drupal.div_author
 sources:
 - document_id: kjxqk74f
   url: http://magic.wizards.com/en/events/coverage/ptfrf/round-7-results
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-10 17:58:50+00'
   capture_id: 1464065
   wayback_url: https://web.archive.org/web/20160510175850id_/http://magic.wizards.com/en/events/coverage/ptfrf/round-7-results
+  sha256: ccbfdb921401359113b141409072e1c526f21c8c18fb2c6bc6cf80710e8f28d5
+- document_id: qcyt6h18
+  url: http://magic.wizards.com/en/node/343941
+  page_key: magic.wizards.com/en/node/343941
+  lang: en
+  template: drupal
+  captured_at: '2016-06-24 03:20:44+00'
+  capture_id: 2508585
+  wayback_url: https://web.archive.org/web/20160624032044id_/http://magic.wizards.com/en/node/343941
+  sha256: a9e91fa508a700db8b5bbdc70d3df37e932065e4642ac9b13325bc92fae4c6b3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kjxqk74f

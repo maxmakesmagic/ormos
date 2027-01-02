@@ -6,7 +6,9 @@ title: ROUND 9 PAIRINGS
 published: '2016-05-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpcha16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpcha16/round-9-pairings-2016-05-21
     captured_at: '2022-10-05 11:40:36+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1023731
+    lang_detected: en
+    capture_id: 2477398
+    url: http://magic.wizards.com/en/node/1023731
+    captured_at: '2016-06-29 15:00:54+00'
+    rule: drupal.div_author
 sources:
 - document_id: gz6wy0k0
   url: https://magic.wizards.com/en/events/coverage/gpcha16/round-9-pairings-2016-05-21
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-10-05 11:40:36+00'
   capture_id: 34216
   wayback_url: https://web.archive.org/web/20221005114036id_/https://magic.wizards.com/en/events/coverage/gpcha16/round-9-pairings-2016-05-21
+  sha256: 7344ec4a58f54f023b2fa0a41079987ea6788db7d4f82267347e8d6c795dfea6
+- document_id: nm2y0n6s
+  url: http://magic.wizards.com/en/node/1023731
+  page_key: magic.wizards.com/en/node/1023731
+  lang: en
+  template: drupal
+  captured_at: '2016-06-29 15:00:54+00'
+  capture_id: 2477398
+  wayback_url: https://web.archive.org/web/20160629150054id_/http://magic.wizards.com/en/node/1023731
+  sha256: 7e8e0fab455929e5c616b9a8f790167e879b6f4a3e753e0105275de1a7304dbf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gz6wy0k0

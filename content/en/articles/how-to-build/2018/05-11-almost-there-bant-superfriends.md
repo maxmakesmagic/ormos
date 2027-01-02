@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-12-09 05:46:17+00'
   capture_id: 706585
   wayback_url: https://web.archive.org/web/20211209054617id_/https://magic.wizards.com/en/articles/archive/how-build/almost-there-bant-superfriends-2018-05-11
+  sha256: cf8f709d9d6d46272aad79f0b6e2c15a523723a05f1495e40df0669081174496
+- document_id: heghgc1d
+  url: https://magic.wizards.com/en/news/feature/almost-there-bant-superfriends-2018-05-11
+  page_key: magic.wizards.com/en/news/feature/almost-there-bant-superfriends-2018-05-11
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:39:57+00'
+  capture_id: 165524
+  wayback_url: https://web.archive.org/web/20240518023957id_/https://magic.wizards.com/en/news/feature/almost-there-bant-superfriends-2018-05-11
+  sha256: 4a5216b79fb30e3ed4ba02ff178d9113b0db63df1c896d1bbc0a7ee247d74776
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vppqddf4

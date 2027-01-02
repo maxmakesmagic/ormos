@@ -6,7 +6,9 @@ title: Round 14 Pairings
 published: '2015-10-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpbej15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpbej15/round-14-pairings-2015-10-25
     captured_at: '2022-07-01 23:40:57+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/818386
+    lang_detected: en
+    capture_id: 2528868
+    url: http://magic.wizards.com/en/node/818386
+    captured_at: '2016-06-04 14:52:55+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5xnmv7r1
   url: https://magic.wizards.com/en/events/coverage/gpbej15/round-14-pairings-2015-10-25
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-07-01 23:40:57+00'
   capture_id: 26331
   wayback_url: https://web.archive.org/web/20220701234057id_/https://magic.wizards.com/en/events/coverage/gpbej15/round-14-pairings-2015-10-25
+  sha256: d3bbba6cb335358f7b91ae74cc122ea6fa38956b4c128f66fc01eba1482d5fc2
+- document_id: 498442nm
+  url: http://magic.wizards.com/en/node/818386
+  page_key: magic.wizards.com/en/node/818386
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:52:55+00'
+  capture_id: 2528868
+  wayback_url: https://web.archive.org/web/20160604145255id_/http://magic.wizards.com/en/node/818386
+  sha256: d2f2c65c342e2dd274f221707b1144a9cc154a4b4f5e9580cca172804cd8b13d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5xnmv7r1

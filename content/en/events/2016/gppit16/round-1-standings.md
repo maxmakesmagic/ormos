@@ -6,7 +6,9 @@ title: ROUND 1 STANDINGS
 published: '2016-06-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gppit16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gppit16/round-1-standings-2016-06-25
     captured_at: '2021-12-08 12:59:14+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1030046
+    lang_detected: en
+    capture_id: 2478259
+    url: http://magic.wizards.com/en/node/1030046
+    captured_at: '2016-06-30 07:16:45+00'
+    rule: drupal.div_author
 sources:
 - document_id: bcyasy4q
   url: https://magic.wizards.com/en/events/coverage/gppit16/round-1-standings-2016-06-25
@@ -40,6 +49,16 @@ sources:
   captured_at: '2021-12-08 12:59:14+00'
   capture_id: 101409
   wayback_url: https://web.archive.org/web/20211208125914id_/https://magic.wizards.com/en/events/coverage/gppit16/round-1-standings-2016-06-25
+  sha256: 682365ca47c5834c57f1689a2181e95e8ae6af61a004e80aa78a73572877945f
+- document_id: 59g860hj
+  url: http://magic.wizards.com/en/node/1030046
+  page_key: magic.wizards.com/en/node/1030046
+  lang: en
+  template: drupal
+  captured_at: '2016-06-30 07:16:45+00'
+  capture_id: 2478259
+  wayback_url: https://web.archive.org/web/20160630071645id_/http://magic.wizards.com/en/node/1030046
+  sha256: 6aa05819b5bba0f6a7c8883c64710a3485c40bac295218b1dd6531e82fdba829
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bcyasy4q

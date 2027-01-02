@@ -6,7 +6,9 @@ title: 'Finals: Joe Lossett (Miracles) vs. Clay Spicklemire (Infect)'
 published: '2016-06-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: jacobvanlunen
+  name: Jacob Van Lunen
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcol16/finals-joe-lossett-vs-clay-spicklemire-2016-06-12
     captured_at: '2016-08-17 07:38:52+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1029246
+    lang_detected: en
+    capture_id: 2478128
+    url: http://magic.wizards.com/en/node/1029246
+    captured_at: '2016-06-17 18:54:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: fe0xghy8
   url: http://magic.wizards.com/en/events/coverage/gpcol16/finals-joe-lossett-vs-clay-spicklemire-2016-06-12
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-17 07:38:52+00'
   capture_id: 37336
   wayback_url: https://web.archive.org/web/20160817073852id_/http://magic.wizards.com/en/events/coverage/gpcol16/finals-joe-lossett-vs-clay-spicklemire-2016-06-12
+  sha256: e23170064d88a8a437d09ca585b961d61278f885a55fbfaba1cbe5ef5ea00424
+- document_id: mhq0vfz8
+  url: http://magic.wizards.com/en/node/1029246
+  page_key: magic.wizards.com/en/node/1029246
+  lang: en
+  template: drupal
+  captured_at: '2016-06-17 18:54:09+00'
+  capture_id: 2478128
+  wayback_url: https://web.archive.org/web/20160617185409id_/http://magic.wizards.com/en/node/1029246
+  sha256: f9a88c4631d1e6629a75721f9ab056de0988a625e0d7aeb86fd7e69e9cc53d14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fe0xghy8

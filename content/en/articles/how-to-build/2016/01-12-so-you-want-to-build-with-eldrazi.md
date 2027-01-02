@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-12-07 20:56:09+00'
   capture_id: 708298
   wayback_url: https://web.archive.org/web/20211207205609id_/https://magic.wizards.com/en/articles/archive/how-build/so-you-want-build-eldrazi-2016-01-12
+  sha256: 59924dd304c1cae289bc0cf42eed27d5e0379d9bb803a6dec3579e66446b80bd
+- document_id: bx5a1sr3
+  url: https://magic.wizards.com/en/news/feature/so-you-want-build-eldrazi-2016-01-12
+  page_key: magic.wizards.com/en/news/feature/so-you-want-build-eldrazi-2016-01-12
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:05:52+00'
+  capture_id: 192138
+  wayback_url: https://web.archive.org/web/20240518030552id_/https://magic.wizards.com/en/news/feature/so-you-want-build-eldrazi-2016-01-12
+  sha256: 84b16515badbf97b40d46c459ad6a6799a217a7734cb282e2a58be9004b30e16
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: azwkqvwp

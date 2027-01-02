@@ -6,7 +6,9 @@ title: Temur Tentacles with Allen Sun
 published: '2016-06-05'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: gpcos16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpcos16/temur-tentacles-with-allen-sun-2016-06-05
     captured_at: '2017-10-30 18:56:50+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1027546
+    lang_detected: en
+    capture_id: 2477897
+    url: http://magic.wizards.com/en/node/1027546
+    captured_at: '2016-06-11 21:17:26+00'
+    rule: drupal.div_author
 sources:
 - document_id: re4bkv7d
   url: https://magic.wizards.com/en/events/coverage/gpcos16/temur-tentacles-with-allen-sun-2016-06-05
@@ -40,6 +49,16 @@ sources:
   captured_at: '2017-10-30 18:56:50+00'
   capture_id: 40705
   wayback_url: https://web.archive.org/web/20171030185650id_/https://magic.wizards.com/en/events/coverage/gpcos16/temur-tentacles-with-allen-sun-2016-06-05
+  sha256: 4e5323a8acbd8eb64c36ef871daa934bbfa2a58e0884303bddf8439c2765cd0a
+- document_id: 972xe65q
+  url: http://magic.wizards.com/en/node/1027546
+  page_key: magic.wizards.com/en/node/1027546
+  lang: en
+  template: drupal
+  captured_at: '2016-06-11 21:17:26+00'
+  capture_id: 2477897
+  wayback_url: https://web.archive.org/web/20160611211726id_/http://magic.wizards.com/en/node/1027546
+  sha256: 971dd72027af04322dc8459fafa2c8e9b165d8a19184a41593d8b6c1e4c67e25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: re4bkv7d

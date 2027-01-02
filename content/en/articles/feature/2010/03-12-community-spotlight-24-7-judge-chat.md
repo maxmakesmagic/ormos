@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-07-11 06:47:15+00'
   capture_id: 615996
   wayback_url: https://web.archive.org/web/20220711064715id_/https://magic.wizards.com/en/articles/archive/feature/community-spotlight-247-judge-chat-2010-03-12
+  sha256: 251a7c48ad7956e4d173b5d6d4c167a469511f3c658ed8ac5ea2043e8e5a06e4
+- document_id: f0gjwr55
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/405
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/405
+  lang: en
+  template: aspx
+  captured_at: '2010-03-22 19:57:36+00'
+  capture_id: 326234
+  wayback_url: https://web.archive.org/web/20100322195736id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/405
+  sha256: b517a51a8f172e3b839a5924d30582543af750addbe79a4483bdb27ab40b118b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bt9wa3he

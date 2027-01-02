@@ -6,7 +6,9 @@ title: Top 100 Archetype Breakdown
 published: '2016-05-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: melissa-detora-b431380a
+  name: Melissa DeTora
 event_code: gpmin16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpmin16/top-100-archetype-breakdown-2016-05-29
     captured_at: '2016-08-06 05:50:20+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1025856
+    lang_detected: en
+    capture_id: 2477712
+    url: http://magic.wizards.com/en/node/1025856
+    captured_at: '2016-06-05 23:09:15+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9yhwstqf
   url: http://magic.wizards.com/en/events/coverage/gpmin16/top-100-archetype-breakdown-2016-05-29
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-06 05:50:20+00'
   capture_id: 84964
   wayback_url: https://web.archive.org/web/20160806055020id_/http://magic.wizards.com/en/events/coverage/gpmin16/top-100-archetype-breakdown-2016-05-29
+  sha256: 266f4fa392de945455a46cbd80f955600e7fa8a359f49d073c9256d80c05b7da
+- document_id: sa2ew9p8
+  url: http://magic.wizards.com/en/node/1025856
+  page_key: magic.wizards.com/en/node/1025856
+  lang: en
+  template: drupal
+  captured_at: '2016-06-05 23:09:15+00'
+  capture_id: 2477712
+  wayback_url: https://web.archive.org/web/20160605230915id_/http://magic.wizards.com/en/node/1025856
+  sha256: d23529d33b104cadcef5d5a95ff112e5febedffc968e3df67869d06c6326b487
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9yhwstqf

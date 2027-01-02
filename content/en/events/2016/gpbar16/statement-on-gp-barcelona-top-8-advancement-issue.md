@@ -6,7 +6,9 @@ title: Statement on GP Barcelona Top 8 Advancement Issue
 published: '2016-04-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: helene-bergeot-a550c59a
+  name: Helene Bergeot
 event_code: gpbar16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpbar16/statement-on-gp-barcelona-top-8-advancement-issue-2016-04-17
     captured_at: '2022-01-27 18:42:30+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1017581
+    lang_detected: en
+    capture_id: 2476702
+    url: http://magic.wizards.com/en/node/1017581
+    captured_at: '2016-06-18 15:24:08+00'
+    rule: drupal.div_author
 sources:
 - document_id: a6d37de1
   url: https://magic.wizards.com/en/events/coverage/gpbar16/statement-on-gp-barcelona-top-8-advancement-issue-2016-04-17
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-01-27 18:42:30+00'
   capture_id: 23890
   wayback_url: https://web.archive.org/web/20220127184230id_/https://magic.wizards.com/en/events/coverage/gpbar16/statement-on-gp-barcelona-top-8-advancement-issue-2016-04-17
+  sha256: 3515df5ac6dd23bb214f1630ab15bc6f2d8425b7b6b76f322cd6d668a13f494c
+- document_id: xjk0bxfp
+  url: http://magic.wizards.com/en/node/1017581
+  page_key: magic.wizards.com/en/node/1017581
+  lang: en
+  template: drupal
+  captured_at: '2016-06-18 15:24:08+00'
+  capture_id: 2476702
+  wayback_url: https://web.archive.org/web/20160618152408id_/http://magic.wizards.com/en/node/1017581
+  sha256: 0db61366d268153af2656fb9883887b7d71dac3298883937b0ee52c6160c534d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a6d37de1

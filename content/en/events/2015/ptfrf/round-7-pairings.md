@@ -6,7 +6,9 @@ title: ROUND 7 PAIRINGS
 published: '2015-02-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: ptfrf
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/ptfrf/round-7-pairings
     captured_at: '2016-05-10 16:12:49+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/343851
+    lang_detected: en
+    capture_id: 2508532
+    url: http://magic.wizards.com/en/node/343851
+    captured_at: '2016-06-04 03:08:02+00'
+    rule: drupal.div_author
 sources:
 - document_id: 42jpv1yk
   url: http://magic.wizards.com/en/events/coverage/ptfrf/round-7-pairings
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-10 16:12:49+00'
   capture_id: 1464046
   wayback_url: https://web.archive.org/web/20160510161249id_/http://magic.wizards.com/en/events/coverage/ptfrf/round-7-pairings
+  sha256: 473fe69e00585d0a703e28538fb54063cdf5673626c6dac893140fc9c3404ddc
+- document_id: 16yqr7yh
+  url: http://magic.wizards.com/en/node/343851
+  page_key: magic.wizards.com/en/node/343851
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 03:08:02+00'
+  capture_id: 2508532
+  wayback_url: https://web.archive.org/web/20160604030802id_/http://magic.wizards.com/en/node/343851
+  sha256: 8fe0a20ac896e0d6a1b897b62d37d43815174dcdebb69f40ef81cb0511704e45
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 42jpv1yk

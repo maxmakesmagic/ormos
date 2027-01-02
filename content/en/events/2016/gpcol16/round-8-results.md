@@ -6,7 +6,9 @@ title: ROUND 8 RESULTS
 published: '2016-06-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpcol16/round-8-results-2016-06-11
     captured_at: '2022-09-29 09:30:28+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1028536
+    lang_detected: en
+    capture_id: 2478027
+    url: http://magic.wizards.com/en/node/1028536
+    captured_at: '2016-06-21 17:40:39+00'
+    rule: drupal.div_author
 sources:
 - document_id: xar4yhda
   url: https://magic.wizards.com/en/events/coverage/gpcol16/round-8-results-2016-06-11
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-09-29 09:30:28+00'
   capture_id: 37803
   wayback_url: https://web.archive.org/web/20220929093028id_/https://magic.wizards.com/en/events/coverage/gpcol16/round-8-results-2016-06-11
+  sha256: 8a8a8475ba653f9f65e1a223cc4e8fada273cbda5db4ee502b100bb4e8c7096e
+- document_id: ytfbns27
+  url: http://magic.wizards.com/en/node/1028536
+  page_key: magic.wizards.com/en/node/1028536
+  lang: en
+  template: drupal
+  captured_at: '2016-06-21 17:40:39+00'
+  capture_id: 2478027
+  wayback_url: https://web.archive.org/web/20160621174039id_/http://magic.wizards.com/en/node/1028536
+  sha256: 177de82b231f4f3003e83ab48fda9c887027bb89b3bda5d211e6eaedc3bcdbe9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xar4yhda

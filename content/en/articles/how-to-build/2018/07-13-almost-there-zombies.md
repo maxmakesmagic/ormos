@@ -48,6 +48,16 @@ sources:
   captured_at: '2022-09-26 06:57:02+00'
   capture_id: 706726
   wayback_url: https://web.archive.org/web/20220926065702id_/https://magic.wizards.com/en/articles/archive/how-build/almost-there-zombies-2018-07-13
+  sha256: cf8142bd2432361c40f32598a1c7417d82739e3af7baee0de74f3e31919423c5
+- document_id: v2td7891
+  url: https://magic.wizards.com/en/news/feature/almost-there-zombies-2018-07-13
+  page_key: magic.wizards.com/en/news/feature/almost-there-zombies-2018-07-13
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:37:47+00'
+  capture_id: 165560
+  wayback_url: https://web.archive.org/web/20240518023747id_/https://magic.wizards.com/en/news/feature/almost-there-zombies-2018-07-13
+  sha256: 79b2a88ddba78b1dd16c3ce44a5d2626efef46016586af4c096a3326e5b305e2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f59pkacm

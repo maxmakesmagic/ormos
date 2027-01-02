@@ -6,7 +6,9 @@ title: ROUND 4 RESULTS
 published: '2016-06-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpcol16/round-4-results-2016-06-11
     captured_at: '2022-09-24 23:27:08+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1028516
+    lang_detected: en
+    capture_id: 2478022
+    url: http://magic.wizards.com/en/node/1028516
+    captured_at: '2016-06-21 18:30:08+00'
+    rule: drupal.div_author
 sources:
 - document_id: 2zwhngsr
   url: https://magic.wizards.com/en/events/coverage/gpcol16/round-4-results-2016-06-11
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-09-24 23:27:08+00'
   capture_id: 37686
   wayback_url: https://web.archive.org/web/20220924232708id_/https://magic.wizards.com/en/events/coverage/gpcol16/round-4-results-2016-06-11
+  sha256: 6bd227ad538d289e7fad6b5edfb3b21c6538e3d14056d1209ecc99cd05f0722d
+- document_id: nhdynm0x
+  url: http://magic.wizards.com/en/node/1028516
+  page_key: magic.wizards.com/en/node/1028516
+  lang: en
+  template: drupal
+  captured_at: '2016-06-21 18:30:08+00'
+  capture_id: 2478022
+  wayback_url: https://web.archive.org/web/20160621183008id_/http://magic.wizards.com/en/node/1028516
+  sha256: 152ba294df0b4acc73abf7d75677d3c337e644215da5689aa495d5f0c7cc7489
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2zwhngsr

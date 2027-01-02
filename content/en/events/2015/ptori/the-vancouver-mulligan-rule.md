@@ -6,7 +6,9 @@ title: The Vancouver Mulligan Rule
 published: '2015-07-31'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: ptori
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/ptori/vancouver-mulligan-rule-2015-07-31
     captured_at: '2016-09-09 12:12:35+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/440396
+    lang_detected: en
+    capture_id: 2513354
+    url: http://magic.wizards.com/en/node/440396
+    captured_at: '2016-06-09 11:48:11+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6z6g9t77
   url: http://magic.wizards.com/en/events/coverage/ptori/vancouver-mulligan-rule-2015-07-31
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-09-09 12:12:35+00'
   capture_id: 1492171
   wayback_url: https://web.archive.org/web/20160909121235id_/http://magic.wizards.com/en/events/coverage/ptori/vancouver-mulligan-rule-2015-07-31
+  sha256: 67af749d36150df42801e47e4967018bbf0252b92e6c2f864c477b8091811c2a
+- document_id: 2sst6gmk
+  url: http://magic.wizards.com/en/node/440396
+  page_key: magic.wizards.com/en/node/440396
+  lang: en
+  template: drupal
+  captured_at: '2016-06-09 11:48:11+00'
+  capture_id: 2513354
+  wayback_url: https://web.archive.org/web/20160609114811id_/http://magic.wizards.com/en/node/440396
+  sha256: fe5d0da30968a1dad35d4178770e669a82bdca7097759fc04d4ce3c264f20a4a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6z6g9t77

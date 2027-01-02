@@ -6,7 +6,9 @@ title: ROUND 12 RESULTS
 published: '2016-01-10'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpoak16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpoak16/round-12-results-2016-01-10
     captured_at: '2021-12-03 07:40:57+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/961646
+    lang_detected: en
+    capture_id: 2531545
+    url: http://magic.wizards.com/en/node/961646
+    captured_at: '2016-06-03 14:51:22+00'
+    rule: drupal.div_author
 sources:
 - document_id: 176x6427
   url: https://magic.wizards.com/en/events/coverage/gpoak16/round-12-results-2016-01-10
@@ -40,6 +49,16 @@ sources:
   captured_at: '2021-12-03 07:40:57+00'
   capture_id: 92891
   wayback_url: https://web.archive.org/web/20211203074057id_/https://magic.wizards.com/en/events/coverage/gpoak16/round-12-results-2016-01-10
+  sha256: 6e62ec21c16cd0056151d8947361479dd6f94f69c1fefecdeeadedc1401c676c
+- document_id: bpa3gtk3
+  url: http://magic.wizards.com/en/node/961646
+  page_key: magic.wizards.com/en/node/961646
+  lang: en
+  template: drupal
+  captured_at: '2016-06-03 14:51:22+00'
+  capture_id: 2531545
+  wayback_url: https://web.archive.org/web/20160603145122id_/http://magic.wizards.com/en/node/961646
+  sha256: b58b180e19b38526ea9577ec89104c010e94e952f832a252492744402b47ec3a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 176x6427

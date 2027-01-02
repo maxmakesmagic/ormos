@@ -77,7 +77,7 @@ render_recovery: []
 ---
 # Thassa's Oracle Banned in Historic
 
-On May 20, the card [Thassa's Oracle was banned in the Historic format](/en/articles/feature/2021/05-19-may-19-2021-banned-and-restricted-announcement). Players received a rare wildcard for each [Thassa's Oracle](https://web.archive.org/web/20210526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Oracle) in their collections.
+On May 20, the card [Thassa's Oracle was banned in the Historic format](/en/articles/announcements/2021/05-19-may-19-2021-banned-and-restricted-announcement). Players received a rare wildcard for each [Thassa's Oracle](https://web.archive.org/web/20210526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Oracle) in their collections.
 
 # Historic Anthology 5 On Sale Tomorrow, May 27!
 

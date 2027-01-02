@@ -6,7 +6,9 @@ title: Round 9 Results
 published: '2015-10-31'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpind15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpind15/round-9-results-2015-10-31
     captured_at: '2022-05-17 05:36:03+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/819686
+    lang_detected: en
+    capture_id: 2529081
+    url: http://magic.wizards.com/en/node/819686
+    captured_at: '2016-06-04 14:55:08+00'
+    rule: drupal.div_author
 sources:
 - document_id: rgqky2yy
   url: https://magic.wizards.com/en/events/coverage/gpind15/round-9-results-2015-10-31
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-05-17 05:36:03+00'
   capture_id: 53506
   wayback_url: https://web.archive.org/web/20220517053603id_/https://magic.wizards.com/en/events/coverage/gpind15/round-9-results-2015-10-31
+  sha256: a84f80f040db6adab5de6ae8f6b934489ca06241fba8dffdf0aff092f44e084b
+- document_id: pfpsjd25
+  url: http://magic.wizards.com/en/node/819686
+  page_key: magic.wizards.com/en/node/819686
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:55:08+00'
+  capture_id: 2529081
+  wayback_url: https://web.archive.org/web/20160604145508id_/http://magic.wizards.com/en/node/819686
+  sha256: 4979f6f8dacabc1cbe7b8e448fc5742c7e6f537ec33e608806ae583dab4f46d7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rgqky2yy

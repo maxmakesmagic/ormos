@@ -6,7 +6,9 @@ title: ROUND 1 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpdet15/round-1-white-pairings-2015-08-15
     captured_at: '2016-05-11 15:21:50+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/508156
+    lang_detected: en
+    capture_id: 2518059
+    url: http://magic.wizards.com/en/node/508156
+    captured_at: '2016-06-04 14:27:16+00'
+    rule: drupal.div_author
 sources:
 - document_id: r8xc1d97
   url: http://magic.wizards.com/en/events/coverage/gpdet15/round-1-white-pairings-2015-08-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-11 15:21:50+00'
   capture_id: 46315
   wayback_url: https://web.archive.org/web/20160511152150id_/http://magic.wizards.com/en/events/coverage/gpdet15/round-1-white-pairings-2015-08-15
+  sha256: aa8bc99cde31de87953ea64a60b25200ef651baa9564f8912be22511f82c8bbd
+- document_id: p3fqc57k
+  url: http://magic.wizards.com/en/node/508156
+  page_key: magic.wizards.com/en/node/508156
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:27:16+00'
+  capture_id: 2518059
+  wayback_url: https://web.archive.org/web/20160604142716id_/http://magic.wizards.com/en/node/508156
+  sha256: 067b100692b8252546b533c95a2dc75a8ee5077db256cd308e4ba0678c724228
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r8xc1d97

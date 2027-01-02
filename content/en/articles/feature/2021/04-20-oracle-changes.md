@@ -201,6 +201,6 @@ If you would draw a card while you have no cards in hand, instead you draw two c
 
 * * *
 
-[Introduction](/en/articles/feature/2021/04-20-strixhaven-school-of-mages-update-bulletin)  
+[Introduction](/en/articles/announcements/2021/04-20-strixhaven-school-of-mages-update-bulletin)\
 [Comprehensive Rules Changes](/en/articles/feature/2021/04-20-comprehensive-rules-changes)  
 Oracle Changes

@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-09-28 17:30:17+00'
   capture_id: 707901
   wayback_url: https://web.archive.org/web/20210928173017id_/https://magic.wizards.com/en/articles/archive/how-build/personalizing-commander-2019-faceless-menace-2019-08-22
+  sha256: 554213f858c81a56f500511ce32807e6a0d73d1e9089dd2aa7eb1e4815170b11
+- document_id: pkczy1q9
+  url: https://magic.wizards.com/en/news/feature/personalizing-commander-2019-faceless-menace-2019-08-22
+  page_key: magic.wizards.com/en/news/feature/personalizing-commander-2019-faceless-menace-2019-08-22
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:29:52+00'
+  capture_id: 188686
+  wayback_url: https://web.archive.org/web/20240518022952id_/https://magic.wizards.com/en/news/feature/personalizing-commander-2019-faceless-menace-2019-08-22
+  sha256: a42faf67da468f8417c56c3327680fee6f63acd1ea1fee1cff8316e0c22a54cc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: htzqaang

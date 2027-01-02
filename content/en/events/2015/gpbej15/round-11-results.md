@@ -6,7 +6,9 @@ title: Round 11 Results
 published: '2015-10-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpbej15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpbej15/round-11-results-2015-10-25
     captured_at: '2022-06-30 23:42:28+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/818506
+    lang_detected: en
+    capture_id: 2528876
+    url: http://magic.wizards.com/en/node/818506
+    captured_at: '2016-06-04 14:50:49+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0mfapjf5
   url: https://magic.wizards.com/en/events/coverage/gpbej15/round-11-results-2015-10-25
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-06-30 23:42:28+00'
   capture_id: 26287
   wayback_url: https://web.archive.org/web/20220630234228id_/https://magic.wizards.com/en/events/coverage/gpbej15/round-11-results-2015-10-25
+  sha256: 8a61dcfd9fe01db27dab00f4dded6fe90e972b0333cc08b4626ed859bc6ebe36
+- document_id: edejzmzg
+  url: http://magic.wizards.com/en/node/818506
+  page_key: magic.wizards.com/en/node/818506
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:50:49+00'
+  capture_id: 2528876
+  wayback_url: https://web.archive.org/web/20160604145049id_/http://magic.wizards.com/en/node/818506
+  sha256: f6958cbe7b9fe17b57fb768055a78b68ec7ea0a100610ef83a9d1151ef19606d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0mfapjf5

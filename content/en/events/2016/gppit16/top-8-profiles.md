@@ -6,7 +6,9 @@ title: TOP 8 PROFILES
 published: '2016-06-26'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: gppit16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gppit16/top-8-profiles-2016-06-26
     captured_at: '2017-04-15 10:04:45+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1032061
+    lang_detected: en
+    capture_id: 2478474
+    url: http://magic.wizards.com/en/node/1032061
+    captured_at: '2016-07-02 16:42:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: 4fft708p
   url: http://magic.wizards.com/en/events/coverage/gppit16/top-8-profiles-2016-06-26
@@ -40,6 +49,16 @@ sources:
   captured_at: '2017-04-15 10:04:45+00'
   capture_id: 101958
   wayback_url: https://web.archive.org/web/20170415100445id_/http://magic.wizards.com/en/events/coverage/gppit16/top-8-profiles-2016-06-26
+  sha256: c85da638cbf8717ac215f818aaa82a86e877283cb4b13fa026affdf2c66b35cc
+- document_id: f3g09h55
+  url: http://magic.wizards.com/en/node/1032061
+  page_key: magic.wizards.com/en/node/1032061
+  lang: en
+  template: drupal
+  captured_at: '2016-07-02 16:42:09+00'
+  capture_id: 2478474
+  wayback_url: https://web.archive.org/web/20160702164209id_/http://magic.wizards.com/en/node/1032061
+  sha256: a3f304ab150834043dd7d369f3034c94055f5ea87e2a05d4009397cb5d703a7e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4fft708p

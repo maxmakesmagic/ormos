@@ -6,7 +6,9 @@ title: 'Finals: Pascal Maynard (Bant Humans) vs. Evan Petre (Green-White Tokens)
 published: '2016-06-27'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: corbin-hosler-64016cda
+  name: Corbin Hosler
 event_code: gppit16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gppit16/finals-pascal-maynard-vs-evan-petre-2016-06-26
     captured_at: '2016-08-01 08:15:08+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1032151
+    lang_detected: en
+    capture_id: 2478482
+    url: http://magic.wizards.com/en/node/1032151
+    captured_at: '2016-07-02 21:00:27+00'
+    rule: drupal.div_author
 sources:
 - document_id: nqpn59fx
   url: http://magic.wizards.com/en/events/coverage/gppit16/finals-pascal-maynard-vs-evan-petre-2016-06-26
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-01 08:15:08+00'
   capture_id: 101347
   wayback_url: https://web.archive.org/web/20160801081508id_/http://magic.wizards.com/en/events/coverage/gppit16/finals-pascal-maynard-vs-evan-petre-2016-06-26
+  sha256: 0420ab11031766be3e18c0c5e43ed81baaba51bb295f3f1176402c2a63a2727b
+- document_id: bjjy712b
+  url: http://magic.wizards.com/en/node/1032151
+  page_key: magic.wizards.com/en/node/1032151
+  lang: en
+  template: drupal
+  captured_at: '2016-07-02 21:00:27+00'
+  capture_id: 2478482
+  wayback_url: https://web.archive.org/web/20160702210027id_/http://magic.wizards.com/en/node/1032151
+  sha256: bfbfb248acdf259945ae7f1a3e4a522687e61baf4f4f70659bbec1738dda67c9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nqpn59fx

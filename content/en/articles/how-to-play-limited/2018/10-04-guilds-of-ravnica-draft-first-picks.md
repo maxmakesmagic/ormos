@@ -48,6 +48,16 @@ sources:
   captured_at: '2022-09-30 22:52:14+00'
   capture_id: 709071
   wayback_url: https://web.archive.org/web/20220930225214id_/https://magic.wizards.com/en/articles/archive/how-play-limited/guilds-ravnica-draft-first-picks-2018-10-04
+  sha256: 08abc9d3c35fca6417eaa614320a7ba9c546b3723bf27d177ec64e3bc4a17886
+- document_id: f84vyb0a
+  url: https://magic.wizards.com/en/news/feature/guilds-ravnica-draft-first-picks-2018-10-04
+  page_key: magic.wizards.com/en/news/feature/guilds-ravnica-draft-first-picks-2018-10-04
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:35:39+00'
+  capture_id: 184108
+  wayback_url: https://web.archive.org/web/20240518023539id_/https://magic.wizards.com/en/news/feature/guilds-ravnica-draft-first-picks-2018-10-04
+  sha256: d93ef7cdb18c4371c291e113726d637bee8e6383e063c102791c8f7b23edc0a5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 65mn82gy

@@ -6,7 +6,9 @@ title: Viewing Guide—Ottawa and Richmond
 published: '2014-11-21'
 column_slug: viewing-guide
 column: Viewing Guide
-authors: []
+authors:
+- slug: mike-rosenberg-59307b90
+  name: Mike Rosenberg
 detected_lang: en
 metadata_evidence:
   title:
@@ -30,6 +32,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/viewing-guide/viewing-guide-ottawa-and-richmond-2014-11-21
     captured_at: '2014-11-23 19:23:15+00'
     rule: url.article_section
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/viewing-guide-ottawa-and-richmond-2014-11-21
+    lang_detected: en
+    capture_id: 1228415
+    url: https://magic.wizards.com/en/articles/archive/viewing-guide-ottawa-and-richmond-2014-11-21
+    captured_at: '2022-08-09 13:19:24+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9yyrkmq4
   url: http://magic.wizards.com/en/articles/archive/viewing-guide/viewing-guide-ottawa-and-richmond-2014-11-21
@@ -39,6 +48,16 @@ sources:
   captured_at: '2014-11-23 19:23:15+00'
   capture_id: 1228741
   wayback_url: https://web.archive.org/web/20141123192315id_/http://magic.wizards.com/en/articles/archive/viewing-guide/viewing-guide-ottawa-and-richmond-2014-11-21
+  sha256: 164ff5e4ffabd30faa9f058c30fde5dbc58e91e18c5e8a502a8bf7cf95a13aef
+- document_id: t79xym6y
+  url: https://magic.wizards.com/en/articles/archive/viewing-guide-ottawa-and-richmond-2014-11-21
+  page_key: magic.wizards.com/en/articles/archive/viewing-guide-ottawa-and-richmond-2014-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 13:19:24+00'
+  capture_id: 1228415
+  wayback_url: https://web.archive.org/web/20220809131924id_/https://magic.wizards.com/en/articles/archive/viewing-guide-ottawa-and-richmond-2014-11-21
+  sha256: 9360ab41b253d4411ff4f3cc896cfe2235f25ec4f6e583662aada96741ba9435
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9yyrkmq4

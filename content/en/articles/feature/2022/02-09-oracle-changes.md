@@ -49,6 +49,7 @@ sources:
   captured_at: '2022-10-28 05:40:49+00'
   capture_id: 1105858
   wayback_url: https://web.archive.org/web/20221028054049id_/https://magic.wizards.com/en/articles/archive/news/oracle-changes-2022-02-09
+  sha256: a1a6eb5af25895d33bc098d3491c4f92d15e23e8a496f8236639235c3faac0ad
 - document_id: v9cm9nym
   url: https://magic.wizards.com//en/articles/archive/news/oracle-changes-2022-02-09
   page_key: magic.wizards.com//en/articles/archive/news/oracle-changes-2022-02-09
@@ -57,6 +58,15 @@ sources:
   captured_at: '2022-02-10 20:21:16+00'
   capture_id: 1105855
   wayback_url: https://web.archive.org/web/20220210202116id_/https://magic.wizards.com//en/articles/archive/news/oracle-changes-2022-02-09
+- document_id: ngsn5mbz
+  url: https://magic.wizards.com/en/news/announcements/oracle-changes-2022-02-09
+  page_key: magic.wizards.com/en/news/announcements/oracle-changes-2022-02-09
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:46:48+00'
+  capture_id: 142621
+  wayback_url: https://web.archive.org/web/20240518014648id_/https://magic.wizards.com/en/news/announcements/oracle-changes-2022-02-09
+  sha256: d94d704d7943514ec02b379ade7d6e90dbe4b8af02945e67a2f821b38b9707be
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v9cm9nym
@@ -72,6 +82,6 @@ There are no changes to the Oracle text of older cards with the release of *Kami
 
 * * *
 
-[Introduction](/en/articles/feature/2022/02-09-kamigawa-neon-dynasty-update-bulletin)  
+[Introduction](/en/articles/announcements/2022/02-09-kamigawa-neon-dynasty-update-bulletin)\
 [Comprehensive Rules Changes](/en/articles/feature/2022/02-09-comprehensive-rules-changes)  
  Oracle Changes

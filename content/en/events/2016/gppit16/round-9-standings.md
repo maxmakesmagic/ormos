@@ -6,7 +6,9 @@ title: ROUND 9 STANDINGS
 published: '2016-06-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gppit16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gppit16/round-9-standings-2016-06-25
     captured_at: '2021-12-07 19:42:19+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1030006
+    lang_detected: en
+    capture_id: 2478249
+    url: http://magic.wizards.com/en/node/1030006
+    captured_at: '2016-07-01 16:46:25+00'
+    rule: drupal.div_author
 sources:
 - document_id: 2c6q1wwm
   url: https://magic.wizards.com/en/events/coverage/gppit16/round-9-standings-2016-06-25
@@ -40,6 +49,16 @@ sources:
   captured_at: '2021-12-07 19:42:19+00'
   capture_id: 101764
   wayback_url: https://web.archive.org/web/20211207194219id_/https://magic.wizards.com/en/events/coverage/gppit16/round-9-standings-2016-06-25
+  sha256: 6bfcbc218315494d1ae58f8a9f6d0f0a6e1c3f0659a8f8acf2baaa61d5cb887d
+- document_id: h1tvmyqj
+  url: http://magic.wizards.com/en/node/1030006
+  page_key: magic.wizards.com/en/node/1030006
+  lang: en
+  template: drupal
+  captured_at: '2016-07-01 16:46:25+00'
+  capture_id: 2478249
+  wayback_url: https://web.archive.org/web/20160701164625id_/http://magic.wizards.com/en/node/1030006
+  sha256: 57684fc59f333b38d61e62f7b5f89d0956346ee64fba8f9df0ef51a55784c754
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2c6q1wwm

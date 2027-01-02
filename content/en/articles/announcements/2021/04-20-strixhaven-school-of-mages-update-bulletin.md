@@ -6,7 +6,9 @@ title: 'Strixhaven: School of Mages Update Bulletin'
 published: '2021-04-20'
 column_slug: announcements
 column: Announcements
-authors: []
+authors:
+- slug: jess-dunks-ac6aaab2
+  name: Jess Dunks
 detected_lang: en
 metadata_evidence:
   title:
@@ -30,6 +32,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/news/announcements/strixhaven-school-mages-update-bulletin-2021-04-20
     captured_at: '2024-05-18 02:04:41+00'
     rule: url.article_section
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-update-bulletin-2021-04-20
+    lang_detected: en
+    capture_id: 1119883
+    url: https://magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-update-bulletin-2021-04-20
+    captured_at: '2021-09-28 17:38:25+00'
+    rule: drupal.div_author
 sources:
 - document_id: qcbv03me
   url: https://magic.wizards.com/en/news/announcements/strixhaven-school-mages-update-bulletin-2021-04-20
@@ -39,6 +48,24 @@ sources:
   captured_at: '2024-05-18 02:04:41+00'
   capture_id: 143397
   wayback_url: https://web.archive.org/web/20240518020441id_/https://magic.wizards.com/en/news/announcements/strixhaven-school-mages-update-bulletin-2021-04-20
+  sha256: 15fc8d58ebc1737b1d0c467f372b34afdea23efab5005633c55c1d9cf1ca5c30
+- document_id: 3db5k3b0
+  url: https://magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-update-bulletin-2021-04-20
+  page_key: magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-update-bulletin-2021-04-20
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 17:38:25+00'
+  capture_id: 1119883
+  wayback_url: https://web.archive.org/web/20210928173825id_/https://magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-update-bulletin-2021-04-20
+  sha256: 0564c1cbeff1a80bcdbee168e3a9a59740c809b1c14e0c91dc5adef021119f64
+- document_id: 3db5k3b0
+  url: https://magic.wizards.com//en/articles/archive/news/strixhaven-school-mages-update-bulletin-2021-04-20
+  page_key: magic.wizards.com//en/articles/archive/news/strixhaven-school-mages-update-bulletin-2021-04-20
+  lang: en
+  template: drupal
+  captured_at: '2021-04-21 09:35:41+00'
+  capture_id: 1119875
+  wayback_url: https://web.archive.org/web/20210421093541id_/https://magic.wizards.com//en/articles/archive/news/strixhaven-school-mages-update-bulletin-2021-04-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qcbv03me

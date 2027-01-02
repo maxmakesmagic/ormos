@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-10-27 23:09:27+00'
   capture_id: 707832
   wayback_url: https://web.archive.org/web/20211027230927id_/https://magic.wizards.com/en/articles/archive/how-build/personalizing-commander-2018-adaptive-enchantment-2018-08-07
+  sha256: 85c812671f42c4b0ed4b083747697f8efac6becd6ade5e4a0a8bbc2f55821df7
+- document_id: 6ta2rga2
+  url: https://magic.wizards.com/en/news/feature/personalizing-commander-2018-adaptive-enchantment-2018-08-07
+  page_key: magic.wizards.com/en/news/feature/personalizing-commander-2018-adaptive-enchantment-2018-08-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:37:26+00'
+  capture_id: 188661
+  wayback_url: https://web.archive.org/web/20240518023726id_/https://magic.wizards.com/en/news/feature/personalizing-commander-2018-adaptive-enchantment-2018-08-07
+  sha256: a72127ed7fc5c280b1903d9657f1be7a16799ffd1e567dbcc903dc2d3f4d3e38
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s7k37dh3

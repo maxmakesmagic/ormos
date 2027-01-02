@@ -6,7 +6,9 @@ title: ROUND 7 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpdet15/round-7-white-pairings-2015-08-15
     captured_at: '2022-01-19 15:27:37+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/508186
+    lang_detected: en
+    capture_id: 2518064
+    url: http://magic.wizards.com/en/node/508186
+    captured_at: '2016-06-04 14:31:00+00'
+    rule: drupal.div_author
 sources:
 - document_id: mjytvfxr
   url: https://magic.wizards.com/en/events/coverage/gpdet15/round-7-white-pairings-2015-08-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-01-19 15:27:37+00'
   capture_id: 46642
   wayback_url: https://web.archive.org/web/20220119152737id_/https://magic.wizards.com/en/events/coverage/gpdet15/round-7-white-pairings-2015-08-15
+  sha256: fcd04a49441e9fb36eab00c28db024b6659c9a556dc3fac86b3722099db478bc
+- document_id: 083sxr5f
+  url: http://magic.wizards.com/en/node/508186
+  page_key: magic.wizards.com/en/node/508186
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:31:00+00'
+  capture_id: 2518064
+  wayback_url: https://web.archive.org/web/20160604143100id_/http://magic.wizards.com/en/node/508186
+  sha256: 83cce3585ad50c22b86588adef07fe093ca5eedab24d2fdb199aabf8a88e7e8d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mjytvfxr

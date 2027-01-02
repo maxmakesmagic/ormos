@@ -6,7 +6,9 @@ title: Top 5 Moments of Grand Prix Pittsburgh
 published: '2016-06-27'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
 event_code: gppit16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gppit16/top-5-moments-2016-06-26
     captured_at: '2016-07-29 23:56:47+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1032156
+    lang_detected: en
+    capture_id: 2478484
+    url: http://magic.wizards.com/en/node/1032156
+    captured_at: '2016-07-02 21:01:32+00'
+    rule: drupal.div_author
 sources:
 - document_id: ffapjm8b
   url: http://magic.wizards.com/en/events/coverage/gppit16/top-5-moments-2016-06-26
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-07-29 23:56:47+00'
   capture_id: 101926
   wayback_url: https://web.archive.org/web/20160729235647id_/http://magic.wizards.com/en/events/coverage/gppit16/top-5-moments-2016-06-26
+  sha256: fc12de65479e493f9b55611107d45fdc310895c406e7f665d1da1d75fca1b5e9
+- document_id: 0jnmm1rv
+  url: http://magic.wizards.com/en/node/1032156
+  page_key: magic.wizards.com/en/node/1032156
+  lang: en
+  template: drupal
+  captured_at: '2016-07-02 21:01:32+00'
+  capture_id: 2478484
+  wayback_url: https://web.archive.org/web/20160702210132id_/http://magic.wizards.com/en/node/1032156
+  sha256: cdfc638726afd567e80e4a7f3a05b10821fdd1d3b2f5d30d190620317b93e9f3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ffapjm8b

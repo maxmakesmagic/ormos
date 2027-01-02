@@ -6,7 +6,9 @@ title: ROUND 3 WHITE RESULTS
 published: '2015-08-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpdet15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpdet15/round-3-white-results-2015-08-15
     captured_at: '2022-01-20 00:20:58+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/508211
+    lang_detected: en
+    capture_id: 2518070
+    url: http://magic.wizards.com/en/node/508211
+    captured_at: '2016-06-04 14:26:42+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7pj0s2e1
   url: https://magic.wizards.com/en/events/coverage/gpdet15/round-3-white-results-2015-08-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-01-20 00:20:58+00'
   capture_id: 46522
   wayback_url: https://web.archive.org/web/20220120002058id_/https://magic.wizards.com/en/events/coverage/gpdet15/round-3-white-results-2015-08-15
+  sha256: fe55951d3b705e87be299be85320da64ae2ced91416add3152c30952d26af2aa
+- document_id: 796w0whn
+  url: http://magic.wizards.com/en/node/508211
+  page_key: magic.wizards.com/en/node/508211
+  lang: en
+  template: drupal
+  captured_at: '2016-06-04 14:26:42+00'
+  capture_id: 2518070
+  wayback_url: https://web.archive.org/web/20160604142642id_/http://magic.wizards.com/en/node/508211
+  sha256: 8ccb7960a11e214f25c2e82d281f7eabe501e7cef01dfb54810a9006bbff7766
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7pj0s2e1

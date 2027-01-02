@@ -6,7 +6,9 @@ title: Important Notice About Prizes at Grand Prix–Hanover
 published: '2009-03-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: hanover09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/hanover09/prizenotice
     captured_at: '2010-01-15 00:10:39+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/important-notice-about-prizes-grand-prix%E2%80%93hanover-2009-03-13
+    lang_detected: en
+    capture_id: 634738
+    url: https://magic.wizards.com/en/articles/archive/feature/important-notice-about-prizes-grand-prix%E2%80%93hanover-2009-03-13
+    captured_at: '2021-10-24 00:37:26+00'
+    rule: drupal.div_author
 sources:
 - document_id: n8btxmy0
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/hanover09/prizenotice
@@ -40,6 +49,16 @@ sources:
   captured_at: '2010-01-15 00:10:39+00'
   capture_id: 816342
   wayback_url: https://web.archive.org/web/20100115001039id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/hanover09/prizenotice
+  sha256: 6a1c2eee2285afa1f1ba8dee3c9c43c3fc71125e8d43e6a82a114be447097a80
+- document_id: 98w72af1
+  url: https://magic.wizards.com/en/articles/archive/feature/important-notice-about-prizes-grand-prix%E2%80%93hanover-2009-03-13
+  page_key: magic.wizards.com/en/articles/archive/feature/important-notice-about-prizes-grand-prix%E2%80%93hanover-2009-03-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 00:37:26+00'
+  capture_id: 634738
+  wayback_url: https://web.archive.org/web/20211024003726id_/https://magic.wizards.com/en/articles/archive/feature/important-notice-about-prizes-grand-prix%E2%80%93hanover-2009-03-13
+  sha256: 4740cc1a462f547d57f303d3c87b383160d6d11424c3484bd0168497833ac9dd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n8btxmy0

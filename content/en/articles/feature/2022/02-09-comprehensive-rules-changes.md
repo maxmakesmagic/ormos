@@ -49,6 +49,7 @@ sources:
   captured_at: '2024-05-18 01:46:32+00'
   capture_id: 127364
   wayback_url: https://web.archive.org/web/20240518014632id_/https://magic.wizards.com/en/news/announcements/comprehensive-rules-changes-2-9-22
+  sha256: b5f48441f4c057c2bb749361e191f70cba8436fb937205965cbe1bd8095c8c64
 - document_id: mn4ve4kj
   url: https://magic.wizards.com//en/articles/archive/news/comprehensive-rules-changes-2022-02-09
   page_key: magic.wizards.com//en/articles/archive/news/comprehensive-rules-changes-2022-02-09
@@ -65,6 +66,15 @@ sources:
   captured_at: '2022-09-09 00:37:25+00'
   capture_id: 1095351
   wayback_url: https://web.archive.org/web/20220909003725id_/https://magic.wizards.com/en/articles/archive/news/comprehensive-rules-changes-2022-02-09
+- document_id: 98qfrzc7
+  url: https://magic.wizards.com/en/news/announcements/comprehensive-rules-changes-2022-02-09
+  page_key: magic.wizards.com/en/news/announcements/comprehensive-rules-changes-2022-02-09
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:47:09+00'
+  capture_id: 127468
+  wayback_url: https://web.archive.org/web/20240518014709id_/https://magic.wizards.com/en/news/announcements/comprehensive-rules-changes-2022-02-09
+  sha256: 203b8f195835576645c70c4f70e1145549e5cbabb5b8d3431e94d7b870eff001
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mn4ve4kj
@@ -164,6 +174,6 @@ Compleated, modified, reconfigure
 
 * * *
 
-[Introduction](/en/articles/feature/2022/02-09-kamigawa-neon-dynasty-update-bulletin)  
+[Introduction](/en/articles/announcements/2022/02-09-kamigawa-neon-dynasty-update-bulletin)\
  Comprehensive Rules Changes  
  [Oracle Changes](/en/articles/feature/2022/02-09-oracle-changes)

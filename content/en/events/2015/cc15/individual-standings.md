@@ -6,7 +6,9 @@ title: Individual Standings
 published: '2015-09-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: cc15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/cc15/individual-standings-2015-09-19
     captured_at: '2016-05-04 12:57:57+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/individual-standings-2015-09-19
+    lang_detected: en
+    capture_id: 711558
+    url: http://magic.wizards.com/en/articles/archive/individual-standings-2015-09-19
+    captured_at: '2015-09-26 23:42:59+00'
+    rule: drupal.div_author
 sources:
 - document_id: e0snxz40
   url: http://magic.wizards.com/en/events/coverage/cc15/individual-standings-2015-09-19
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-04 12:57:57+00'
   capture_id: 15637
   wayback_url: https://web.archive.org/web/20160504125757id_/http://magic.wizards.com/en/events/coverage/cc15/individual-standings-2015-09-19
+  sha256: 09dabfebdf1e89e73bac6d7fa9a5ce19a513d996523abf9340eea5029006f43d
+- document_id: fc75gsga
+  url: http://magic.wizards.com/en/articles/archive/individual-standings-2015-09-19
+  page_key: magic.wizards.com/en/articles/archive/individual-standings-2015-09-19
+  lang: en
+  template: drupal
+  captured_at: '2015-09-26 23:42:59+00'
+  capture_id: 711558
+  wayback_url: https://web.archive.org/web/20150926234259id_/http://magic.wizards.com/en/articles/archive/individual-standings-2015-09-19
+  sha256: eef3adeba87dca71c2cdc618efce517eeeddf91d94d9026af25917b70cb64623
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e0snxz40

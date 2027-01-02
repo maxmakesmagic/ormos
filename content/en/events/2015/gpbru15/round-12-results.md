@@ -6,7 +6,9 @@ title: ROUND 12 RESULTS
 published: '2015-11-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpbru15
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpbru15/round-12-results-2015-11-15
     captured_at: '2016-05-04 16:40:39+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/826091
+    lang_detected: en
+    capture_id: 2529652
+    url: http://magic.wizards.com/en/node/826091
+    captured_at: '2016-06-03 08:24:00+00'
+    rule: drupal.div_author
 sources:
 - document_id: cnbxmm37
   url: http://magic.wizards.com/en/events/coverage/gpbru15/round-12-results-2015-11-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-05-04 16:40:39+00'
   capture_id: 31240
   wayback_url: https://web.archive.org/web/20160504164039id_/http://magic.wizards.com/en/events/coverage/gpbru15/round-12-results-2015-11-15
+  sha256: 4375d457dcd6c3e9d0bb738453dde7abf8973077b2df838dfe651e6466474cc7
+- document_id: 1f7q5b4m
+  url: http://magic.wizards.com/en/node/826091
+  page_key: magic.wizards.com/en/node/826091
+  lang: en
+  template: drupal
+  captured_at: '2016-06-03 08:24:00+00'
+  capture_id: 2529652
+  wayback_url: https://web.archive.org/web/20160603082400id_/http://magic.wizards.com/en/node/826091
+  sha256: 25f3a7d4b103b1586c107a260e4c6b2fe6058fc560cbcf7716671a2d974bca54
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cnbxmm37

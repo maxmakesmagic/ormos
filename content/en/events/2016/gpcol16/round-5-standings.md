@@ -6,7 +6,9 @@ title: ROUND 5 STANDINGS
 published: '2016-06-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcol16/round-5-standings-2016-06-11
     captured_at: '2016-08-15 02:44:21+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1028596
+    lang_detected: en
+    capture_id: 2478047
+    url: http://magic.wizards.com/en/node/1028596
+    captured_at: '2016-06-21 18:46:52+00'
+    rule: drupal.div_author
 sources:
 - document_id: rzvhdbzg
   url: http://magic.wizards.com/en/events/coverage/gpcol16/round-5-standings-2016-06-11
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-15 02:44:21+00'
   capture_id: 37721
   wayback_url: https://web.archive.org/web/20160815024421id_/http://magic.wizards.com/en/events/coverage/gpcol16/round-5-standings-2016-06-11
+  sha256: 1ddd07ee39dbe11aae5f927063257cb334fe158f761e8217d833172efcb93e20
+- document_id: vw0ee4de
+  url: http://magic.wizards.com/en/node/1028596
+  page_key: magic.wizards.com/en/node/1028596
+  lang: en
+  template: drupal
+  captured_at: '2016-06-21 18:46:52+00'
+  capture_id: 2478047
+  wayback_url: https://web.archive.org/web/20160621184652id_/http://magic.wizards.com/en/node/1028596
+  sha256: 09457ed826830c4f351bf10931061dd6c16429821b5ae2255c7161f9bda14d17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rzvhdbzg

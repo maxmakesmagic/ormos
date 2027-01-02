@@ -48,6 +48,16 @@ sources:
   captured_at: '2021-06-18 06:25:19+00'
   capture_id: 707091
   wayback_url: https://web.archive.org/web/20210618062519id_/https://magic.wizards.com/en/articles/archive/how-build/getting-kitted-out-guilds-kits-2018-11-02
+  sha256: 28309117e002ea69c9853d3b8531ade5518ff6f734870c4d5009c4a3bd5b8147
+- document_id: 77wvsx62
+  url: https://magic.wizards.com/en/news/feature/getting-kitted-out-guilds-kits-2018-11-02
+  page_key: magic.wizards.com/en/news/feature/getting-kitted-out-guilds-kits-2018-11-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:35:25+00'
+  capture_id: 183982
+  wayback_url: https://web.archive.org/web/20240518023525id_/https://magic.wizards.com/en/news/feature/getting-kitted-out-guilds-kits-2018-11-02
+  sha256: 0c2de15412b4e27de481b500501f5eb36183329836833add31ff810535ce28e9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6t925sw6

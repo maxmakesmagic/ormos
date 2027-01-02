@@ -6,7 +6,9 @@ title: 'Quick Question: What’s your favorite inclusion in Eternal Masters?'
 published: '2016-06-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: corbin-hosler-64016cda
+  name: Corbin Hosler
 event_code: gpcol16
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpcol16/whats-your-favorite-inclusion-in-eternal-masters-2016-06-11
     captured_at: '2016-08-15 02:59:32+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/node/1028911
+    lang_detected: en
+    capture_id: 2478092
+    url: http://magic.wizards.com/en/node/1028911
+    captured_at: '2016-06-21 17:40:44+00'
+    rule: drupal.div_author
 sources:
 - document_id: xqwp5654
   url: http://magic.wizards.com/en/events/coverage/gpcol16/whats-your-favorite-inclusion-in-eternal-masters-2016-06-11
@@ -40,6 +49,16 @@ sources:
   captured_at: '2016-08-15 02:59:32+00'
   capture_id: 37996
   wayback_url: https://web.archive.org/web/20160815025932id_/http://magic.wizards.com/en/events/coverage/gpcol16/whats-your-favorite-inclusion-in-eternal-masters-2016-06-11
+  sha256: ac4182d264aee0a553e890a71eafbc713a006229bfae0b26d5c79fe547f09400
+- document_id: zahz60y9
+  url: http://magic.wizards.com/en/node/1028911
+  page_key: magic.wizards.com/en/node/1028911
+  lang: en
+  template: drupal
+  captured_at: '2016-06-21 17:40:44+00'
+  capture_id: 2478092
+  wayback_url: https://web.archive.org/web/20160621174044id_/http://magic.wizards.com/en/node/1028911
+  sha256: e02e70195e49ad681e93b72f8f3de6ab5c88184b34613cdeabe2e461c5c90411
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xqwp5654
