@@ -49,6 +49,24 @@ sources:
   captured_at: '2008-07-06 18:47:00+00'
   capture_id: 1385851
   wayback_url: https://web.archive.org/web/20080706184700id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=1
+  sha256: d7f6a8c949a639e7a2031a8dd27c34daffd9dc3fc8ac23c7f4f11fdbe168883b
+- document_id: 4rekjr43
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/db41a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db41a
+  lang: en
+  template: aspx
+  captured_at: '2013-07-06 14:46:49+00'
+  capture_id: 788025
+  wayback_url: https://web.archive.org/web/20130706144649id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/db41a
+  sha256: 0eb820d17cb7e917559bfd67ad16f24cb9fb5ca0dc223e0b1ab55bcd27a7f33d
+- document_id: 4rekjr43
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a
+  page_key: wizards.com/default.asp?x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-07-08 03:56:47+00'
+  capture_id: 1948720
+  wayback_url: https://web.archive.org/web/20080708035647id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f4twdbnp

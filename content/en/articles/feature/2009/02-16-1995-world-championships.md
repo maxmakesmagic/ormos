@@ -57,6 +57,7 @@ sources:
   captured_at: '2013-12-03 06:34:13+00'
   capture_id: 596283
   wayback_url: https://web.archive.org/web/20131203063413id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/26
+  sha256: a3338d925781f51f7af9c0a79eb78c1120bc3a1d0516b73e2a1d44a642dce871
 - document_id: byxt5jws
   url: http://magic.wizards.com/en/articles/archive/feature/1995-world-championships-2009-02-16-0
   page_key: magic.wizards.com/en/articles/archive/feature/1995-world-championships-2009-02-16-0
@@ -73,6 +74,15 @@ sources:
   captured_at: '2016-07-03 22:38:10+00'
   capture_id: 2525689
   wayback_url: https://web.archive.org/web/20160703223810id_/http://magic.wizards.com/en/node/682751
+- document_id: xdcbgyr2
+  url: https://magic.wizards.com/en/events/coverage/1995wc
+  page_key: magic.wizards.com/en/events/coverage/1995wc
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 14:54:15+00'
+  capture_id: 1383
+  wayback_url: https://web.archive.org/web/20220929145415id_/https://magic.wizards.com/en/events/coverage/1995wc
+  sha256: 3460c62b6935d1f8662e10cb18be6a9f8add5569f5d1c2114a308108b1bc95ea
 source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
   document_id: vhhx7w97

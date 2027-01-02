@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 10:12:40+00'
   capture_id: 570195
   wayback_url: https://web.archive.org/web/20130630101240id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/featureROY
+  sha256: cc634342adabf885f3cfda88fb93dce07650285fdaee6aaf4fbeb45e4a3fd34f
+- document_id: gcpp3mf2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2010-magic-gathering-world-championships-rookie-year-2010-12-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2010-magic-gathering-world-championships-rookie-year-2010-12-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 17:51:36+00'
+  capture_id: 327625
+  wayback_url: https://web.archive.org/web/20220523175136id_/https://magic.wizards.com/en/articles/archive/event-coverage/2010-magic-gathering-world-championships-rookie-year-2010-12-12
+  sha256: 7d3a629bf1387dafd039031217721bd678ee20070f571d5b1d0770607374e95e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: erwn8tfb

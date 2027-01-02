@@ -1011,7 +1011,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 ## 1995 Worlds
 
 **Championships**  
-[World Championships](/en/articles/feature/2009/02-16-1995-world-championships-2)
+[World Championships](/en/articles/feature/2009/02-16-1995-world-championships)
 
 ## 1994 Worlds
 

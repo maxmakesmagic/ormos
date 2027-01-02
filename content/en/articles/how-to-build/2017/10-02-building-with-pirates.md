@@ -48,6 +48,16 @@ sources:
   captured_at: '2022-08-10 18:39:53+00'
   capture_id: 706896
   wayback_url: https://web.archive.org/web/20220810183953id_/https://magic.wizards.com/en/articles/archive/how-build/building-pirates-2017-10-02
+  sha256: ce0ab01cb42832445045368548a01418355def965ffbfe46f48771859d099c40
+- document_id: h7g17tjd
+  url: https://magic.wizards.com/en/news/feature/building-pirates-2017-10-02
+  page_key: magic.wizards.com/en/news/feature/building-pirates-2017-10-02
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:47:43+00'
+  capture_id: 166386
+  wayback_url: https://web.archive.org/web/20240518024743id_/https://magic.wizards.com/en/news/feature/building-pirates-2017-10-02
+  sha256: a99997bbb786a0c572ded1d78a61e3791b51ef488149b3c38f7e022ba834cff8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 388pm9t3
@@ -57,14 +67,7 @@ archive_source:
   captured_at: '2022-08-10 18:39:53+00'
   template: drupal
   sha256: ce0ab01cb42832445045368548a01418355def965ffbfe46f48771859d099c40
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 3
+render_recovery: []
 ---
 I know what you're thinking: I'm going to run face-first into Pirate puns and dragged-out "arr" sounds, right?
 

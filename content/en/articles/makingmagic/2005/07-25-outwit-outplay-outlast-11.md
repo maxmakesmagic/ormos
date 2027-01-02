@@ -88,8 +88,6 @@ associated_pages:
   label: Alpha (283 cards)
 - path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-30
   label: Remaining cards after Beta
-  aliases:
-  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-26
 - path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-13
   label: 'Revised - Out: (33 cards)'
 - path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-32

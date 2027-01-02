@@ -35,6 +35,42 @@ metadata_evidence:
     registry_match: registry.explicit
   duplicate_sources:
   - 0dffgw97
+  - 4tws4vq9
+  - 53hsaa56
+  - 5xqxea80
+  - 6d3a6hms
+  - 6qpwv4a8
+  - 7p3w6ztb
+  - 7sc9wyst
+  - 85hsjd1w
+  - 8t0khsx3
+  - a4yx126n
+  - cmt8t3jx
+  - dpf6cx5g
+  - dqsdq5ww
+  - h1jsshmj
+  - jv0pwfav
+  - k1xkq558
+  - k77csw3h
+  - me6m0931
+  - mn015546
+  - mnp3wkcy
+  - 0fk1evkm
+  - qfxcb9ww
+  - qvfh5eh1
+  - rha39ckx
+  - s10t906z
+  - sp1ya1yd
+  - tq2hw3sr
+  - v47b6k1h
+  - x4kmw3a3
+  - zg4tt6jq
+  - 14fj0djs
+  - 1dxvaz28
+  - 1eg04zpp
+  - 35rss2dh
+  - 3hqacf0q
+  - 3y148vtw
 sources:
 - document_id: 01p2by1a
   url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=23,0
@@ -44,6 +80,7 @@ sources:
   captured_at: '2008-06-22 19:47:46+00'
   capture_id: 1394302
   wayback_url: https://web.archive.org/web/20080622194746id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=23,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
 - document_id: 0dffgw97
   url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=27,0
   page_key: wizards.com/default.asp?page=27,0&x=mtgcom/daily/db41a
@@ -53,6 +90,330 @@ sources:
   capture_id: 1394349
   wayback_url: https://web.archive.org/web/20080622200509id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=27,0
   sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 4tws4vq9
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=34,0
+  page_key: wizards.com/default.asp?page=34,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:30+00'
+  capture_id: 1396172
+  wayback_url: https://web.archive.org/web/20080622200530id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=34,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 53hsaa56
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=18,0
+  page_key: wizards.com/default.asp?page=18,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:18+00'
+  capture_id: 1386204
+  wayback_url: https://web.archive.org/web/20080622201818id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=18,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 5xqxea80
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=33,0
+  page_key: wizards.com/default.asp?page=33,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 21:20:30+00'
+  capture_id: 1396148
+  wayback_url: https://web.archive.org/web/20080622212030id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=33,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 6d3a6hms
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=16,0
+  page_key: wizards.com/default.asp?page=16,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:13+00'
+  capture_id: 1386151
+  wayback_url: https://web.archive.org/web/20080622201813id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=16,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 6qpwv4a8
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=28,0
+  page_key: wizards.com/default.asp?page=28,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:28+00'
+  capture_id: 1394361
+  wayback_url: https://web.archive.org/web/20080622201828id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=28,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 7p3w6ztb
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=35,0
+  page_key: wizards.com/default.asp?page=35,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:47:56+00'
+  capture_id: 1396189
+  wayback_url: https://web.archive.org/web/20080622194756id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=35,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 7sc9wyst
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=40,0
+  page_key: wizards.com/default.asp?page=40,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 21:20:35+00'
+  capture_id: 1397281
+  wayback_url: https://web.archive.org/web/20080622212035id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=40,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 85hsjd1w
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=3,0
+  page_key: wizards.com/default.asp?page=3,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:47:51+00'
+  capture_id: 1396067
+  wayback_url: https://web.archive.org/web/20080622194751id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=3,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 8t0khsx3
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=26,0
+  page_key: wizards.com/default.asp?page=26,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 21:20:25+00'
+  capture_id: 1394336
+  wayback_url: https://web.archive.org/web/20080622212025id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=26,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: a4yx126n
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=22,0
+  page_key: wizards.com/default.asp?page=22,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:47:41+00'
+  capture_id: 1394277
+  wayback_url: https://web.archive.org/web/20080622194741id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=22,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: cmt8t3jx
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=4,0
+  page_key: wizards.com/default.asp?page=4,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:48:01+00'
+  capture_id: 1397261
+  wayback_url: https://web.archive.org/web/20080622194801id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=4,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: dpf6cx5g
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=7,0
+  page_key: wizards.com/default.asp?page=7,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 21:20:41+00'
+  capture_id: 1399745
+  wayback_url: https://web.archive.org/web/20080622212041id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=7,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: dqsdq5ww
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=2,0
+  page_key: wizards.com/default.asp?page=2,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:47:36+00'
+  capture_id: 1394177
+  wayback_url: https://web.archive.org/web/20080622194736id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=2,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: h1jsshmj
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=20,0
+  page_key: wizards.com/default.asp?page=20,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 21:20:20+00'
+  capture_id: 1394209
+  wayback_url: https://web.archive.org/web/20080622212020id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=20,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: jv0pwfav
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=11,0
+  page_key: wizards.com/default.asp?page=11,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:04:37+00'
+  capture_id: 1385989
+  wayback_url: https://web.archive.org/web/20080622200437id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=11,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: k1xkq558
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=6,0
+  page_key: wizards.com/default.asp?page=6,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:48:11+00'
+  capture_id: 1399560
+  wayback_url: https://web.archive.org/web/20080622194811id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=6,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: k77csw3h
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=10,0
+  page_key: wizards.com/default.asp?page=10,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:08+00'
+  capture_id: 1385937
+  wayback_url: https://web.archive.org/web/20080622201808id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=10,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: me6m0931
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=17,0
+  page_key: wizards.com/default.asp?page=17,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:04:58+00'
+  capture_id: 1386176
+  wayback_url: https://web.archive.org/web/20080622200458id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=17,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: mn015546
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=36,0
+  page_key: wizards.com/default.asp?page=36,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:39+00'
+  capture_id: 1396198
+  wayback_url: https://web.archive.org/web/20080622201839id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=36,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: mnp3wkcy
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=12,0
+  page_key: wizards.com/default.asp?page=12,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:04:42+00'
+  capture_id: 1386012
+  wayback_url: https://web.archive.org/web/20080622200442id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=12,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 0fk1evkm
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=8,0
+  page_key: wizards.com/default.asp?page=8,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:46+00'
+  capture_id: 1399864
+  wayback_url: https://web.archive.org/web/20080622200546id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=8,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: qfxcb9ww
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=41,0
+  page_key: wizards.com/default.asp?page=41,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:48:06+00'
+  capture_id: 1397239
+  wayback_url: https://web.archive.org/web/20080622194806id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=41,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: qvfh5eh1
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=30,0
+  page_key: wizards.com/default.asp?page=30,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:19+00'
+  capture_id: 1396092
+  wayback_url: https://web.archive.org/web/20080622200519id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=30,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: rha39ckx
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=25,0
+  page_key: wizards.com/default.asp?page=25,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:04+00'
+  capture_id: 1394325
+  wayback_url: https://web.archive.org/web/20080622200504id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=25,0
+  sha256: c43ec6bf662ab73703f775da8df407b92edafca7b4b758f6ccaff35cb668b7ac
+- document_id: s10t906z
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=1,0
+  page_key: wizards.com/default.asp?page=1,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:47:26+00'
+  capture_id: 1385889
+  wayback_url: https://web.archive.org/web/20080622194726id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=1,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: sp1ya1yd
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=15,0
+  page_key: wizards.com/default.asp?page=15,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 19:47:31+00'
+  capture_id: 1386130
+  wayback_url: https://web.archive.org/web/20080622194731id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=15,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: tq2hw3sr
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=31,0
+  page_key: wizards.com/default.asp?page=31,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:25+00'
+  capture_id: 1396115
+  wayback_url: https://web.archive.org/web/20080622200525id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=31,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: v47b6k1h
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=38,0
+  page_key: wizards.com/default.asp?page=38,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:44+00'
+  capture_id: 1396224
+  wayback_url: https://web.archive.org/web/20080622201844id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=38,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: x4kmw3a3
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=39,0
+  page_key: wizards.com/default.asp?page=39,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:49+00'
+  capture_id: 1396236
+  wayback_url: https://web.archive.org/web/20080622201849id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=39,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: zg4tt6jq
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=32,0
+  page_key: wizards.com/default.asp?page=32,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:34+00'
+  capture_id: 1396129
+  wayback_url: https://web.archive.org/web/20080622201834id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=32,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 14fj0djs
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=5,0
+  page_key: wizards.com/default.asp?page=5,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:41+00'
+  capture_id: 1399091
+  wayback_url: https://web.archive.org/web/20080622200541id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=5,0
+  sha256: c43ec6bf662ab73703f775da8df407b92edafca7b4b758f6ccaff35cb668b7ac
+- document_id: 1dxvaz28
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=9,0
+  page_key: wizards.com/default.asp?page=9,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:18:54+00'
+  capture_id: 1399939
+  wayback_url: https://web.archive.org/web/20080622201854id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=9,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 1eg04zpp
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=13,0
+  page_key: wizards.com/default.asp?page=13,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:04:47+00'
+  capture_id: 1386033
+  wayback_url: https://web.archive.org/web/20080622200447id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=13,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 35rss2dh
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=14,0
+  page_key: wizards.com/default.asp?page=14,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:04:53+00'
+  capture_id: 1386053
+  wayback_url: https://web.archive.org/web/20080622200453id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=14,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 3hqacf0q
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=37,0
+  page_key: wizards.com/default.asp?page=37,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:35+00'
+  capture_id: 1396212
+  wayback_url: https://web.archive.org/web/20080622200535id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=37,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+- document_id: 3y148vtw
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=29,0
+  page_key: wizards.com/default.asp?page=29,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:15+00'
+  capture_id: 1394372
+  wayback_url: https://web.archive.org/web/20080622200515id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=29,0
+  sha256: c43ec6bf662ab73703f775da8df407b92edafca7b4b758f6ccaff35cb668b7ac
 source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 01p2by1a
@@ -442,8 +803,8 @@ You must do something to save your friend!
 
 The tunnel twists and turns, eventually leading up a long slope. You can see a dim light up ahead, and so you follow it, hoping it's a passage back up to the surface. As soon as you get close enough to see the opening, a huge gloomwidow pounces into view. Ack!
 
-[Battle-roll past it, out the opening.](https://web.archive.org/web/20080622194746/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=21)  
-[Thwack it with your staff right between its many eyes.](https://web.archive.org/web/20080622194746/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=24) 
+[Battle-roll past it, out the opening.](/en/articles/feature/2008/06-18-choose-your-own-shadowmoor-adventure#legacy-page-21)\
+[Thwack it with your staff right between its many eyes.](/en/articles/feature/2008/06-18-choose-your-own-shadowmoor-adventure#legacy-page-24)
 
 ![Wanderbrine_Rootcutters](http://www.wizards.com/magic/images/cardart/SHM/Wanderbrine_Rootcutters.jpg)
 

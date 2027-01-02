@@ -49,6 +49,16 @@ sources:
   captured_at: '2017-09-04 13:47:07+00'
   capture_id: 929116
   wayback_url: https://web.archive.org/web/20170904134707id_/http://magic.wizards.com/en/articles/archive/making-magic/timmy-johnny-and-spike-revisited-2006-03-20-1
+  sha256: 27a68a64f2a0210491fe5655aa9ac1e44c78a733d8658c7f0006411292b0baaa
+- document_id: y4w6rsea
+  url: https://magic.wizards.com/en/news/making-magic/timmy-johnny-and-spike-revisited-2006-03-20-1
+  page_key: magic.wizards.com/en/news/making-magic/timmy-johnny-and-spike-revisited-2006-03-20-1
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:23:50+00'
+  capture_id: 231128
+  wayback_url: https://web.archive.org/web/20240518042350id_/https://magic.wizards.com/en/news/making-magic/timmy-johnny-and-spike-revisited-2006-03-20-1
+  sha256: 0af62f27fcc08c1f71d293244a297bdeeda6cd1a870e064f288ad00fc0f19db3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e0r89fsh

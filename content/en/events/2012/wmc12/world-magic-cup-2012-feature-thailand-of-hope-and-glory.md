@@ -6,7 +6,9 @@ title: 'World Magic Cup 2012 Feature: Thailand of Hope and Glory'
 published: '2012-08-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: timwilloughby
+  name: Tim Willoughby
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/thailand
     captured_at: '2014-03-07 22:15:28+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/feature-thailand-hope-and-glory-2012-08-17
+    lang_detected: en
+    capture_id: 626287
+    url: https://magic.wizards.com/en/articles/archive/feature/feature-thailand-hope-and-glory-2012-08-17
+    captured_at: '2022-08-08 13:42:46+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5z6yq72e
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/thailand
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 22:15:28+00'
   capture_id: 557193
   wayback_url: https://web.archive.org/web/20140307221528id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/thailand
+  sha256: 1aa5cbf2074f975d82c9b36913beaae8af0f0ee8541fcd726e7daeaeb45261b2
+- document_id: 391k1vbt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012feature-thailand-hope-and-glory-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012feature-thailand-hope-and-glory-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 01:10:17+00'
+  capture_id: 597928
+  wayback_url: https://web.archive.org/web/20220525011017id_/https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012feature-thailand-hope-and-glory-2012-08-17
+  sha256: ce42ea2d048c332c1e66c4fb466dfba4a673feebb1dbdf13955f7469a7f5722f
+- document_id: wsbhjbka
+  url: https://magic.wizards.com/en/articles/archive/feature/feature-thailand-hope-and-glory-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/feature/feature-thailand-hope-and-glory-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 13:42:46+00'
+  capture_id: 626287
+  wayback_url: https://web.archive.org/web/20220808134246id_/https://magic.wizards.com/en/articles/archive/feature/feature-thailand-hope-and-glory-2012-08-17
+  sha256: 48334c9d787e4011fbee990c04a84b640fd14831066cc3ae4890ef1ec7d4a8ca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5z6yq72e

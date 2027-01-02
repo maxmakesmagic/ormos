@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 22:24:33+00'
   capture_id: 549936
   wayback_url: https://web.archive.org/web/20140307222433id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/cil_quick_hits2
+  sha256: d549617e8b17edd42be3c549b631a00a9d494e5bbbb41ec6ca94ff6595f0c954
+- document_id: txzkb8fz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-feature-quick-hits-favorite-ravnica-guild-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/coveritlive-feature-quick-hits-favorite-ravnica-guild-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 07:25:55+00'
+  capture_id: 337392
+  wayback_url: https://web.archive.org/web/20220815072555id_/https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-feature-quick-hits-favorite-ravnica-guild-2012-08-29
+  sha256: ce609f4003e39935430388dd06f21b1c9e725eb663a41cd08bbcd666284b31be
+- document_id: txzkb8fz
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-feature-quick-hits-favorite-ravnica-guild-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/coveritlive-feature-quick-hits-favorite-ravnica-guild-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 05:56:22+00'
+  capture_id: 337398
+  wayback_url: https://web.archive.org/web/20170816055622id_/http://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-feature-quick-hits-favorite-ravnica-guild-2012-08-29-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 62evbm1m
