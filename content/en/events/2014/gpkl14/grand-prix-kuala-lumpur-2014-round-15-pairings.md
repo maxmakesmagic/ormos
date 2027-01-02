@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-24 22:36:41+00'
   capture_id: 55661
   wayback_url: https://web.archive.org/web/20220124223641id_/https://magic.wizards.com/en/events/coverage/gpkl14/grand-prix-kuala-lumpur-2014-round-15-pairings-2014-01-25
+  sha256: f00b28ccdf6b4cb18fab8b472312f786bfaaf712a983ee8999807c3d9893d801
+- document_id: hcc5z5ex
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kuala-lumpur-2014-round-15-pairings-2014-01-26
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kuala-lumpur-2014-round-15-pairings-2014-01-26
+  lang: jav
+  template: drupal
+  captured_at: '2022-07-01 22:59:19+00'
+  capture_id: 405388
+  wayback_url: https://web.archive.org/web/20220701225919id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kuala-lumpur-2014-round-15-pairings-2014-01-26
+  sha256: d053cdddef7891a1191d41b6bb669e2b11f05fb3859a0049d6548e16e7ee3103
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gxy423vg

@@ -6,7 +6,9 @@ title: Back to Beach House Battling
 published: '2012-02-10'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: timwilloughby
+  name: Tim Willoughby
 event_code: ptdka12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/beachhouse2
     captured_at: '2013-07-03 13:49:00+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/back-beach-house-battling-2012-02-10
+    lang_detected: en
+    capture_id: 1123535
+    url: https://magic.wizards.com/en/articles/archive/organized-play/back-beach-house-battling-2012-02-10
+    captured_at: '2022-08-12 11:51:34+00'
+    rule: drupal.div_author
 sources:
 - document_id: pbxc0hj3
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/beachhouse2
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-03 13:49:00+00'
   capture_id: 528270
   wayback_url: https://web.archive.org/web/20130703134900id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/beachhouse2
+  sha256: 6a6d162cee6070715f28e449ed81367930ed922a151905bddcf9f014c9fe1c55
+- document_id: 5emfcxd3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/back-beach-house-battling-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/back-beach-house-battling-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 05:17:21+00'
+  capture_id: 332660
+  wayback_url: https://web.archive.org/web/20220522051721id_/https://magic.wizards.com/en/articles/archive/event-coverage/back-beach-house-battling-2012-02-10
+  sha256: 2218979d3561dceab9a0ddd58305157e841add2a44be4fcaf405a1a938cad721
+- document_id: zw0vt3we
+  url: https://magic.wizards.com/en/articles/archive/organized-play/back-beach-house-battling-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/organized-play/back-beach-house-battling-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 11:51:34+00'
+  capture_id: 1123535
+  wayback_url: https://web.archive.org/web/20220812115134id_/https://magic.wizards.com/en/articles/archive/organized-play/back-beach-house-battling-2012-02-10
+  sha256: a7609eb642238baf4a8f081d655d4c6f9de46ccf3ebadc51b59586a584ac20a7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pbxc0hj3

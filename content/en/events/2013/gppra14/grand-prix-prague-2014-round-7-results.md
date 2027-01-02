@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-27 18:33:54+00'
   capture_id: 1348733
   wayback_url: https://web.archive.org/web/20220127183354id_/https://magic.wizards.com/en/events/coverage/gppra14/grand-prix-prague-2014-round-7-results-2014-01-11-0
+  sha256: 2fa6dc197c9fcd9f35e38a8d8de0339d3949f351de1a4ba9a9546f3bc791341b
+- document_id: b0brm2y7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-2014-round-7-results-2014-01-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-2014-round-7-results-2014-01-11
+  lang: afr
+  template: drupal
+  captured_at: '2022-06-25 20:19:16+00'
+  capture_id: 422595
+  wayback_url: https://web.archive.org/web/20220625201916id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-2014-round-7-results-2014-01-11
+  sha256: 1ecb50e3c2f9743fb270aa8392ea50088d90ca4cb531c850ca1d0db29e99a545
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sdz91m8h

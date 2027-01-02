@@ -6,7 +6,9 @@ title: 'This Week in Magic History: April 4-10'
 published: '2009-04-10'
 column_slug: this-week-in-magic-history
 column: This Week in Magic History
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -30,6 +32,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/165
     captured_at: '2010-01-18 19:53:25+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/week-magic-history-april-4-10-2009-04-10
+    lang_detected: en
+    capture_id: 691038
+    url: https://magic.wizards.com/en/articles/archive/feature/week-magic-history-april-4-10-2009-04-10
+    captured_at: '2022-01-24 16:04:29+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1dvtb2bp
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/165
@@ -39,6 +48,16 @@ sources:
   captured_at: '2010-01-18 19:53:25+00'
   capture_id: 325281
   wayback_url: https://web.archive.org/web/20100118195325id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/165
+  sha256: 5eb1408ac7c4535cc71f4434000ae3b2dbd2c6e8161494c698fc019eae226060
+- document_id: 3e7cfcxz
+  url: https://magic.wizards.com/en/articles/archive/feature/week-magic-history-april-4-10-2009-04-10
+  page_key: magic.wizards.com/en/articles/archive/feature/week-magic-history-april-4-10-2009-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 16:04:29+00'
+  capture_id: 691038
+  wayback_url: https://web.archive.org/web/20220124160429id_/https://magic.wizards.com/en/articles/archive/feature/week-magic-history-april-4-10-2009-04-10
+  sha256: b57094d63f1337a21d8b4d91547758b1fd361d1da92017a4b63e5507324c24df
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1dvtb2bp

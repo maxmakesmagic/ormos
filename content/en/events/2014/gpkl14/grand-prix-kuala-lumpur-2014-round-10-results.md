@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-01-24 23:38:36+00'
   capture_id: 55641
   wayback_url: https://web.archive.org/web/20220124233836id_/https://magic.wizards.com/en/events/coverage/gpkl14/grand-prix-kuala-lumpur-2014-round-10-results-2014-01-25-0
+  sha256: 967fce58bcc9eadd5375eae8305dcabe193738267d4428d0ad2d26f3b84e362b
+- document_id: 6kjfvqjy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kuala-lumpur-2014-round-10-results-2014-01-25
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kuala-lumpur-2014-round-10-results-2014-01-25
+  lang: jav
+  template: drupal
+  captured_at: '2022-06-24 23:35:13+00'
+  capture_id: 405374
+  wayback_url: https://web.archive.org/web/20220624233513id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kuala-lumpur-2014-round-10-results-2014-01-25
+  sha256: 80a80fb7f98bdb063a872bf3b2803e78f77da8c547a4a265f78ed76266d46cda
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 53e3sh4h

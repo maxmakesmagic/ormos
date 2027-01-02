@@ -82,7 +82,7 @@ Find each of the listed *Scars of Mirrodin* preview cards at the party. Find wor
 
 Excited, you dive into the party. Oversized *Scars of Mirrodin* cards are everywhere. And you begin to solve.
 
-At this point, we break out of the illusion. But we have the puzzles! Which, we should mention, were created by [Lone Shark Games](http://www.lonesharkgames.com/), who were responsible for all the puzzling at both PAX Prime and Pro Tour–Amsterdam (which had its own set of [entry puzzles](/en/articles/event-coverage/2010/09-04-assault-on-mirrodin-puzzles) and its own [party](/en/events/2010/ptams10/feature-assault-on-mirrodin-party)).
+At this point, we break out of the illusion. But we have the puzzles! Which, we should mention, were created by [Lone Shark Games](http://www.lonesharkgames.com/), who were responsible for all the puzzling at both PAX Prime and Pro Tour–Amsterdam (which had its own set of [entry puzzles](/en/events/2010/ptams10/assault-on-mirrodin-puzzles) and its own [party](/en/events/2010/ptams10/feature-assault-on-mirrodin-party)).
 
 When you think you know the answer to a puzzle, click on the hint to see if you were right. And then scroll down to the bottom for the next phase.
 
