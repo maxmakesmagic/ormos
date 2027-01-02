@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-01 01:40:48+00'
   capture_id: 537616
   wayback_url: https://web.archive.org/web/20130701014048id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/res16
+  sha256: e7bdeb6c33d28efbb3bd5881fab8db35016605f38c85c032cb20a5b1d7765866
+- document_id: reabyx0h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-round-16-results-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-round-16-results-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 23:13:49+00'
+  capture_id: 468441
+  wayback_url: https://web.archive.org/web/20220527231349id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-round-16-results-2011-06-11
+  sha256: f1e6ec53b589c4dbc58b31eb499a7cfc806d96990330dfef2b6d20538bc70e92
+- document_id: reabyx0h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-round-16-results-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-round-16-results-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 18:27:31+00'
+  capture_id: 468448
+  wayback_url: https://web.archive.org/web/20220527182731id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-round-16-results-2011-06-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cd8pnz50

@@ -40,15 +40,58 @@ sources:
   captured_at: '2014-03-07 21:57:36+00'
   capture_id: 556949
   wayback_url: https://web.archive.org/web/20140307215736id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc12/stage1pair2
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: ek4dtgxs
-  capture_id: 556949
-  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc12/stage1pair2
-  wayback_url: https://web.archive.org/web/20140307215736id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc12/stage1pair2
-  captured_at: '2014-03-07 21:57:36+00'
-  template: aspx
   sha256: 89a231f9fb28bad02e7fd657cbdb5f87c1deecaa84e65950205bdbffa9980b35
+- document_id: pzf4adar
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-1-round-2-pairings-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-1-round-2-pairings-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 01:22:40+00'
+  capture_id: 598015
+  wayback_url: https://web.archive.org/web/20220522012240id_/https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-1-round-2-pairings-2012-08-18
+  sha256: a5ee1b46f6627d4edd700092a5481740960bb0df9887077c4755d4e0d3fdcfab
+- document_id: dwmrkk6q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pairings-stage-1-round-2-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pairings-stage-1-round-2-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 20:38:54+00'
+  capture_id: 455144
+  wayback_url: https://web.archive.org/web/20220819203854id_/https://magic.wizards.com/en/articles/archive/event-coverage/pairings-stage-1-round-2-2012-08-18
+  sha256: 411cf214fde2ba883476b3fc02717b3d4e5126e3ac46487b9e623c12d4626e23
+source_selection: This copy keeps the same results without empty rows or columns.
+archive_source:
+  document_id: pzf4adar
+  capture_id: 598015
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-1-round-2-pairings-2012-08-18
+  wayback_url: https://web.archive.org/web/20220522012240id_/https://magic.wizards.com/en/articles/archive/event-coverage/world-magic-cup-2012stage-1-round-2-pairings-2012-08-18
+  captured_at: '2022-05-22 01:22:40+00'
+  template: drupal
+  sha256: a5ee1b46f6627d4edd700092a5481740960bb0df9887077c4755d4e0d3fdcfab
 render_recovery: []
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>Pool</td>&#10;    <td> </td>&#10;    <td>Match</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 1</td>&#10;    <td>Croatia</td>&#10;    <td>vs.</td>&#10;    <td>Ukraine</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 1</td>&#10;    <td>Singapore</td>&#10;    <td>vs.</td>&#10;    <td>Malaysia</td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 2</td>&#10;    <td>Slovak Republic</td>&#10;    <td>vs.</td>&#10;    <td>Peru</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 2</td>&#10;    <td>Poland</td>&#10;    <td>vs.</td>&#10;    <td>Dominican Republic</td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 3</td>&#10;    <td>United States</td>&#10;    <td>vs.</td>&#10;    <td>Estonia</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 3</td>&#10;    <td>Brazil</td>&#10;    <td>vs.</td>&#10;    <td>Greece</td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 4</td>&#10;    <td>Chinese Taipei</td>&#10;    <td>vs.</td>&#10;    <td>Portugal</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 4</td>&#10;    <td>Sweden</td>&#10;    <td>vs.</td>&#10;    <td>Austria</td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 5</td>&#10;    <td>Argentina</td>&#10;    <td>vs.</td>&#10;    <td>Norway</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 5</td>&#10;    <td>Finland</td>&#10;    <td>vs.</td>&#10;    <td>Slovenia</td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 6</td>&#10;    <td>Scotland</td>&#10;    <td>vs.</td>&#10;    <td>Hungary</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 6</td>&#10;    <td>Spain</td>&#10;    <td>vs.</td>&#10;    <td>Switzerland</td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 7</td>&#10;    <td>Philippines</td>&#10;    <td>vs.</td>&#10;    <td>Uruguay</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 7</td>&#10;    <td>Romania</td>&#10;    <td>vs.</td>&#10;    <td>Netherlands</td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 8</td>&#10;    <td>Canada</td>&#10;    <td>vs.</td>&#10;    <td>France</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Pool 8</td>&#10;    <td>Puerto Rico</td>&#10;    <td>vs.</td>&#10;    <td>Bolivia</td>&#10;  </tr>&#10;</tbody></table>
+| Pool |   | Match |   |
+| --- | --- | --- | --- |
+| Pool 1 | Croatia | vs. | Ukraine |
+| Pool 1 | Singapore | vs. | Malaysia |
+|   |   |   |   |
+| Pool 2 | Slovak Republic | vs. | Peru |
+| Pool 2 | Poland | vs. | Dominican Republic |
+|   |   |   |   |
+| Pool 3 | United States | vs. | Estonia |
+| Pool 3 | Brazil | vs. | Greece |
+|   |   |   |   |
+| Pool 4 | Chinese Taipei | vs. | Portugal |
+| Pool 4 | Sweden | vs. | Austria |
+|   |   |   |   |
+| Pool 5 | Argentina | vs. | Norway |
+| Pool 5 | Finland | vs. | Slovenia |
+|   |   |   |   |
+| Pool 6 | Scotland | vs. | Hungary |
+| Pool 6 | Spain | vs. | Switzerland |
+|   |   |   |   |
+| Pool 7 | Philippines | vs. | Uruguay |
+| Pool 7 | Romania | vs. | Netherlands |
+|   |   |   |   |
+| Pool 8 | Canada | vs. | France |
+| Pool 8 | Puerto Rico | vs. | Bolivia |

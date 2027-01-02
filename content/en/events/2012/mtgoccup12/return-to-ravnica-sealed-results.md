@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 01:27:43+00'
   capture_id: 499897
   wayback_url: https://web.archive.org/web/20130702012743id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup12/sealedresults
+  sha256: 98248259574a37001c3aa523930186cd2f16f41f522a006cdff7e9341f44ae15
+- document_id: w7edgsh7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/return-ravnica-sealed-results-2012-10-26
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/return-ravnica-sealed-results-2012-10-26
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 18:45:53+00'
+  capture_id: 476415
+  wayback_url: https://web.archive.org/web/20211201184553id_/https://magic.wizards.com/en/articles/archive/event-coverage/return-ravnica-sealed-results-2012-10-26
+  sha256: 838bde0ab729b405d9bc322c7a8db6d684dc3ae1bd54d89fff5bb1aa8677874b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p3xa7qy4

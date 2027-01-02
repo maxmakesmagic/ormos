@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 07:56:06+00'
   capture_id: 497796
   wayback_url: https://web.archive.org/web/20130701075606id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/pair7
+  sha256: 063fd0c0917bbf03abf9f1bc675adfa1dd7ca67186038fa3ab0c14903a1ac564
+- document_id: 8jh2vqbd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-pairings-2013-02-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-pairings-2013-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 07:42:47+00'
+  capture_id: 451089
+  wayback_url: https://web.archive.org/web/20211209074247id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-7-pairings-2013-02-22
+  sha256: 0ea3d6491f0a5443956a32050ef5d7c57fc1a406c3332e8ba9bffd3a01688b2f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 28jycb95

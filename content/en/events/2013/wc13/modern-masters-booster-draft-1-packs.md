@@ -6,7 +6,9 @@ title: 'Modern Masters Booster Draft 1: Packs'
 published: '2013-07-31'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: wc13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/BoosterDraft1Packs
     captured_at: '2014-02-17 22:21:58+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/modern-masters-booster-draft-1-packs-2013-07-31
+    lang_detected: en
+    capture_id: 947227
+    url: https://magic.wizards.com/en/articles/archive/modern-masters-booster-draft-1-packs-2013-07-31
+    captured_at: '2021-11-29 05:01:54+00'
+    rule: drupal.div_author
 sources:
 - document_id: 96sc97df
   url: https://magic.wizards.com/en/articles/archive/event-coverage/modern-masters-booster-draft-1-packs-2013-07-31
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-05-29 04:58:40+00'
   capture_id: 453201
   wayback_url: https://web.archive.org/web/20220529045840id_/https://magic.wizards.com/en/articles/archive/event-coverage/modern-masters-booster-draft-1-packs-2013-07-31
+  sha256: 641ba3c45e26fb0e1081ccffaae23138228bfc8bb62f0e93d1e7e2009e23f64e
 - document_id: 96sc97df
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/BoosterDraft1Packs
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/boosterdraft1packs
@@ -48,6 +58,15 @@ sources:
   captured_at: '2014-02-17 22:21:58+00'
   capture_id: 555131
   wayback_url: https://web.archive.org/web/20140217222158id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/BoosterDraft1Packs
+- document_id: f8dryrmc
+  url: https://magic.wizards.com/en/articles/archive/modern-masters-booster-draft-1-packs-2013-07-31
+  page_key: magic.wizards.com/en/articles/archive/modern-masters-booster-draft-1-packs-2013-07-31
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 05:01:54+00'
+  capture_id: 947227
+  wayback_url: https://web.archive.org/web/20211129050154id_/https://magic.wizards.com/en/articles/archive/modern-masters-booster-draft-1-packs-2013-07-31
+  sha256: dfa0820fd06336102805fc935e90b5143eb716da0e08c51ea174f7a016e5a982
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 96sc97df

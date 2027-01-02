@@ -6,7 +6,9 @@ title: 'This Week in Magic History: June 6-12'
 published: '2009-06-12'
 column_slug: this-week-in-magic-history
 column: This Week in Magic History
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -30,6 +32,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/210
     captured_at: '2010-01-22 01:23:48+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/week-magic-history-june-6-12-2009-06-12
+    lang_detected: en
+    capture_id: 691090
+    url: https://magic.wizards.com/en/articles/archive/feature/week-magic-history-june-6-12-2009-06-12
+    captured_at: '2022-01-24 13:11:04+00'
+    rule: drupal.div_author
 sources:
 - document_id: chjqw60b
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/210
@@ -39,6 +48,16 @@ sources:
   captured_at: '2010-01-22 01:23:48+00'
   capture_id: 325584
   wayback_url: https://web.archive.org/web/20100122012348id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/210
+  sha256: bdbd12125c4b4683a366bc7668369a6a4836d1bfe892ba46225f182df27f52b3
+- document_id: tczp0n54
+  url: https://magic.wizards.com/en/articles/archive/feature/week-magic-history-june-6-12-2009-06-12
+  page_key: magic.wizards.com/en/articles/archive/feature/week-magic-history-june-6-12-2009-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 13:11:04+00'
+  capture_id: 691090
+  wayback_url: https://web.archive.org/web/20220124131104id_/https://magic.wizards.com/en/articles/archive/feature/week-magic-history-june-6-12-2009-06-12
+  sha256: 1f98d146d8034d0eb6ac1757c88ebf1126edd29047a662aa8197523d68cab93a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: chjqw60b

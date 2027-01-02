@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-16 04:17:25+00'
   capture_id: 23171
   wayback_url: https://web.archive.org/web/20211016041725id_/https://magic.wizards.com/en/events/coverage/gpbar14/grand-prix-barcelona-coverage-round-10-pairings-2014-03-02
+  sha256: dfb2745bb57167a2bda87b9adc756535c627a953aea7807d22837b3bf85a944b
+- document_id: cpz2mwzx
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbar14/pair10
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbar14/pair10
+  lang: cat
+  template: aspx
+  captured_at: '2014-03-09 10:51:29+00'
+  capture_id: 408029
+  wayback_url: https://web.archive.org/web/20140309105129id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbar14/pair10
+  sha256: c854bb67cd1d7daa2ef903f2a12285ac086a9eed4ae280c2b11d7e26eb8db49e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x0x0cz7v

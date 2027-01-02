@@ -6,7 +6,9 @@ title: 'Magic 2014 Booster Draft 1: Packs'
 published: '2013-08-01'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: wc13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/M14BoosterDraft1Packs
     captured_at: '2013-09-05 18:26:31+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/magic-2014-booster-draft-1-packs-2013-08-01
+    lang_detected: en
+    capture_id: 758828
+    url: https://magic.wizards.com/en/articles/archive/magic-2014-booster-draft-1-packs-2013-08-01
+    captured_at: '2021-12-08 18:50:57+00'
+    rule: drupal.div_author
 sources:
 - document_id: va8jcsb6
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-2014-booster-draft-1-packs-2013-08-01
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-05-29 04:56:36+00'
   capture_id: 450602
   wayback_url: https://web.archive.org/web/20220529045636id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-2014-booster-draft-1-packs-2013-08-01
+  sha256: 0c8112af3c0c85edffd7eb14b2bbb3b84edd82bea4c6e4c2c378672f854553eb
 - document_id: va8jcsb6
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/M14BoosterDraft1Packs
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/m14boosterdraft1packs
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-09-05 18:26:31+00'
   capture_id: 555177
   wayback_url: https://web.archive.org/web/20130905182631id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/M14BoosterDraft1Packs
+- document_id: 8tqbsjyx
+  url: https://magic.wizards.com/en/articles/archive/magic-2014-booster-draft-1-packs-2013-08-01
+  page_key: magic.wizards.com/en/articles/archive/magic-2014-booster-draft-1-packs-2013-08-01
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 18:50:57+00'
+  capture_id: 758828
+  wayback_url: https://web.archive.org/web/20211208185057id_/https://magic.wizards.com/en/articles/archive/magic-2014-booster-draft-1-packs-2013-08-01
+  sha256: 41ba31b44f067d61325bcf3e7364db8f229777b525ede34c2c83d28d90c2cda2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: va8jcsb6

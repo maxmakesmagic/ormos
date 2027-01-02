@@ -49,6 +49,7 @@ sources:
   captured_at: '2022-08-11 21:04:47+00'
   capture_id: 149954
   wayback_url: https://web.archive.org/web/20220811210447id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-gvyjthqxgr-2014-02-13
+  sha256: 72ce99736b1384ba15c4427ea8c2b028697e8e4d3e86c60df8517788913e6323
 - document_id: nctxhqdd
   url: https://magic.wizards.com/en/articles/archive/arcana/announcing-gvyjthqxgr-2014-02-14
   page_key: magic.wizards.com/en/articles/archive/arcana/announcing-gvyjthqxgr-2014-02-14
@@ -57,6 +58,15 @@ sources:
   captured_at: '2022-06-25 01:14:38+00'
   capture_id: 149956
   wayback_url: https://web.archive.org/web/20220625011438id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-gvyjthqxgr-2014-02-14
+- document_id: hw6yzc0v
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/announcing-gvyjthqxgr-2014-02-12
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/announcing-gvyjthqxgr-2014-02-12
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 15:17:49+00'
+  capture_id: 273458
+  wayback_url: https://web.archive.org/web/20220703151749id_/https://magic.wizards.com/en/articles/archive/daily-deck/announcing-gvyjthqxgr-2014-02-12
+  sha256: 3d426700492e4ec31117b5224e2597c2ab95f9440cbe4c53e2855ee1f3124afc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nctxhqdd

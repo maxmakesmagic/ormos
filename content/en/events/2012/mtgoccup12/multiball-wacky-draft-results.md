@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 08:06:41+00'
   capture_id: 499889
   wayback_url: https://web.archive.org/web/20130701080641id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup12/multiballresults
+  sha256: f8e9bba2da87eef2a787ea0025e077ee43ade702cde6c17bb67c516894bab559
+- document_id: q7najt4h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/multiball-wacky-draft-results-2012-10-25
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/multiball-wacky-draft-results-2012-10-25
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 06:23:40+00'
+  capture_id: 453330
+  wayback_url: https://web.archive.org/web/20211201062340id_/https://magic.wizards.com/en/articles/archive/event-coverage/multiball-wacky-draft-results-2012-10-25
+  sha256: a7009f96e87f6bf2a77bdb96387710c7912533aa702218a62c26bcbd4501e5f9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: natk70cn

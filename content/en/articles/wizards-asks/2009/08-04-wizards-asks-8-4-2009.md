@@ -6,7 +6,9 @@ title: 'Wizards Asks: 8/4/2009'
 published: '2009-08-04'
 column_slug: wizards-asks
 column: Wizards Asks
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -30,6 +32,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/247
     captured_at: '2010-01-16 10:41:04+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/wizards-asks-842009-2009-08-04
+    lang_detected: en
+    capture_id: 693447
+    url: https://magic.wizards.com/en/articles/archive/feature/wizards-asks-842009-2009-08-04
+    captured_at: '2022-01-19 00:49:50+00'
+    rule: drupal.div_author
 sources:
 - document_id: drc3f9c1
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/247
@@ -39,6 +48,16 @@ sources:
   captured_at: '2010-01-16 10:41:04+00'
   capture_id: 325739
   wayback_url: https://web.archive.org/web/20100116104104id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/247
+  sha256: b6228114dc7c88f482d81b6e91d67a5004a59ffa540574fdaf624822c47edb09
+- document_id: 4fvaky03
+  url: https://magic.wizards.com/en/articles/archive/feature/wizards-asks-842009-2009-08-04
+  page_key: magic.wizards.com/en/articles/archive/feature/wizards-asks-842009-2009-08-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 00:49:50+00'
+  capture_id: 693447
+  wayback_url: https://web.archive.org/web/20220119004950id_/https://magic.wizards.com/en/articles/archive/feature/wizards-asks-842009-2009-08-04
+  sha256: 6585e49f563bca5ae6315a9f51d959810d107b3c279a1c1b89d85d58a9337f3a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: drc3f9c1

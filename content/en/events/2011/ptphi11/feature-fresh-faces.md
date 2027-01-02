@@ -6,7 +6,9 @@ title: 'Feature: Fresh Faces'
 published: '2011-09-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: billstark
+  name: Bill Stark
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/featureFaces
     captured_at: '2013-07-07 07:33:28+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/feature-fresh-faces-2011-09-03
+    lang_detected: en
+    capture_id: 626189
+    url: https://magic.wizards.com/en/articles/archive/feature/feature-fresh-faces-2011-09-03
+    captured_at: '2022-08-13 21:51:56+00'
+    rule: drupal.div_author
 sources:
 - document_id: smyqhy4d
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-fresh-faces-2011-09-03
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-01-26 08:16:20+00'
   capture_id: 349401
   wayback_url: https://web.archive.org/web/20220126081620id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-fresh-faces-2011-09-03
+  sha256: 7681b8fa05938930c4cf1916b7461295126785978d4b2c311abbdbdeb21e66dc
 - document_id: smyqhy4d
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/featureFaces
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/featurefaces
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-07 07:33:28+00'
   capture_id: 539700
   wayback_url: https://web.archive.org/web/20130707073328id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/featureFaces
+- document_id: wjxsmwty
+  url: https://magic.wizards.com/en/articles/archive/feature/feature-fresh-faces-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/feature/feature-fresh-faces-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 21:51:56+00'
+  capture_id: 626189
+  wayback_url: https://web.archive.org/web/20220813215156id_/https://magic.wizards.com/en/articles/archive/feature/feature-fresh-faces-2011-09-03
+  sha256: 2d90fb173ea9f51bc6b7c56b8d7a8a747ddf0a2f7f624bf616ab32a426e75c5c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: smyqhy4d

@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-01 23:48:16+00'
   capture_id: 537505
   wayback_url: https://web.archive.org/web/20130701234816id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/photoEssayDay3
+  sha256: 145d8fb2b31b4d8933046d714eb9794d34055184d2a155f7f580086e81b03088
+- document_id: df1br9y9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/photo-essay-sunday-pro-tour-2011-06-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/photo-essay-sunday-pro-tour-2011-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 18:06:13+00'
+  capture_id: 455304
+  wayback_url: https://web.archive.org/web/20220814180613id_/https://magic.wizards.com/en/articles/archive/event-coverage/photo-essay-sunday-pro-tour-2011-06-12
+  sha256: 106f75457bb3146fe12b130f9cf2a3227ffbe96e9018bd4a24c0501d868768b6
+- document_id: df1br9y9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/photo-essay-sunday-pro-tour-2011-06-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/photo-essay-sunday-pro-tour-2011-06-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 21:18:10+00'
+  capture_id: 455311
+  wayback_url: https://web.archive.org/web/20220517211810id_/https://magic.wizards.com/en/articles/archive/event-coverage/photo-essay-sunday-pro-tour-2011-06-12-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mt40r8v1

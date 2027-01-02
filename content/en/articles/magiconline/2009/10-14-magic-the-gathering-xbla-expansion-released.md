@@ -49,6 +49,7 @@ sources:
   captured_at: '2021-12-09 15:17:04+00'
   capture_id: 789480
   wayback_url: https://web.archive.org/web/20211209151704id_/https://magic.wizards.com/en/articles/archive/magic-online/magic-gathering-xbla-expansion-released-2009-10-14
+  sha256: a210099ac075e5e52efd3c54b118ff447e23b96d630d1a33e24193b166d41399
 - document_id: vabre5yy
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/101409a&print=true
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/101409a
@@ -58,6 +59,15 @@ sources:
   capture_id: 233387
   wayback_url: https://web.archive.org/web/20130630092142id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/101409a&print=true
   sha256: 0b4721487d8bbee19dcaffdfc38b82ef6259d38821ef10518be076be0c9333dc
+- document_id: fnzeat04
+  url: https://magic.wizards.com/en/articles/archive/magic-gathering-xbla-expansion-released-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/magic-gathering-xbla-expansion-released-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 06:31:59+00'
+  capture_id: 774396
+  wayback_url: https://web.archive.org/web/20211019063159id_/https://magic.wizards.com/en/articles/archive/magic-gathering-xbla-expansion-released-2014-02-13
+  sha256: dc1f7c2d0d56c0c210dfee5dab96697a6fc61300e42e6c1631da6015d7839c43
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wd19ww5j

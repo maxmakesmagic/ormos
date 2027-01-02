@@ -6,7 +6,9 @@ title: 'Feature: The Fourth Man'
 published: '2012-08-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: timwilloughby
+  name: Tim Willoughby
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fourth_man
     captured_at: '2014-03-07 21:24:34+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/feature-fourth-man-2012-08-18
+    lang_detected: en
+    capture_id: 1123805
+    url: https://magic.wizards.com/en/articles/archive/organized-play/feature-fourth-man-2012-08-18
+    captured_at: '2021-12-09 04:48:34+00'
+    rule: drupal.div_author
 sources:
 - document_id: d6pqxj1d
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-fourth-man-2012-08-18
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-05-29 03:02:57+00'
   capture_id: 349399
   wayback_url: https://web.archive.org/web/20220529030257id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-fourth-man-2012-08-18
+  sha256: daccfdca8c3d060ad2d695db31a9c48ca1f5c2f3406fc31db9d79e9b5eb32ba0
 - document_id: d6pqxj1d
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fourth_man
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wmc12/fourth_man
@@ -48,6 +58,15 @@ sources:
   captured_at: '2014-03-07 21:24:34+00'
   capture_id: 556627
   wayback_url: https://web.archive.org/web/20140307212434id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fourth_man
+- document_id: g3hj4qd8
+  url: https://magic.wizards.com/en/articles/archive/organized-play/feature-fourth-man-2012-08-18
+  page_key: magic.wizards.com/en/articles/archive/organized-play/feature-fourth-man-2012-08-18
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 04:48:34+00'
+  capture_id: 1123805
+  wayback_url: https://web.archive.org/web/20211209044834id_/https://magic.wizards.com/en/articles/archive/organized-play/feature-fourth-man-2012-08-18
+  sha256: b3adfeb1617dad6bf244ff78e193ea93cba1fd44394475947f99e3225969ac17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d6pqxj1d

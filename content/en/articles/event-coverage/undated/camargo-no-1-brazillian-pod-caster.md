@@ -187,19 +187,19 @@ Pairings
 
 [12](/en/articles/event-coverage/2011/09-18-brazil-nationals-round-12-pairings) [11](/en/events/2011/branat11/brazil-nationals-round-11-pairings) [10](/en/events/2011/branat11/brazil-nationals-round-10-pairings) [9](/en/events/2011/branat11/brazil-nationals-round-9-pairings) [8](/en/articles/event-coverage/2011/09-18-brazil-nationals-round-8-pairings)
 
-[7](/en/events/2011/branat11/brazil-nationals-round-7-pairings) [6](/en/articles/event-coverage/2011/09-17-brazil-nationals-round-6-pairings) [5](/en/events/2011/branat11/brazil-nationals-round-5-pairings) [4](/en/events/2011/branat11/brazil-nationals-round-4-pairings) [3](/en/articles/event-coverage/2011/09-17-brazil-nationals-round-3-pairings) [2](/en/events/2011/branat11/brazil-nationals-round-2-pairings) [1](/en/articles/event-coverage/2011/09-17-brazil-nationals-round-1-pairings)
+[7](/en/events/2011/branat11/brazil-nationals-round-7-pairings) [6](/en/events/2011/branat11/brazil-nationals-round-6-pairings) [5](/en/events/2011/branat11/brazil-nationals-round-5-pairings) [4](/en/events/2011/branat11/brazil-nationals-round-4-pairings) [3](/en/events/2011/branat11/brazil-nationals-round-3-pairings) [2](/en/events/2011/branat11/brazil-nationals-round-2-pairings) [1](/en/events/2011/branat11/brazil-nationals-round-1-pairings)
 
 Results
 
 [12](/en/events/2011/branat11/brazil-nationals-round-12-results) [11](/en/events/2011/branat11/brazil-nationals-round-11-results) [10](/en/events/2011/branat11/brazil-nationals-round-10-results) [9](/en/events/2011/branat11/brazil-nationals-round-9-results) [8](/en/events/2011/branat11/brazil-nationals-round-8-results)
 
-[7](/en/articles/event-coverage/2011/09-17-brazil-nationals-round-7-results) [6](/en/events/2011/branat11/brazil-nationals-round-6-results) [5](/en/events/2011/branat11/brazil-nationals-round-5-results) [4](/en/events/2011/branat11/brazil-nationals-round-4-results) [3](/en/events/2011/branat11/brazil-nationals-round-3-results) [2](/en/events/2011/branat11/brazil-nationals-round-2-results) [1](/en/events/2011/branat11/brazil-nationals-round-1-results)
+[7](/en/events/2011/branat11/brazil-nationals-round-7-results) [6](/en/events/2011/branat11/brazil-nationals-round-6-results) [5](/en/events/2011/branat11/brazil-nationals-round-5-results) [4](/en/events/2011/branat11/brazil-nationals-round-4-results) [3](/en/events/2011/branat11/brazil-nationals-round-3-results) [2](/en/events/2011/branat11/brazil-nationals-round-2-results) [1](/en/events/2011/branat11/brazil-nationals-round-1-results)
 
 Standings
 
 [12](/en/events/2011/branat11/brazil-nationals-round-12-standings) [11](/en/events/2011/branat11/brazil-nationals-round-11-standings) [10](/en/events/2011/branat11/brazil-nationals-round-10-standings) [9](/en/events/2011/branat11/brazil-nationals-round-9-standings) [8](/en/events/2011/branat11/brazil-nationals-round-8-standings)
 
-[7](/en/events/2011/branat11/brazil-nationals-round-7-standings) [6](/en/events/2011/branat11/brazil-nationals-round-6-standings) [5](/en/events/2011/branat11/brazil-nationals-round-5-standings) [4](/en/events/2011/branat11/brazil-nationals-round-4-standings) [3](/en/articles/event-coverage/2011/09-17-brazil-nationals-round-3-standings) [2](/en/events/2011/branat11/brazil-nationals-round-2-standings) [1](/en/events/2011/branat11/brazil-nationals-round-1-standings)
+[7](/en/events/2011/branat11/brazil-nationals-round-7-standings) [6](/en/events/2011/branat11/brazil-nationals-round-6-standings) [5](/en/events/2011/branat11/brazil-nationals-round-5-standings) [4](/en/events/2011/branat11/brazil-nationals-round-4-standings) [3](/en/events/2011/branat11/brazil-nationals-round-3-standings) [2](/en/events/2011/branat11/brazil-nationals-round-2-standings) [1](/en/events/2011/branat11/brazil-nationals-round-1-standings)
 
 ## Sunday, 7:30 p.m. - The Judges
 

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-03 00:17:17+00'
   capture_id: 399394
   wayback_url: https://web.archive.org/web/20130703001717id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpams11/pair15
+  sha256: a53ac400f1f4371f31489f1d8d43f17c58e498a3eaf3debc3b3a7a49b911ba17
+- document_id: wfd3q7ds
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-amsterdam-2011-round-15-pairings-2011-10-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-amsterdam-2011-round-15-pairings-2011-10-22
+  lang: it
+  template: drupal
+  captured_at: '2022-01-27 03:06:51+00'
+  capture_id: 364294
+  wayback_url: https://web.archive.org/web/20220127030651id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-amsterdam-2011-round-15-pairings-2011-10-22
+  sha256: 61a84e5e40c1db8341c709bb2ce2fb39ca04bd59d3f038d2f79bdacd47fbcf15
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 93az2xd9

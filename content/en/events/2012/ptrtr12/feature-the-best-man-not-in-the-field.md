@@ -6,7 +6,9 @@ title: 'Feature: The Best Man Not in the Field'
 published: '2012-10-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: timwilloughby
+  name: Tim Willoughby
 event_code: ptrtr12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/TheBestManNotintheField
     captured_at: '2013-06-30 16:54:30+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature-best-man-not-field-2012-10-19
+    lang_detected: en
+    capture_id: 600017
+    url: https://magic.wizards.com/en/articles/archive/feature-best-man-not-field-2012-10-19
+    captured_at: '2022-01-19 12:18:49+00'
+    rule: drupal.div_author
 sources:
 - document_id: q8cv7jpw
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-best-man-not-field-2012-10-19
@@ -40,6 +49,7 @@ sources:
   captured_at: '2021-12-03 04:38:55+00'
   capture_id: 348852
   wayback_url: https://web.archive.org/web/20211203043855id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-best-man-not-field-2012-10-19
+  sha256: accf8e55af3b8876ae945da396809cd0b0317aba9b669aadaa89826e607c1155
 - document_id: q8cv7jpw
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/TheBestManNotintheField
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/thebestmannotinthefield
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-30 16:54:30+00'
   capture_id: 546155
   wayback_url: https://web.archive.org/web/20130630165430id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/TheBestManNotintheField
+- document_id: 6hfy6pq0
+  url: https://magic.wizards.com/en/articles/archive/feature-best-man-not-field-2012-10-19
+  page_key: magic.wizards.com/en/articles/archive/feature-best-man-not-field-2012-10-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 12:18:49+00'
+  capture_id: 600017
+  wayback_url: https://web.archive.org/web/20220119121849id_/https://magic.wizards.com/en/articles/archive/feature-best-man-not-field-2012-10-19
+  sha256: 1ad9aa0f3bd34cacd47d09d2d1766716e53802ace8aeab98e46f949668aa8984
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q8cv7jpw

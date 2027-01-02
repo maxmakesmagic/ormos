@@ -6,7 +6,9 @@ title: Introduction to the Pro Players Club
 published: '2013-05-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: blake-rasmussen-d7ec22f7
+  name: Blake Rasmussen
 event_code: ptdgm13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Pro_Players_Club
     captured_at: '2014-02-18 21:48:51+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/introduction-pro-players-club-2013-05-16
+    lang_detected: en
+    capture_id: 714551
+    url: https://magic.wizards.com/en/articles/archive/introduction-pro-players-club-2013-05-16
+    captured_at: '2022-08-16 22:14:14+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5hpyj34h
   url: https://magic.wizards.com/en/articles/archive/event-coverage/introduction-pro-players-club-2013-05-17
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-09-28 04:14:50+00'
   capture_id: 438221
   wayback_url: https://web.archive.org/web/20220928041450id_/https://magic.wizards.com/en/articles/archive/event-coverage/introduction-pro-players-club-2013-05-17
+  sha256: cf8a8ec22a9c80b419e9f8510c5b8f1a9079d94dc2a6adefdb6590bc7c6167c8
 - document_id: 5hpyj34h
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Pro_Players_Club
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/pro_players_club
@@ -48,6 +58,23 @@ sources:
   captured_at: '2014-02-18 21:48:51+00'
   capture_id: 527269
   wayback_url: https://web.archive.org/web/20140218214851id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Pro_Players_Club
+- document_id: 2q71sx3p
+  url: https://magic.wizards.com/en/articles/archive/introduction-pro-players-club-2013-05-16
+  page_key: magic.wizards.com/en/articles/archive/introduction-pro-players-club-2013-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 22:14:14+00'
+  capture_id: 714551
+  wayback_url: https://web.archive.org/web/20220816221414id_/https://magic.wizards.com/en/articles/archive/introduction-pro-players-club-2013-05-16
+  sha256: dff81e930bab1f06ea590df3f30f5e58ff9b92c3e4202d818e57b60192484fca
+- document_id: 2q71sx3p
+  url: http://magic.wizards.com/en/articles/archive/introduction-pro-players-club-2013-05-17
+  page_key: magic.wizards.com/en/articles/archive/introduction-pro-players-club-2013-05-17
+  lang: en
+  template: drupal
+  captured_at: '2015-09-11 21:18:10+00'
+  capture_id: 714552
+  wayback_url: https://web.archive.org/web/20150911211810id_/http://magic.wizards.com/en/articles/archive/introduction-pro-players-club-2013-05-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5hpyj34h

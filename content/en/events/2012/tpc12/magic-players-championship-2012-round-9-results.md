@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-01 18:52:03+00'
   capture_id: 551594
   wayback_url: https://web.archive.org/web/20130701185203id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/res9
+  sha256: ec5a9e13280fa32db208a1daa32c2006c31f44622ed58ea5cb97362a7f8c4efa
+- document_id: kw6vqws4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 11:39:49+00'
+  capture_id: 451408
+  wayback_url: https://web.archive.org/web/20220925113949id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29
+  sha256: 7fcbe1c413075fa4257e9bb931b8946ae60fcf938f1a4c5b89a2947e2b566cb7
+- document_id: tvkdny44
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 04:04:38+00'
+  capture_id: 451409
+  wayback_url: https://web.archive.org/web/20220526040438id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29-0
+  sha256: 9f0d963be5702b3a6fd65516ea4a75098f6e03446dcbf8fcdc3fd71cc8989c8e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2ckhqyj1

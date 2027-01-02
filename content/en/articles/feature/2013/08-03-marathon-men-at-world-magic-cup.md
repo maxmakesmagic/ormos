@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-08-08 14:20:14+00'
   capture_id: 939923
   wayback_url: https://web.archive.org/web/20220808142014id_/https://magic.wizards.com/en/articles/archive/marathon-men-world-magic-cup-2013-08-03
+  sha256: f6f796b8ce25030f7fd976e31ed05edddfeb865332a61516ab388a8cb5edf31d
+- document_id: ea9pstw0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/marathon-men-world-magic-cup-2013-08-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/marathon-men-world-magic-cup-2013-08-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 07:48:34+00'
+  capture_id: 452793
+  wayback_url: https://web.archive.org/web/20211208074834id_/https://magic.wizards.com/en/articles/archive/event-coverage/marathon-men-world-magic-cup-2013-08-03
+  sha256: 8ee0189f299e5ef03f50bbd5a37aabb29e72b3c0df9aa7090654fe5b9addb5c1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2xe72k23

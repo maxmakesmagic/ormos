@@ -6,7 +6,9 @@ title: 'Player of the Year: Josh Utter-Leyton'
 published: '2013-05-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: nate-price-0a72a9e2
+  name: Nate Price
 event_code: ptdgm13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Player_of_the_Year
     captured_at: '2014-02-16 20:37:54+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/player-year-josh-utter-leyton-2013-05-19
+    lang_detected: en
+    capture_id: 1141217
+    url: https://magic.wizards.com/en/articles/archive/player-year-josh-utter-leyton-2013-05-19
+    captured_at: '2022-08-17 08:11:16+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1xv8ybn3
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Player_of_the_Year
@@ -40,6 +49,16 @@ sources:
   captured_at: '2014-02-16 20:37:54+00'
   capture_id: 527244
   wayback_url: https://web.archive.org/web/20140216203754id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Player_of_the_Year
+  sha256: 136cc0d5876457d42d811704bd232115fbe07f290c0d0cfaf481fce9e906c55a
+- document_id: phcgqgq6
+  url: https://magic.wizards.com/en/articles/archive/player-year-josh-utter-leyton-2013-05-19
+  page_key: magic.wizards.com/en/articles/archive/player-year-josh-utter-leyton-2013-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 08:11:16+00'
+  capture_id: 1141217
+  wayback_url: https://web.archive.org/web/20220817081116id_/https://magic.wizards.com/en/articles/archive/player-year-josh-utter-leyton-2013-05-19
+  sha256: 671bbe7eb7d58e6131875e148f681e3189d0f5f7ecff198bb5588425a4b87d55
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1xv8ybn3

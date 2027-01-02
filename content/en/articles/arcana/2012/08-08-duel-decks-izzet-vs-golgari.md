@@ -49,6 +49,25 @@ sources:
   captured_at: '2021-12-05 02:51:36+00'
   capture_id: 159293
   wayback_url: https://web.archive.org/web/20211205025136id_/https://magic.wizards.com/en/articles/archive/arcana/duel-decks-izzet-vs-golgari-2012-08-08
+  sha256: 2f76a319a8858676549ffe6523d7f3c43f5e72a14d8f863fb72f9ad9120ba782
+- document_id: t4h4bbh7
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1033
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1033
+  lang: en
+  template: aspx
+  captured_at: '2014-05-11 10:17:55+00'
+  capture_id: 332747
+  wayback_url: https://web.archive.org/web/20140511101755id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1033
+  sha256: 53065220d1413989f3473bbc9b6c658995de8f7a7fca2e19b5e4116f2436d213
+- document_id: cq3f6fjt
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F1033
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg%2Fdaily%2Farcana%2F1033
+  lang: en
+  template: aspx
+  captured_at: '2012-08-08 23:45:33+00'
+  capture_id: 332688
+  wayback_url: https://web.archive.org/web/20120808234533id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F1033
+  sha256: 25364a672c47815341ec962371430ea30b43c5097498af50d8c30978850b6998
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 94hxdr7m

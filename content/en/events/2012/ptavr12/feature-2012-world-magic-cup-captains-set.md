@@ -6,7 +6,9 @@ title: 'Feature: 2012 World Magic Cup Captains Set!'
 published: '2012-05-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: nate-price-0a72a9e2
+  name: Nate Price
 event_code: ptavr12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/worldmagiccup
     captured_at: '2014-03-07 19:04:11+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/feature-2012-world-magic-cup-captains-set-2012-05-13
+    lang_detected: en
+    capture_id: 626145
+    url: https://magic.wizards.com/en/articles/archive/feature/feature-2012-world-magic-cup-captains-set-2012-05-13
+    captured_at: '2022-08-16 22:18:57+00'
+    rule: drupal.div_author
 sources:
 - document_id: z2q8d3y4
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/worldmagiccup
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 19:04:11+00'
   capture_id: 524313
   wayback_url: https://web.archive.org/web/20140307190411id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/worldmagiccup
+  sha256: aee8291d030710e78e5ae095732a9baafdcf27d2c90e05c004aeaa7f9ea5ae84
+- document_id: ze7ehhc4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-2012-world-magic-cup-captains-set-2012-05-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-2012-world-magic-cup-captains-set-2012-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 02:17:43+00'
+  capture_id: 348758
+  wayback_url: https://web.archive.org/web/20220125021743id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-2012-world-magic-cup-captains-set-2012-05-13
+  sha256: 643500908d22ebd8cbc1ddd4942e3118105fdd95808da80675abdbbfedcd527e
+- document_id: 0z5wz52j
+  url: https://magic.wizards.com/en/articles/archive/feature/feature-2012-world-magic-cup-captains-set-2012-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/feature-2012-world-magic-cup-captains-set-2012-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 22:18:57+00'
+  capture_id: 626145
+  wayback_url: https://web.archive.org/web/20220816221857id_/https://magic.wizards.com/en/articles/archive/feature/feature-2012-world-magic-cup-captains-set-2012-05-13
+  sha256: a1d62b5bc59c07d493e5715563ae09139213c73637319f051676e48d48255e3b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z2q8d3y4

@@ -6,7 +6,9 @@ title: Modern Masters Pod 1 Recap
 published: '2013-07-31'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: joshbennett
+  name: Josh Bennett
 event_code: wc13
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/Pod1Recap
     captured_at: '2013-09-05 23:17:08+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/modern-masters-pod-1-recap-2013-07-31
+    lang_detected: en
+    capture_id: 947279
+    url: https://magic.wizards.com/en/articles/archive/modern-masters-pod-1-recap-2013-07-31
+    captured_at: '2022-01-22 09:49:51+00'
+    rule: drupal.div_author
 sources:
 - document_id: a6nd6658
   url: https://magic.wizards.com/en/articles/archive/event-coverage/modern-masters-pod-1-recap-2013-07-31
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-05-29 05:18:52+00'
   capture_id: 453224
   wayback_url: https://web.archive.org/web/20220529051852id_/https://magic.wizards.com/en/articles/archive/event-coverage/modern-masters-pod-1-recap-2013-07-31
+  sha256: f3ccad9df972b704e3e81774eb057d6ad1f3a05161deb33c74ea3b3c2dcf0f80
 - document_id: a6nd6658
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/Pod1Recap
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/pod1recap
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-09-05 23:17:08+00'
   capture_id: 555228
   wayback_url: https://web.archive.org/web/20130905231708id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/Pod1Recap
+- document_id: mxxmaq8x
+  url: https://magic.wizards.com/en/articles/archive/modern-masters-pod-1-recap-2013-07-31
+  page_key: magic.wizards.com/en/articles/archive/modern-masters-pod-1-recap-2013-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 09:49:51+00'
+  capture_id: 947279
+  wayback_url: https://web.archive.org/web/20220122094951id_/https://magic.wizards.com/en/articles/archive/modern-masters-pod-1-recap-2013-07-31
+  sha256: 138dc26bbc786c54c3cbec65cfdbc1799000902f8711a1c04a2b81bccd5c14d0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a6nd6658

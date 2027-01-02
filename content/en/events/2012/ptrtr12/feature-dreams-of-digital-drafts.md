@@ -6,7 +6,9 @@ title: 'Feature: Dreams of Digital Drafts'
 published: '2012-10-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: timwilloughby
+  name: Tim Willoughby
 event_code: ptrtr12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/Dreams
     captured_at: '2013-07-07 07:14:19+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature-dreams-digital-drafts-2012-10-19
+    lang_detected: en
+    capture_id: 600039
+    url: https://magic.wizards.com/en/articles/archive/feature-dreams-digital-drafts-2012-10-19
+    captured_at: '2022-01-26 00:14:32+00'
+    rule: drupal.div_author
 sources:
 - document_id: kk6kffr5
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-dreams-digital-drafts-2012-10-19-0
@@ -40,6 +49,7 @@ sources:
   captured_at: '2022-05-18 03:50:27+00'
   capture_id: 349310
   wayback_url: https://web.archive.org/web/20220518035027id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-dreams-digital-drafts-2012-10-19-0
+  sha256: db6c5a63e6edaee592889c93a0df783d19b454ec4ab3e3524264ddfc5436c380
 - document_id: kk6kffr5
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-dreams-digital-drafts-2012-10-19
   page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-dreams-digital-drafts-2012-10-19
@@ -56,6 +66,15 @@ sources:
   captured_at: '2013-07-07 07:14:19+00'
   capture_id: 545043
   wayback_url: https://web.archive.org/web/20130707071419id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/Dreams
+- document_id: 89p338ck
+  url: https://magic.wizards.com/en/articles/archive/feature-dreams-digital-drafts-2012-10-19
+  page_key: magic.wizards.com/en/articles/archive/feature-dreams-digital-drafts-2012-10-19
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 00:14:32+00'
+  capture_id: 600039
+  wayback_url: https://web.archive.org/web/20220126001432id_/https://magic.wizards.com/en/articles/archive/feature-dreams-digital-drafts-2012-10-19
+  sha256: 338d8fbdea6e76403e234b3c1477f164eeb78b1b00e017e001b46ffa45d57fe1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kk6kffr5

@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 21:55:18+00'
   capture_id: 551470
   wayback_url: https://web.archive.org/web/20140307215518id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/photoEssay
+  sha256: 1294e02d40d32dd7398e7d081a5cda9bcc0318cf5c2053a715efb5cedae7dd2e
+- document_id: t8jsyrhn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/photo-essay-magic-players-championship-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/photo-essay-magic-players-championship-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 22:55:01+00'
+  capture_id: 455277
+  wayback_url: https://web.archive.org/web/20220811225501id_/https://magic.wizards.com/en/articles/archive/event-coverage/photo-essay-magic-players-championship-2012-08-29
+  sha256: 9ce5c04a0780a021a2203be850191a52844537ae16df573776b53ce0b52d0252
+- document_id: t8jsyrhn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/photo-essay-magic-players-championship-2012-08-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/photo-essay-magic-players-championship-2012-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 12:14:39+00'
+  capture_id: 455278
+  wayback_url: https://web.archive.org/web/20220526121439id_/https://magic.wizards.com/en/articles/archive/event-coverage/photo-essay-magic-players-championship-2012-08-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z3b9ga9n

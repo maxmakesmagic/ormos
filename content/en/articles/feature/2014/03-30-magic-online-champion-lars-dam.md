@@ -49,6 +49,7 @@ sources:
   captured_at: '2022-08-14 03:25:22+00'
   capture_id: 778696
   wayback_url: https://web.archive.org/web/20220814032522id_/https://magic.wizards.com/en/articles/archive/magic-online-champion-lars-dam-2014-03-30-0
+  sha256: 700f5603fa4887ead83bc51d8b0f21cdf1bbbd4f5b86f6c528153791b9a2c34b
 - document_id: teq6g3p6
   url: https://magic.wizards.com/en/articles/archive/magic-online-champion-lars-dam-2014-03-30
   page_key: magic.wizards.com/en/articles/archive/magic-online-champion-lars-dam-2014-03-30
@@ -57,6 +58,15 @@ sources:
   captured_at: '2022-07-01 16:53:19+00'
   capture_id: 778695
   wayback_url: https://web.archive.org/web/20220701165319id_/https://magic.wizards.com/en/articles/archive/magic-online-champion-lars-dam-2014-03-30
+- document_id: m5m4r13h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-champion-lars-dam-2014-03-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-champion-lars-dam-2014-03-30
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 03:02:57+00'
+  capture_id: 450714
+  wayback_url: https://web.archive.org/web/20211129030257id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-champion-lars-dam-2014-03-30
+  sha256: 2a0fcef408a235c571be1083c089cd0de1ca5ab9f7726ad6c2c9014bd30cfabb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: teq6g3p6

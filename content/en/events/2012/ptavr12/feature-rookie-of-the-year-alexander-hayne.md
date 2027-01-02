@@ -6,7 +6,9 @@ title: 'Feature: Rookie of the Year - Alexander Hayne'
 published: '2012-05-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: nate-price-0a72a9e2
+  name: Nate Price
 event_code: ptavr12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureROTY
     captured_at: '2014-03-07 18:42:53+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/feature-rookie-year-alexander-hayne-2012-05-13
+    lang_detected: en
+    capture_id: 626261
+    url: https://magic.wizards.com/en/articles/archive/feature/feature-rookie-year-alexander-hayne-2012-05-13
+    captured_at: '2022-08-12 23:58:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: 31p4f870
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureROTY
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 18:42:53+00'
   capture_id: 522572
   wayback_url: https://web.archive.org/web/20140307184253id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureROTY
+  sha256: e168964b2a98be080a9f903543241dc00100bec6f8e55245aeacc40e41c4763f
+- document_id: k6y20892
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-rookie-year-alexander-hayne-2012-05-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-rookie-year-alexander-hayne-2012-05-13
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 06:33:47+00'
+  capture_id: 350393
+  wayback_url: https://web.archive.org/web/20211209063347id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-rookie-year-alexander-hayne-2012-05-13
+  sha256: 19ae428b82da49e0499cda24bddc1f6d4fcaafcd5d8ece140e4ed2d4f2931d97
+- document_id: cg2a2h51
+  url: https://magic.wizards.com/en/articles/archive/feature/feature-rookie-year-alexander-hayne-2012-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/feature-rookie-year-alexander-hayne-2012-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 23:58:41+00'
+  capture_id: 626261
+  wayback_url: https://web.archive.org/web/20220812235841id_/https://magic.wizards.com/en/articles/archive/feature/feature-rookie-year-alexander-hayne-2012-05-13
+  sha256: 52b63b739cb8d8fdacd0327de52c3c8dab0ad17b80d93eada404057d7205914a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 31p4f870

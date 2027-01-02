@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-03 04:36:02+00'
   capture_id: 499719
   wayback_url: https://web.archive.org/web/20130703043602id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup11/tour
+  sha256: eefc155ac91ac0b36ab8dcdf98c6b4f0f9d984d7395a7587fcb97b2bcd4979aa
+- document_id: zwaxs1y8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/touring-wizards-coast-2011-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/touring-wizards-coast-2011-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-09-21 18:25:21+00'
+  capture_id: 592279
+  wayback_url: https://web.archive.org/web/20220921182521id_/https://magic.wizards.com/en/articles/archive/event-coverage/touring-wizards-coast-2011-06-16
+  sha256: 7fe26dbd772b867d040a80a67ce9f9d3ac017301da49e015a6fbe4bd6a440c5c
+- document_id: zwaxs1y8
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/touring-wizards-coast-2011-06-16-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/touring-wizards-coast-2011-06-16-0
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 06:10:08+00'
+  capture_id: 592285
+  wayback_url: https://web.archive.org/web/20170816061008id_/http://magic.wizards.com/en/articles/archive/event-coverage/touring-wizards-coast-2011-06-16-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: emcva6aq

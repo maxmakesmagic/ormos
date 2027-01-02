@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 04:24:23+00'
   capture_id: 497762
   wayback_url: https://web.archive.org/web/20130630042423id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/pair10
+  sha256: d31eb5daa9fcad052f291eff6ce810db54d9bf36d6f2a442b7320473c14559b5
+- document_id: m15tnsrx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-pairings-2013-02-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-pairings-2013-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 07:10:27+00'
+  capture_id: 450993
+  wayback_url: https://web.archive.org/web/20211201071027id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-online-championship-round-10-pairings-2013-02-23
+  sha256: 6f7aabd4407e72c7ed2d6d81833dcaf25f43a1750845e96d5e5ad35b6eac4deb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xv147y2n

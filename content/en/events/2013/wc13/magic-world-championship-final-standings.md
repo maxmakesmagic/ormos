@@ -6,7 +6,9 @@ title: Magic World Championship Final Standings
 published: '2013-08-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
 event_code: wc13
 detected_lang: swe
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/standfin
     captured_at: '2013-09-05 19:35:05+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/final-standings-2013-08-04
+    lang_detected: en
+    capture_id: 696521
+    url: https://magic.wizards.com/en/articles/archive/final-standings-2013-08-04
+    captured_at: '2022-08-20 04:47:32+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0krye93t
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/standfin
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-09-05 19:35:05+00'
   capture_id: 556340
   wayback_url: https://web.archive.org/web/20130905193505id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/standfin
+  sha256: 4d01c8cafc928c7053eb46c4e94a85ff0e00d6db2ce07465f7683aa9a87195f6
+- document_id: tx84te8f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-world-championship-final-standings-2013-08-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-world-championship-final-standings-2013-08-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 04:34:11+00'
+  capture_id: 451557
+  wayback_url: https://web.archive.org/web/20220529043411id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-world-championship-final-standings-2013-08-04
+  sha256: 5727cf85eb33ed46907c9cc330bb399a9e88865a8a3f3dbc5d46b54a2d6bc43f
+- document_id: vpa1z842
+  url: https://magic.wizards.com/en/articles/archive/final-standings-2013-08-04
+  page_key: magic.wizards.com/en/articles/archive/final-standings-2013-08-04
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 04:47:32+00'
+  capture_id: 696521
+  wayback_url: https://web.archive.org/web/20220820044732id_/https://magic.wizards.com/en/articles/archive/final-standings-2013-08-04
+  sha256: d8a923eb2ad8eddedc6a8b05ed1316b071dabb827e0eaec6ad4f938df9f8216e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0krye93t

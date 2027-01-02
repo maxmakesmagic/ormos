@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-15 19:28:44+00'
   capture_id: 1420685
   wayback_url: https://web.archive.org/web/20211015192844id_/https://magic.wizards.com/en/events/coverage/gpvan14/grand-prix-vancouver-2014-round-5-pairings-2014-01-25
+  sha256: f41d03d000c764279551e71c4d6415c24af4beaab881335f75001028749c0f14
+- document_id: jf1h9wtz
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/pair5
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/pair5
+  lang: nl
+  template: aspx
+  captured_at: '2014-03-05 18:02:27+00'
+  capture_id: 485474
+  wayback_url: https://web.archive.org/web/20140305180227id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/pair5
+  sha256: b6b0f3e8d6c54b25108fe15f4184cf8be1f725a45d18380f983bbc7e35c165b5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 18hw6mzs

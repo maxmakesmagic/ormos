@@ -49,6 +49,7 @@ sources:
   captured_at: '2021-12-01 13:38:21+00'
   capture_id: 1121668
   wayback_url: https://web.archive.org/web/20211201133821id_/https://magic.wizards.com/en/articles/archive/news/wizards-announces-duels-planeswalkers-expansion-2009-09-15
+  sha256: 7703ebca59b1b2910057b294b0e9f4b80e92d400ef3fdc523aeb07bd41710cea
 - document_id: hgdycjaw
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/56c&print=true
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/56c
@@ -58,6 +59,15 @@ sources:
   capture_id: 223484
   wayback_url: https://web.archive.org/web/20130628211447id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/56c&print=true
   sha256: 99d9d4fb86c9617a5adb993230d7078bd55e3d1766f8ff07f9bac4780c031fc0
+- document_id: jdr5fxh8
+  url: https://magic.wizards.com/en/articles/archive/wizards-announces-duels-planeswalkers-expansion-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/wizards-announces-duels-planeswalkers-expansion-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 02:13:31+00'
+  capture_id: 1243848
+  wayback_url: https://web.archive.org/web/20211028021331id_/https://magic.wizards.com/en/articles/archive/wizards-announces-duels-planeswalkers-expansion-2014-02-13
+  sha256: 6cfd56a073f7b7cb122ae4eb9c7e4b6d4714777fe8009dd8c63afebfcefa0451
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7jr2r5zq
