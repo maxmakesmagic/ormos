@@ -47,7 +47,6 @@ render_recovery:
   element: iframe
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 14
-- code: broad_content_selector
 ---
 ![Grand Prix Kyoto 2017](https://i.ormos.uk/00/49/00494fef7578d5f0e01af1f207c49e26a9b6974adcc2a9a61734d57a45fe9644.jpg)
 

@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 14
-- code: broad_content_selector
 ---
  
 

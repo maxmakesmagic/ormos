@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 10
-- code: broad_content_selector
 ---
 ## 2009 Spain National Championship 
 

@@ -41,8 +41,7 @@ archive_source:
   captured_at: '2015-10-21 19:28:35+00'
   template: drupal
   sha256: 684bdad761ed81f741494577b3ba0320cc9431b6114654b0a9fe9f41aa6958c6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Language English 
 

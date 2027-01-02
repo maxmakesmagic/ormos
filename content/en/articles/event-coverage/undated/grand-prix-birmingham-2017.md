@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-10 21:46:54+00'
   template: drupal
   sha256: 709011727478b4141683798a5eeeccdb7bfbf64fc2b78c59d19973af00a911e0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Le Briand Burning 'Em in Birmingham
+
+Loïc Le Briand took his Shrine of Burning Rage all the way in Modern, defeating Gold pro Steve Hatto in the finals to become champion of Grand Prix Birmingham 2017!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

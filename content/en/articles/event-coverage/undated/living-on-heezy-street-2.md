@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-08-20 00:04:33+00'
   template: drupal
   sha256: b1bd94825fdd53922df3828a12748b54a6d1a51fa49d73bf4771a547b0b751f7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](https://web.archive.org/web/20220123225348/https://magic.wizards.com/en/node/543291)
 

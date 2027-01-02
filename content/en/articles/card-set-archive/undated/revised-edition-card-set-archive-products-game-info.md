@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-15 10:29:12+00'
   template: drupal
   sha256: e664a1df04e605a11832195f0728a1f005d0e2fbcffcf87dc04b88f58f8e8283
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Released in April 1994, this 306-card improved upon the Unlimited Edition basic set with clarifications to rules text and slight tweaks to the art. The cards still had white borders and lacked expansion symbols, but the art was lightened and improved.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/b4/d4/b4d4676a00521221686ac137694c161c0356e97df9c313b7cbe16ba43f2c7ec7.png)

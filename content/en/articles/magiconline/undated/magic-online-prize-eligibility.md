@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-10 09:20:52+00'
   template: drupal
   sha256: 27082d2f1fdbda25c9b42d6a0818da761805d6ffbea782b8557e7054f079443d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 **Eligibility (United States):** You must be physically located in a U.S. State in which participation in the tournaments offered through the Game Service is unrestricted by law. Rules governing sweepstakes, contests, and tournaments with entry fees and/or prizes are established by individual states. Based on those laws, residents of the following states may not participate in fee-based tournaments with prizes through the game service: Arizona, Arkansas, Connecticut, Delaware, Florida, Iowa, Louisiana, Maryland, Nevada, Tennessee, Texas, Vermont, and Washington.
 

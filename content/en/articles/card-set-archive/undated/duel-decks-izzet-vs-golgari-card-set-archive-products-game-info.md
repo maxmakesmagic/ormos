@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Two guilds clash beneath the streets of Ravnica. In their quest for knowledge, the Izzet League ventures down into Ravnica’s undercity. But the Golgari Swarm doesn’t welcome interlopers in their hidden realm. Is the time ripe to teach the Izzet a lesson—and harvest fresh corpses—or will the magewrights attain the answers they seek?
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/07/98/0798aecd05354abd5647d9ceed34a0a9e81293087439d0b08977d58db94f775b.png)

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Nakamura Ties the Record in Texas!
+
+During his 26th Grand Prix Top 8, Pro Tour Hall of Fame member Shuhei Nakamura gave us one better and tied the record for Grand Prix wins by taking down his seventh!
+
 ## GRAND PRIX DALLAS FORT WORTH 2015
 
 TOP 8 COVERAGE
@@ -1220,5 +1223,3 @@ What card do you most want to see in your Sealed pool? Brian Braun-Duin: Hangarb
 [FACT SHEET](https://web.archive.org/web/20161127130643/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-07-20) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127130643/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-07-20)
-
-show more articles

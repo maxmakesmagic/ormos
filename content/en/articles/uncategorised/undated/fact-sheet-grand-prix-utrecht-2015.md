@@ -34,9 +34,17 @@ archive_source:
   captured_at: '2016-06-01 23:54:41+00'
   template: drupal
   sha256: 6e05f38306bec01576e8e7b97149c947fa1980d69314b3b7338d5daa8d8dbcdd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**May 28-31, 2015**
+
+[**Jaarbeurs Utrecht**](http://www.jaarbeurs.nl/en)\
+Jaarbeursplein 6\
+3521 AL Utrecht\
+Netherlands
+
+**Official Hashtag:** [#gputrecht](https://twitter.com/hashtag/gputrecht?f=realtime&src=hash)
+
 ## GENERAL INFORMATION
 
 Utrecht is proud to host Europe's first *Modern Masters* Grand Prix event! Brought to you by TournamentCenter.EU, Grand Prix Utrecht 2015 will be four fun-filled days of *Magic*, with endless on-demand events, a schedule full of tournaments featuring the new *Modern Masters* *2015 Edition* as well as old favorites. Grand Prix Utrecht takes place May 28-31.

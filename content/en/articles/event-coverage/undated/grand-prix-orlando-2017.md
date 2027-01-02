@@ -53,8 +53,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Larsson Ices Orlando
+
+No. 22 Joel Larsson broke a losing streak by cruising to an impressive victory at Grand Prix Orlando.
+
 ## GRAND PRIX ORLANDO 2017
 
 Top 8 Coverage
@@ -835,5 +838,3 @@ Nearly 1,300 players arrived in Orlando to battle it out in the final (individua
 [FACT SHEET](https://web.archive.org/web/20171125200427/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-22) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20171125200427/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-22)
-
-show more articles

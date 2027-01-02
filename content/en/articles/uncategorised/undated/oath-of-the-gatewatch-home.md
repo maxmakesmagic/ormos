@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-07-11 21:03:49+00'
   template: drupal
   sha256: 2932dd5b39b21a5fff4f759eb95db85c9ad09070f0c8f0c083bf362a9d3cc406
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Two-Headed Giant Tournaments Are Back!
+
+Team up with a friend and head to a participating game store today.
+
 ## Oath of the Gatewatch
 
 **The battle to save the plane of Zendikar rages on.**

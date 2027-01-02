@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-06-28 05:38:32+00'
   template: drupal
   sha256: f29401405c3ce313f1124bbe1393ec248289822221a38fc38e0e81af6e5dfbff
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**March 11-13, 2016**\
+[Presented by StarCityGames.com](http://www.starcitygames.com/gpdc)
+
+**Official hashtag:** [#gpdc](https://twitter.com/hashtag/gpdc?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Washington D.C. takes place **March 11-13, 2016**. The format for the main event is [**Team Sealed**](https://web.archive.org/web/20220628053832/http://magic.wizards.com/en/gameinfo/gameplay/formats/teamsealeddeck). The Grand Prix takes place at:

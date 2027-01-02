@@ -40,8 +40,14 @@ render_recovery:
   target: javascript:void(0)
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 24
-- code: broad_content_selector
 ---
+## 2018 World Championship Event Information
+
+Las Vegas, Nevada\
+USA
+
+**Official hashtag:** [#MTGChamp](https://twitter.com/search?q=%23MTGChamp&src=typd&lang=en)
+
 ## General Information
 
 24 of the world's best *Magic: The Gathering* players compete in 2018's World Championship for their share of a $300,000 prize pool, including a $100,000 first place prize, in a three-day tournament featuring *Dominaria* Booster Draft and Standard Constructed.

@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-05-03 02:44:49+00'
   template: drupal
   sha256: 2fde906c53d6ec88128feb210516bd43d5c7c51eb68988f107ede0d5f657ec6d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour *Aether Revolt* take place from July 23, 2016 until October 9, 2016 in stores worldwide. The format for these PPTQs can be either Modern Constructed or Sealed Deck. Check with your local store for more details.
+
 ## Overview
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour *Aether Revolt* start on July 23, 2016 and will run until October 9, 2016.

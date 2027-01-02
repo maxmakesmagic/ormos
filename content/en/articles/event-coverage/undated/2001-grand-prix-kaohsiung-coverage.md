@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:35:34+00'
   template: drupal
   sha256: 458b45c5da7a414f9f9bb1235a6b2a4e1b1b50960c31fe47faaec57120bfdc3e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Kaohsiung Coverage
 

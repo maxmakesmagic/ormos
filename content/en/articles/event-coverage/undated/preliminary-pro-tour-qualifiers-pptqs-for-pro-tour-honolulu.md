@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-11-17 10:53:07+00'
   template: drupal
   sha256: 04555021a029ac08685a15225ffd06e915b8c6a928152e64b8e669803f15bda2
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Preliminary PTQs for Pro Tour Kaladesh
+
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour *Kaladesh* take place from April 23, 2016 until July 10, 2016 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## Overview
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour *Kaladesh* start on April 23, 2016 and will run until July 10, 2016.

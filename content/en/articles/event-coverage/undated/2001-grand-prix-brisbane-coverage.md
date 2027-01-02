@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:28:25+00'
   template: drupal
   sha256: f6c26cd52d21dec555c881889368117561499404b2d96dd54dafb3ab56b5233a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Brisbane Coverage
 

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-01-25 20:08:52+00'
   template: drupal
   sha256: f42aa97631814bd8671360d47ad626f27641835a2bdf0ad84e472a60c771e3ea
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Wisconsin Brewer Pilots his Creation to Victory
+
+Adrian Sullivan exploded through the competition today at GP Milwaukee. 1,300 players began the tournament; 250 advanced to Day 2. One man and four dragons now stand alone with the trophy.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX MILWAUKEE IS #GPMILWAUKEE. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPMilwaukee&src=typd")

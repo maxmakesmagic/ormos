@@ -42,9 +42,15 @@ archive_source:
   captured_at: '2021-12-02 12:10:48+00'
   template: drupal
   sha256: 62316d8fcb65f0efacd0da56fc8e9bf173710822dbdb56acf942617e2bfb1523
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## GRAND PRIX TOKYO 2016
+
+**May 6-8 , 2016**\
+[Presented by Hobby Station](http://www.arclight.co.jp/mtg/gptokyo2016/)
+
+**Official hashtag:** [#gptokyo](http://twitter.com/hashtag/gptokyo?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Tokyo takes place **May 6-8, 2016**. The format for the main event is[**Standard Constructed**](https://web.archive.org/web/20211202121048/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

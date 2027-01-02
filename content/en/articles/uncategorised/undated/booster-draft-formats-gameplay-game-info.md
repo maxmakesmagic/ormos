@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-23 22:16:26+00'
   template: drupal
   sha256: 41055716a4a37f5894e1a344ac190854f18d178430fe101deb01b8541d8601e5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Want a way to play that offers a level playing field and lets you check out new cards at the same time? Then a limited format like booster draft may be for you. Unlike constructed formats, where you arrive with a carefully constructed deck ready to play, limited formats allow you to build a deck from new cards as part of the game.
 

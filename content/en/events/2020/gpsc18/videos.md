@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 18
-- code: broad_content_selector
 ---
+## Martin, Ho, and Frye Tops at Team Trios
+
+The trio takes down the entire tournament at Grand Prix Santa Clara.
+
 ## Video Playlist
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

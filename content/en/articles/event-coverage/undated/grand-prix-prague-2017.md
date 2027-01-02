@@ -53,8 +53,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Vefa Victorious in Prague
+
+At the first Grand Prix to feature *Aether Revolt* in Limited, Yusuf Kemal Vefa took the trophy with a green-white deck, defeating Paulo Vitor Damo da Rosa in the finals.
+
 ## GRAND PRIX PRAGUE 2017
 
 Top 8 Coverage
@@ -1104,5 +1107,3 @@ Pro Tour Eldritch Moon Champion Lukas Blohon, currently ranked 6th in the Top 25
 [FACT SHEET](https://web.archive.org/web/20170817134214/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-01-26) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170817134214/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-01-26)
-
-show more articles

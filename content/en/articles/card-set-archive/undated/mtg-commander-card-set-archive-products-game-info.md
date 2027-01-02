@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-12 04:29:54+00'
   template: drupal
   sha256: 072d35f7262afabcbc0ad1971dff9959e8dc37bac53ae5b54d839a4c853925f9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Each of these five decks has 100 cards, focusing on three colors. Unique to each deck (and its colors) is a reprinted Dragon from Planar Chaos, two new legendary commanders, and three oversized premium foil cards!
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/de/9a/de9a0e735bc4d819a6e978b7fd5a5eb53188d0ae440c80b2618d41ca100a01b6.png)

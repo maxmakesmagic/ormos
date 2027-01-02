@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-25 20:27:52+00'
   template: drupal
   sha256: a9577afcbdeaa024d3af3daed2ad3bb3c25e9017c7cf0a8098d199c7ae10e860
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Grand Prix Kyushu, attended by 456 people from six different countries, was won by Tadayoshi Kumiya, 1997 Japanese National Champion.
 

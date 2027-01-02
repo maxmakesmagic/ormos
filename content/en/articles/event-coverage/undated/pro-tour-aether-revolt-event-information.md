@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-09-28 13:27:54+00'
   template: drupal
   sha256: 11be2568c9301e5e8056c60b2b677e78d44e14de1aaf29b4508e0682d41b20c8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**Official Hashtag:** [#PTAER](https://twitter.com/hashtag/ptaer?src=hash)
+
 ## Overview
 
 [PRO TOUR AETHER REVOLT COVERAGE](/en/articles/event-coverage/undated/pro-tour-aether-revolt)

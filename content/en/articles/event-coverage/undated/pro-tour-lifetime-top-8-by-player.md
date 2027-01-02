@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-10-10 07:11:57+00'
   template: drupal
   sha256: f709a3795a8829ed88343027519120253972e6ce013bf7a7adeb5ec00472ea1c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PRO TOUR LIFETIME TOP 8 BY PLAYER
 

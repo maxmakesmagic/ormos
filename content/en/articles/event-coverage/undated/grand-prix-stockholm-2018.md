@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-21 21:11:21+00'
   template: drupal
   sha256: ac3d9cf4268202cd731bd22d7b0225e1c4df4763145cd8fe928b1f9e9d28fab8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Stráský's Spirits Stomp Stockholm
+
+Running his Bant Spirits to back-to-back Top 8s, Ondřej Stráský claimed Gold and the title of GP champion, defeating hometown hero Joel Larsson in the finals!
+
 [###### Twitter
 
 The hashtag for Grand Prix Stockholm is #GPStockholm. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPStockholm&src=typd")

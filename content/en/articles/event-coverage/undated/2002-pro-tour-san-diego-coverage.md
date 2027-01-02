@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-09-03 07:29:47+00'
   template: drupal
   sha256: 7a71900dd77495ba62d527e6c7852760573435ea6ed67d7fb22742f33209ebd3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/c9/6c/c96c69dfac717ce405d52b47b9cb11c56c6027d087fa01cc07a13effa8fd0699.gif"></td>&#10;			<td>&#10;			<h2>2002 Pro Tour San Diego Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/0a/9b/0a9b4cc79913b2d4fe80c96fbed15743c9d7a7bcf1f474b67a9f60fc83bc4391.jpg"></td>&#10;		</tr></tbody></table>
 

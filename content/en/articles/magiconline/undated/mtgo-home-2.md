@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - See more archives
   occurrences: 1
-- code: broad_content_selector
 ---
 ## More Cards. More formats. More *Magic*.
 
@@ -63,21 +62,6 @@ Collect cards, build decks, and duel other players on your schedule. With the wi
  
 
 ![](https://i.ormos.uk/04/b4/04b42601622517f9eefef53ee20fd6091127a3ae6a073967689da9083ee12981.jpg)
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [### Magic Online Announcements, July 28, 2020
 

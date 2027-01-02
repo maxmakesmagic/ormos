@@ -60,7 +60,16 @@ sources:
   captured_at: '2007-10-21 15:51:55+00'
   capture_id: 1866584
   wayback_url: https://web.archive.org/web/20071021155155id_/http://wizards.com/default.asp?x=mtgcom/arcana/221
-source_selection: Kept the selected capture and recorded the matching sources.
+- document_id: d54sw22m
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/221/copy
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/221/copy
+  lang: en
+  template: classic_asp
+  captured_at: '2003-01-09 04:57:24+00'
+  capture_id: 1866636
+  wayback_url: https://web.archive.org/web/20030109045724id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/221/copy
+  sha256: ba868b3ba4e56580b942c52e5d0bcc33fb6e9256fc869365cfcdc2b59ce05b01
+source_selection: The Arcana page includes the full article and all four tokens. The copy has the same text and artwork.
 archive_source:
   document_id: 5csw7919
   capture_id: 1122583

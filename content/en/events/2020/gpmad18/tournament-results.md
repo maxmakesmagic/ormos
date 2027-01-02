@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 12
-- code: broad_content_selector
 ---
+## Green/Jones/Eliatamby Masters of Madrid
+
+In a star-studded Top 4, the relatively inexperienced British team of Christoph Green, Ben Jones, and Charles Eliatamby defeated all comers and became champions of Grand Prix Madrid 2018!
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2020/gpmad18/final-standings)

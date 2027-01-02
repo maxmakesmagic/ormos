@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-29 23:42:23+00'
   template: drupal
   sha256: cde830dcd40143a5e8479bac7c3655e8f1cc6ca9fa9e5cad46f2f1a7d4774c0a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Atlanta 2008
 

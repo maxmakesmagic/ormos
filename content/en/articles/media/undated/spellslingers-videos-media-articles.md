@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-17 15:13:12+00'
   template: drupal
   sha256: 06458dbb2e16101bb2d78dd34444d75b7b3a69298dd4ce01edb7198eb0e40119
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## SPELLSLINGERS
 

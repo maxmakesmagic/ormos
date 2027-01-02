@@ -49,7 +49,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
 ## GRAND PRIX PORTO ALEGRE 2017
 
@@ -1110,5 +1109,3 @@ A total of 13 Standard Grand Prix Trial took place yesterday, granting respectiv
 [FACT SHEET](https://web.archive.org/web/20211114061519/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-16) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20211114061519/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-16)
-
-show more articles

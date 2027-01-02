@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-09-26 02:41:27+00'
   template: drupal
   sha256: 2657b0963cb1c37f5b013d35d2121ff31dd344c5947482c014ab1318ccc41dc0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## MTGO Qualifiers & Super Qualifiers
 

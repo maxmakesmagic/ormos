@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-31 16:09:32+00'
   template: drupal
   sha256: f47efee090278c8426ae17f148c1b7f0a24dc5de1ffa2cf7fa0fe20ed73787a0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td>&#10;			<h2>2001 Magic Invitational Coverage</h2>&#10;			</td>&#10;			&#10;		</tr></tbody></table>
 

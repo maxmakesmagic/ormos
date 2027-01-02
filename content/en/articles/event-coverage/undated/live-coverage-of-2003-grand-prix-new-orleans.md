@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-26 07:41:52+00'
   template: drupal
   sha256: 48a5f79eefdc3f2fdd9552f4f1dc8c52a49c35b83b5c060c62ffa8551cf9e14c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 TurboLand takes it! Zvi Mowshowitz took his trademark deck for another spin around the track, and wound up surprising everyone en route to his first ever Grand Prix title. It was an incredible Top 8. Non-standard decks were everywhere. Diego Ostrovich, all the way from the other end of the world, had Big Green. Mowshowitz had his beloved TurboLand. Morgan Douglass had Tinker, if you can believe it! Oath and Rock were nowhere to be seen, supplanted by the now-popular blue-green madness and Psychatog.
 

@@ -42,9 +42,17 @@ archive_source:
   captured_at: '2022-01-21 02:24:00+00'
   template: drupal
   sha256: 1070c3255669a0abeee71c19d4dd4be6a5d8c2f48a86d8580db9c3091961fb7c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 7-9, 2016**\
+[Presented by StarCityGames](http://www.starcitygames.com/gpatlanta)
+
+[Georgia World Convention Center](http://www.gwcc.com/)\
+285 Andrew Young International Blvd NW\
+Atlanta, GA 30313
+
+**Official hashtag:** [#gpatlanta](http://twitter.com/hashtag/gpatlanta?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Atlanta takes place **October 7-9, 2016**. The format for the main event is[***Kaladesh* Limited**](https://web.archive.org/web/20220121022400/http://magic.wizards.com/en/gameinfo/gameplay/formats/sealeddeck). The Grand Prix takes place at:

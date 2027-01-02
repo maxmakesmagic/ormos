@@ -54,8 +54,11 @@ render_recovery:
   element: iframe
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 14
-- code: broad_content_selector
 ---
+## Calderon's Vegas Legacy
+
+Miami *Magic* player Andrew Calderon put the pressure on one opponent after another to win the Grand Prix Las Vegas 2017 Legacy main event and the first of three trophies to be awarded this weekend!
+
 ![](https://i.ormos.uk/f4/bc/f4bc2bc401552ba7fab5f35545bc2b8b5a77e8a10f5ca5c73c75cbe81f397610.png)
 
 ### 
@@ -1015,5 +1018,3 @@ Wednesday brought a preview of the fierce competition and wild variety to come i
 [Fact Sheet](https://web.archive.org/web/20170808055229/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-26) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170808055229/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-26)
-
-show more articles

@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-05-03 15:24:52+00'
   template: drupal
   sha256: 4fc82878d9949f422f7bdd2e40c7b03f0a4d69bce7af7bc648c423f02c18fabb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="adrian_ramiro_canos_collected_company_team_1_seat_a">
 <h2>Adrian Ramiro Cano's Collected Company (Team 1, Seat A)</h2>

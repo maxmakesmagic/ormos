@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Santana's Smooth in Portland!
+
+Inland Empire's Robert Santana leverages Emrakul and Ishkanah in Jund Delirium to defeat Travis Woo and take the the Grand Prix Portland trophy!
+
 ## GRAND PRIX PORTLAND 2016
 
 TOP 8 COVERAGE
@@ -1297,5 +1300,3 @@ Friday brought a preview of the fierce competition to come at Grand Prix Portlan
 [FACT SHEET](https://web.archive.org/web/20210503191016/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-08-03) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503191016/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-08-03)
-
-show more articles

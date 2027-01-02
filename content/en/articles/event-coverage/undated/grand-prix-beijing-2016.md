@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Sugaya Takes A Bite Out Of Beijing
+
+In his 5th GP Top 8 Hironobu Sugaya and his army of Vampires took the blood out of Xu Su to become the champion of Grand Prix Beijing!
+
 ## GRAND PRIX BEIJING 2016
 
 Top 8 Coverage
@@ -1179,5 +1182,3 @@ With 9 rounds of Sealed Deck play in store for players today at GP Beijing, I as
 [FACT SHEET](https://web.archive.org/web/20161015091854/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-04-05) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161015091854/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-04-05)
-
-show more articles

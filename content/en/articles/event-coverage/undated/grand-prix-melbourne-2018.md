@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-05 21:52:03+00'
   template: drupal
   sha256: 0f588f287e615d0178cb5cdb372353fa8b4d3a2d4344992e17328d9d812fdb3d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Tsujikawa Triumphant in Melbourne!
+
+Taiga Tsujikawa has won Grand Prix Melbourne 2018! He was joined by Calvin Liu at 9-0 at the end of Day 1 and again in the Finals as they squared off in a gruelling Boros mirror match.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX MELBOURNE IS #GPMELBOURNE. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPMelbourne&src=typd")

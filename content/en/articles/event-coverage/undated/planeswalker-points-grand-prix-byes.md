@@ -40,7 +40,6 @@ render_recovery:
   target: http://media.wizards.com/2015/data/grandprix_byes.html
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: broad_content_selector
 ---
 ## PLANESWALKER POINTS GRAND PRIX BYES
 

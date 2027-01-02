@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-01-21 14:13:01+00'
   template: drupal
   sha256: 3de195ba71802e304ed48b9890d103860da79c3f81da5dd30390e75dbdc0e601
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**Official hashtag:** [#gppoa](http://twitter.com/hashtag/gppoa?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Porto Alegre is presented by [Nerdz](http://gpmagicbrasil.com/) and takes place **March 17-19, 2017**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20220121141301/http://magic.wizards.com/en/content/standard-formats-magic-gathering).

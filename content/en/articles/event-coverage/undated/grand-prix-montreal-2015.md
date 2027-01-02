@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Sigrist sieges victory at Grand Prix Montreal
+
+Mike Sigrist stood last and earned his second Grand Prix title, winning in Montreal.
+
 ## GRAND PRIX MONTREAL 2015
 
 TOP 8 COVERAGE
@@ -1332,5 +1335,3 @@ There are many roads to earning two byes for a Grand Prix. The most immediate is
 [FACT SHEET](https://web.archive.org/web/20161127083219/http://magic.wizards.com/en/events/coverage/gpmon15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127083219/http://magic.wizards.com/en/events/coverage/gpmon15/fact-sheet)
-
-show more articles

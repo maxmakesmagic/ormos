@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:19:01+00'
   template: drupal
   sha256: 117cce255abb76673ea5d768d9280f14a00a44576448b090238b53154894cf55
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Pro Tour New York Coverage
 

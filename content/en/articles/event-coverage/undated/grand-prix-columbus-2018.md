@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 22:08:13+00'
   template: drupal
   sha256: 1ded0bef9d3039d0fb4dfb9bdb3224f65da2e188d762f6dbe112afac86119b2f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Goldfarb, Magalhaes, and Baugh claim victory in Columbus!
+
+In a weekend packed with legendary creatures and historic spells,David Goldfarb, Edgar Magalhaes, and Jacob Baugh made history of their own in *Dominaria* Team Limited.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX COLUMBUS IS #GPCOL. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPCol&src=typd")

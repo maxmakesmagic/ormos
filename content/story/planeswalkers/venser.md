@@ -46,7 +46,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/venser-planeswalker
   wayback_url: https://web.archive.org/web/20221203230010id_/https://magic.wizards.com/en/story/venser-planeswalker

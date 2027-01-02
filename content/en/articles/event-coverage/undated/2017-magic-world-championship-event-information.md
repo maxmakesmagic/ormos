@@ -40,8 +40,13 @@ render_recovery:
   target: javascript:void(0)
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 24
-- code: broad_content_selector
 ---
+## 2017 World Championship Event Information
+
+October 6-8, 2017
+
+**Official hashtag:** [#MTGChamp](https://twitter.com/search?q=%23MTGChamp&src=typd&lang=en)
+
 ## General Information
 
 24 of the world’s best players and the two best teams of the 2016-17 season will compete at the Castle at Park Plaza in Boston, Massachusetts featuring three days, multiple formats, and a grand total of $350,000 being awarded.

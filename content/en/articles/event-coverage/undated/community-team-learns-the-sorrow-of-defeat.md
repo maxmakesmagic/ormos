@@ -40,7 +40,6 @@ render_recovery:
   target: http://www.coveritlive.com/index2.php/option=com_altcaster/task=viewaltcast/altcast_code=b9fc058807/height=400/width=610
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: broad_content_selector
 ---
 ## 2012 Magic Online Community Cup
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-04-18 21:31:24+00'
   template: drupal
   sha256: d19c4c8317116e2242ecb2b4eed0c4b3f830a35452ec0fc281e42037334cbd65
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Hot on the heels of his [victory in Lyon](https://web.archive.org/web/20210418213124/https://magic.wizards.com/en/events/coverage/live-coverage-2003-grand-prix-lyon), Yann Hamon proves the critics wrong with his second Grand Prix tournament victory in as many months. Could this be the evolution of a new French power? Hamon mercilessly destroyed his opponents and proved that he couldn't be defeated as he crushed those who would challenge him with his aggressive Blue/Green tempo deck. In the end, it was a cunning strategy, excellent drafting, and a fearless attitude that proved Hamon had what it takes to be a two-time champion.
 

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Huschenbeth Wins Grand Prix Rimini
+
+In a Top 8 comprised of two U/R Fevered Burn and six Bant Company decks, Arne Huschenbeth became the champion of Grand Prix Rimini, defeating Petr Sochurek in a Bant Company mirror in the finals.
+
 ## GRAND PRIX RIMINI 2016
 
 Top 8 Coverage
@@ -1148,5 +1151,3 @@ As is tradition, Friday was the last chance for players to earn two byes for Gra
 [FACT SHEET](https://web.archive.org/web/20161101013806/http://magic.wizards.com/en/node/1049891) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161101013806/http://magic.wizards.com/en/node/1049891)
-
-show more articles

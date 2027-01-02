@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Ichikawa Sieges Shanghai
+
+Yuuki Ichikawa and his Abzan Control deck featuring Satyr Wayfinder made his way past 899 other players to become Grand Prix Shanghai 2015 Champion!
+
 ## GRAND PRIX SHANGHAI 2015
 
 TOP 8 COVERAGE
@@ -1418,5 +1421,3 @@ A total of eleven Standard Grand Prix Trials took place yesterday, granting the 
 [FACT SHEET](https://web.archive.org/web/20161127122542/http://magic.wizards.com/en/events/coverage/gpsha15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127122542/http://magic.wizards.com/en/events/coverage/gpsha15/fact-sheet)
-
-show more articles

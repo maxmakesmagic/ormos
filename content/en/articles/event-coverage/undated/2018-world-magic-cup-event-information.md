@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-23 01:47:42+00'
   template: drupal
   sha256: 34918685e0158473fb044c1fd754b057ddabcbc77f49f59258214c59546b2c57
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+December 14-16, 2018
+
+Official hashtag: [#MTGWMC](https://twitter.com/search?q=%23MTGWMC&src=typd)
+
 ## General Information
 
 74 countries represented by three representatives each will compete over three days in Barcelona for their share of $250,000 and to bring home the title of 2018 World *Magic* Cup champions to their nation. 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:37:45+00'
   template: drupal
   sha256: 88d12f96a039d8126100e7b079519909f51c21231439e0c431e0bb4ac60d1b0e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fe/c1/fec146303e36608c96fda209477a230759e4edb92c8754cfc363d81b5adae82f.gif"></td>&#10;			<td>&#10;			<p><b>Welcome to <i>Sideboard Online's</i> ongoing coverage of Pro Tour-New York 2000.</b></p>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/b8/56/b856aaf56447a673538415798275be86b98acc1368ee241d7182e4943c7472ea.jpg"></td>&#10;		</tr></tbody></table>
 

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-15 10:35:02+00'
   template: drupal
   sha256: e423782d4de667e3fcb7363c32137a5f9775f675e41b5658d4c3b51f786f1abf
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+A new hero has arrived in the Three Kingdoms: you. From the Peach Garden Oath to the Battle of Red Cliffs and beyond, all the epic events and characters of this famous Chinese tale are now under your command.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/d8/ff/d8ff7f06ed073e7a830d9345976489e990fe2ebacfe56ffb9ed4a59d89503028.png)

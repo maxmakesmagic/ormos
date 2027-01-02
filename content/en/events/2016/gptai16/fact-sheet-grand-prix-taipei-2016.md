@@ -52,9 +52,13 @@ archive_source:
   captured_at: '2022-11-01 04:31:26+00'
   template: drupal
   sha256: c0be8e432f0dd532d7ee7361bb7a50981fd9d83bffc509dac1d0dc120768bb33
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**June 24-26**\
+[Presented by Chain Links Events](http://taipei.cleventsgp.com/)
+
+**Official hashtag:** [#gptaipei](https://twitter.com/hashtag/gptaipei?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Taipei takes place **June 24-26, 2016**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20221101043126/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

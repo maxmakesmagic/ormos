@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:37:50+00'
   template: drupal
   sha256: caa365f7c5c67001590f1b6fad9a0a57aca3fd87b92b95656956e3b42745734b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Featuring cards selected by MagicTheGathering.com readers, including Hypnotic Specter and Kird Ape!
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/97/10/9710475f912240f6a072553fd3d354fe037b6da8f32aa06df32bb359e340b947.png)

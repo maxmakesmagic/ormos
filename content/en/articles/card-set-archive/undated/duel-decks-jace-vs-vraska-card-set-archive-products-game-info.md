@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Guilds vie for supremacy in Ravnica, creating a tenuous balance of power. Jace Beleren, a mind mage who has adopted Ravnica as his home, fights to maintain a delicate peace. But the deadly gorgon Vraska operates by her own arcane moral code. She serves no guild and owes allegiance to none. This assassin-for-hire could destabilize the entire plane … but Jace refuses to let that happen.
+
 ## PRODUCT INFORMATION
 
 **Deck Design and Deck Development:** Chris Millar and Sam Stoddard  

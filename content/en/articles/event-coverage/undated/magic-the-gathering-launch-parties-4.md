@@ -57,7 +57,16 @@ sources:
   captured_at: '2008-11-05 14:06:56+00'
   capture_id: 3993735
   wayback_url: https://web.archive.org/web/20081105140656id_/http://www.wizards.com/magic/tcg/article.aspx?x=mtgcom/events/releases
-source_selection: The catalog's primary source rendered.
+- document_id: dpdm2men
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgcom/events/releases,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/events/releases,0
+  lang: en
+  template: classic_asp
+  captured_at: '2020-01-30 05:56:04+00'
+  capture_id: 3468557
+  wayback_url: https://web.archive.org/web/20200130055604id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/events/releases,0
+  sha256: 1556d7c9167536d34c9578b0c66dae74b44da55934253dd5a18850504112c9cf
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: vccftzmw
   capture_id: 4009705

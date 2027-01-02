@@ -32,7 +32,16 @@ sources:
   captured_at: '2006-01-06 23:17:37+00'
   capture_id: 2186275
   wayback_url: https://web.archive.org/web/20060106231737id_/http://www.wizards.com/default.asp?x=sideboard/feature/20020503a
-source_selection: The catalog's primary source rendered.
+- document_id: vqqpqkjw
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/feature/20020503a,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/feature/20020503a,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-17 16:07:37+00'
+  capture_id: 3468821
+  wayback_url: https://web.archive.org/web/20051117160737id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/feature/20020503a,0
+  sha256: 926780c7e94d8b573e35e99e90716b3eb7d8d69f91b41ba30aebc70e4dddd0dd
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: g03hc64g
   capture_id: 2186275
@@ -190,3 +199,42 @@ Speaking of blows, what about that Dismantling Blow that didn't quite make into 
 You could, of course, also tutor for good cards, meaning that you might leave a Fact or Fiction or a Repulse in your sideboard - a sad thought, I know.
 
 While Cunning Wish is obviously a bit clunky at ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), especially since you probably want to have Fact or Fictions in your deck as well, its flexibility makes it a real consideration for any blue control deck. This mechanic means all sorts of hate cards will be flying at you game 1. As usual, the depth of options and opportunities to surprise your opponent is always a good thing, making Cunning Wish both powerful and skill intensive. I, for one, will do my best to enjoy it.
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Aura Blast](https://i.ormos.uk/26/79/26796361be4c48138a81498c6ef1c17490770b4744aa86dfec31a37f80e38186.jpg)
+
+![Cunning Wish](https://i.ormos.uk/b2/a5/b2a57a434eedc1f8327146a2ee5cafe25dc912e1dcfb59106a23e50620914394.jpg)
+
+![Dismantling Blow](https://i.ormos.uk/99/d4/99d4a7421c17b10e2e515ead5f16c46c9e17f4d1e6785ebd653d62fe8231b3ac.jpg)
+
+![Fact or Fiction](https://i.ormos.uk/38/1b/381b73ad207922372b69ba27a61ea286a3934cd8d159e20c014aec026805566c.jpg)
+
+![Fervent Denial](https://i.ormos.uk/98/e4/98e4c558909d7b3f306ebd2f165eae33f48703b5262195b9ef382116ee31b5a5.jpg)
+
+![Life Burst](https://i.ormos.uk/62/f5/62f58ce4f62329de92a694e06af2b197966687a32d59733b8466433abede4f80.jpg)
+
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
+
+![Perish](https://i.ormos.uk/fb/ed/fbed3ed8bf356670dde5083fb65a650be20156f02f3ce510c95d9e0b48656e9c.jpg)
+
+![Phyrexian Arena](https://i.ormos.uk/3e/26/3e26828e468628913f670b16a43bbec560a7ea8d700918137b08197080b44cf6.jpg)
+
+![Repulse](https://i.ormos.uk/a0/66/a066db4e264015a0037a2f35bdd520bdfd18034cf447f485843c8e53f8482d47.jpg)
+
+![Ring of Ma'rûf](https://i.ormos.uk/46/a2/46a2f3b43bcd7acfcb036b04e918059cf2d15f26541ea7c13a60fc74af2cb529.jpg)
+
+![Samite Ministration](https://i.ormos.uk/c8/fa/c8fa4308f605c84f3478c47044261ad5b5feeed98af1d8ddc38d8495acca3282.jpg)
+
+![Slay](https://i.ormos.uk/10/ec/10ec3704af60d89cdcc8f1d8a70709dac83dafc3855ed16765d7c89146575f78.jpg)
+
+![Vengeful Dreams](https://i.ormos.uk/69/d5/69d59a19bdf0ab826378ab894f41b842698b622f7b59c0a7af0c4a1d33d5f856.jpg)
+
+![Yawgmoth's Agenda](https://i.ormos.uk/1f/fb/1ffb1acb5b37655f20b3b1d3270186e555dc1f9b492990c4c1cffd9564140b46.jpg)
+
+</div>
+
+</details>

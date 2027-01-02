@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-02 09:06:58+00'
   template: drupal
   sha256: 50ecd2db723d71efd1d0d4b342232c4f8a3fb3f88de3b3f7f7c65b75f1efe434
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Invitations to the Regional Pro Tour Qualifiers for Pro Tour *Rivals of Ixalan* are awarded in the following manner:
 

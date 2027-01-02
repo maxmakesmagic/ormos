@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:45:08+00'
   template: drupal
   sha256: 2057ddb9fa802950aa8cb46a5a47be21c449def75f25b3d89c3a12c27638543f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Tensions build on the city-world of Ravnica, where guilds vie to outsmart their opponents and further their own agendas. Compete with five guilds, 249 black-bordered cards, and the occasional premium card.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/00/f1/00f11ed5cc5898647a3c07d566b643b3882a7e7fcaf80b3c08df40553d862ca7.png)

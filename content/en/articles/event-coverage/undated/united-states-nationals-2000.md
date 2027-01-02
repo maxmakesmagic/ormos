@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:38:06+00'
   template: drupal
   sha256: 00f9b7348cf6213794cd3433ccdafd7ebab8c42752f2cf5453f5d52f34b925f0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/f4/ba/f4ba6aef94c7658baffbce5f5521932e3dca2d970aea04478ab45fa1b1c470e8.jpg"></td>&#10;			<td>&#10;			<h2>US Nationals 2000 Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/e3/06/e306a6af20c9e9de2a2a843c7d11287720acdd23357bc4df6cbfcfe39658e6db.jpg"></td>&#10;		</tr></tbody></table>
 

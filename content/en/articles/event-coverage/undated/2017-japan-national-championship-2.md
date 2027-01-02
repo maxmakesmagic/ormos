@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2021-09-20 20:57:56+00'
   template: drupal
   sha256: 5a4af86e5871557b95753aece7f9e1b6e0f4ab6a2d7f6e2624ee8a0d7460a0f6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Harane Wins Japan Nationals!
+
+(8) Yuuya Watanabe, (8) Shota Yasooka, and National Champion Kenta Harane will represent Japan at the upcoming World Magic Cup!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

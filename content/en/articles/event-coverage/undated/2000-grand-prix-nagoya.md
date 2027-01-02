@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-25 19:53:23+00'
   template: drupal
   sha256: 86b6ab11e564f17c804747001965afa35fe38f4d9777d704e2d5e04fee6b86c9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>Grand Prix Nagoya Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/71/b6/71b65c657dcf389ab262e9127d1423bb4a5a7b11041e8523158f80fd41144c27.gif"></td>&#10;		</tr></tbody></table>
 

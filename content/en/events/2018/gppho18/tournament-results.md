@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Steve Has Arizona on Locke
+
+Steve Locke wins his second Grand Prix of the season as he pilots Humans to a victory in Phoenix.
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2018/gppho18/final-standings)

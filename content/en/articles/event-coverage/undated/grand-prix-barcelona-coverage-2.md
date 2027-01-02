@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-08-02 15:45:23+00'
   template: drupal
   sha256: bc4e199ce2b689d093d1840aab2f8152606d7dfccacfdd1bbe04692238886029
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 After fourteen rounds of very competitive Magic the Top 8 was almost totally composed by known names. Christoph Lippert fought through very gruelling, and extremely long, quarterfinals and semifinals but he was no match for Noah Boeken’s blue-black deck. In about fifteen minutes the Dutchman smashed through any resistance to claim another Grand Prix title.
 

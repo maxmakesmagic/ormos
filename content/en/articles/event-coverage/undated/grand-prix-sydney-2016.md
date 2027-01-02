@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Lipp Service Delivered in Sydney!
+
+East West Bowl's Scott Lipp clinches his first trophy and Gold status, defeating Czech Republic's Jan Ksandr in the finals.
+
 ## GRAND PRIX SYDNEY 2016
 
 Top 8 Coverage
@@ -1237,5 +1240,3 @@ The man hardly requires an introduction any more. An amazing nine Grand Prix Top
 [FACT SHEET](https://web.archive.org/web/20210502230153/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-07-08-1) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210502230153/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-07-08-1)
-
-show more articles

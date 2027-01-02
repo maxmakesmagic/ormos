@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+Shrieking Hordes Confront Tactical Masters Racing across the blazing steppe, the wave of attackers crests the barren hills. Nothing can stop their reckless advance. These warriors live fast, fight hard, and strike terror into the hearts of those in their path. The scarred countryside seems abandoned. Then, suddenly, hidden fighters spring from ambush. The overconfident enemy recoils in surprise, outflanked and outsmarted. Who will prevail, the swift or the sly?
+
 ## PRODUCT INFORMATION
 
 These ready-to-play decks showcase cards from across Magic history, including six cards from the new *Khans of Tarkir* ™ set and four cards with new artwork.

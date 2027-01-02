@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:54:28+00'
   template: drupal
   sha256: 21583495a185db2fa1054f979e3b3fd88e899dc59bb5039ca9c72c6098fb6994
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PRO TOUR HALL OF FAME 2014 CANDIDATE STATS
 

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Putnam Casts A Shadow Over Portland
+
+Tyler Putnam piloted Grixis Death's Shadow over Daniel Geiter, winning Grand Prix Portland 2018!
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2019/gppor18/final-standings)

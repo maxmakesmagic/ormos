@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Fleurant's on Fire!
+
+Ten years after is lone Grand Prix Top 8 in Vancouver, local favorite Jason Fleurant comes back in style, defeating Charles Wong 2-1 in the finals.
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2019/gpvan18/final-standings)

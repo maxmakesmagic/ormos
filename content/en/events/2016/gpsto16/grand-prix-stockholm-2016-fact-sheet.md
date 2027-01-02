@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-06 19:00:21+00'
   template: drupal
   sha256: 2c87fb286d391c45cb40837cb5980058cb12acac3e69adeb4e345d04a6d37149
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**July 29-31, 2016**\
+[TournamentCenter.EU](http://magic.tournamentcenter.eu/)
+
+**Official hashtag:** [#gpstockholm](http://twitter.com/hashtag/gpstockholm?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Stockholm takes place **July 29-31, 2016**. The format for the main event is ***Shadows over Innistrad/Eldritch Moon* Limited**. The Grand Prix takes place at:

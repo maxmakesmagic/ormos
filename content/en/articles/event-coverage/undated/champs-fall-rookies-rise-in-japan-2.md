@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 16
-- code: broad_content_selector
 ---
 [日本語の取材へ](https://web.archive.org/web/20171030193348/https://magic.wizards.com/en/node/577946)
 

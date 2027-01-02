@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## HOMETOWN HERO HUANG TRIUMPHANT IN TAIPEI
+
+Hometown Hero Huang Hao-Shan is your Grand Prix Taipei Champion! Powering through the Top 8 with his White Blue deck featuring Soul of Ravnica, Spirit Bonds and Haunted Plate Mail in his 5th lifetime Grand Prix, Huang has successfully defended the trophy and kept it on Taiwanese soil! Hearty congratulations!
+
 ## GRAND PRIX TAIPEI 2014
 
 TOP 8 COVERAGE
@@ -1572,5 +1575,3 @@ This is not the first time the Magic Grand Prix train has pulled into Taipei, an
 [by Chapman Sim](https://web.archive.org/web/20211206210432/https://magic.wizards.com/en/events/coverage/gptai14/grand-prix-trials-winning-decklists-2014-07-25)
 
 A total of ten Magic 2015 Core Set were held yesterday, rewarding all winners two round byes for the main event today. From the looks of it, the most prevalent rare seems to be Hornet Queen so...
-
-show more articles

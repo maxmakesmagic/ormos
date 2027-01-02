@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-07-06 09:29:48+00'
   template: drupal
   sha256: cec7a28f3fc8995e406d7f1f98d829270cfe01eaeab3b98c27fa9b3606532692
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2010 Japan National Championship
 

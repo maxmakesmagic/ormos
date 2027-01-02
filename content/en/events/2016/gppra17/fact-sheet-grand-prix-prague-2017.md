@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-07-07 17:45:29+00'
   template: drupal
   sha256: 11261acda9baf01a8987abf83e6419dc2a7f182f4314f92d632530ee5de8572c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**January 27-29, 2017**
+
+**Official hashtag:** [#gpprague](http://twitter.com/hashtag/gpprague?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Prague is presented by [tournamentcenter.eu](http://tournamentcenter.eu/) and takes place **January 27-29**. The format for the main event is *Kaladesh/Aether Revolt* [**Limited**](https://web.archive.org/web/20220707174529/http://magic.wizards.com/en/game-info/gameplay/formats/sealed-deck).

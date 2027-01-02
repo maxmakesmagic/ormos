@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-09-27 23:55:06+00'
   template: drupal
   sha256: 89729dd89abe4aaccd49cf011a019c761bc7d0d160fed66622f725c1e743c09d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Get your Standard skills warmed up, because tickets to Amsterdam are up for grabs this Pro Tour Qualifier season!
 

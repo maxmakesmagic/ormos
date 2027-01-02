@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-23 19:17:22+00'
   template: drupal
   sha256: 0703dab86115b3257d6f88f77849a9c9b5455513cc5a8a93096cdf94e84af0d6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Deux fois c'est bien
+
+Team France—Jean-Emmanuel Depraz, Arnaud Hocquemiller, and Timothée Jammot—have won the 2018 World *Magic* Cup to win France its second title after five years!
+
 [###### Twitter
 
 The hashtag for the 2018 World Magic Cup is #MTGWMC. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23MTGWMC&src=typd")

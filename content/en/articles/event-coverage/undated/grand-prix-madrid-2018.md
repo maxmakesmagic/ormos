@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-08-15 19:37:41+00'
   template: drupal
   sha256: 28db466df232a6bd81fd4b231aa6237d862ea856619ad45d9cf49bcc33ebd2e7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Green/Jones/Eliatamby Masters of Madrid
+
+In a star-studded Top 4, the relatively inexperienced British team of Christoph Green, Ben Jones, and Charles Eliatamby defeated all comers and became champions of Grand Prix Madrid 2018!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

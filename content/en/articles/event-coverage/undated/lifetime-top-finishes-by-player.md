@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-02-28 01:30:18+00'
   template: drupal
   sha256: c0bc7031426659a2749aec0e4dbb9692afc421d3e9af9eeacbf1a944dec69aee
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Lifetime Top Finishes by Player
 

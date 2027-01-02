@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Knocinski's Modern Merfolk Maul Copenhagen
+
+The Little Mermaid stood tall at Grand Prix Copenhagen, as Poland's Przemek Knocinski took the trophy and title with one of two Merfolk decks to make the Top 8 in Modern, defeating Steve Hatto's Scapeshift in the finals.
+
 ## GRAND PRIX COPENHAGEN 2015
 
 TOP 8 COVERAGE
@@ -1266,5 +1269,3 @@ There's always a lot happening on the Friday of a Grand Prix weekend. My colleag
 [FACT SHEET](https://web.archive.org/web/20160507084158/http://magic.wizards.com/en/events/coverage/gpcop15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160507084158/http://magic.wizards.com/en/events/coverage/gpcop15/fact-sheet)
-
-show more articles

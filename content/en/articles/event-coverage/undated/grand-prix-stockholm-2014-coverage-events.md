@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX STOCKHOLM 2014
 
@@ -1437,5 +1436,3 @@ Yesterday, a lot of players competed in the Grand Prix Trials to earn two byes i
 [FACT SHEET](https://web.archive.org/web/20150906110040/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-10-25) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906110040/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-10-25)
-
-show more articles

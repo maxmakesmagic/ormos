@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-07 01:10:57+00'
   template: drupal
   sha256: 4f8dce4f6ceba534745f60b1c8b297b746c8c76412307369f139d8b517e1bb51
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Trouble is brewing on Ravnica. Followers of the demon Rakdos live for instant gratification and nonstop hedonism. The Simic are tinkering with a primordial creature that threatens the very existence of the great city. Lawmages of the Azorius enlist spectral help to deal with the situation. Which guild will you choose?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/f7/64/f764b5237db5145a3fd3a66d6ee7c01a240edb56ceeec32ffd049be4e3a08eaa.png)

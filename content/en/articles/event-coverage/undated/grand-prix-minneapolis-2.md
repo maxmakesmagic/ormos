@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-20 10:28:55+00'
   template: drupal
   sha256: eb133df899903cba1524d59489646ec9c39b9306bf0e68cef32046f7fa523b1c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Lantto is Back Online
+
+Magnus Makes a Comeback in Minnesota!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX MINNEAPOLIS IS #GPMINNEAPOLIS . JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPMINNEAPOLIS&src=typd")

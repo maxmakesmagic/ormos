@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-10 23:28:18+00'
   template: drupal
   sha256: 8e264383560680f77e30605879ccea44b0e65549ba051a2c3fde9778e6f8e878
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 **In the follow-up to *Kaladesh*, "It's Time to Take the Power Back" with *Aether Revolt*. Ingenuity will only get you so far when the revolt comes. Releasing January 20, 2017.**
 

@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 11
-- code: broad_content_selector
 ---
 ## Grand Prix Kuala Lumpur 2012
 

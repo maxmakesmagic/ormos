@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Kassis and Desist
+
+Eli Kassis's sixth Grand Prix Top 8 proved the charm, finally netting him a piece of hardware. He and his Jeskai Control took down Brad Nelson with his techy Boros Angels in the Finals.
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2020/gpnj18/final-standings)

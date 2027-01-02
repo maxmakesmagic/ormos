@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2016-06-28 04:54:20+00'
   template: drupal
   sha256: 603543b0a1113de317bbd78a217b2dfd0b2d7c0f1c1f45c6d304612b07bb542b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**June 24 - June 26 , 2016**\
+[Presented by TJ Collectibles](http://www.gppitt.com/)
+
+**Official hashtag:** [#gppitt](http://twitter.com/hashtag/gppitt?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Pittsburgh takes place **June 24-26, 2016**. The format for the main event is[**Standard Constructed**](https://web.archive.org/web/20160628045420/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

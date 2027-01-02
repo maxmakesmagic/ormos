@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-01-27 15:23:42+00'
   template: drupal
   sha256: f7b3bde5363f3fa61efa0d367620b8ec7b95125cb5350ca5762c585dff538118
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Aether Revolt* take place December 3-4, 2016 and December 10-11, 2016. The format for this round of RPTQs is Modern Constructed.
+
 ## Overview
 
 Bring your top strategies with you to a Regional Pro Tour Qualifier, and you may be one of the few to emerge from the event with an invitation and airfare to Pro Tour *Aether Revolt*!

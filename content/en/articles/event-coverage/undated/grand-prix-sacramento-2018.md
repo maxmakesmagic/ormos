@@ -42,8 +42,11 @@ render_recovery:
   labels:
   - See more
   occurrences: 1
-- code: broad_content_selector
 ---
+## Liu Leverages His Power In Sacramento
+
+With his White-Black deck, Richard Liu smashed all opponents in his way en route to become the Grand Prix Sacramento 2018 champion!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

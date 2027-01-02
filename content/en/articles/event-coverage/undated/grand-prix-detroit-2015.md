@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Nass, Wilson, and Pardee Destroy Detroit!
+
+Matt Nass, (11) Jacob Wilson, and Sam Pardee took down the Hall-of-Fame super-team in the finals to become the champions of Grand Prix Detroit!
+
 ## GRAND PRIX DETROIT 2015
 
 TOP 4 COVERAGE
@@ -796,5 +799,3 @@ Team Sealed. It's undoubtedly one of the most enjoyable ways to play Magic — a
 [FACT SHEET](https://web.archive.org/web/20170208184104/http://magic.wizards.com/en/events/coverage/gpdet15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170208184104/http://magic.wizards.com/en/events/coverage/gpdet15/fact-sheet)
-
-show more articles

@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-11-28 18:22:39+00'
   template: drupal
   sha256: 8a67d29e27dd49d674eee505ff8a965e7406732409b166d46cad2e34dfcaba05
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**July 1-3, 2016**\
+[Presented by Nerdz](http://www.gpsaopaulo2016.com/)
+
+**Official hashtag:** [#gpspaulo](https://twitter.com/hashtag/gpspaulo?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix São Paulo takes place **July 1-3, 2016**. The format for the main event is [**Team Sealed**](https://web.archive.org/web/20211128182239/http://magic.wizards.com/en/gameinfo/gameplay/formats/teamsealeddeck). The Grand Prix takes place at:

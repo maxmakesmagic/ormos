@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-07-02 23:22:39+00'
   template: drupal
   sha256: 5593837746ee7c934a064ce16ac81c1e7a239711256d5ac314e49adc3ff2d2a8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 The Magic Colony wins Pro Tour - Osaka! It may have been a laughable off-chance going into Day 2, but Ken Ho fought hard through Day 2, winning his last match to score a spot in the Top 8. In the finals he met man of destiny Olivier Ruel, whose last-place finish in the Magic Invitational meant he's due to win a Pro Tour this year. Ruel confirmed it by taking the first two games. But with his back against the wall, Ho smashed through to victory. What's more, he was carried there on the back of his most-mocked card: Tarnished Citadel. Congratulations to Ken Ho, Pro Tour - Osaka Champion!
 

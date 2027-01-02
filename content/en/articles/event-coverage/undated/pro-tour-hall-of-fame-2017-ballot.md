@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-01-22 23:13:37+00'
   template: drupal
   sha256: 7cc8832bfaf7ed7d1e969c7805805a5962f125a6207060b56c49f40b8de23ced
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The following players are eligible for the 2017 *Magic* Pro Tour Hall of Fame.
+
 ## 2017 Ballot
 
 *   Akira Asahara

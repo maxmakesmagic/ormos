@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2021-11-27 03:34:12+00'
   template: drupal
   sha256: 137485d0ad055b05ca1f5bb7ae97f7bf3794df7fdaa413b29fe0334564f91e02
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## São Paulo in High Spirits after Echeverria Victory
+
+Playing Mardu Pyromancer, Jose Echeverria defeated all comers, including Gold pro Sebastian Pozzo in the semifinals and Leonardo Giucci in the finals, to become champion of Grand Prix São Paulo 2018!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

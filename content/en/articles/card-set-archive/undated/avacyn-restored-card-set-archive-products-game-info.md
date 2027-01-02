@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-12 04:02:14+00'
   template: drupal
   sha256: f8ccdbb2bd90ef3aa11a63ede64c49a30f08fe4f5cfe01f70a1dd0337282989d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The archangel Avacyn has returned! Backed by a flight of angels overhead, humanity takes up arms to finally drive back Innistrad’s creatures of the night.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/89/10/8910c38208684a6fa9609b70b098cd95caceae0acf80e89eb45839987449c405.png)

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:47:58+00'
   template: drupal
   sha256: 6562a88809af04662ae860fc41d8254557b82c5b2aa3600e8e3ee4313bf4e9a0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The Phyrexians’ Dark Lord is poised to invade Dominaria. Only Planeswalker Urza stands in his way. Hack apart the weak links in your opponent's defense and edge out the competition by any means necessary. You are their nemesis.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/67/80/67806a7979bdc0b3eb8fffecf2bfcf73f95ab250656ddf9de05ba8b84252b1fd.png)

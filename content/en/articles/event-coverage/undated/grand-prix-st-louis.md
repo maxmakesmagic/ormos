@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-11-24 21:51:26+00'
   template: drupal
   sha256: 829410ace691ebbaae048500660d425f18c8fd07d401e74ca84674cc6caf22b6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>Grand Prix St. Louis Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/e6/3e/e63e6e9a5b41accabf9a724de04200ee6d39f62d838cdf53011e4434283e49a1.jpg"></td>&#10;		</tr></tbody></table>
 

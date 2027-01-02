@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-03 08:47:51+00'
   template: drupal
   sha256: 990911d49a2278f57a9acec3e0836b265316437ef6103ba60fc9441878bd8f33
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Invitations to the Regional Pro Tour Qualifiers for Pro Tour *Ravnica Allegiance* are awarded in the following manner:
 

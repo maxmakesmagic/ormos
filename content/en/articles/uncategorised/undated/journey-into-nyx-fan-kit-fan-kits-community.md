@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-28 18:36:21+00'
   template: drupal
   sha256: e2e91b6345822279c444ea34e64c1e2602adb412eca5f76c479232de98a01a44
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## FAN SITE KIT POLICY
 

@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-08-14 06:13:36+00'
   template: drupal
   sha256: 03b33fcd501599f4ed156fc914cfa7343bbb60b5d625469b701909a13fe8c6a4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour *Rivals of Ixalan* take place from July 15, 2017 until October 8, 2017 in stores worldwide. The format for these PPTQs can be either Modern Constructed or Sealed Deck. Check with your local store for more details.
+
 ## Overview
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour *Rivals of Ixalan* start July 15, 2017 and will run until October 8, 2017.

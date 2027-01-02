@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-05-01 18:47:42+00'
   template: drupal
   sha256: 217210b8f29b2f6e2f73091598a6af59086aa6a68b6e68a607541cf6db82b11b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## GRAND PRIX LIFETIME TOP 8s BY PLAYER
 

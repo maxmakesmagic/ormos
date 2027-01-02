@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:43:35+00'
   template: drupal
   sha256: 6514ea3453329932fac313d105ff38f087df4b0ce3641394b538888911bac6fb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The Magic 2010 Core Set was a game-changer: half classics from the past and half classics in the making. That's right—new content in a core set! This historic release also heralded the return of Lightning Bolt, a blast from the past sure to electrify your game.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/83/cd/83cd11f0038858ce2b5170acde3bf514692bfca695c2b0d01f8b6c1b62638810.png)

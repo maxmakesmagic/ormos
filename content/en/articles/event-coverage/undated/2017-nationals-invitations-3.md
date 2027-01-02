@@ -40,7 +40,6 @@ render_recovery:
   target: https://media.wizards.com/2017/data/wmcq_inv_17_MW_2017_10_13.html
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: broad_content_selector
 ---
 ## 2017 Nationals Invitation List
 

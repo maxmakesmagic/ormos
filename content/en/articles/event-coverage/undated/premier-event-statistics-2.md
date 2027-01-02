@@ -50,8 +50,7 @@ archive_source:
   captured_at: '2019-12-20 06:35:32+00'
   template: drupal
   sha256: 7107a1f2b3e5004e60bf2a8a8eda1da8a5cb8ea5d855c502a283a53680ea6577
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PREMIER EVENT STATISTICS
 

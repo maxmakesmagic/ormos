@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-01-28 02:02:35+00'
   template: drupal
   sha256: 4e0cbc165f03d7e471237c3921dad316f91ddb9441ff34d791ac2e0e8d212bea
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## 2016 CANDIDATE STATISTICS
+
+Take a dive into the statistics of the 2016 *Magic* Pro Tour Hall of Fame candidates.
+
 ## 2016 CANDIDATE STATS
 
 *Editor's Note: After the date of which this data was published, some formula errors were discovered in the POY Top 10, PTs Played, and Median columns that were leaving off some recent events. This formula has been fixed to allow for the latest Pro Tours in those numbers. In addition, Lukas Blohon's Top 8 number has been adjusted up to 1 to account for his Top 8 at Pro Tour Dark Ascension (previously it was listed as 0). Lukas Jaklovsky's Pro Tour Top 8 number has been adjusted from 2 to 1.*

@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-07 01:01:57+00'
   template: drupal
   sha256: 20da7d77a32564dc920d12ccd6d88f49e2066832050453400148c142eb4bf79b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/nahiri-planeswalker
   wayback_url: https://web.archive.org/web/20221201004836id_/https://magic.wizards.com/en/story/nahiri-planeswalker

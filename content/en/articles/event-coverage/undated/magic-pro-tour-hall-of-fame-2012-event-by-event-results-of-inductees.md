@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-28 03:48:16+00'
   template: drupal
   sha256: 482b007bf4c7cd36521d7286bde893d2e1de488fc873ce3ba58598d8bafb1fcc
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2012 HALL OF FAME EVENT BY EVENT RESULTS
 

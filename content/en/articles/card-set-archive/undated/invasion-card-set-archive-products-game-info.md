@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:03:04+00'
   template: drupal
   sha256: d3363f901c28f9be757ae1cc5499f5d8cff16cc8ea1b9bd1bb77aa83b40496ff
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+As the Phyrexians invade Dominaria, the strong fall, the swift perish, and the rich burn. It’s time to reach out across colors and consolidate power because there’s only one way to fight the Phyrexians: together. Fight the enemy. Join the coalition.
+
 ## INVASION PRODUCTS
 
 ![](https://i.ormos.uk/0e/25/0e2513d29da9cf510039c9b7bb3e23182fb2744339687d586adea371d4603a3e.png)

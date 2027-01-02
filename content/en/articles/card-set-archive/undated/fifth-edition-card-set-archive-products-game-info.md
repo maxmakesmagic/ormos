@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-09 21:18:42+00'
   template: drupal
   sha256: 8868df9a8edef0c7d83697682c22ae8613758a6f37f63e1ed3c6f67d2229cb4b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Released in March 1997, Fifth Edition was the largest version of a Magic: The Gathering basic set thus far. This white-bordered "basic" set featured 449 cards, including 132 rares, 132 uncommons, 165 commons, and 20 lands.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ff/94/ff94ae8a4a59a100213e93f52b1796ac96e204d080f421a590b407ba9b38edca.png)

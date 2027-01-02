@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-24 03:37:21+00'
   template: drupal
   sha256: a85b36f2dc343a4798e82eb1949bb4f71e3889c612ec3dbcdfb98cf14aca1777
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Preliminary Pro Tour Qualifiers (PPTQs) are the first step for new players on their path to the *Magic: The Gathering* Pro Tour. By winning a Preliminary PTQ, you will qualify for that season’s [Regional Pro Tour Qualifier (RPTQ)](https://web.archive.org/web/20160624033721/http://magic.wizards.com/en/protour/regionalqualifiers).
 

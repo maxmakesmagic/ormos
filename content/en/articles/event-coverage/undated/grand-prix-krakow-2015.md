@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Hayne Crowned Kraków's Control King
+
+Alexander Hayne shined brightest of the control mages in Kraków, rode his Esper Dragons all the way to the finals, and claimed the title of Grand Prix champion.
+
 ## Grand Prix Kraków 2015
 
 TOP 8 COVERAGE
@@ -1372,5 +1375,3 @@ As always, on the Friday before a Grand Prix there are last chance Grand Prix Tr
 [Fact Sheet](https://web.archive.org/web/20150906110557/http://magic.wizards.com/en/events/coverage/gpkra15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906110557/http://magic.wizards.com/en/events/coverage/gpkra15/fact-sheet)
-
-show more articles

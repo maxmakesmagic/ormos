@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## BERNI'S DEVOTION PAYS OFF IN PHOENIX
+
+Robert Berni's Devotion to black paid off at Grand Prix Phoenix, with his traditional Mono-Black Devotion strategy earning him the title and the top prize.
+
 ## GRAND PRIX PHOENIX 2014
 
 TOP 8 COVERAGE
@@ -1156,5 +1159,3 @@ Coming off Grand Prix Beijing, Mono-Black Devotion was among the most popular ar
 [by Mike Rosenberg](/en/articles/feature/2014/04-06-quick-hits-what-is-the-best-strategy-for-combating-black-devotion)
 
 No. 11 Ranked Player Alexander Hayne: "My personal favorite way is to cast big Sphinx's Revelations and out-draw them, using scry lands to keep your best cards on top of your library to...
-
-show more articles

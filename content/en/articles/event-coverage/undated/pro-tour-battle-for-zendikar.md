@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Takimura Triumphs
+
+Kazuyuki Takimura promised to one day Top 8 a Pro Tour to his fiancé. He’s done more than that this weekend, taking home the title of Pro Tour *Battle for Zendikar* champion along with $40,000, a trophy, and an invitation to the 2016 *Magic: The Gathering* World Championship!
+
 ## PRO TOUR BATTLE FOR ZENDIKAR
 
 SUNDAY COVERAGE
@@ -2162,5 +2165,3 @@ Mike is counting down the days until Pro Tour *Battle for Zendikar*, but there a
 [Fact Sheet](https://web.archive.org/web/20210503164140/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-09) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503164140/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-09)
-
-show more articles

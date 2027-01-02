@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-09-11 16:47:17+00'
   template: drupal
   sha256: b47493b9d0f1cb9fe4ea20a138aacfb6877170e415edb951c4ffcd6d974efac3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 *Magic Online* lets you play the *Magic: The Gathering* trading card game seven days a week from the comfort of your own home. Build your favorite decks and enjoy the fun of casual games or face the competition in *Magic Online* events held every day. *Magic Online* lets you play what you want, when you want.
 

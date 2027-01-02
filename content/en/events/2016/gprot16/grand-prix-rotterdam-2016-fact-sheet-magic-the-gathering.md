@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-04 20:59:33+00'
   template: drupal
   sha256: 45fc8d0768ac541bc9c0eaa3e767ebf76e02a4f3cbb131a9981af15b03b94f38
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**November 11-13, 2016**\
+Presented by [tournamentcenter.eu](http://www.gprotterdam.com)
+
+**Official hashtag:** [#gprdam](https://twitter.com/hashtag/gprdam?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Rotterdam takes place **November 11-13, 2016**. The format for the main event is **[Team Limited](https://web.archive.org/web/20211204205933/http://magic.wizards.com/node/265026)**. The Grand Prix takes place at:
@@ -184,5 +188,3 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 **Tournament Organizer:** [tournamentcenter.eu](http://tournamentcenter.eu/en)  
 **Email:** <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>​\
 **Phone:** (+32) 05-339-8883
-
- 

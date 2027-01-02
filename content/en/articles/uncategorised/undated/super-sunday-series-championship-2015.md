@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## SALVATTO STORMS WIZARDS
+
+Luis Salvatto stormed through three formats--including the Top 8 with his Red-White Midrange deck--to become the 2015 Super Sunday Series champion!
+
 ## 2015 SUPER SUNDAY SERIES CHAMPIONSHIP
 
 DAY 2 COVERAGE
@@ -1118,5 +1121,3 @@ The 2015 Super Sunday Series Championship features 44 players from 18 countries 
 [FACT SHEET](https://web.archive.org/web/20160602210807/http://magic.wizards.com/en/articles/archive/fact-sheet-2015-01-21) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160602210807/http://magic.wizards.com/en/articles/archive/fact-sheet-2015-01-21)
-
-show more articles

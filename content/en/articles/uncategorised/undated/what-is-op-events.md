@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-10 13:09:49+00'
   template: drupal
   sha256: 3e58e7cb6ddf4ac170e26b7995c593b8a65c013c4190c4b63dbc760a86c3841b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Organized Play is your door to the wider world of Magic. It brings together players of all skill levels to provide a fun, inclusive experience that creates communities, provides new challenges, and, lets you play Magic in an organized way. No matter what type of experience you’re looking for—from a casual atmosphere to intense competition—Organized Play provides it.
 

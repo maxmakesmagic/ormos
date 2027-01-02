@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-01 12:56:59+00'
   template: drupal
   sha256: 80b01f773653891db0e6de03854963fc75502c5d4a17a2b5740131aa8a51d227
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Once upon a time European Championships were regarded as the Norwegian Invitational. The first two titles were taken by Norwegian players and they now have a total of four out of six titles. Germany's David Brucker – last year – and The Netherlands' Noah Boeken tried to change that reputation but we all knew it wouldn't last long.
 

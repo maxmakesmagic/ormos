@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:34:54+00'
   template: drupal
   sha256: ea91b4201e52f10c94565c172d6650eb4d98c765443e23b8a41072fbec3bcc9e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2000 Grand Prix Kyoto Coverage</h2>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

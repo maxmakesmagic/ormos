@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-07-07 16:25:26+00'
   template: drupal
   sha256: 8ea93dc475e50347c39c369b665d236186e515a9f44b7457833b9ff78423c044
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**January 27-29, 2017**
+
+Official hashtag: [#gpsj](https://twitter.com/hashtag/gpsj?src=hash)
+
 ## OVERVIEW
 
 Grand Prix San Jose is presented by [ChannelFireball](http://www.channelfireball.com/) and takes place **January 27-29, 2016**. The format for the main event is *Kaladesh*/*Aether Revolt* [**Limited**](https://web.archive.org/web/20220707162526/http://magic.wizards.com/en/gameinfo/gameplay/formats/sealeddeck).

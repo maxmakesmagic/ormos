@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Clawson Claws Out a Victory in Indy!
+
+Brent Clawson started Day 2 7-2, but went on a tear all the way through the finals to take the trophy!
+
 ## GRAND PRIX INDIANAPOLIS 2015
 
 TOP 8 COVERAGE
@@ -1243,5 +1246,3 @@ It's no secret that the Standard metagame has been pretty well-defined so far. W
 [FACT SHEET](https://web.archive.org/web/20160511005207/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-29-1) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160511005207/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-29-1)
-
-show more articles

@@ -41,8 +41,7 @@ archive_source:
   captured_at: '2016-02-19 03:50:24+00'
   template: drupal
   sha256: 95c17838f44cb691b6cccafcf4a63376607028ba0e02e5ff8118ba1717f8905a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Event Date: 
 

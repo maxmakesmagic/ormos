@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Calcano Masters the Unseen at Grand Prix Atlantic City
+
+Christian Calcano defeated Alexander Hayne in a three-game finals to become champion of Grand Prix Atlantic City.
+
 ## GRAND PRIX ATLANTIC CITY 2015
 
 TOP 8 COVERAGE
@@ -1322,5 +1325,3 @@ Due to shipping issues with the Grand Prix video equipment, the live video cover
 [FACT SHEET](https://web.archive.org/web/20150916022413/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-05-06) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150916022413/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-05-06)
-
-show more articles

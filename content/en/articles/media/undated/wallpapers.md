@@ -58,25 +58,8 @@ render_recovery:
   labels:
   - Load more Wallpapers
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Complete List of Wallpapers
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-*   Alphabetical
-
-Artist
-
-*   ALL
-
-Set
-
-Title
 
 *   ### Slimefoot, the Stowaway
 

@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2015-02-09 07:42:25+00'
   template: drupal
   sha256: 90d13e79357875454ee1d0c7c91f0f7181ce26663c6fa6205285c8d187d9d2be
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PRO TOUR QUALIFIERS
 

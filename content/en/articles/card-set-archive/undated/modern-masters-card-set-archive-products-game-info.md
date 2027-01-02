@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-20 13:52:46+00'
   template: drupal
   sha256: c1d291a1564dd18fab82eda23e7404bdbcc773f2f032af33c8bf591fede33e28
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The Modern Masters set is a 229-card expansion that contains reprints of Modern-legal cards from Eighth Edition through Alara Reborn including some of Modern’s most popular cards such as Tarmogoyf, Cryptic Command, and Dark Confidant.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/a2/92/a292455ee868c7ce4ee8db46b93b68cf94c44c22df08cfd638b6dcde909d4e2e.png)

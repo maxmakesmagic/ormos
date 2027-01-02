@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-10-02 03:47:49+00'
   template: drupal
   sha256: 9f4bc261e01780fd4a37959e7338bd8031b5bd14bebd4e4c0c137c70f4aaa510
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](https://web.archive.org/web/20220116195825/https://magic.wizards.com/en/articles/archive/event-coverage/siron-sweeps-victory-2005-06-30)
 

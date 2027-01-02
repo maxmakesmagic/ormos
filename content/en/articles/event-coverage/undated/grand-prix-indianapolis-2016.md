@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Burton Lights Up Indy!
+
+Brandon Burton claimed his first Grand Prix trophy in style—as thunder raged outside in Indianapolis, he cast three Lightning Bolts to the face, defeating Rob Pisano 2-0.
+
 ## GRAND PRIX INDIANAPOLIS 2016
 
 TOP 8 COVERAGE
@@ -1188,5 +1191,3 @@ As is tradition, Friday was the last chance for players to earn two byes for the
 [Fact Sheet](https://web.archive.org/web/20170120025246/http://magic.wizards.com/en/events/coverage/gprim16/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170120025246/http://magic.wizards.com/en/events/coverage/gprim16/fact-sheet)
-
-show more articles

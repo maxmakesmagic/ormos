@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Tao’s Titanic Breakthrough
+
+Jiachen Tao piloted Team East West Bowl’s Blue-Red Eldrazi, the new titan of the Modern format, and smashed through multiple Hall of Famers and Pro Tour winners to become the Pro Tour *Oath of the Gatewatch* champion!
+
 ## Pro Tour Oath of the Gatewatch
 
 SUNDAY COVERAGE
@@ -1945,5 +1948,3 @@ Rich has all the info you need to prepare for the upcoming Pro Tour.
 [Fact Sheet](https://web.archive.org/web/20210502121141/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-01-12) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210502121141/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-01-12)
-
-show more articles

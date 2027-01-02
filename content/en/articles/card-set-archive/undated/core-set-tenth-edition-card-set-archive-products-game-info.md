@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:48:22+00'
   template: drupal
   sha256: c4f7ea04d3a16939140b475abb36ff35f6cfffe86883a00933900e8746652b86
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+This set is designed to be a foundation for building your own collection as well as a practical guide to the fundamentals of the game. Plus, it's the first Core Set since Beta to use all black-bordered cards.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/4b/a8/4ba8fb135fa8a39e54fdefe02efe106b1db3f660c0f66c66445b65600257a45e.png)

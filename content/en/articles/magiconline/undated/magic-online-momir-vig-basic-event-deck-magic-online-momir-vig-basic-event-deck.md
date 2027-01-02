@@ -43,8 +43,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: broad_content_selector
 ---
+Battle with fearsome creatures. No sorceries, instants, or other sneaky tricks—just brawn. Best of all, this brutal army consists of creatures collected from throughout Magic Online history—and you don’t even have to own the cards! Just discard a card and pay any amount of mana to get a copy of a randomly selected creature card with that converted mana cost. This is an online-only product for use with the Momir Basic variant.
+
 ## PRODUCT INFORMATION
 
 ![](http://magicload.wizards.com/sites/mtg/files/EN_GAMEINFO_PRODUCTS_SetIcon_T_VMA_140414_0.png)

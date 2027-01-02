@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-13 19:41:06+00'
   template: drupal
   sha256: 93f44f2d3d0a96f4c2daf4170bfd402e5e46321ab8a6d07e3cd1f3af3f4a9494
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## YOU ARE AMONG LEGENDS
 

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-29 02:52:10+00'
   template: drupal
   sha256: 12c4e6bd1dc321bb61af0cc72ec182d5676ba3b379172fa03c4c367cd9c496cc
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Perfect Strangers Make Perfect Finish
+
+Surprise teammates Tenjum, Sochůrek, and Ingram menace DC.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

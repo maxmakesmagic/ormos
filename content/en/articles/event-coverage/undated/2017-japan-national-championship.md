@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2017-09-10 07:39:26+00'
   template: drupal
   sha256: 7e7a708da361e3a14d8753c425917e53641dd00686d7534fdf40fe3749c8099e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Yukuhiro and Yasooka lead at Japan Nationals!
+
+Five 7-0 players lead the pack at Japan Nationals, namely Ken Yukuhiro, Shota Yasooka, Ryo Nakada, Takes Hattori, and Takeshi Miyawaki.
+
 ###### LIVE VIDEO COVERAGE
 
 Timeshifted video coverage of Japan Nationals is hosted on twitch.tv/magic and begins Saturday at 10 a.m. PT/1 p.m. ET/5 p.m. UTC.

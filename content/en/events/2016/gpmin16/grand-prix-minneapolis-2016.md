@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-09 13:13:34+00'
   template: drupal
   sha256: 5bb668b4a795fba9246932dc94b8ee4c67da774677270262bfdf40fa9ad4d9ff
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**May 27 - May 29 , 2016**\
+[Presented by Pastimes](http://www.mtggp.com)
+
+**Official hashtag:** [#gpminn](http://twitter.com/hashtag/gpminn?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Minneapolis takes place **May 27-29, 2016**. The format for the main event is[**Standard Constructed**](https://web.archive.org/web/20211209131334/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

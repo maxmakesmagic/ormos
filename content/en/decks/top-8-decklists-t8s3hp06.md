@@ -30,8 +30,7 @@ archive_source:
   captured_at: '2022-09-13 23:45:21+00'
   template: drupal
   sha256: 17c10ace4216a4b943dfe25b279daec766dbb7e4910d8b73614ce79d220e65a3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="larry_lis_scapeshift">
 <h2>Larry Li's Scapeshift</h2>

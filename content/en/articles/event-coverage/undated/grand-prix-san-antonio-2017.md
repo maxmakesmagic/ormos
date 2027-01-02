@@ -53,8 +53,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Orange, Jansen and Prost Stand Tall in San Antonio
+
+Greg Orange, Adam Jansen helped Andrejs Prost celebrate his birthday in style, taking down Peach Garden Oath to claim victory at Grand Prix San Antonio!
+
 ## GRAND PRIX SAN ANTONIO 2017
 
 TOP 8 COVERAGE
@@ -1270,5 +1273,3 @@ Team events are always a fan favorite. They don’t come around often, and they 
 [FACT SHEET](https://web.archive.org/web/20170726230800/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-30) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170726230800/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-03-30)
-
-show more articles

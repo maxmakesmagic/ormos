@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-12-01 12:50:14+00'
   template: drupal
   sha256: e1bb0a9d0c47e686c27f7f3497b2b411214e7285a76d1e03a900657f1474d876
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Dezani in Control in Brussels
+
+Playing Esper Control in Standard, Jérémy Dezani defeated all comers, including Guillaume Wafo-Tapa in a quarterfinal mirror match and Giordano Fagiolo in the finals, to become champion of GP Brussels 2018!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX BRUSSELS IS #GPBRUSSELS. JOIN THE CONVERSATION.](https://twitter.com/search?q=%23GPBrussels&src=typd "https://twitter.com/search?q=%23GPBrussels&src=typd")

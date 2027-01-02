@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Betesh Collects First Eldrazi Bounty!
+
+Ralph Betesh has scored a win for the world with Abzan Company, defeating Eldrazi to take the trophy in Detroit.
+
 ## GRAND PRIX DETROIT 2016
 
 TOP 8 COVERAGE
@@ -1177,5 +1180,3 @@ The first rumblings of the Eldrazi came with the release of Battle for Zendikar,
 [FACT SHEET](https://web.archive.org/web/20161127112245/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-02-17-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127112245/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-02-17-0)
-
-show more articles

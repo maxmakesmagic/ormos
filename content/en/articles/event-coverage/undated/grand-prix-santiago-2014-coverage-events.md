@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX SANTIAGO 2014
 
@@ -1325,5 +1324,3 @@ Yesterday was a national holiday here in Chile, meaning a lot of action at the G
 [FACT SHEET](https://web.archive.org/web/20150912153939/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-10-30) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150912153939/http://magic.wizards.com/en/articles/archive/fact-sheet-2014-10-30)
-
-show more articles

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Elsik's Insight Shines at Oklahoma City!
+
+Zac Elsik's unusual Lantern Control deck took command through the Top 8 of Grand Prix Oklahoma City.
+
 ## GRAND PRIX OKLAHOMA CITY 2015
 
 TOP 8 COVERAGE
@@ -1169,5 +1172,3 @@ Modern is one of Magic’s most diverse and interesting formats. Since its incep
 [FACT SHEET](https://web.archive.org/web/20160614094348/http://magic.wizards.com/en/events/coverage/gpokc15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160614094348/http://magic.wizards.com/en/events/coverage/gpokc15/fact-sheet)
-
-show more articles

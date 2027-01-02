@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-22 23:10:15+00'
   template: drupal
   sha256: dfcd1606a3453150f345ae01a42cd5a2cccdd5c6edf16dffd200850a04bb5437
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2010 BALLOT
 

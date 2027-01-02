@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-11-30 23:46:00+00'
   template: drupal
   sha256: 6054a22e3e2ddfdd5d4de93fdc5455e2df6cc881f57a1e1bbf2030dde5c34f9c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](https://web.archive.org/web/20211130234600/http://magic.wizards.com/en/node/860791)
 

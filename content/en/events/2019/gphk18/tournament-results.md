@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Xu Fei Sets Up His Victory in Hong Kong!
+
+Xu Fei, piloting Mono-Green Tron, summoned a game-winning Ulamog, the Ceaseless Hunger to clinch his first Grand Prix title in his first Grand Prix Top 8 with no byes!
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2019/gphk18/final-standings)

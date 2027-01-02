@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 01:09:37+00'
   template: drupal
   sha256: ba19e289a0c3402772c99cd34f4de5e31825d303b262d9acf00bd02790eb57b3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PRO TOUR HALL OF FAME 2014 BALLOT
 

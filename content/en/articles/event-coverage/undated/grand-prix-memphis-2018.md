@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-02-25 01:17:37+00'
   template: drupal
   sha256: 11170d078d63ab8dee23b2c357186736a13e2ca2daeee0d0cdb51b9d5b39a1c6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Grooving in Memphis!
+
+Not only is Memphis home to excellent historical attractions, hundreds of players gathered here for a weekend a Standard, a format vitalized by the addition of Rivals of Ixalan.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "")

@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-01-25 09:30:54+00'
   template: drupal
   sha256: a15a2ee49f4369eb701188c830e8ffc62bb48425f6835fea094db8ef4583b797
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="dmitriy_butakov__bogles">
 <h2>Dmitriy Butakov – Bogles</h2>

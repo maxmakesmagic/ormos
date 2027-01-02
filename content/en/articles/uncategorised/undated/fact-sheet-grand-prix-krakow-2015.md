@@ -34,9 +34,17 @@ archive_source:
   captured_at: '2016-06-04 03:28:27+00'
   template: drupal
   sha256: 35292f192dc81f6f10ad81fbbc7c8187d8f3390e020c85db53ec60082edb9e99
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+April 17-19, 2015
+
+[International Exhibition and Convention Centre EXPO Krakow](http://expokrakow.com/)\
+ul. Galicyjska 9\
+31-586 Kraków\
+POLAND
+
+**Official hashtag:** [#gpkrakow](https://twitter.com/hashtag/GPKrakow?f=realtime&src=hash)
+
 ## GENERAL INFORMATION
 
 After a 9-year hiatus, the Grand Prix circuit is returning to Kraków!

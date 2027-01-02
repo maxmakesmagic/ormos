@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-03-13 05:32:48+00'
   template: drupal
   sha256: 56b7f63bd52baaa261898a62411a68af7fa83fff74e3ebe38c6f0421bfab8599
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Earning Qualifier Points
 

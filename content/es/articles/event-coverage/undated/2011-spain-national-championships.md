@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## 2011 Spain National Championship
 
@@ -1385,5 +1384,3 @@ El resultado par del dado indica que Jonathan será quien inicie el juego. Tras 
 [by Jesús Bernabéu](/es/articles/event-coverage/2011/08-13-round-1-feature-match-raul-mestre-valakut-vs-eugeni-sanchez-cawblade)
 
 Para esta primera ronda hemos escogido un emparejamiento entre dos clásicos del Magic español. Raúl lleva cuatro años apartado del juego competitivo a gran escala debido al tiempo que...
-
-show more articles

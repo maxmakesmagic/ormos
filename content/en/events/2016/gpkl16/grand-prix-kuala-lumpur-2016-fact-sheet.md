@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-10-23 05:28:39+00'
   template: drupal
   sha256: 5759a601eb56366ef0cdf196a3089091908150af0f2006f11ee631d82294d033
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 21 - October 23 , 2016**\
+[Presented by ChainLinks](http://kl.cleventsgp.com)
+
+**Official hashtag:** [#gpkl](http://twitter.com/hashtag/gpkl?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Kuala Lumpur takes place **October 21-23, 2016**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20211023052839/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at: 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-05 18:55:49+00'
   template: drupal
   sha256: f834ff0d60b555f3b71c3fe8cd2e954d85094df79ac5028e5f2e2016eb47646b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2005/07-22-gifts-ungiven-keeps-on-giving)
 

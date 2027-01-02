@@ -67,7 +67,16 @@ sources:
   captured_at: '2005-05-06 15:10:24+00'
   capture_id: 1331671
   wayback_url: https://web.archive.org/web/20050506151024id_/http://www.wizards.com/default.asp?x=mtgcom/daily/af53&amp,,pt
-source_selection: Kept this article's selected capture and recorded the matching captures.
+- document_id: f7t5s8rq
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgcom/daily/af53,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/daily/af53,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-30 15:23:04+00'
+  capture_id: 3468383
+  wayback_url: https://web.archive.org/web/20051130152304id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/daily/af53,0
+  sha256: bc3344e1ac6065465c04c1771b66252bd303b73c95972cb58952c18975546506
+source_selection: Kept this article's selected capture and recorded the matching captures. The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: dn8866zj
   capture_id: 735259
@@ -205,3 +214,28 @@ I'm sure this news is shocking, but I hope most of you walk away from this artic
 ### Last Week's Poll:
 
 <table><thead><tr><th colspan="3">Do you like the new Invitational voting process better or worse than the old way?</th>&#10;		</tr></thead><tbody><tr><td>Don't care</td>&#10;			<td>3155</td>&#10;			<td>57.1%</td>&#10;		</tr><tr><td>Better</td>&#10;			<td>1787</td>&#10;			<td>32.3%</td>&#10;		</tr><tr><td>Worse</td>&#10;			<td>585</td>&#10;			<td>10.6%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>5527</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Chrome Mox](https://i.ormos.uk/ab/4a/ab4a197ed308d29f50db146674f50988343df6c4dbe61281a6bf2b8c53dc50ac.jpg)
+
+![Horobi, Death's Wail](https://i.ormos.uk/08/53/0853edd2cfcdc0e76364c9ba1a180763b5a972fb8230ce6511c5a4288996b08c.jpg)
+
+![Imi Statue](https://i.ormos.uk/f6/12/f6128f5640b9fa0d3c4d6fefa0c83e7862d2ed1d84564109ad2be2bffb25cc5f.jpg)
+
+![Night of Souls' Betrayal](https://i.ormos.uk/42/98/42982b5d7d907d287e6873d3488fed578477e55c92a9dafbeacf44e427b97981.jpg)
+
+![Samite Healer](https://i.ormos.uk/db/07/db075fd4028147e9f4b58ff3be3a45dbb4f97e3d786a33185b409dbff27ff895.jpg)
+
+![Samurai of the Pale Curtain](https://i.ormos.uk/34/0e/340ebf5d0e46a500cc9a184f2de5b530730d31e396f7c88f9a013659909b6605.jpg)
+
+![Skullclamp](https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg)
+
+![Unsummon](https://i.ormos.uk/ec/29/ec29bf0b70d22c8fe5d5b48c2f187808a2f68cfab1f97858822c4e89936122cd.jpg)
+
+</div>
+
+</details>

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Manchester Makes Six for Lévy
+
+Playing Green-White Tokens in Standard, Hall of Famer Raphaël Lévy defeated all comers, including fellow Frenchman Julien Henry and his Bant Company in the finals, to become champion of Grand Prix Manchester 2016: his sixth GP win!
+
 ## GRAND PRIX MANCHESTER 2016
 
 TOP 8 COVERAGE
@@ -1305,5 +1308,3 @@ As is tradition, Friday gave players their last chance to earn byes for today's 
 [FACT SHEET](https://web.archive.org/web/20161021084736/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-05-20) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161021084736/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-05-20)
-
-show more articles

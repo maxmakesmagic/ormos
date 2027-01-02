@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-12-01 11:46:38+00'
   template: drupal
   sha256: d7d1fabaffbfcdce9f7d80af84f303630fe262b766a2ab3dd1ce9887823f9147
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Joglar's Sun Turns Down the Heat in Orlando
+
+There were red decks, there were fog decks, but in the end it was Gabriel Joglar's UW Approach of the Second Sun deck that rose over all at GP Orlando.
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX ORLANDO IS #GPORLANDO. JOIN THE CONVERSATION.](https://twitter.com/search?q=%23GPOrlando&src=typd "https://twitter.com/search?q=%23GPOrlando&src=typd")

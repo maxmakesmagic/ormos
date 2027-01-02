@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2020-08-03 14:22:59+00'
   template: drupal
   sha256: 1492d40683f227f0ff1e38df9d014e30ed0f2c3713e528968c5724a93c23b6e0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Artturi Bjork is the new English National Champion, and takes home $4000. Michael Groves will have to be content with $2000; not a bad return for his weekend’s work. Those two, along with Chris Clapton, make up the English National Team for the World Championships in Berlin.
 

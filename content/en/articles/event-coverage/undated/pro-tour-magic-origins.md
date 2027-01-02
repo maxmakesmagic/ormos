@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Larsson's Spark Ignites in Vancouver
+
+Joel Larsson displayed some exquisite firecraft at Pro Tour *Magic Origins*, roasting all opponents that he came across to win $40,000, the trophy, and a seat in the 2015 *Magic: The Gathering* World Championship.
+
 ## PRO TOUR MAGIC ORIGINS
 
 SUNDAY COVERAGE
@@ -2093,5 +2096,3 @@ BDM brings in some friends to discuss new cards, the new Standard, and who could
 [Event Information](https://web.archive.org/web/20210501221855/https://magic.wizards.com/en/events/coverage/ptori/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210501221855/https://magic.wizards.com/en/events/coverage/ptori/fact-sheet)
-
-show more articles

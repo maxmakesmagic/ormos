@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-25 01:29:21+00'
   template: drupal
   sha256: 48414819bb93634b79eb10e33e232ecf867b9cd09cf3090bc778ccf59129fc05
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Invitations
 

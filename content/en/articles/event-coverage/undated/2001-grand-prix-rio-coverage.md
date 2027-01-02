@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:19:42+00'
   template: drupal
   sha256: 591dd3443f9e0560b55e0d316fee3bd900ae4477d9f7e7445021b728b0044bda
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td><img alt="" src="https://i.ormos.uk/9a/06/9a0650710d2e911a92270af63ae7d09db61d192f8431bc88f321f24425951435.jpg"></td>&#10;		</tr></tbody></table>
 

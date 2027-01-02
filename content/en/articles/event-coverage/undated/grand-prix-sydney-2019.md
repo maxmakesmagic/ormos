@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-11-27 14:33:31+00'
   template: drupal
   sha256: 17ba89f386a08f9d05961fe0d7abf11dfc313b32900e319fc141f9ca18b6c5c1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Puszet Victorious in Sydney
+
 [The hashtag for Grand Prix Sydney is #MTGSydney. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23MTGSydney&src=typd")
 
  

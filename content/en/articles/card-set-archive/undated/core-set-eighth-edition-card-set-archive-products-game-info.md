@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:37:45+00'
   template: drupal
   sha256: fbeb6e37e82e0618e0ea7bab5417b4e2d005b070a1af043397976c2c3843ba59
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+In celebration of the tenth anniversary of Magic, this set contained at least one new card never before printed in a Core Set from every Magic expansion to date—32 sets in all!\* It also introduced a new cardface design, allowing for larger art and more card text. \* With the sole exception of Unglued, for tournament play reasons.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/08/49/084975385572f6a69671e24472eddc08d516dfd408e1fc037e5e2b0737ada71b.png)

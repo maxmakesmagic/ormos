@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-02-06 00:44:08+00'
   template: drupal
   sha256: 2687e5bbd8eacb40be21edd46f0931dca78adac1d2cbe16824d59acf74a001c4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2022 Magic Online Premier Play Program
 

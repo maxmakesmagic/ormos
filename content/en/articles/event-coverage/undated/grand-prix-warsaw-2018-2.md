@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-04-19 18:15:03+00'
   template: drupal
   sha256: 79eba5d65a7217398a7b1920a1982d68c0c9a26e254935b1d5a77035e6c31d7f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [###### TWITTER
 

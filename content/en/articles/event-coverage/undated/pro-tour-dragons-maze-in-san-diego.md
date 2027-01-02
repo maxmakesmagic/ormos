@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-05-21 13:42:05+00'
   template: drupal
   sha256: d33a0bf8f418a1674ff26b2faf5c9daf7696f06dce23fcbdbdfc0108cb087b27
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Dragon's Maze in San Diego
 

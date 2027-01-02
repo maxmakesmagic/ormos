@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-01-27 17:28:45+00'
   template: drupal
   sha256: ae3713807aac266006780f90fd256b900e867819098bc2e9927dac1372ae79f8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="alex_lloyds_esper_approach_">
 <h2>Alex Lloyd's Esper Approach</h2>

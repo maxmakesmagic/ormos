@@ -60,9 +60,13 @@ archive_source:
   captured_at: '2022-01-22 08:18:40+00'
   template: drupal
   sha256: 0e2e229b04b2a6bf4002ab001d06614510e5c7501e6964c5ce682276122e25bb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**April 15-17, 2016**\
+[Presented by tournamentcenter.eu](http://magic.tournamentcenter.eu/)
+
+**Official hashtag:** [#gpbcn](https://twitter.com/hashtag/gpbcn?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Barcelona takes place **April 15-17, 2016**. The format for the main event is ***Shadows over Innistrad* Limited**. The Grand Prix takes place at:

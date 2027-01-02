@@ -42,24 +42,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive The Week That Was
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![Oath of Nissa](https://i.ormos.uk/4f/ba/4fba4f87427514f040823e33d81bd794a41645cef64c535a064641aa6de92519.jpg)](/en/articles/theweekthatwas/2016/01-01-oath-of-nissa) 
 

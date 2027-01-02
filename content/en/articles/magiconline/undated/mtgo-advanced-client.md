@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-10-04 00:00:24+00'
   template: drupal
   sha256: 3a714d0e21386d56f31367ef543770c568d59ce97864cd2dc732b43bd6ab0efb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Here are some advanced tips and tricks for *Magic Online* users.
 

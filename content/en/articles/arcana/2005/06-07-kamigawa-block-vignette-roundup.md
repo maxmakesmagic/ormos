@@ -77,7 +77,7 @@ render_recovery: []
 
 <div class="drop-cap">
 
-S*aviors of Kamigawa* is finally in stores -- so today we take a moment to look back. We [introduced](/en/articles/arcana/2004/04-08-announcement-the-kamigawa-block-2) Kamigawa as "a world that waged a brutal war against its own gods." Three sets and over a year later, we've seen twenty short stories set in the context of that struggle between Kamigawa's mortals and kami. 
+S*aviors of Kamigawa* is finally in stores -- so today we take a moment to look back. We [introduced](/en/articles/arcana/2004/04-08-announcement-the-kamigawa-block) Kamigawa as "a world that waged a brutal war against its own gods." Three sets and over a year later, we've seen twenty short stories set in the context of that struggle between Kamigawa's mortals and kami.
 
 </div>
 

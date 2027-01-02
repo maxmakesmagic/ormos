@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-08-18 07:53:36+00'
   template: drupal
   sha256: 5835dac214394edfb3b67849206a6a811fc5e63ee7ccc00b1549e4698d4fcba8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Campbell Wins. Scotland Wins. Magic Wins.
+
+A 2-0 victory over Poland's top pro Grzegorz Kowalski led to one of the most emotional triumphs ever, as Scotland's Gary Campbell claimed the title of champion of Grand Prix Birmingham 2018 (Legacy) after 25 years of playing *Magic*!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

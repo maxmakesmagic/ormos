@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 01:15:30+00'
   template: drupal
   sha256: ef969a5db0eb4c63f903d15ff67b0bcbc26e194413cfbaf80bb66eb9ca090c70
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2011 BALLOT
 

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:37:53+00'
   template: drupal
   sha256: 4a8106b34ebb8a6dd1f5f1fdc9e65917ba3513d09d328c27191f7dc8665e4fa4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Dominaria was all but frozen to death in the wake of the Brothers' War—until Planeswalker Freyalise cast her world-spell, lifting the ice and bringing spring to a winter world. But with great change comes great difficulty: floods, plagues, and a new army of undead.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/e6/76/e676437f3c2abf5bff745d7abb24dcd334471c050889229a2e12cbbe9efe1f2c.png)

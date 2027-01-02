@@ -33,7 +33,16 @@ sources:
   captured_at: '2005-12-04 18:17:42+00'
   capture_id: 2071838
   wayback_url: https://web.archive.org/web/20051204181742id_/http://www.wizards.com/default.asp?x=mtgevent/gpseat05/pair13,,ja,0
-source_selection: The catalog's primary source rendered.
+- document_id: btw95qfv
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/gpseat05/pair13,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/gpseat05/pair13,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-23 12:41:51+00'
+  capture_id: 3468637
+  wayback_url: https://web.archive.org/web/20051123124151id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/gpseat05/pair13,0
+  sha256: f0eff2c823c30efd32660e7aff3fca8fd0881182c8f45e545dcccbda5989cc97
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: jnnxnfxv
   capture_id: 2071838

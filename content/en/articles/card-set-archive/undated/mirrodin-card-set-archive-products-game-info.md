@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:48:03+00'
   template: drupal
   sha256: 473c08e05e8620c22cfdf4655249b8900e05b99066aca91c68df3b50cf486f0c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+In a distant corner of the Multiverse lies Mirrodin, a plane made entirely of metal. Discover a new Magic story with new characters and new Equipment cards, all set in an artifact-rich environment.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/c2/6f/c26f29b96cf15bac6b2e026fc08ce86627017b2fb9a217553685dcba8dc4e599.png)
@@ -85,7 +86,7 @@ This 306-card, black-bordered set introduces several new mechanics to **Magic** 
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Chinese Traditional, Spanish
 
-[FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) (or download as [DOC](https://media.ormos.uk/2b/84/2b84069ce74c9910f626515544d9ff41c69350dc9f78d6644ed6265b50e327c8.rtf))
+[FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions) (or download as [DOC](https://media.ormos.uk/2b/84/2b84069ce74c9910f626515544d9ff41c69350dc9f78d6644ed6265b50e327c8.rtf))
 
 **Game Design:** Mark Rosewater (lead), Tyler Bielman, Mike Elliott, Bill Rose, and Brian Tinsman
 

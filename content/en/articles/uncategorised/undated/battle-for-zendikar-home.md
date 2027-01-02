@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-07-09 21:33:19+00'
   template: drupal
   sha256: 926b91f123ddb9c729897e7ab01c2cfdbe0ba4c9c7ad95fb2aa897d6cc95515b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## The Battle Begins Here
+
+The new *Battle for Zendikar* update is now available for PC via Steam, iPad, iPhone, and Xbox One!
+
 ## Battle for Zendikar Trailer
 
 Return to the wild plane of Zendikar, where the monstrous Eldrazi threaten the entire world with destruction. Watch the trailer below!

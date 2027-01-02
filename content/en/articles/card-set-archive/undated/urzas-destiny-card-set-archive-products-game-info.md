@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:10:08+00'
   template: drupal
   sha256: 751738baffd083b8438f2c224ac1430dd6561393a813ba29c0ad67a12c70a6db
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The ancient Planeswalker Urza continues to wage war across Dominaria. Will he achieve his ultimate goal, ending the Phyrexian’s reign of terror forever? Urza’s final conflict is here. What will be his—and Dominaria’s—destiny? That’s up to you …
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/d7/0c/d70c1de40347948de8ab6bc2bae4fb70a0bc285361860faff0b1fedb49b35add.png)

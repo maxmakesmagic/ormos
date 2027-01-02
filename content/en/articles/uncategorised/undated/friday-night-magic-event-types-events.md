@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-12 08:01:43+00'
   template: drupal
   sha256: 2f6333058f9bea394d0adf62fa58971f7d045900011975b4e9126757d00e3f0f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Your local Magic hangout
 

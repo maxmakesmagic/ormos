@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-09-30 03:50:06+00'
   template: drupal
   sha256: 7927a9b4c593ccb871d439e5c716ce45419fceef8c1d410d523e3a0560dac54e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**May 27 - 29, 2016**\
+[Presented by Mind Sports Academy](https://www.mindsportsacademy.com/)
+
+**Official hashtag:** [#gpman](http://twitter.com/hashtag/gpman?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Manchester takes place **May 27 - 29, 2016**. The format for the main event is [Standard Constructed](https://web.archive.org/web/20220930035006/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

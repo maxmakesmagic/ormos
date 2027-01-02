@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## DEZANI PROCLAIMS ALLEZ LES BLEUS AT PRO TOUR!
+
+October 11-13, 2013
+
 ## Pro Tour Theros 2013
 
 Top 8 Coverage
@@ -1608,5 +1611,3 @@ or an excellent Pro Tour, you will need the following ingredients:     Of cour
 [by Brian David-Marshall](/en/articles/theweekthatwas/2013/10-04-pro-tour-theros-coverage-roundtable)
 
 Pro Tour Theros is on the horizon and I caught up with some members of the coverage team to see which players they were expecting big things from, which cards from the new set will be shuffled to...
-
-show more articles

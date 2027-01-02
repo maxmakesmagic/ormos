@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-20 13:53:32+00'
   template: drupal
   sha256: cfa5d98393e427e4eb8e14c7b9c94a4768a94241d07557465ca301b6f83cebdd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+First sold on September 22, 2008, this Magic Online-exclusive set is entirely composed of cards printed in previous Magic: The Gathering sets. It features many of the most popular cards from Magic past, each appearing with its original artwork and original-style card frames.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/0c/5e/0c5ef5b09fb1f88f56fc175e69b5170f3750aae14e659335fc218255ff7df445.png)

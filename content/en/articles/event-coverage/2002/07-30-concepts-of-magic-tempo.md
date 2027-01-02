@@ -32,7 +32,16 @@ sources:
   captured_at: '2005-11-15 15:00:47+00'
   capture_id: 2396050
   wayback_url: https://web.archive.org/web/20051115150047id_/http://www.wizards.com/default.asp?x=sideboard/strategy/20020730a,,ja
-source_selection: The catalog's primary source rendered.
+- document_id: 5sazqtem
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/strategy/20020730a,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/strategy/20020730a,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-29 07:39:18+00'
+  capture_id: 3469034
+  wayback_url: https://web.archive.org/web/20051129073918id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/strategy/20020730a,0
+  sha256: 37cb5b48786b03c0fdfbbe9b4864eb2e7c938d5909b9994ee149d2c9e84e3473
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: dd2dvwdv
   capture_id: 2396050
@@ -250,3 +259,42 @@ In order to wait with the Torturer, we have to have a strong suspicion that our 
 You can also email me any comments/criticism to <a href="mailto:" data-archived-email="johnson3@andrew.cmu.edu">johnson3@andrew.cmu.edu</a>. From now on, I will be answering forum questions in the forum, though I will respond to all reasonable email.
 
 It is a further goal of mine to try and analyze specific drafts and games in my writings. If you have a well-annotated game or draft you want to send in for discussion, I may be able to discuss it in a future column. All games and drafts should come with as much detail as possible, since the more detail, the easier it is for me to use and the more likely I am to use it.
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Cabal Pit](https://i.ormos.uk/06/b0/06b04b13769a7bfd2cea7773aee871238a06927ad792849883690f082dc9c9ed.jpg)
+
+![Cephalid Looter](https://i.ormos.uk/c9/9d/c99d921a561ce26f77ab3ecabba6f41845679de6f475227a3e4d20882d195dd1.jpg)
+
+![Circular Logic](https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg)
+
+![Floating Shield](https://i.ormos.uk/65/3a/653af4da69761b6feff13a806d15fcd82e7e12074b1fec59734f329a856b40e8.jpg)
+
+![Giant Growth](https://i.ormos.uk/f0/3c/f03c619f437ad73cbffb8c5f6d41625364b73399364fd4866a2e4f0cf086551c.jpg)
+
+![Gray Ogre](https://i.ormos.uk/15/56/1556335afab57cc0b35feea3d7c3441fe5965e8e2131c000178efc149d058ad2.jpg)
+
+![Mad Dog](https://i.ormos.uk/82/23/82238bd213881c7cd724f8e7e65f51cc4e8daffa2f02898ad8f2b4a97300aa45.jpg)
+
+![Mystic Familiar](https://i.ormos.uk/37/c7/37c72bb8407cf7b7651b084188984da550c64cbbf0aec225d7e2122def7117af.jpg)
+
+![Mystic Visionary](https://i.ormos.uk/c3/ef/c3ef88472ef6e10f5e706930f79cb8d9cb84a439a4bd55e91e55760106a7d8e3.jpg)
+
+![Phantom Whelp](https://i.ormos.uk/12/fa/12fa17e3af75e948af132881cc7657cc66fee0092a626608686011e8d4124f10.jpg)
+
+![Roar of the Wurm](https://i.ormos.uk/ef/3a/ef3aacde0c53dc2658bceb93cdb3b8742c6761fa3c2997859c71bf0927ede392.jpg)
+
+![Seton's Scout](https://i.ormos.uk/85/2d/852dcf31cc3f8774eecf73fd95bdcad437ef672dd96c4701d11400e8a62066df.jpg)
+
+![Teroh's Faithful](https://i.ormos.uk/a3/de/a3de1ace11194adbaa59ba53ee38b71b2b59154e4f09bfb18fcbfbf7a50eb517.jpg)
+
+![Waste Away](https://i.ormos.uk/2b/27/2b2733a4e05c833464f3e40bf3c5dd6b354ace6cca63767835d67af2278dd7c6.jpg)
+
+![Wild Mongrel](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)
+
+</div>
+
+</details>

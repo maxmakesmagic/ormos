@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## London's Own Anteri Takes Third Trophy
+
+Playing on home turf, Fabrizio Anteri defeated Matteo Moure in an all-Abzan finals to become champion of Grand Prix London 2015, claiming his third title in his sixth Top 8.
+
 ## GRAND PRIX LONDON 2015
 
 TOP 8 COVERAGE
@@ -1206,5 +1209,3 @@ While the main action may only start on Saturday, there definitely is quite a bi
 [Fact Sheet](https://web.archive.org/web/20210503142918/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-08-12) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503142918/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-08-12)
-
-show more articles

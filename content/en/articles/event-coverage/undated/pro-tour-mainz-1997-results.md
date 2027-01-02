@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-04-29 16:34:01+00'
   template: drupal
   sha256: 3d7aecf03f8770f70cfddef140ab71cdb3667eace1abb3e5808839b56d13d187
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ### Blitzkrieg
 

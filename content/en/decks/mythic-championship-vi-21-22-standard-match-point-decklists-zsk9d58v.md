@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2020-01-09 16:12:11+00'
   template: drupal
   sha256: 35af8ca57fb3ea2e216ef0c05db90c354730ee093ee355f2eadf4f100669ddbd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="andreychikov_denis_-_temur_reclamation">
 <h2>Andreychikov, Denis - Temur Reclamation</h2>

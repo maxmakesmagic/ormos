@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-07 01:23:21+00'
   template: drupal
   sha256: 08abed5db562c01b691b601bf80602f4540b6e96792f12a261af54a2b26a3938
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Join Gerrard and the heroes of the flying ship, Weatherlight, on their perilous journey deep into Volrath's stronghold. Explore the stormy plane of Rath and track down lost comrades on a quest to reunite the ultimate weapon and save all of Dominaria.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/74/06/7406bdaa91c79ea7afa796632709a8b136991ad7f8ebff50dd7e2a7a4cbba23f.png)

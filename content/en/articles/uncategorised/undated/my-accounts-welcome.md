@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-19 21:51:45+00'
   template: drupal
   sha256: 5b9e40bde5a73a0c96ab8bc784745980b212302b1123fd5baf1d289a03a5e795
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## WELCOME! WHAT WOULD YOU LIKE TO DO?
 

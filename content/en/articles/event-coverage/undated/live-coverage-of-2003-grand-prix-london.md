@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-05 20:26:00+00'
   template: drupal
   sha256: fbc4e2029bc39db063aee54ccb3275edfea8215aa02c54df6704ddaf7e493629
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Diego Ostrovich is the Champion of Grand Prix London 2003!
 

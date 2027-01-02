@@ -42,8 +42,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Bernat Beats All Challengers in Vegas
+
+More than 2,000 players turned out to battle in *Dominaria* Limited; and Bernat beat them all.
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/articles/event-coverage/2018/06-18-limited-final-standings)

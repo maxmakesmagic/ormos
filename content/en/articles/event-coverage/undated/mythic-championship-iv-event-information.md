@@ -63,9 +63,10 @@ archive_source:
   captured_at: '2021-09-26 02:31:45+00'
   template: drupal
   sha256: 568908e3aace5dc8071587c907cb488d05d732ca1aae89349874e63e3759be68
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Three days, $500,000 in prize money, and a whole lot of Modern and *Modern Horizons* Booster Draft are what you'll get from Mythic Championship IV, part of MagicFest+ Barcelona!
+
 ## Overview
 
 **Date:** July 26-28, 2019  

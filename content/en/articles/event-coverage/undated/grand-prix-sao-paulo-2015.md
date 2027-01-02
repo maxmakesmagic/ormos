@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## PAULO VITOR, DRAGONLORD OF SÃO PAULO
+
+Paulo Vitor Damo Da Rosa, in his 17th Grand Prix Top 8, took his trusty Esper Dragons deck to victory in São Paulo, defeating Maximiliano Sanchez's Red/Green Dragons in the finals.
+
 ## GRAND PRIX SÃO PAULO 2015
 
 TOP 8 COVERAGE
@@ -1432,5 +1435,3 @@ One of the best parts of the Grand Prix circuit is that it brings us to beautifu
 [FACT SHEET](https://web.archive.org/web/20150906060105/http://magic.wizards.com/en//events/coverage/gpsao15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906060105/http://magic.wizards.com/en//events/coverage/gpsao15/fact-sheet)
-
-show more articles

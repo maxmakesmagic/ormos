@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-01-23 16:04:33+00'
   template: drupal
   sha256: e5a5f39344f839caae81f2219f96d70f0d0fe0b986bd5c604883b98217fcbdfb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="martin_juzas_red-white_dinosaurs_-_gp_providence_finals">
 <h2>Martin Juza's Red-White Dinosaurs - GP Providence Finals</h2>

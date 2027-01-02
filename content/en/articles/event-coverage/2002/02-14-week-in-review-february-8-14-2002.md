@@ -32,7 +32,16 @@ sources:
   captured_at: '2005-12-08 10:35:34+00'
   capture_id: 2407400
   wayback_url: https://web.archive.org/web/20051208103534id_/http://www.wizards.com/default.asp?x=sideboard/wir/20020214,,it
-source_selection: The catalog's primary source rendered.
+- document_id: 2g4mt4d1
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/wir/20020214,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/wir/20020214,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-29 02:25:23+00'
+  capture_id: 3469070
+  wayback_url: https://web.archive.org/web/20051129022523id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/wir/20020214,0
+  sha256: 868e64b87213879baf4190e1e0fe04260008d4a54c88c199f75a72a5d55cfa1e
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: dsv5dkek
   capture_id: 2407400
@@ -213,3 +222,34 @@ Wolfgang Eder was playing against Kai Budde at Grand Prix-Heidelberg. Things loo
 After deliberating the board for a few momente, Eder chose to block one of Budde's creatures instead. Not only did he choose to block with Halberdier, letting Budde trample all but one point of damage through, but he blocked... a Rabid Elephant! An Elephant got +2/+2, letting Budde deal 16 points of damage to Eder instead - just enough to win the game he was surely going to lose otherwise.
 
 Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Blazing Salvo](https://i.ormos.uk/3a/dc/3adcc5ca9411ce5856c803ec44c27e6281c173e3558acf87888cdd8f8bef1e1a.jpg)
+
+![Deep Analysis](https://i.ormos.uk/6e/1d/6e1d19348ebe40ecd5fa7e14437698768b0e57c9e38090136aaf5bb5cccef5b0.jpg)
+
+![Halberdier](https://i.ormos.uk/28/57/28574056843645e508d44d7476206557892e21a493b8cf8c87b42ed8b4cdae2d.jpg)
+
+![Masticore](https://i.ormos.uk/7f/77/7f77abf05ce387be61540f1b13eb3afaaf4a9bff1d6b5bf2ae1dcef10e30f805.jpg)
+
+![Mind Swords](https://i.ormos.uk/e4/13/e413ed4fbf2a749744e78d70ea24cc1edf1addeb5aa8423ae1bb06a4fd2ee782.jpg)
+
+![Overrun](https://i.ormos.uk/0f/03/0f031a16236e426a0317ff09e228444d9854cf06ba9538e81c684fcc4eefd38b.jpg)
+
+![Rabid Elephant](https://i.ormos.uk/79/ab/79aba4e5352dc0160c0e5ad19ba1b78d9c2fd8037e0e8370521e3fa9c59edb07.jpg)
+
+![Radiate](https://i.ormos.uk/7d/49/7d49759ba80738be45cea4113d5136771a424a1ade137310b2bb47507cb0b782.jpg)
+
+![Roar of the Wurm](https://i.ormos.uk/ef/3a/ef3aacde0c53dc2658bceb93cdb3b8742c6761fa3c2997859c71bf0927ede392.jpg)
+
+![Second Thoughts](https://i.ormos.uk/b4/9c/b49c86595654840dbb5ceb7e84d15a78f8afe76d41a62f0ae0ca827c79007506.jpg)
+
+![Unmask](https://i.ormos.uk/c7/37/c7372c53a3011b6417106d5db0c6dc42750fceae731288ca8bb55dc09485b567.jpg)
+
+</div>
+
+</details>

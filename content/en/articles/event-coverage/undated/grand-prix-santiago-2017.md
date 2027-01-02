@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Sasso wins GP Santiago!
+
+Mauro Sasso took the trophy at Grand Prix Santiago, defeating Grzegorz Kowalski in a Temur Aetherworks Marvel mirror match in the finals!
+
 ## Grand Prix Santiago 2017
 
 Day 2 Coverage
@@ -919,5 +922,3 @@ Yesterday, Grand Prix Santiago competitors had one last chance to earn two byes 
 [FACT SHEET](https://web.archive.org/web/20170905062508/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-18) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170905062508/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-18)
-
-show more articles

@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-07-02 09:49:59+00'
   template: drupal
   sha256: 46b37f7682d080a67c132b39e4d8cf893ef36338d0ff3a9db374e87cd15b9337
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Rankko Bongo Wheshiwheshi are the champions of Grand Prix Amsterdam!
 

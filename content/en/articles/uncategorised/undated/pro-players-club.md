@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-17 07:58:52+00'
   template: drupal
   sha256: 8bc9d0145ac23a14f83a28a22ba31d5e50d400fc5fd5959db5775c2514263d37
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PRO TOUR PLAYERS CLUBGUIDELINES AND PROCEDURES
 

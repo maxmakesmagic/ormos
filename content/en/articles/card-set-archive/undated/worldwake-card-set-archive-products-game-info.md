@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:54:12+00'
   template: drupal
   sha256: 2662a57c010995445adcfdecb83ce62cac3cdd61a1aad38786ab7b073d8aa0de
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Ancient forces are awakening, causing this dangerous world to become even more perilous. This second set in the Zendikar block features the new game mechanic Multikicker, introduces a new version of the Planeswalker Jace Beleren, and expands on the Allies, Landfall, Traps, and Quests mechanics.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ac/2d/ac2d711cc84841b4ac4309cd04420c83e445aae094540a3e558dc59694570d7c.png)

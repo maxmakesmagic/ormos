@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-25 20:26:43+00'
   template: drupal
   sha256: 1a0e52b2e195191d9de9b82f935dd9038d0fc1f7022bfadac99603fd4d6a387f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Mikael Polgary blitzed his way thorough the top 8 field with his amazing red green beats deck, sporting 4 Timberwatch Elves he failed to drop a game during the 3 matches he played. Terry Soh and his Akroma tried hard in the final to take the championship away from him but it was not to be.
 

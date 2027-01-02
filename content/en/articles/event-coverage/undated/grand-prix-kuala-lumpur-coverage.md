@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-11-24 20:14:05+00'
   template: drupal
   sha256: 4509d86b2c5083d9041b9f18b97aaff042738cf444ac16d4c1468152c5c48964
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 The Singaporeans stormed the Top 8, taking fully half the slots. The draft was chaotic, and only Alex Shvartsman seemed satisfied with his deck. That, plus his three other Grand Prix wins put him as the heavy favorite. With his elimination it was anyone's ballgame. Stepping up to claim his right was Ding Yuan Akuma Leong, whose lightning fast red-black deck sawed through control decks like nothing. He met Chang Chua, Shvartsman's destroyer in the finals, and though it went to three games, the outcome was never in doubt. Congratulations to Ding Yuen Akuma Leong, Grand Prix - Kuala Lumpur Champion!
 

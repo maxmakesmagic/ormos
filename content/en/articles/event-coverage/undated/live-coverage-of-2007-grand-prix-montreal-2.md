@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 15
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/fb/1e/fb1ea453571f6ce3c589fe396620c49f9cd87edc0587a97efd15016cd1071a8a.jpg)
 

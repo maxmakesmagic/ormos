@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Newcomer Daniel Scheid Triumphs with Old-School Monsters in LA
+
+Local player Daniel Scheid and his Red-Green Monsters trounced tons of clans, then Mono-Red in the finals on the way to a smashing victory at Grand Prix Los Angeles.
+
 ## GRAND PRIX LOS ANGELES 2014
 
 TOP 8 COVERAGE
@@ -1534,5 +1537,3 @@ So it's Friday, and you haven't yet earned your byes for the Grand Prix on Satur
 [FACT SHEET](https://web.archive.org/web/20220928004432/https://magic.wizards.com/en/articles/archive/fact-sheet-2014-10-20) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220928004432/https://magic.wizards.com/en/articles/archive/fact-sheet-2014-10-20)
-
-show more articles

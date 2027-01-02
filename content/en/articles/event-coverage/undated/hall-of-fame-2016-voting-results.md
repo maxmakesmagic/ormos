@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-10-28 19:11:33+00'
   template: drupal
   sha256: 392c2c8978c9d00a95b947cf09e188f6bdee97e93675be0232552e262649fce3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## VOTING RESULTS
 

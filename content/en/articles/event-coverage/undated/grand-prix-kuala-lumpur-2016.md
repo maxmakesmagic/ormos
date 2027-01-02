@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Matsumoto Zooms Past Kuala Lumpur
+
+Matsumoto made the Top 8 a month ago at Grand Prix Kyoto and followed that up with a win here at Kuala Lumpur with Mardu Vehicles!
+
 ## GRAND PRIX KUALA LUMPUR 2016
 
 Top 8 Coverage
@@ -1118,5 +1121,3 @@ The week after the Pro Tour is usually rather exciting, especially with the Stan
 [FACT SHEET](https://web.archive.org/web/20220625221513/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-13-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220625221513/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-13-0)
-
-show more articles

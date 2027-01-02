@@ -45,8 +45,7 @@ archive_source:
   captured_at: '2022-01-18 13:21:59+00'
   template: drupal
   sha256: 639719e2df3d65eb1fdca9485bcfa5c273e26e460c77757fdebc628f8a6ef344
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/06/a7/06a776874263f40e547274abdb9df5d7c81a6877a1c39f11f005a0b36f3cc9a4.jpg)*Dissension* made its Standard debut format on May 20 at U.S. and Canada Regionals. How did the new cards impact the format? Let the decklists from Regionals be your guide as you explore the new Standard environment.
 

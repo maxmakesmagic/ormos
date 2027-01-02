@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:54:11+00'
   template: drupal
   sha256: a0aebe6a4bd666ae62eba442b82044f0e6d663939a2f7eca0b49d5e8f77598db
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Pro Tour Tokyo Coverage
 

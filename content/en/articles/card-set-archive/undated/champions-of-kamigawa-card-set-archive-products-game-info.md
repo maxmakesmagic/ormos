@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-17 02:17:01+00'
   template: drupal
   sha256: dc4c873d77c18151c58cc0a6d873dc2d3f74e44a618c4dc2e7503867daf05285
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Clouds of bizarre creatures attack samurai in their sleep. Goblins flee from angry ice spirits. At the Minamo School, students of wizardry fight nonstop to stem a flow of materializing beings. Kamigawa is at war—humans against spirits.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/fc/61/fc6137345e1cf8b4daafc9757cc14ecdbf93f888b166d4aa1310c89446322a6a.png)

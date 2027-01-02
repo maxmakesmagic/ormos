@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-12-01 07:45:01+00'
   capture_id: 1353979
   wayback_url: https://web.archive.org/web/20051201074501id_/http://www.wizards.com/default.asp?x=mtgevent/ennat04/res3&amp;tablesort=5
-source_selection: The catalog's primary source rendered.
+- document_id: 2n6c3v0c
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/ennat04/res3,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/ennat04/res3,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-04 17:31:32+00'
+  capture_id: 3468598
+  wayback_url: https://web.archive.org/web/20051204173132id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/ennat04/res3,0
+  sha256: 83310796a0ebafd68f8e96322b34bab61808aee965b73a93435f79f0cd7b517e
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 0c06wqmj
   capture_id: 1008685

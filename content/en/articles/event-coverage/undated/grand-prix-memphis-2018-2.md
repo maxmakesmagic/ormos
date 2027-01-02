@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-08-15 18:32:42+00'
   template: drupal
   sha256: 98edfe68d12407079d5b56fc968091a3bb36ed3fa7c904f6d447b2a35b5c0c34
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Schroeder Planeswalking in Memphis
+
+Tyler Schroeder planeswalked to victory in Memphis with Red-Green Monsters!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

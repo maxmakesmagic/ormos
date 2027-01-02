@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-26 03:50:09+00'
   template: drupal
   sha256: 44331315d591f06f00a4796a0634d74907e39ecf829e2006b507729a504f5900
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## MASTERS TOP 8 BY EVENT
 

@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-08-19 20:58:29+00'
   template: drupal
   sha256: 98683252790430e72c9150cf42f3dc98e7f79e49ba3b5084ed03df651e44cb37
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+2018 Nationals take place June 30-31, July 21-22, August 11-12, August 18-19, and September 8-9 in 74 countries. Make it to the finals of Nationals and earn a spot on your country’s team in the 2018 World *Magic* Cup!
+
 ## Overview
 
 Your path to the global *Magic* stage—and your chance to play alongside your fellow countrymen for fame, fortune, and national pride—starts here with the 2018 Nationals!

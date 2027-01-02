@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-07-07 15:55:11+00'
   template: drupal
   sha256: 0b4ac00730ba5a6ecc14fd13977f66b0b9eebb67d2d961dbc7ef043e422439de
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2006/06-12-kajiharu80-puts-the-char-in-charleston)
 

@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-23 03:08:24+00'
   template: drupal
   sha256: a466b1e857a016ad58bcf9003120f19932fba5d6da5b8914df6080cd3d3c5722
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## GRAND PRIX MEXICO CITY 2017
+
+**Official hashtag:** [#gpmex](http://twitter.com/hashtag/gpmex?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Mexico City is presented by ChannelFireball and takes place April 7-9, 2017. The format for the main event is **[Team Limited](https://web.archive.org/web/20221023030824/http://magic.wizards.com/en/game-info/gameplay/formats/team-sealed-deck)**.

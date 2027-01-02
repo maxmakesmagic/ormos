@@ -52,9 +52,13 @@ archive_source:
   captured_at: '2022-01-18 22:21:44+00'
   template: drupal
   sha256: d912fcdcdb5f4cd6ed463094d56554563899cec5836ebb5f03d2bed98c682ef3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**June 3-5, 2016**\
+[Presented by Playcon](http://grandprixcostarica.com/)
+
+**Official hashtag:** [#gpcostarica](https://twitter.com/hashtag/gpcostarica?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Costa Rica takes place **June 3-5, 2016**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20220118222144/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:
@@ -175,5 +179,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 
 **Tournament Organizer:** [Playcon](http://www.playconcr.com/)  
 **Email:**<a href="mailto:" data-archived-email="info@grandprixcostarica.com">info@grandprixcostarica.com</a>\
-**Phone:** +50683412732  
-  
+**Phone:** +50683412732

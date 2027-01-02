@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 64
-- code: broad_content_selector
 ---
 Find out what’s been winning with this collection of top decks from recent Premier *Magic*.
 

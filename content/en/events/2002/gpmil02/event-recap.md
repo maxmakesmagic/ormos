@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-12-06 15:17:08+00'
   capture_id: 2258225
   wayback_url: https://web.archive.org/web/20051206151708id_/http://www.wizards.com/default.asp?x=sideboard/gpmil02/recap,,ja
-source_selection: The catalog's primary source rendered.
+- document_id: ry8ckm10
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/gpmil02/recap,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/gpmil02/recap,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-05 15:58:22+00'
+  capture_id: 3468894
+  wayback_url: https://web.archive.org/web/20051205155822id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/gpmil02/recap,0
+  sha256: a46df63eabd415aa5c26e3e04de30afda33172a9fffb55e817ec5bb7286127d3
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: xxsmh0q0
   capture_id: 857108

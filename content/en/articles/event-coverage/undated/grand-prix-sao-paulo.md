@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-25 19:23:55+00'
   template: drupal
   sha256: 74b432a2c6cc80e7b9079c525d76ec737249cc993e0bbc74e55c8ba643ca4a4e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [Top 8 Decklists](/en/articles/feature/undated/grand-prix-sao-paulotop-8-decklists)
 

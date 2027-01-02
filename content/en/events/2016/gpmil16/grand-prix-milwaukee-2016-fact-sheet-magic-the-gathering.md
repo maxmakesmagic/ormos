@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-06-29 17:42:18+00'
   template: drupal
   sha256: 91c34e8ca001e393e7e601f6120cc664354283b21f9ad914cde211c1149c49c5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**December 9-11, 2016**\
+[Presented by Pastimes](http://www.mtggp.com)
+
+**Official hashtag:** [#gpmil](https://twitter.com/hashtag/gpmil?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Milwaukee takes place **December 9-11, 2016**. The format for the main event is [***Kaladesh* Limited**](https://web.archive.org/web/20220629174218/http://magic.wizards.com/en/game-info/gameplay/formats/sealed-deck). The Grand Prix takes place at:

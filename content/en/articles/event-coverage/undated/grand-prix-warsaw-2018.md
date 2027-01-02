@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2018-12-01 12:17:51+00'
   template: drupal
   sha256: 0085f81b709bb479a76ebbcd12138d76b912367000cf15bc2ca5cf8b242f8925
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [###### TWITTER
 

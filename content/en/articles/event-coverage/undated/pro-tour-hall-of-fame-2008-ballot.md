@@ -25,7 +25,16 @@ sources:
   captured_at: '2017-08-31 01:46:47+00'
   capture_id: 1502647
   wayback_url: https://web.archive.org/web/20170831014647id_/http://magic.wizards.com/en/events/coverage/top-players/pthof/2008/ballot
-source_selection: The catalog's primary source rendered.
+- document_id: g6v1qrvs
+  url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2008/ballot
+  page_key: magic.wizards.com/en/events/coverage/top-players/pthof/2008/ballot
+  lang: de
+  template: drupal
+  captured_at: '2022-01-23 00:48:23+00'
+  capture_id: 1502654
+  wayback_url: https://web.archive.org/web/20220123004823id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2008/ballot
+  sha256: 4e0c2696620d27021e675951f886590d28da06f9bd9e2aaef174f04199cf9f47
+source_selection: Both captures contain the same ballot.
 archive_source:
   document_id: qg23ppqa
   capture_id: 1502647
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2017-08-31 01:46:47+00'
   template: drupal
   sha256: 32f4b9b1223d3e14cb76de4ba77598ffa8f8d0e205b3a4445f707a8ae8d9fba5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2008 BALLOT
 

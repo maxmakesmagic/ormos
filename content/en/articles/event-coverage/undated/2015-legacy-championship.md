@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Huang's Win Elementary at Eternal Weekend!
+
+Bob Huang managed his information well to defeat Akash Naidu in the finals of the 2015 Legacy Championship.
+
 ## 2015 Legacy Championship
 
 COVERAGE
@@ -939,5 +942,3 @@ What are you playing in the Legacy Championship, and why? Understanding "the Leg
 [by Mike Rosenberg](/en/articles/organized-play/2015/08-14-august-action)
 
 With multiple GPs, World *Magic* Cup Qualifiers, and PAX Prime on the horizon, August is full of intense *Magic* action!
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:22:13+00'
   template: drupal
   sha256: 55fbcee7ce4060d64acf4b141d318a62e2833ecb9a28b1745e245e39598dd963
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 United States National Championship Coverage
 

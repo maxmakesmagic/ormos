@@ -34,9 +34,16 @@ archive_source:
   captured_at: '2016-06-01 11:53:01+00'
   template: drupal
   sha256: b413b09002293fe0bf4bb093e77a91ac5290b04b949ce803cd99f45c61d3fc77
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+June 26-28, 2015
+
+[Singapore Expo](http://singaporeexpo.com.sg/)\
+1 Expo Drive\
+Singapore 486150
+
+Official Hashtag: [#gpsing](http://twitter.com/search?f=realtime&q=%23gpsing&src=typd)
+
 ## GENERAL INFORMATION
 
 Welcome to Singapore, the Merlion city filled with spectacular world-class, man-made wonders! Unique is the word that best captures Singapore, a dynamic city rich in contrast and color where you'll find a harmonious blend of culture, cuisine, arts, and architecture. From the world-famous theme parks to the best of the world’s shopping brands down to your favorite hawker food, Singapore is the place where everyone truly belongs! 

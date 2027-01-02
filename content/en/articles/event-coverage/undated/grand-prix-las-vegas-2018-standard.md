@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2021-12-09 15:11:53+00'
   template: drupal
   sha256: bdeaba2cb6631c14a786f58fe9de63b3ff1e5e27f15c8d715e7b6a2a222377ab
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Bernat Beats All Challengers in Vegas
+
+More than 2,000 players turned out to battle in *Dominaria* Limited; and Bernat beat them all.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

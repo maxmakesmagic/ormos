@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 5
-- code: broad_content_selector
 ---
 ## Grand Prix Costa Rica 2012
 

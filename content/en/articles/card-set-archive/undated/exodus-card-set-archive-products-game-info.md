@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-08 11:23:10+00'
   template: drupal
   sha256: a97d70d4bd7b2cc163920bf4cfbe30e081f60ef3e5f2f37ad22ab9a88c1d1e30
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The crew of the Weatherlight is dead set on recovering all that Rath has taken from them: their captain, their companions, and the stolen artifacts of the Legacy weapon. Meanwhile, Ertai works to open the arcane portal, so they can escape. Disaster threatens Dominaria. Will they be able to warn it in time?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/a3/bd/a3bd711d47eb027180def48e73fbcf7a6c2b8cb2c39cf984a9b46d2e6d998c10.png)

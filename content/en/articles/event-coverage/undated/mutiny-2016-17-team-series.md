@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-07-25 22:49:54+00'
   template: drupal
   sha256: 04faaaa293738c0782af30452452dd49d85b1b9e8e934ce469456b8145c76e6b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## OVERVIEW
 

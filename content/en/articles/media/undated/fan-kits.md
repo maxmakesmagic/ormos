@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-11-25 23:07:45+00'
   template: drupal
   sha256: e0835a2fcd85497b93433ea2b002fe55b66fabbf96714517767ee4445e9d1f2f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 If you want to talk about our products on your fan pages, we want to help you out! We've developed official fan site kits which contain logos, product images, artwork, and other materials that have been pre-approved by Wizards for your use on your fan site. We have some rules for usage, of course, so please read and accept the terms of use before downloading them. We also have wallpapers for personal use. Check back from time to time, as we do update these with new material. THANK YOU, and enjoy!
 

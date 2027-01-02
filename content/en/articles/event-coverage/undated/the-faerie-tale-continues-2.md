@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: broad_content_selector
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2008/07-30-japanese-coverage-of-2008-grand-prixkobe)
 

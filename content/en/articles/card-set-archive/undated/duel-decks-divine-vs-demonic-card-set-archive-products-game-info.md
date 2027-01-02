@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: broad_content_selector
 ---
+The clouds blacken and crackle with dark magic, ushering in the demons. A flight of angels arrives, swords gleaming, ready to cleanse the heavens. Where will you stand in this battle of good and evil, and are you willing to fight a fellow Planeswalker to do it? Which celestial force will take the skies?
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/65/45/6545ef4687735b440e6236a78d25560c048337e17689a146281a3eba0ca734ff.png)

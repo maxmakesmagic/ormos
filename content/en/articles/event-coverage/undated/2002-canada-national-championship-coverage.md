@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-03 15:50:23+00'
   template: drupal
   sha256: 84acd63b9ba3c2b2d66ba5727b4c8a295663d2e41551af0701fc9faf63e74ada
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Jürgen Hahn is the Canadian National Champion! Piloting months-old green-blue-red madness technology he sawed through a field that had swung all the way from Psychatog to red-green beatdown. In the finals he met Jon Stern, whose lackluster 3-3 performance during Day 1 was offset by a strong showing today. Sadly, his red-green deck wasn't prepared for likes of Hahn's monstrosity. Duking it out for the third place on the team were newcomer Ray Weiss and Quebec sensation David Rood. It went to five games, but Weiss's Shivan Wurms were too much for Rood to handle. But all is not lost for Rood. Hahn has already declared his intention to skip World Championships, so Rood, Weiss and Stern will be representing the red and white at Sydney. Congratulations to the Canadian National Team, and to Jürgen Hahn, Canadian National Champion!
 

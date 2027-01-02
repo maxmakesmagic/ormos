@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 19
-- code: broad_content_selector
 ---
+## Maurer Mono-Red Master in Copenhagen
+
+In a repeat of the previous week's PT finals, Tobias Maurer used his Mono-Red to defeat Francisco Sanchez's Red-Black in the finals of GP Copenhagen, claiming the title and trophy!
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

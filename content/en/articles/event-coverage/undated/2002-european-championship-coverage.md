@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:02:38+00'
   template: drupal
   sha256: 60175da4d50c8d485e34e80b4e82629b4711dd6e833ad8c01b926984009fb0c6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 It ended the same way a lot of Standard games have ended in the last few months: a huge Psychatog cruising through an Upheaval-swept table. In the last day of this Standard format, and despite all its naysayers, Mr. Teeth took yet another title. With the best **Magic** player looking over his shoulder the entire time David Brucker did not waver through the long games: he knew his deck would pull him through.
 

@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Wilks, Linabury, and Schroder Victorious in Sydney
+
+Wilks, Linabury, and Schroder triumph over Watanabe, Nakamura, and Ikawa to become the Grand Prix Sydney Champions for 2017!
+
 ## Grand Prix Sydney 2017
 
 DAY 2 COVERAGE
@@ -766,5 +769,3 @@ Day 1 of Grand Prix Sydney got off to a sunny start, if a little cool. That's ri
 [Fact Sheet](https://web.archive.org/web/20220929023452/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-06-22) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220929023452/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-06-22)
-
-show more articles

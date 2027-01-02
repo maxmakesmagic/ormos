@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:11:37+00'
   template: drupal
   sha256: 9569f1c3cba8e14f1b6fe9767d1dc787bd4a1efd011f20628e0ff97064fc502c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2006 VOTING RESULTS
 

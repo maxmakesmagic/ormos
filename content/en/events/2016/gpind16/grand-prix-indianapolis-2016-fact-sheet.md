@@ -42,9 +42,18 @@ archive_source:
   captured_at: '2022-08-11 18:44:44+00'
   template: drupal
   sha256: b90cce15a9de8ce7fdb87cf60f03d61758a3058439f09865a92c91be811fe87b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**August 26-28, 2016**\
+[Presented by Pastimes](http://www.mtggp.com/)
+
+[Indiana Convention Center](http://www.icclos.com/)\
+100 S. Capitol Ave\
+Indianapolis, IN 46225\
+USA
+
+**Official hashtag:** [#gpindy](https://twitter.com/hashtag/gpindy?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Indianapolis takes place **August 26-28, 2016**. The format for the main event is [**Modern Constructed**](https://web.archive.org/web/20220811184444/http://magic.wizards.com/en/gameinfo/gameplay/formats/modern). The Grand Prix takes place at:

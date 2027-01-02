@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: broad_content_selector
 ---
+## Manfield's Momentous Year
+
+Seth Manfield tore through the world's very best players all weekend to become the 2015 *Magic: The Gathering* World Champion!
+
 ## 2015 WORLD CHAMPIONSHIP
 
 SUNDAY COVERAGE
@@ -1798,5 +1801,3 @@ BDM takes a look at the five most interesting storylines leading into the World 
 [Event Information](https://web.archive.org/web/20160623172343/http://magic.wizards.com/en/events/coverage/2015wc/event-information) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160623172343/http://magic.wizards.com/en/events/coverage/2015wc/event-information)
-
-show more articles

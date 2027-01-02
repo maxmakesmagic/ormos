@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Nelson is the Marvel of Omaha
+
+Brad Nelson doesn’t lose a match all weekend as he takes down Grand Prix Omaha, collecting his first Grand Prix title in seven years.
+
 ## Grand Prix Omaha 2017
 
 Day 2 Coverage
@@ -1054,5 +1057,3 @@ More than 800 players turned to Grand Prix Omaha, but just under 250 will return
 [Fact Sheet](https://web.archive.org/web/20220628085122/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-18-2) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220628085122/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-18-2)
-
-show more articles

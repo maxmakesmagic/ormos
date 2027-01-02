@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-10-25 17:44:41+00'
   template: drupal
   sha256: b62911d6eb5cf603f7a7094040178465a66851c4e1fe783460fa2759772d24f9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Official hashtag: [#MTGWMC](https://twitter.com/search?q=%23MTGWMC&src=typd)
+
 ## General Information
 
 Over 70 countries comprised of three players each will compete in Nice, France for three days to win their share of more than $250,000 in cash and prizes at the 2017 World *Magic* Cup December 1-3, 2017.

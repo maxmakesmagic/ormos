@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-01-22 15:02:06+00'
   template: drupal
   sha256: 500d93fc368714816a074fa1103da03dea161eda8febc8dff0a36e46382891fb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Autumn Leaves Her Mark!
+
+Autumn Burchett left more than a mark on the English Nationals, she scorched away all opposition on the way to an unbeaten 14-0-1 record and the title of National Champion!
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

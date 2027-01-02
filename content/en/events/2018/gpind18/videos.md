@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 18
-- code: broad_content_selector
 ---
+## Fei-Yeh-Zhou, Unrivaled in Indy!
+
+First-timers Fei Xinyu, Yeh Chih-Cheng, and Zhou Zirui pummeled through a star-studded Top 8 to win Grand Prix Indianapolis 2018!
+
 ## Video Playlist
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

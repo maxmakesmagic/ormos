@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Sochůrek Secures Gold in Paris
+
+Playing all of his favorite cards from the soon rotating Standard format, Petr Sochůrek and his Grixis Control took the trophy and title of Grand Prix Paris champion, defeating Hall of Famer Ben Stark and his Dark Jeskai in the finals.
+
 ## GRAND PRIX PARIS 2016
 
 Top 8 Coverage
@@ -1321,5 +1324,3 @@ As is tradition, on Friday players had one last chance to earn two byes for the 
 [FACT SHEET](https://web.archive.org/web/20160930132300/http://magic.wizards.com/en/events/coverage/gppar16/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160930132300/http://magic.wizards.com/en/events/coverage/gppar16/fact-sheet)
-
-show more articles

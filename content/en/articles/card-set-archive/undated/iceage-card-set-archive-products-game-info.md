@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:54:05+00'
   template: drupal
   sha256: fdfaeea15c93ad542626c437b77478ac34d27fbaec134549a2248d671ff47320
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Thousands of years after the Brothers' War, a handful of barbaric tribes battle demons, their environment, and each other. Ice Age introduced several notable mechanics, including Snow-Covered Lands, Cumulative Upkeep, and Cantrips.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/17/c0/17c033337a88eb28f2f898b319a1afce0ef99366b9b9973cc61d0c49b5a02cc2.png)

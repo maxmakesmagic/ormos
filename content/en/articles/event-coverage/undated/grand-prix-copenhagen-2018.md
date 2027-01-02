@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-28 00:46:59+00'
   template: drupal
   sha256: 8b23e4e2e7c01ac2bedfcef3d4522f740545f9db3c75fffeac11fb4ec683ce22
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Maurer Mono-Red Master in Copenhagen
+
+In a repeat of the previous week's PT finals, Tobias Maurer used his Mono-Red to defeat Francisco Sanchez's Red-Black in the finals of GP Copenhagen, claiming the title and trophy!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

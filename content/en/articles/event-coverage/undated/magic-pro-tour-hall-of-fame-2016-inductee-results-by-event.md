@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-17 14:11:27+00'
   template: drupal
   sha256: 6531f0c53fb0d3d9812385d70afd72f688ba05cb63f83248527773449cd5571e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2016 INDUCTEE RESULTS BY EVENT
 

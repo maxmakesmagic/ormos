@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-11-28 11:55:32+00'
   template: drupal
   sha256: ecd15a4ad6083696859cfa0d5a73a038a2c402e6247f552870f01d8f3e349e29
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](http://mtg-jp.com/eventc/gpkitakyushu09/)
 

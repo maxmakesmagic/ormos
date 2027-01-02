@@ -50,24 +50,8 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 ## Archive Latest Developments
-
-Refine
-
-From
-
-To
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![Developing Cards for Spike](https://i.ormos.uk/08/7b/087b4a9b2086a172ade68395d06f097efdd2b38542064ed56fe4a7ea4bcb9b59.jpg)](/en/articles/latestdevelopments/2016/08-05-developing-cards-for-spike) 
 

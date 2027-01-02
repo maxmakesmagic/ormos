@@ -30,8 +30,7 @@ archive_source:
   captured_at: '2022-11-08 16:52:14+00'
   template: drupal
   sha256: 5e0df039bf5ca5f09957be7c505bdf0aa99ee7e2401e00ccb91996e677830ee0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="steve_lockes_mono-black_zombies">
 <h2>Steve Locke's Mono-Black Zombies</h2>

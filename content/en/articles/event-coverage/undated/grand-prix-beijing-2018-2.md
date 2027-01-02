@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-05-05 13:05:35+00'
   template: drupal
   sha256: 42acde57e2b113489c4de1a320fb97c23295f28a850c146eaa36d52acf34a095
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Get ready for a legendary weekend in Beijing!
+
+Hundreds of aspirants gathered in Beijing, but only one can be crowned champion!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX BEIJING IS #GPBEIJING. JOIN THE CONVERSATION.](https://twitter.com/search?q=%23GPBeijing&src=typd "https://twitter.com/search?q=%23GPBeijing&src=typd")

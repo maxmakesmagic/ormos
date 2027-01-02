@@ -45,7 +45,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planes/innistrad
   wayback_url: https://web.archive.org/web/20140621161354id_/http://magic.wizards.com:80/en/story/planes/innistrad
@@ -379,8 +378,6 @@ Vronos, Elite Inquisitor, steadied his silver-chased crossbow and took aim. The 
 [by Tom LaPille](/en/articles/feature/2014/06-18-beast)
 
 Garruk Wildspeaker was once deeply in touch with nature, a potent beastcaller, and master of green magic…
-
-show more articles
 
 
 <section id="other-planes">

@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Young Spicklemire Keeps His Cool
+
+Clay Spicklemire was in a seemingly hopeless position when he strung together a patchwork of spells to win Grand Prix Columbus by attacking with a 22 power Noble Hierarch!
+
 ## GRAND PRIX COLUMBUS 2016
 
 TOP 8 COVERAGE
@@ -1233,5 +1236,3 @@ Trial tournaments give players an opportunity These are the undefeated trial dec
 [Fact Sheet](https://web.archive.org/web/20161031123506/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-08-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161031123506/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-06-08-0)
-
-show more articles

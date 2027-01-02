@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-01-21 15:00:13+00'
   template: drupal
   sha256: 9e693d2c9c79c1c0652ba859b551d5ccc2246879d9becae93f029a5865f090e5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Three days, $500,000 in prize money, and a whole lot of Standard and *Throne of Eldraine* Booster Draft are what you'll get from Mythic Championship VI, part of MagicFest+ Richmond!
+
 ## Overview
 
 **Date:** November 8-10, 2019  

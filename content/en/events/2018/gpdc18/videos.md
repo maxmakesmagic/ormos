@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 16
-- code: broad_content_selector
 ---
+## Perfect Strangers Make Perfect Finish
+
+Surprise teammates Tenjum, Sochůrek, and Ingram menace DC.
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

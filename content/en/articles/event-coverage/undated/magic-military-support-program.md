@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-24 14:30:42+00'
   template: drupal
   sha256: 3281712ed04132a92aaf06910858e60c8f70c71a8cd75198bc2b97b59853dc7c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## *Magic* Military Support Program
 

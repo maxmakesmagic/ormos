@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-28 04:38:31+00'
   template: drupal
   sha256: cd8bb2c7df11a8a579f1d8b6fb28dd943112e1ecde10556a2ea7358b05f953bb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Albuquerque PPTQ Locations
 

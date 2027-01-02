@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-08-15 18:55:35+00'
   template: drupal
   sha256: 7098e2f5a3e483768af8c3bcf26b5739c80e3f36bd48c7a912debfec5004ced3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**August 26-28, 2016**\
+[Presented By Mind Sports International](http://www.gplille.com.)
+
+**Official hashtag:** [#gplille](http://twitter.com/hashtag/gplille?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Lille takes place **August 26-28, 2016**. The format for the main event is [Modern Constructed](https://web.archive.org/web/20220815185535/http://magic.wizards.com/en/gameinfo/gameplay/formats/modern). The Grand Prix takes place at:

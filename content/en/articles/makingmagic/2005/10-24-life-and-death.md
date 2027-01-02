@@ -88,7 +88,7 @@ render_recovery: []
 
 <div class="drop-cap">
 
-Welcome to Golgari Week! As I explained two weeks ago ([during Selesnya Week](/en/articles/makingmagic/2005/10-03-group-think)), **magicthegathering.com** is planning ten theme weeks during *Ravnica* block dedicated to the color combinations of the ten guilds. For each of these theme weeks I am planning columns examining the philosophy of the interactions of the two colors. (This is a follow-up to a series of articles I did on the individual color philosophies – click here for [white](/en/articles/makingmagic/2003/02-03-the-great-white-way-2), [blue](/en/articles/makingmagic/2003/08-11-true-blue), [black](/en/articles/makingmagic/2004/02-02-in-the-black), [red](/en/articles/makingmagic/2004/07-19-seeing-red), and [green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green).) Today is, of course, black/green.
+Welcome to Golgari Week! As I explained two weeks ago ([during Selesnya Week](/en/articles/makingmagic/2005/10-03-group-think)), **magicthegathering.com** is planning ten theme weeks during *Ravnica* block dedicated to the color combinations of the ten guilds. For each of these theme weeks I am planning columns examining the philosophy of the interactions of the two colors. (This is a follow-up to a series of articles I did on the individual color philosophies – click here for [white](/en/articles/makingmagic/2003/02-03-the-great-white-way), [blue](/en/articles/makingmagic/2003/08-11-true-blue), [black](/en/articles/makingmagic/2004/02-02-in-the-black), [red](/en/articles/makingmagic/2004/07-19-seeing-red), and [green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green).) Today is, of course, black/green.
 
 </div>
 

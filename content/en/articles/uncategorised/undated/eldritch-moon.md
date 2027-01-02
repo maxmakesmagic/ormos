@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2016-06-20 16:58:48+00'
   template: drupal
   sha256: 039dd0c0505154d4fc620b123a745550c136332dd68a8d83527124275792cb31
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The first episode of Access Magic: *Eldritch Moon* has arrived. The true enemy rises!
+
 **The last protections over Innistrad have faded. Ancient powers reach forth to corrupt the plane, and now Innistrad's fate rests in the hands of unlikely allies...**
 
 <div class="archive-section-links">

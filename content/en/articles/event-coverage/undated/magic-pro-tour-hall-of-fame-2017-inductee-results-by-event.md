@@ -25,7 +25,16 @@ sources:
   captured_at: '2017-08-06 16:52:40+00'
   capture_id: 1507044
   wayback_url: https://web.archive.org/web/20170806165240id_/http://magic.wizards.com/en/events/coverage/top-players/pthof/2017/inductee-by-event
-source_selection: The catalog's primary source rendered.
+- document_id: ntprqsxw
+  url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2017/inductee-by-event
+  page_key: magic.wizards.com/en/events/coverage/top-players/pthof/2017/inductee-by-event
+  lang: fr
+  template: drupal
+  captured_at: '2022-01-23 01:06:45+00'
+  capture_id: 1507051
+  wayback_url: https://web.archive.org/web/20220123010645id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2017/inductee-by-event
+  sha256: b94536a1d9fb98b692e93fdba0995f948d7a73fbdc649d7d45e1a1ca9219c110
+source_selection: Both captures contain the same results.
 archive_source:
   document_id: g6ezndpw
   capture_id: 1507044
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2017-08-06 16:52:40+00'
   template: drupal
   sha256: 7be799319538a009d68f6f511777f316aa0faae7dcbed0382525bd0a0b114095
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2017 Inductee Results By Event
 

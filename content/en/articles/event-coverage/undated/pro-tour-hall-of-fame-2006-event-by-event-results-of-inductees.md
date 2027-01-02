@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 01:07:51+00'
   template: drupal
   sha256: 41cc441d5c78f3fd92965fd6a308ce37dd1d256772736fc4d4a679d6fb4e69d8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2006 HALL OF FAME EVENT BY EVENT RESULTS
 

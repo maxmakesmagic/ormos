@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-12 04:12:41+00'
   template: drupal
   sha256: 44b0c6f5e7dac9f857d916d9a6cd09a9dd4b839c94a1861cab51b756f67d49b7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planes/dominaria
   wayback_url: https://web.archive.org/web/20161216094159id_/http://magic.wizards.com:80/en/story/planes/dominaria

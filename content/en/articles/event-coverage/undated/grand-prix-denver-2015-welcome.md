@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## ANDREW BROWN CONTROLS DENVER!
+
+Andrew Brown's Blue-Black Control deck, chockfull of counters, removal, and Interpret the Signs took down a previously unbeaten Matt Sperling to secure victory at Grand Prix Denver.
+
 ## GRAND PRIX DENVER 2015
 
 TOP 8 COVERAGE
@@ -1341,5 +1344,3 @@ Grand Prix Denver will be our last foray into the world of Khans of Tarkir Stand
 [FACT SHEET](https://web.archive.org/web/20150909042608/http://magic.wizards.com/en/articles/archive/fact-sheet-2015-01-03) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150909042608/http://magic.wizards.com/en/articles/archive/fact-sheet-2015-01-03)
-
-show more articles

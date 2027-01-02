@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-17 11:43:16+00'
   template: drupal
   sha256: b89f7f2175449f9916435ea395304225f3bc340f58deb28ec253cbc95e5fd5b7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3d/15/3d15dbcf3f0575a3268715a050e2888e1c1c3aa50e3f373bb4aa85d0a31e325b.jpg)*Left to right, Hugo de Jong, Tom van Lamoen, Robert van Medevoort*
 

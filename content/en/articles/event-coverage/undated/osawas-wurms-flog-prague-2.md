@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-08-10 19:57:35+00'
   template: drupal
   sha256: 06dcfeb8715c0a50d9be0a39f60d7d65c7bab5eef18f166d78c932fb54775133
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2006/04-28-osawas-wurms-flog-prague)
 

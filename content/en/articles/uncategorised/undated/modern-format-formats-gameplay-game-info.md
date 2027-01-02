@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-15 23:13:42+00'
   template: drupal
   sha256: d8f56da5701fdefe6d456c26663fa93d4518433218902d9fa992a04dd0e065eb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Modern is a constructed format and therefore adheres to the following constructed rules:
 

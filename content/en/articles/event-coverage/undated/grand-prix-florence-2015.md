@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Berlin's Teams Take Over GP Florence
+
+Rosario Maij, Adrian Rosada, and Frank Schäfer won Grand Prix Florence 2015 in the finals against fellow Berlin team Robin Steinborn, Jasper Grimmer, and Amit Cohen, after both had overcome heavy British opposition in the semifinals.
+
 ## GRAND PRIX FLORENCE 2015
 
 TOP 4 COVERAGE
@@ -1132,5 +1135,3 @@ If you check pairings, results, and standings this weekend, you will see entries
 [FACT SHEET](https://web.archive.org/web/20160606130856/http://magic.wizards.com/en/events/coverage/gpflo15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160606130856/http://magic.wizards.com/en/events/coverage/gpflo15/fact-sheet)
-
-show more articles

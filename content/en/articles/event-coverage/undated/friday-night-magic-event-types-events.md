@@ -39,7 +39,6 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 3
-- code: broad_content_selector
 ---
 ![WHAT IS FRIDAY NIGHT MAGIC?](https://i.ormos.uk/0c/78/0c789e83bb434883185c2bad3138d741e79967f7df59f6b90a492a74cc02f660.png)
 

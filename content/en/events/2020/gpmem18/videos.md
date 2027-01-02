@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 17
-- code: broad_content_selector
 ---
+## Schroeder Planeswalking in Memphis
+
+Tyler Schroeder planeswalked to victory in Memphis with Red-Green Monsters!
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

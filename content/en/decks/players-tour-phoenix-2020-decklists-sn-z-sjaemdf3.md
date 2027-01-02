@@ -14,6 +14,7 @@ sources:
   page_key: magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-5
   wayback_url: https://web.archive.org/web/20201027182729id_/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-5
   source_sha256: 453bb9817986859f85a10e71c735df82bde31dc449f6a3e7cdbef4ab0609f0b5
+source_selection: The saved page ends inside the last deck widget. The archive keeps the card rows available in that copy.
 archive_source:
   document_id: sjaemdf3
   capture_id: 1442331
@@ -22,8 +23,7 @@ archive_source:
   captured_at: '2022-09-25 18:08:36+00'
   template: drupal
   sha256: baf846805ef45de74610755ba79aa305e0b8907174b2a6034a5d5127f918f07e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="snook_adam_-_sultai_delirium">
 <h2>Snook, Adam - Sultai Delirium</h2>

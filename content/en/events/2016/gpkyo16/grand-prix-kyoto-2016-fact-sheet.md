@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-03 06:40:40+00'
   template: drupal
   sha256: 8d4e6fa15413d33422fc0247effa03dc7f1a39a8b11784efdc121c77680e944b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**September 9 - September 11, 2016**\
+[Presented by Hobby Station](http://www.arclight.co.jp/mtg/gpkyoto2016/)
+
+**Official hashtag:** [#gpkyoto](http://twitter.com/hashtag/gpkyoto?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Kyoto takes place **September 9-11, 2016**. The format for the main event is [**Team Sealed**](https://web.archive.org/web/20211203064040/http://magic.wizards.com/en/gameinfo/gameplay/formats/teamsealeddeck). The Grand Prix takes place at:
@@ -177,4 +181,3 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 
 **Tournament Organizer:** [Hobby Station](http://www.hbst.net/)  
 **Email:** <a href="mailto:" data-archived-email="gp-info@googlegroups.com">gp-info@googlegroups.com</a>\
-  

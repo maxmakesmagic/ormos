@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-11-27 05:25:20+00'
   template: drupal
   sha256: 2881995a075e7fbb053bbcb1b14c6be307de55d377769300b3dff1de2628d7b8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2017 World Magic Cup Invitation List
 

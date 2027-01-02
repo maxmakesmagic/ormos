@@ -41,9 +41,12 @@ archive_source:
   captured_at: '2016-07-09 21:28:30+00'
   template: drupal
   sha256: 2182f9d87fca907f16b54367dde91ff327b2c6d6e7e7754da8235bdb35bb4c26
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## ALPHA, BETA, AND UNLIMITED EDITION
+
+Premiering in August 1993 as the first Magic: The Gathering set, Limited Edition Alpha was the set that started it all. It had 295 cards and a mere 2.6 million print run. The revised, black-bordered, 302-card Limited Edition Beta set sold out quickly later that year, immediately followed by the Unlimited Edition white-bordered set of the same 302 cards.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/fb/f8/fbf8ce12a58e9f2e4050d2e404ccbd17ed1388b8012ab41a5cd8206b2216d269.png)

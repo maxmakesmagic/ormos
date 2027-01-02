@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-08-16 22:28:22+00'
   template: drupal
   sha256: c8cb83d0b58e69535fae2c02e08174ee0ede25a7f0e309726cd145d01fc8a799
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 14-16, 2016**
+
+**Official hashtag:** [#PTKLD](https://twitter.com/hashtag/ptkld?src=hash)
+
 ## Overview
 
 [COVERAGE](/en/articles/event-coverage/undated/pro-tour-kaladesh)

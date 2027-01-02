@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Hirami Conquers Nagoya
+
+Congratulations Tomonori Hirami! You've just won Grand Prix Nagoya 2016! Surviving the new perilous world against 2,564 other aspirants, Hirami emerged victorious thanks to the "Support" of his White-Green Aggro deck!
+
 ## Grand Prix Nagoya 2016
 
 Top 8 Coverage
@@ -1120,5 +1123,3 @@ Tzu Ching Kuo is one of the most accomplished players in the hall of over 2600, 
 [Fact Sheet](https://web.archive.org/web/20210503023040/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-01-18-1) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503023040/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-01-18-1)
-
-show more articles

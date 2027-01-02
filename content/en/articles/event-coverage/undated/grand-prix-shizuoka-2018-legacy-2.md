@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-11-30 12:23:35+00'
   template: drupal
   sha256: f66e3dd5aaef7d11b7d5f7022af4c7ca6c8c965a09ffe8da2aec9f3fc5c85678
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Eight 8-0 Legacy Players Remain!
+
+Out of 1429 Legacy competitors, only eight players achieved the perfect record, including former Player of the Year and Pro Tour Hall of Famer Kenji Tsumura in the top spot!
+
 [###### Twitter
 
 The hashtag for Grand Prix Shizuoka is #GPShizuoka. Join the conversation.](https://twitter.com/search?q=%23GPShizuoka&src=typd "https://twitter.com/search?q=%23GPShizuoka&src=typd")

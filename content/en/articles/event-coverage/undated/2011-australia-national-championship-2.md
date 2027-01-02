@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## 2011 AUSTRALIA NATIONAL CHAMPIONSHIP
 
@@ -1191,5 +1190,3 @@ Looking over the pairings, it became immediately apparent that my work was going
 [by Ray “blisterguy” Walkinshaw](/en/articles/event-coverage/2011/07-22-australian-national-championships-trial-winners)
 
 Every year people qualify for the National Champs in one way or another, be it on the strength of their ranking, or their play at a Regional Qualifier event. But just to be fair, we offer them one...
-
-show more articles

@@ -34,9 +34,16 @@ archive_source:
   captured_at: '2016-06-16 19:01:25+00'
   template: drupal
   sha256: 49d56e46f6230ab845d09ca77eb78b64715dfb2fdc676a06a11aa4e68449a851
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+June 19-21, 2015
+
+[Rhode Island Convention Center](http://www.riconvention.com/)\
+1 Sabin Street\
+Providence, RI 02903
+
+Official Hashtag: [#gpprov](https://twitter.com/search?f=realtime&q=%23gpprov&src=typd)
+
 ## GENERAL INFORMATION
 
 The *Magic* Grand Prix circuit returns to Providence, Rhode Island the weekend of June 19-21!  The Rhode Island Convention Center provides a first class facility to play in. Our side event schedule is huge, featuring all formats during the weekend.

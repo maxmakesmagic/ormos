@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2021-12-05 10:57:02+00'
   template: drupal
   sha256: 2cc65da71580803a54c9042d1a7db001f04bc32fe184ca87ce1cfb781fa6d060
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Guillem Salvador Arnal Sweeps It Up In Chiba!
+
+Guillem Salvador Arnal not only earned himself a title in his first Top 8, but he also became the first Spanish player to win a Japanese Grand Prix, *and* he did so without dropping a game in the playoffs!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/mtgjp!](http://www.twitch.tv/mtgjp "http://www.twitch.tv/mtgjp")

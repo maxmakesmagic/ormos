@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-08-03 15:31:20+00'
   template: drupal
   sha256: 0443ac2b1361677af1d2bf5fd0f455b2ede09c04d51bc225207fbb91520754e5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Akira Asahara has won Grand Prix - Kyoto! Fighting through a field of almost seven hundred competitors, Asahara stood undefeated at the end of Day 1. During Day 2's drafts he assembled some truly sick concoctions to wind up at the final table. There he audibled to an color combination that's just starting to get some serious recognition: Blue-White. Packed with fliers and playing a mean tempo game, his deck was a force to be reckoned with, but it wasn't the only one.
 

@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## YU SMASHES SHANGHAI!
+
+Ex-National Champion Yu Yin steamrolled through the competition in Shanghai to come up on top with his powerful Abzan deck. Defeating fellow countryman Xu Su in the finals with Abzan Ascendancy and Abzan Charm, I'm sure Anafenza, the Foremost would be proud to have him in the Abzan House! Hearty congratulations to Yu Yin!
+
 ## GRAND PRIX SHANGHAI 2014
 
 TOP 8 COVERAGE
@@ -1565,5 +1568,3 @@ Do you play or draw in Sealed, and how many lands is correct? Lee Shi Tian: Play
 [by Chapman Sim](https://web.archive.org/web/20210502210942/https://magic.wizards.com/en/events/coverage/gpsha14/grand-prix-trials-winning-decklists-2014-10-03)
 
 Zurgo Helmsmasher would be so proud. A total of sixteen Khans of Tarkir Sealed Deck Trials took place yesterday, granting all winners Second Round Byes for today's main event. Apparently, Mardu...
-
-show more articles

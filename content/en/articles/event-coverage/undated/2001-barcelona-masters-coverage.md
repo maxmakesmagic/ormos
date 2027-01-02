@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:37:15+00'
   template: drupal
   sha256: 2d1c6695af32cf3e1ceb60c8e967f6ad9fcf9a5825acf5a5d578fc7ea4db67ab
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/c9/6c/c96c69dfac717ce405d52b47b9cb11c56c6027d087fa01cc07a13effa8fd0699.gif"></td>&#10;			<td>&#10;			<h2>2001 Barcelona Masters Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/14/e9/14e9e772022bf7b78896c910510ee46860eaf88a3bfcf1cac6b1d28130a69819.jpg"></td>&#10;		</tr></tbody></table>
 

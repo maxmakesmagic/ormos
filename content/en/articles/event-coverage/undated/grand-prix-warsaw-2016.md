@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Kaklauskas Wins Warsaw
+
+While the playoffs of this Standard Grand Prix were overrun by Black-Green Delirium, it was first-time Top 8 player Gabrielius Kaklauskas and his White-Blue Flash deck who came out on top, finishing the finals against Niels Molle in, well, a flash.
+
 ## GRAND PRIX WARSAW 2016
 
 Top 8 Coverage
@@ -1236,5 +1239,3 @@ The main event only started this morning, but the weekend's action already began
 [FACT SHEET](https://web.archive.org/web/20211205121824/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-21) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20211205121824/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-21)
-
-show more articles

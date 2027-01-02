@@ -57,8 +57,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Jansen Surges Through Vancouver
+
+After a titanic final game, Team Hotsauce Games captain Adam Jansen defeated Jérémy Dezani to take the Grand Prix Vancouver cup!
+
 ## Grand Prix Vancouver 2016
 
 TOP 8 COVERAGE
@@ -1301,5 +1304,3 @@ Welcome to Vancouver! This weekend Magic: The Gathering players and fans have ga
 [Fact Sheet](https://web.archive.org/web/20210503023022/https://magic.wizards.com/en/articles/archive/fact-sheet-2016-01-18) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503023022/https://magic.wizards.com/en/articles/archive/fact-sheet-2016-01-18)
-
-show more articles

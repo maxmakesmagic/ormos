@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-01-23 15:29:19+00'
   template: drupal
   sha256: 052c85c36fb71435ac5c3e5816e1eee397eda3900098a4236ca9e50741fe8803
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="shahar_shenhars_temur_energy_">
 <h2>Shahar Shenhar's Temur Energy</h2>

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:34:38+00'
   template: drupal
   sha256: c00886026c9b8e87ae9fd0d77b074634f8ef4d15fc5b05dd67ad793c49414d5d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/b6/0d/b60db17303fd8dbad23b722e34a65c2f79025a96ffe5346e601e864e299bf654.jpg) Julien Nuijten is the Grand Prix-Copenhagen champion, and it’s three for four as [Psychatog](https://web.archive.org/web/20170721043438/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) claimed another Extended title.
 

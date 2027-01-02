@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2018-11-07 02:37:49+00'
   template: drupal
   sha256: 2c209df8e02a857c4d6de232bfa14d81f8c879e3a610cc199afbbe45d5428a41
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Busson Burns Bright in Lille
+
+In an epic final battle between an aggressive red and an aggressive blue deck, red mage Etienne Busson defeated Hall of Famer Gabriel Nassif to become champion of Grand Prix Lille 2018!
+
 [###### Twitter
 
 The hashtag for Grand Prix Lille is #GPLille. Join the conversation.](https://twitter.com/search?q=%23GPLille&src=typd "https://twitter.com/search?q=%23GPLille&src=typd")

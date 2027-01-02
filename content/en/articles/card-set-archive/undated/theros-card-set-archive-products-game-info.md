@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-09 21:39:37+00'
   template: drupal
   sha256: 9f29d93b87c4fe916e20326876b496b57a36e9140a98b2fe06e20b83befaaacb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Venture to Theros, plane of heroes, gods, and monsters. Here, hydras, gorgons, and satyrs of myth roam in a wild, mystical world, while the brave venture far beyond city walls to untamed lands and raging seas. Will divine oracles chart your destiny, or will you take matters into your own hands?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/0e/bc/0ebc4e215731f0aee0b1f4fe4f0c8e78405e547a47921ed1c4313a08ec0ad07d.png)

@@ -33,7 +33,16 @@ sources:
   captured_at: '2005-12-06 08:37:54+00'
   capture_id: 2335822
   wayback_url: https://web.archive.org/web/20051206083754id_/http://www.wizards.com/default.asp?x=sideboard/mastersven03/sf1ja
-source_selection: The catalog's primary source rendered.
+- document_id: cwx71aye
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/mastersven03/sf1ja,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/mastersven03/sf1ja,0
+  lang: de
+  template: classic_asp
+  captured_at: '2005-12-06 19:18:18+00'
+  capture_id: 3468955
+  wayback_url: https://web.archive.org/web/20051206191818id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/mastersven03/sf1ja,0
+  sha256: 38f673c5e384830c68bcf9018052cf20bf33a08484d1470592833019cd13ec58
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: q9hya5wf
   capture_id: 2335822
@@ -310,3 +319,54 @@ Rare matters
 **黒田正城 2-1**
 
 **Final Result:P.S.2 wins 2-0 Panzer Hunter**
+
+<details class="reveal">
+<summary>カード画像を表示</summary>
+
+<div class="archive-image-links">
+
+![Akroma's Vengeance](https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg)
+
+![Clone](https://i.ormos.uk/23/a7/23a703acb63d8531115eaac37ab98f7e4680812dee8b356385d760372c7b7c99.jpg)
+
+![Corpse Harvester](https://i.ormos.uk/18/c2/18c2ace7f94b952245611f25d0fd47cf045fd1cc18da4dc3a5eb55648fe2d9a3.jpg)
+
+![Cruel Revival](https://i.ormos.uk/b7/d6/b7d6a439aa6aef7207871310cfe6938c267968a8bd42084c776af0c25a342551.jpg)
+
+![Fallen Cleric](https://i.ormos.uk/d2/97/d297ab47471fd38ee6d26e74bd2596b21a2ce6fbe9725efef9c137a1263f6d5c.jpg)
+
+[Frightshroud Courier](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightshroud+Courier)
+
+![Hollow Specter](https://i.ormos.uk/87/a4/87a4c7132c550e23d16f36f8ada522b85143b764a4c77ec27936540f8cd2e6c8.jpg)
+
+![Liege of the Axe](https://i.ormos.uk/be/cd/becde6096e71f23f169835ddd78e74690228c00e890be6abf223bff9670393d5.jpg)
+
+![Mistform Skyreaver](https://i.ormos.uk/c7/c0/c7c0b15a35a3853271032b93e49b16dc930377be49b4ce822f5a982baec7fcde.jpg)
+
+![Mistform Wall](https://i.ormos.uk/d4/fe/d4fe9bd25c31d6d5a6fc8d0b5887aa60bce7559554f22c7b046be305cf30ff94.jpg)
+
+![Nantuko Husk](https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg)
+
+![Pacifism](https://i.ormos.uk/5b/9f/5b9f2cf6e578539f5c5e57f44faef913ca466e832a4c39e4c23f269e71d92e06.jpg)
+
+![Silvos, Rogue Elemental](https://i.ormos.uk/50/39/50398dde7d4a66cac33cee8ab38f72e06f19c3a00994ae9122de449a557913c9.jpg)
+
+![Smokespew Invoker](https://i.ormos.uk/85/d0/85d04f9ef324cbc8c34d637bc6c1a7072fb31daf2869c370e3e9dd824d6dc3c7.jpg)
+
+![Smother](https://i.ormos.uk/ec/20/ec206a0bbedfe37809e0a641e9a69b0954c1db26ff2e2f4760021e0ad322bd6c.jpg)
+
+![Spectral Sliver](https://i.ormos.uk/c9/e4/c9e4e77690828731bffd245dd9326a44fdf48ff2f5e8a86f621ee6eda7c485e4.jpg)
+
+![Spined Basher](https://i.ormos.uk/23/7a/237a29a68c83e8f5265550be82fec66e56150cd99adcc20938598b8b34f0777a.jpg)
+
+![Starstorm](https://i.ormos.uk/7e/8c/7e8c3232208ff831970530dcc5354f223701975890c0faef7d45cac350835d3f.jpg)
+
+![Swat](https://i.ormos.uk/3a/32/3a328dcc0a8352d3edc98cc313302fefc015d62555819baf774feca8a09a830a.jpg)
+
+![Thrashing Mudspawn](https://i.ormos.uk/88/5b/885bac2ddafba3962160984e169101260939901bfffdc2eef3e0eb61fa3dd016.jpg)
+
+![Wingbeat Warrior](https://i.ormos.uk/d1/a9/d1a933703343affc5e8e14a76e5037045fcd4fd42287533bee52a9c46dc574b0.jpg)
+
+</div>
+
+</details>

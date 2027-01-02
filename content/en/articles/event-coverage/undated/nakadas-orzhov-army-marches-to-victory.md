@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 17
-- code: broad_content_selector
 ---
 ## Grand Prix Shizuoka 2013
 

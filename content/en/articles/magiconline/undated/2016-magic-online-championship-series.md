@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-09 03:15:49+00'
   template: drupal
   sha256: 7c03ac0b65b4470bb84ce188140f8866f11b711bd335f63d333d89701352a865
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## What is the Magic Online Championship Series?
 

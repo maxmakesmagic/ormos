@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## MONLEVADE MONSTROUS IN BUENOS AIRES
+
+Philippe Monlevade's Jund Monsters crushed its competition all weekend, leading to a victory in a rivalry-fueled final match between Brazil and Argentina.
+
 ## GRAND PRIX BUENOS AIRES 2014
 
 TOP 8 COVERAGE
@@ -1201,5 +1204,3 @@ As Mattias Leveratto approached the feature match area, Grand Prix Santiago 2009
 [by Nate Price](/en/articles/feature/2014/03-15-campo-de-batalla)
 
 While the 884 players may be a far cry from the 4,303 from last weekend's Grand Prix Richmond, or even the concurrently-running Grand Prix Montreal's 1,622, it still stands as a record for Latin American Grand Prix. Prior to this event, the largest Grand Prix in L...
-
-show more articles

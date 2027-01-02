@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-08 10:09:05+00'
   template: drupal
   sha256: 96dfb9698c6ad2aad37d2bce59fb4c393245227dbb25229a5045dde4360de22f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**August 12-14, 2016**\
+[Presented by Cascade Games](http://www.gppdx.com/)
+
+**Official hashtag:** [#gpportland](http://twitter.com/hashtag/gpportland?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Portland takes place **August 12-14, 2016**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20211208100905/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

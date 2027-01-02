@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Brian Braun-Duin cruises his way to victory in New Jersey!
+
+Brian Braun-Duin bested the largest Legacy field in history to become the champion of Grand Prix New Jersey, defeating his testing partner, Tom Ross, in the finals.
+
 ## GRAND PRIX NEW JERSEY 2014
 
 TOP 8 COVERAGE
@@ -1360,5 +1363,3 @@ With thousands of players readied to compete in Grand Prix New Jersey, the secon
 [FACT SHEET](https://web.archive.org/web/20221004160813/https://magic.wizards.com/en/articles/archive/fact-sheet-2014-11-13-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20221004160813/https://magic.wizards.com/en/articles/archive/fact-sheet-2014-11-13-0)
-
-show more articles

@@ -33,7 +33,16 @@ sources:
   captured_at: '2005-12-03 01:19:57+00'
   capture_id: 2091939
   wayback_url: https://web.archive.org/web/20051203011957id_/http://www.wizards.com/default.asp?x=mtgevent/phi05ptq/0319houston
-source_selection: The catalog's primary source rendered.
+- document_id: 3fasxcp7
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0319houston,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0319houston,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-04 01:02:43+00'
+  capture_id: 3468694
+  wayback_url: https://web.archive.org/web/20051204010243id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0319houston,0
+  sha256: b98c17df3b596239abb64bd1ecee108d1d26ef91e2b6d5a0d659b2cc769b45c6
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 0vmt5gkk
   capture_id: 2091939

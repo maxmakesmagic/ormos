@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-10-26 07:40:16+00'
   template: drupal
   sha256: c39ea05b379353535a75c6acc2a7e6cbd19d237160a36e264c47412217dd4a20
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Guilds of Ravnica* take place August 25-26, 2018 and September 1-2, 2018. The format for this round of RPTQs is Standard Constructed.
+
 ## Overview
 
 Bring your top strategies with you to a Regional Pro Tour Qualifier, and you may be one of the few to emerge from the event with an invitation and airfare to Pro Tour *Guilds of Ravnica*!

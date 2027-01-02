@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-07-12 20:25:16+00'
   template: drupal
   sha256: 1f1999617bd9e9cb3d513e050ef43f4f7210ec734596e167c39c378ea3782b0f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Magic is Lore
+
+Expansive worlds, explosive spells and extraordinary creatures await you. Magic is driven by riveting stories, populated with Planeswalkers - powerful mages with the ability to travel between worlds. Discover the many tales of Magic.
+
 ## Epic Stories
 
 ![](https://i.ormos.uk/91/d3/91d3287c78498e82f23d773d0389712e08a3fed88abec829fd76a57feb5b22ee.png)

@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX CHIBA 2016
 
@@ -1202,5 +1201,3 @@ The Japanese Legacy community has always been supportive of local events and thi
 [FACT SHEET](https://web.archive.org/web/20221005062614/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-11-24) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20221005062614/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-11-24)
-
-show more articles

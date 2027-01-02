@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-12-07 23:13:24+00'
   capture_id: 2256114
   wayback_url: https://web.archive.org/web/20051207231324id_/http://www.wizards.com/default.asp?x=sideboard/gpmil02/fm3b,,es
-source_selection: The catalog's primary source rendered.
+- document_id: ywvfpvrg
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/gpmil02/fm3b,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/gpmil02/fm3b,0
+  lang: swe
+  template: classic_asp
+  captured_at: '2005-11-30 00:56:35+00'
+  capture_id: 3468882
+  wayback_url: https://web.archive.org/web/20051130005635id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/gpmil02/fm3b,0
+  sha256: 08964285ec5dc5cbb0c9cb9f8e756779d0a2a2177479af7f8af0b5372692aa2d
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: 6g60kx53
   capture_id: 856898
@@ -252,3 +261,48 @@ Laura Karem- Andy Stokinger 2-1
 </div>
 <p><a href="http://www.wizards.com/magic/sideboardgpmil02fm3bx2.dek?x=sideboard/gpmil02/fm3b&amp;decknum=2">Download Magic Online deck</a></p>
 </section>
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Arrogant Wurm](https://i.ormos.uk/e6/63/e6632160b19524e012f85bdedfa2e88a5cdaf93852c1aec52d72bcf04b4210b2.jpg)
+
+![Circular Logic](https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg)
+
+![Counterspell](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)
+
+![Earthquake](https://i.ormos.uk/e6/36/e636e64646a780304bc2129a5742cdd88649d3d47c59711240975eec3a20cdd6.jpg)
+
+![Epicenter](https://i.ormos.uk/0a/2e/0a2ed42ba6d6ea69c39a4b197505b34c648f5e9fe835fed9a05aed376c61a350.jpg)
+
+![Fact or Fiction](https://i.ormos.uk/38/1b/381b73ad207922372b69ba27a61ea286a3934cd8d159e20c014aec026805566c.jpg)
+
+![Fire // Ice](https://i.ormos.uk/6f/66/6f6669b8c22e590527016a4f33cf1b129b979a8d234cbd0a074c29dc6577556e.jpg)
+
+![Flametongue Kavu](https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg)
+
+![Flaming Gambit](https://i.ormos.uk/43/c0/43c083717366884238ebfd2c182063de7c37703c04fa310b0f4a0bfdc962c7f3.jpg)
+
+![Goblin Trenches](https://i.ormos.uk/13/fe/13fe5371ce2e425217d65b9fe1ec35b24f4470f5a12ae02cca8a493d185d0a19.jpg)
+
+![Jilt](https://i.ormos.uk/fd/8a/fd8a3d4597a153804d2c2b1fc523e3c84316afde282faa8a543228bced129dae.jpg)
+
+![Memory Lapse](https://i.ormos.uk/d1/5d/d15db8c36d0abadc8b8d90fd5d7e4e6aae221b1fb751675ae958c55891949d28.jpg)
+
+![Merfolk Looter](https://i.ormos.uk/21/f1/21f13577e08dfabe36fd570de5c856a0b3774e0041f5772454e5377bcc26861c.jpg)
+
+![Prophetic Bolt](https://i.ormos.uk/66/a1/66a18ce46b04bde2e348b5ecfd8498a46f9985d29220684669f68def9ca41c69.jpg)
+
+![Repulse](https://i.ormos.uk/a0/66/a066db4e264015a0037a2f35bdd520bdfd18034cf447f485843c8e53f8482d47.jpg)
+
+![Syncopate](https://i.ormos.uk/5a/31/5a31ff50609891f83753e29eb06e9d03b535e170e723e92ac29123dfe38d0859.jpg)
+
+![Wild Mongrel](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)
+
+![Wrath of God](https://i.ormos.uk/d0/dd/d0ddf16dda24e98134fc339577bda0e4ee2e9247b58f5a11571b2fc06869efb5.jpg)
+
+</div>
+
+</details>

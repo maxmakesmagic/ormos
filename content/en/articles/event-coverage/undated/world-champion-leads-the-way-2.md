@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-09-18 21:16:15+00'
   template: drupal
   sha256: 09c3a9052e0e762ccd027485f44566a891c03d484a84ce69c2dd80f102e9086b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](https://web.archive.org/web/20200918211615/http://magic.wizards.com/ja/events/coverage/world-champion-leads-way)
 

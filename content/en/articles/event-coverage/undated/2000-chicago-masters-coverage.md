@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2017-08-02 11:34:17+00'
   template: drupal
   sha256: 4fcff2575bee394334e0b54acc7657def8771f118db4ba4e1cbce78226943409
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td></td>&#10;			<td>&#10;			<h2>2000 Chicago Masters Coverage</h2>&#10;			</td>&#10;		</tr></tbody></table>
 

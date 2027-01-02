@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Kassis Arclights the Way
+
+Soaring to victory on the back of Arclight Phoenix, Eli Kassis defeated Hunter Cochran to win Grand Prix Oakland!
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2019/gpoak19/final-standings)

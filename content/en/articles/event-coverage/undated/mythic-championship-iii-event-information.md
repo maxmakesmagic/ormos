@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-09-22 16:53:10+00'
   template: drupal
   sha256: 172f989e342c6d82e13d6780b3fc95d43e2afc63b7cbd6302eb21614cb9ebddb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Three days, $750,000 in prize money, and 68 of the world’s very best competitors face off in *Magic: The Gathering Arena* at Mythic Championship III!
+
 ## Overview
 
 **Date:** June 21-23, 2019  

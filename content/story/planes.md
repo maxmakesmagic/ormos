@@ -36,9 +36,12 @@ archive_source:
   captured_at: '2016-06-27 09:53:19+00'
   template: drupal
   sha256: 46c729b004697571a156c894c4861cffba413235da6bc9fde1bc9b64c6fbd66a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## EXPLORE THE MANY PLANES OF EXISTENCE
+
+Adventure from world to world, each a new revelation of the boundless Multiverse. Whether an infinite cityscape, oil-infested metal world, or storybook nightmare, each plane bears unique mana to fuel your magic.
+
 <div class="archive-note">
 
 [Planes of Existence (2008)](/en/articles/feature/2008/07-25-mtg-multiverse-planes-main)

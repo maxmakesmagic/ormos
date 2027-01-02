@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:39:40+00'
   template: drupal
   sha256: 09833bc923e786a3fc8e36ebb490aeaec489440e0254b70a39c113048ed34d32
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+It’s everything you loved about Mirrodin and more: more Equipment, more artifacts, and more abilities. Throw in the first indestructible artifacts, too, and it packs a memorable punch.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/49/46/4946e5caade022d1001c636e29d050c29290f3309a260fde3c898c61b3270af6.png)

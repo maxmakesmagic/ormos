@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:48:16+00'
   template: drupal
   sha256: 4b893ead9d09c51f150379de0312975960e336534f665d5424175c3aeaf2630b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+With the Sixth Edition set, also known at the time as Classic, the Magic game entered a new era. The game rules were rewritten from the ground up, laying the framework for all future Magic releases, and this streamlined core set featured updated card wordings to correspond with the new rules .
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/7b/f9/7bf9e7fc08fd406a0ed23a7215736d70b6ee4a78e68f22f2ae284e3833f03223.png)

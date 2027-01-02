@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Albertus Lays Down the Law in Guangzhou!
+
+Albertus Law navigates past 945 other players in Guangzhou to win his second Grand Prix with Grixis Delver!
+
 ## GRAND PRIX GUANGZHOU 2016
 
 Top 8 Coverage
@@ -1111,5 +1114,3 @@ Yesterday, 15 players took down their respective Grand Prix Trials, earning them
 [Fact Sheet](https://web.archive.org/web/20220729015537/https://magic.wizards.com/en/events/coverage/gpgua16/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220729015537/https://magic.wizards.com/en/events/coverage/gpgua16/fact-sheet)
-
-show more articles

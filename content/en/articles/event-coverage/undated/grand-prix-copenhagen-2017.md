@@ -53,8 +53,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Rizzi Triumphs in Death's Shadow
+
+Overcoming all adversity, Mattia Rizzi managed to defeat Cristian Ortiz Ros's Living End with his Grixis Death's Shadow in the finals to become champion of Grand Prix Copenhagen 2017!
+
 ## Grand Prix Copenhagen 2017
 
 Day 2 Coverage
@@ -976,5 +979,3 @@ The main event only started on Saturday morning, but the action already began on
 [Fact Sheet](https://web.archive.org/web/20170906153157/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-19-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170906153157/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-19-0)
-
-show more articles

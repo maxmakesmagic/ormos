@@ -14,6 +14,7 @@ sources:
   page_key: magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-4
   wayback_url: https://web.archive.org/web/20201027181010id_/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-4
   source_sha256: 7b5dc7624fe159f64f413b43031566ca429291e1f0b5ee24fe97b3fd7374d382
+source_selection: The saved page ends inside the last deck widget. The archive keeps the card rows available in that copy.
 archive_source:
   document_id: nq0yffqe
   capture_id: 1442329
@@ -22,8 +23,7 @@ archive_source:
   captured_at: '2022-09-25 17:53:26+00'
   template: drupal
   sha256: 99f01a61e14673dd5a6fb73326eeb021c2aa12a6595c41d4296135b8041ec7d4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="pardee_samuel_-_lotus_breach">
 <h2>Pardee, Samuel - Lotus Breach</h2>

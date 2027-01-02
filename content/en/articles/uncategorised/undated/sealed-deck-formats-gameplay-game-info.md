@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-06 08:52:30+00'
   template: drupal
   sha256: fa62a061ee3886088cef619af33dd7151502c5a2c58860ec270443d5f684b464
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 This is a great format if you look forward to the excitement of checking out new cards and playing without being required to bring your own pre-built deck.
 

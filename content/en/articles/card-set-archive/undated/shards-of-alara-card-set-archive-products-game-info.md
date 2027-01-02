@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:48:17+00'
   template: drupal
   sha256: b1557b12ac00affe4f7648ade1c65e975b16a82aa323516311e56d9e079822bd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The plane of Alara was once a mana-rich world in balance. Then came the Sundering, and it split into five divergent Shards, each unaware of the rest. This set introduces Mythic Rares, the first multicolored Planeswalkers, and several new game mechanics (exalted, devour, and unearth). Each Shard lacks two colors of mana, too, resulting in five strategically unique approaches.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/b3/bd/b3bdd9badc10ee1c949a2a57805079a5c599d014e8ca318e25d787a1c7942e09.png)

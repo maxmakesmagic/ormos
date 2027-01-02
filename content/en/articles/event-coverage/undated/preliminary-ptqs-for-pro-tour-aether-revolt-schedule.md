@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-28 17:47:50+00'
   template: drupal
   sha256: 00428792b6d6aa7cc4ae5b76e1b6d0e91fdd530b78363bf8730d4288673dd064
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Preliminary PTQs for Pro Tour Aether Revolt Schedule
 

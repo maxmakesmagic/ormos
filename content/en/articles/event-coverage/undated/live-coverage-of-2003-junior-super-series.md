@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-01-26 05:33:58+00'
   template: drupal
   sha256: f7efa8da61f4f95929bfad1108a2523717b97039f27a471f3f8d78e946db745d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Mitch Towner is the 2003 JSS Champion! Handling his green-white-red [Astral Slide](https://web.archive.org/web/20210126053358/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) deck like a pro, he cruised through the Top 8 without dropping a single game! After taking apart Grady Hunt's Beasts deck in the quarters, he survived the mirror against Kyle Goodman. In the finals he faced Sam Stein, whose Red-Green Beats deck had served him well. He edged out both Richard Oleksak's [Psychatog](https://web.archive.org/web/20210126053358/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck and Peter Matson's blue-green, taking both matches to three games.
 

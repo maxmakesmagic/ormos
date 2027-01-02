@@ -45,9 +45,12 @@ archive_source:
   captured_at: '2021-05-14 10:04:22+00'
   template: drupal
   sha256: ebd12578cd20cfc4c82a4215fd9dc2c0373d637fc2e718b89aed89fd1c720b52
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## 2019 Candidate Statistics
+
+Take a dive into the statistics of the 2019 *Magic* Hall of Fame candidates.
+
 ## 2019 Candidate Stats
 
 The following is a breakdown of the candidates for induction in the 2019 *Magic* Hall of Fame. All statistics are through August 19, 2019.

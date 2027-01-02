@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-05 21:13:01+00'
   template: drupal
   sha256: ef2146a5d38d54bed0b8b418a943df78c4332f76a34b31702a6dcb2e9fc4d863
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 The rules of this casual *Magic Online* format are rather relaxed:
 

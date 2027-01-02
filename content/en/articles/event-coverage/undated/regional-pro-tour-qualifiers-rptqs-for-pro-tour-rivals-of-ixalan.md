@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2021-12-05 11:10:59+00'
   template: drupal
   sha256: 7f1f7df1ec81950513bbc2eae98c9f7a246b680f08934089c9002b6110eafa6c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Rivals of Ixalan* take place November 11-12, 2017 and November 18-19, 2017. The format for this round of RPTQs is Modern.
+
 ## Overview
 
 Bring your top strategies with you to a Regional Pro Tour Qualifier, and you may be one of the few to emerge from the event with an invitation and airfare to Pro Tour *Rivals of Ixalan*!

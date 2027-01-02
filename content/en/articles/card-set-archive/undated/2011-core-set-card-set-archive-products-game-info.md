@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-18 09:48:31+00'
   template: drupal
   sha256: e6eb761e4eaed5ae34e4b7f029ec78febfb6b7b9f9ebbc04c728fb376391bba3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Battle the ultimate strategic duelists, control deadly creatures, wield terrifying spells, and battle on countless worlds in your quest for supremacy. The 2011 Core Set highlights Scry, Titans, and Planeswalker signature spells.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/1d/fe/1dfe00c0d53afc2df9243384d57125d01d322f4c3b426e55749d4a621fd2483e.png)

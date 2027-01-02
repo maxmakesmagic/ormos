@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-29 17:28:51+00'
   template: drupal
   sha256: 7f0d1ca1d30fcf9b28aeca81aceb21841047e85b0096dd208f8537ccc21f826f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Magic Online Constructed Events
 

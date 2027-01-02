@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## De Jesus Freitas is “de Champ” at Porto Alegre!
+
+Marcos Paulo De Jesus Freitas of Rio de Janeiro lifts the silverware at Porto Alegre! After being denied a title by Pascal Maynard in the finals of Grand Prix Buenos Aires, he emerged victorious without ever dropping a match the entire weekend, his only loss being a concession! All hail Naya Zoo!
+
 ## GRAND PRIX PORTO ALEGRE 2015
 
 TOP 8 COVERAGE
@@ -1239,5 +1242,3 @@ The Magic community in Latin America might not be as large as North America and 
 [FACT SHEET](https://web.archive.org/web/20160504155022/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-29-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160504155022/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-29-0)
-
-show more articles

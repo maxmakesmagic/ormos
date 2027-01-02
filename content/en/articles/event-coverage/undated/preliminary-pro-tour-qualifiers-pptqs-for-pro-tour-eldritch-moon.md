@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2016-11-05 14:11:11+00'
   template: drupal
   sha256: e345fd0cd0bcacd35217e57d0d645781b250783532f7d7bd71293d10f8debbcd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour *Eldritch Moon* take place from January 23 until April 17, 2016 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## OVERVIEW
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour *Eldritch Moon* start on January 23, 2016 and will run until April 17, 2016.

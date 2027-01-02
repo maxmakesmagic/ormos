@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## BOGGEMES BREAKS THROUGH IN BEARCAT COUNTRY
+
+Expertly maneuvering his Esper Control deck through a diverse field, Boggemes found his way into the finals against former Player of the Year and Standard Grand Prix Master Brad Nelson and came out as the victor!
+
 ## GRAND PRIX CINCINNATI 2014
 
 TOP 8 COVERAGE
@@ -1419,5 +1422,3 @@ Kyle Huett, Michigan native and Brazilian steakhouse lover, is off to a fast sta
 [by Corbin Hosler](/en/articles/feature/2014/03-22-tried-and-true-or-try-something-new)
 
 It's a question that's permeated Magic circles since the game's inception: do you play the "best deck" or do you play a deck that you believe beats the best deck? A few months after Theros released, the answer was simple. Most players agreed that the single-color de...
-
-show more articles

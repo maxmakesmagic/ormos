@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-14 05:48:22+00'
   template: drupal
   sha256: 6c354e9324c3f4a764cbc5898cc9b5cc9376e1cd0500aa313f3d8826cddb1a61
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Braham Thomas is the Steel City Champion
+
+A kicked Fight with Fire secures Braham Thomas, on Mono-Red Aggro, his first GP win!
+
 [###### TWITCH
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

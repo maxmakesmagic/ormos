@@ -58,8 +58,9 @@ render_recovery:
   labels:
   - Load more Podcasts
   occurrences: 1
-- code: broad_content_selector
 ---
+Listen to official Magic: The Gathering podcasts from Wizards of the Coast!
+
 ## Podcasts Archive
 
 #### MEDIA
@@ -79,16 +80,6 @@ Hear stories from the people behind Magic’s design & development, learn about 
 [SUBSCRIBE ON ITUNES](https://itunes.apple.com/us/podcast/daily-mtg-podcast/id580713916?mt=2)
 
 ## COMPLETE LIST OF PODCASTS
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-*   Alphabetical
-
-Search by title
 
 May 27 2016 
 

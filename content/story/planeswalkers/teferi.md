@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-11 20:02:14+00'
   template: drupal
   sha256: 9876a8092a902f91264c937ecfb13508126890de6d90d0e0a9d1bf338afa89d4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/planeswalkers/teferi
   wayback_url: https://web.archive.org/web/20180822085000id_/https://magic.wizards.com/en/story/planeswalkers/teferi

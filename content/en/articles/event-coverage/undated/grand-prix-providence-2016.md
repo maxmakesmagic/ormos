@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Wang Weaves a Win!
+
+Wang Yichen uses the power of Ishkanah, Grafwidow to overcome (3) Seth Manfield's Emrakul, the Promised End and achieve victory in Providence.
+
 ## GRAND PRIX PROVIDENCE 2016
 
 TOP 8 COVERAGE
@@ -1246,5 +1249,3 @@ Before the Grand Prix, there’s the tournaments before the tournament. The Gran
 [FACT SHEET](https://web.archive.org/web/20211202222636/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-13) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20211202222636/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-13)
-
-show more articles

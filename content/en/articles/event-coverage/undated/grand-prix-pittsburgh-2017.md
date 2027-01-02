@@ -57,8 +57,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Hare, There, and Everywhere!
+
+Buffalo native Ryan Hare takes the Grand Prix Pittsburgh trophy, straight "Verdur-ing" his opponent Bronson Gervasi 2-1 in a finals for the ages.
+
 ## GRAND PRIX PITTSBURGH 2017
 
 Top 8 Coverage
@@ -1104,5 +1107,3 @@ Before every Grand Prix, there are the tournaments before the tournament. In the
 [FACT SHEET](https://web.archive.org/web/20220520111106/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-02-09) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220520111106/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-02-09)
-
-show more articles

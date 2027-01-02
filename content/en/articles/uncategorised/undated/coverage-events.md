@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-04 15:20:06+00'
   template: drupal
   sha256: df7a6160c00bdb9467c1a5f2b7a942cf58d44eed6f40407b97729bd46d562f70
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## EVENT SCHEDULE
 
@@ -801,7 +800,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Houston, Texas](/en/articles/event-coverage/undated/grand-prix-houston-coverage) (Jan. 5-6, 2002)  
 [Sendai, Japan](/en/articles/event-coverage/undated/2001-grand-prix-sendai-coverage) (Dec. 15-16, 2001)  
 [Las Vegas, Nevada](/en/articles/event-coverage/undated/2001-grand-prix-las-vegas-coverage) (Dec. 8-9, 2001)  
-[Curitiba, Brazil](/en/articles/event-coverage/undated/grand-prix-curitiba-coverage) (Dec. 8-9, 2001)  
+[Curitiba, Brazil](/en/articles/event-coverage/undated/2001-grand-prix-curitiba-coverage) (Dec. 8-9, 2001)\
 [Biarritz, France](/en/articles/event-coverage/undated/2001-grand-prix-biarritz-coverage) (Nov. 24-25, 2001)  
 [Atlanta, Georgia](/en/articles/event-coverage/undated/2001-grand-prix-atlanta-coverage) (Nov. 17-18, 2001)  
  Hong Kong, SAR (Nov. 17-18, 2001)  

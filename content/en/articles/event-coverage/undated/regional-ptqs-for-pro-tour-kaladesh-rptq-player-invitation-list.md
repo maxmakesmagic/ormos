@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-04-18 19:54:00+00'
   template: drupal
   sha256: ba7129e090257e10801d75bb631f12cd3718841ef3e0f5802cb34cf71cfe4e0d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 *[Click here for event information on the Regional Pro Tour Qualifiers for Pro Tour Kaladesh.](/en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-honolulu-2016)* 
 

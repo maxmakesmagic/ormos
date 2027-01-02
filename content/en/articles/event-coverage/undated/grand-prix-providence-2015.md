@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Mason judged best at Grand Prix Providence!
+
+Sky Mason made good on his promise to friends and emerged victorious at Grand Prix Providence!
+
 ## GRAND PRIX PROVIDENCE 2015
 
 TOP 8 COVERAGE
@@ -1210,5 +1213,3 @@ How do you earn byes at a Grand Prix? Earning the planeswalkers points you need 
 [FACT SHEET](https://web.archive.org/web/20210503084222/https://magic.wizards.com/en/events/coverage/gppro15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503084222/https://magic.wizards.com/en/events/coverage/gppro15/fact-sheet)
-
-show more articles

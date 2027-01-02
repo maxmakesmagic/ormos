@@ -41,9 +41,12 @@ archive_source:
   captured_at: '2016-06-26 17:10:34+00'
   template: drupal
   sha256: 42264fd238fd734de3d9a0c7f3663bc985aaac2f9d4d424d5345f764cf4cbc78
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## TAKE COMMAND. RULE MULTIPLAYER.
+
+For the first time, you can lead your forces with a Planeswalker commander in this exciting multiplayer Magic format. Dominate the battlefield with new combinations of strength and skill. Fight wisely, for only one commander will prevail.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/9b/33/9b3399e86e6152d126ab37860e4e8455703d06848780fa47ba22472c17b74415.png)

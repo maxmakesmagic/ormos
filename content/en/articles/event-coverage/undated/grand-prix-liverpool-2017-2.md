@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-01-23 16:41:31+00'
   template: drupal
   sha256: 7261f55e10969e037c56e9287a4e63c558be12e33a05bd6e2b95bd95da29f0e4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Purvis Punches Through in Liverpool
+
+Marc Purvis made the most of his first Top 8, drafting Red-White Aggro in *Ixalan* Limited and defeating all comers, including Torsten Anders in the finals, to become champion of Grand Prix Liverpool 2017!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX LIVERPOOL IS #GPLIVERPOOL. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gpliverpool&src=typd")

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-11-28 13:00:37+00'
   template: drupal
   sha256: 5cee6989657dc0ccb9c07f3d6b6b66a8b6d006c3c2821279b8c5688a0fae59fd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/bc/d3/bcd35be8de72cefd586ddf448f50c8ecf808bc891a9b9f12855f27c70adf0818.jpg)**Ken Ho is the Grand Prix Oakland 2004 Champion!**
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-17 22:09:52+00'
   template: drupal
   sha256: ad5b45bc131c144675a9bc9f0311bf94dc9db025c22d44be9a4bd6280f660a2c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## MAGIC ONLINE PLAYER OF THE YEAR STANDINGS: CONSTRUCTED
 

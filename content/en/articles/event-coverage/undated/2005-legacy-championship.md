@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-08 06:51:07+00'
   template: drupal
   sha256: 7c4b99cd5800339b867d0ae7d95989820683277c8b0fe6c2bad49c644f5c62ed
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 I thought I had already played my last sanctioned tournament when I got the call from Scott Johns. Scott wanted me to go to Gen Con to cover the first ever Legacy Championship and write about my experiences with the format and at the event. I was reluctant to go out on a trip so soon before moving across the country to join Wizards R&D, but in the end I couldn't turn down the opportunity. Gen Con is a great place to spend the better part of a week and this was going to be the best chance anyone was going to get to understand the new Legacy format prior to Grand Prix: Philadelphia. I accepted the assignment expecting to find a degenerate format likely ruled by combination decks. What I found instead was a healthy and enjoyable format where the powerful cards keep each other in check and game play is both dramatic and demanding. In this article I'll be giving you a quick overview of my exploration of the format, a recap of my experiences in the tournament itself, and also a high level look at the decks and match-ups based on what I learned at Gen Con as well as some predictions on where I think things could go from here. By the end, I hope you'll have a good jumping-off point for your own exploration of this crazy and exciting new format.
 

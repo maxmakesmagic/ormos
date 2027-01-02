@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Slutsky Channels the Merfolk in LA!
+
+From a seemingly unwinnable position, Simon Slutsky islandwalked over Ethan Brown to win Grand Prix Los Angeles!
+
 ## GRAND PRIX LOS ANGELES 2016
 
 TOP 8 COVERAGE
@@ -1144,5 +1147,3 @@ On Friday, players without byes for Grand Prix Los Angeles had one last chance t
 [FACT SHEET](https://web.archive.org/web/20170104234141/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-05-11-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170104234141/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-05-11-0)
-
-show more articles

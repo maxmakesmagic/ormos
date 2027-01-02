@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-27 03:59:51+00'
   template: drupal
   sha256: e8eeb4f997627d72fce40e4eddc3720e0b8c6bd7bf2c1e77f87f16b6ddf56c49
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2016-17 Draft Master Standings
 

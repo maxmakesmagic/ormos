@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-29 00:35:26+00'
   template: drupal
   sha256: fad75d757d8c4d3df48fb74797a2fb7233b5d4c6889befb9f993ad626e544435
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## The Prize to Depraz in Warsaw
+
+Jean-Emmanuel Depraz used his Standard Four-Color Energy deck to defeat all others, including his finals opponent Valerio Luminati playing Temur Energy, to become champion of Grand Prix Warsaw 2017!
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

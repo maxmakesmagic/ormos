@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-13 05:27:29+00'
   template: drupal
   sha256: fd86fbf095538b22307a5b69f9538a26f59cf6e1d1831ace1d06399591756ee7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: https://magic.wizards.com/en/story/mirrodin-plane
   wayback_url: https://web.archive.org/web/20221126122322id_/https://magic.wizards.com/en/story/mirrodin-plane

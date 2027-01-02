@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Carvalho Crushes Kaladesh
+
+Going 9-0 in draft matches, World Championship finalist and Draft Master Márcio Carvalho crushed all opposition, including Gabor Kocsis in the final to become champion of Grand Prix London 2016, the first premier event to feature *Kaladesh* Limited.
+
 ## GRAND PRIX LONDON 2016
 
 Top 8 Coverage
@@ -1165,5 +1168,3 @@ Roll up! Roll up! Come inside one and all and sample the delights of the invento
 [FACT SHEET](https://web.archive.org/web/20170817162916/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-09-20) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170817162916/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-09-20)
-
-show more articles

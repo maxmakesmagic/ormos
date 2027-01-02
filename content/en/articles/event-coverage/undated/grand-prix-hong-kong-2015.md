@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Chye Triumphs in Hong Kong!
+
+Chye Yian Hsiang harnessed the power of Pia and Kiran Nalaar to defeat Ang Jan in the finals to become the Grand Prix Hong Kong 2015 Champion!
+
 ## GRAND PRIX HONG KONG 2015
 
 TOP 8 COVERAGE
@@ -1288,5 +1291,3 @@ More than 20 Grand Prix Trials took place yesterday and each winner received 2 R
 [FACT SHEET](https://web.archive.org/web/20160504164255/http://magic.wizards.com/en/events/coverage/gphk15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160504164255/http://magic.wizards.com/en/events/coverage/gphk15/fact-sheet)
-
-show more articles

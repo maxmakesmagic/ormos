@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Wescoe, Hoaen and Hron Drown All Hopes in Beijing!
+
+Craig Wescoe, Rich Hoaen, Mike Hron each added yet another Grand Prix Champion Trophy to their mantle, defeating Yuuya Watanabe, Makihito Mihara and Yuuki Ichikawa in the finals! Quite literally, they had drowned all hopes in Beijing!
+
 ## GRAND PRIX BEIJING 2015
 
 TOP 8 COVERAGE
@@ -1026,5 +1029,3 @@ Team Limited sounds like the perfect way for Pros to get their old pals back ont
 [FACT SHEET](https://web.archive.org/web/20160508041104/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-22) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160508041104/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2015-10-22)
-
-show more articles

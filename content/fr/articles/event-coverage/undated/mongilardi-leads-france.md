@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 15
-- code: broad_content_selector
 ---
 ## 2009 France National Championship 
 

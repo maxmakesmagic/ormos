@@ -43,8 +43,11 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 4
-- code: broad_content_selector
 ---
+## DANEBLAST
+
+Denmark overcomes all odds.
+
 ## 2014 WORLD MAGIC CUP
 
 DAY 3 COVERAGE
@@ -1247,5 +1250,3 @@ BDM introduces you to a few of the teams vying for the 2014 World *Magic* Cup!
 [2014 WORLD MAGIC CUP EVENT INFORMATION](https://web.archive.org/web/20150916053848/http://magic.wizards.com/en/events/coverage/2014WMC/2014-world-magic-cup-event-information-2014-12-05) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150916053848/http://magic.wizards.com/en/events/coverage/2014WMC/2014-world-magic-cup-event-information-2014-12-05)
-
-show more articles

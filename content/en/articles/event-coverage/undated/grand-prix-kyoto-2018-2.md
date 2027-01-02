@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 21:17:48+00'
   template: drupal
   sha256: 4ccdf8462366424882b86d6bb83d119640e64cf2d318fcd9f017375de531e2f6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Yamamoto/Matsubara/Takamura, Kings of Kyoto!
+
+Presenting your Grand Prix Kyoto 2018 Champions, Ryouichi Yamamoto - Yuusuke Matsubara - Kazuki Takamura!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX KYOTO IS #GPKYOTO. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gpkyoto&src=typd")

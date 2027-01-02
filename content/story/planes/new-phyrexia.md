@@ -36,8 +36,7 @@ archive_source:
   captured_at: '2016-07-11 20:02:10+00'
   template: drupal
   sha256: 001d46f2be4c1753a8232c240b71fa33760070ec1f4257c764ace59c01e3d325
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planes/new-phyrexia
   wayback_url: https://web.archive.org/web/20161215224348id_/http://magic.wizards.com:80/en/story/planes/new-phyrexia

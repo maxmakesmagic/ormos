@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-20 00:01:00+00'
   template: drupal
   sha256: e99eeed83a6c5e7a071feba4519bca70dd56e349dd26367ec81e505d99563da9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 **The last protections over Innistrad have faded. Ancient powers reach forth to corrupt the plane, and now Innistrad's fate rests in the hands of unlikely allies...**
 

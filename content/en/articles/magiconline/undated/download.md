@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-20 13:53:16+00'
   template: drupal
   sha256: e16352acab01ad9826ae0a233b030de5e372fd32140f3a8ceca9c58e7871ae51
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## DOWNLOAD MAGIC ONLINE CLIENT
 

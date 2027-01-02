@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:02:57+00'
   template: drupal
   sha256: 56d995fcaceac33367296aa51fbc26fa5446db8304640d180749e1503563f5b0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+On Innistrad, every creature hides a darker aspect. Hedonistic vampires stalk the shadows to quench their thirst, and the full moon transforms the simple into the savage.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/7a/9d/7a9dab3daed6b0c7204b9ab175d8925fea862e5209e4c06148f3bd92bf630347.png)

@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-08-08 11:30:33+00'
   template: drupal
   sha256: 8899d0708528303245bba3cfab9ea0b5018e6583ccd0a85647c472379ded1d2b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**April 29 - May 1 , 2016**\
+[Presented by Face to Face Games](http://gptoronto.facetofacegames.com/)
+
+**Official hashtag:** [#gptoronto](http://twitter.com/hashtag/gptoronto?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Toronto takes place **April 29 - May 1, 2016**. The format for the main event is [Standard Constructed](https://web.archive.org/web/20220808113033/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 18
-- code: broad_content_selector
 ---
+## Minnesota on Lockedown
+
+Steve Locke goes undefeated to take down Grand Prix Minneapolis
+
 ## Video Playlist
 
 ![](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

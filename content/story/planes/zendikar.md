@@ -45,7 +45,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planes/zendikar
   wayback_url: https://web.archive.org/web/20140622143532id_/http://magic.wizards.com:80/en/story/planes/zendikar
@@ -341,8 +340,6 @@ The demon Ob Nixilis prepares to set the next part of his plan in motion.
 [by Adam Lee](/en/articles/magic-story/2014/06-25-nissa-worldwaker)
 
 Nissa lay pinned on her back. Piece by piece, she began to remember. Ulamog had returned.
-
-show more articles
 
 
 <section id="other-planes">

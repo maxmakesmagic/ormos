@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-09-17 16:43:41+00'
   template: drupal
   sha256: 7bd7b068e53e0051e345d610de5ccfd1c2487a9bd8ed42e1c2650f13b74baf79
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Chuen Hwa Tan from Malaysia is the Grand Prix Hong Kong Champion!
 

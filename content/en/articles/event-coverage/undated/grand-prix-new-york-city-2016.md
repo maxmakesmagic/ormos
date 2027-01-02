@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Number One for a Reason!
+
+Top-ranked, World Champion Seth Manfield has added yet another notch in his belt; he's made it in New York!
+
 ## GRAND PRIX NEW YORK CITY 2016
 
 TOP 8 COVERAGE
@@ -1209,5 +1212,3 @@ Hundreds of players tried to procure byes for Grand Prix New York in yesterday's
 [FACT SHEET](https://web.archive.org/web/20161130045045/http://magic.wizards.com/en/events/coverage/gpny16/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161130045045/http://magic.wizards.com/en/events/coverage/gpny16/fact-sheet)
-
-show more articles

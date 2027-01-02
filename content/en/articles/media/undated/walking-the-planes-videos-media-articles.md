@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-29 18:06:48+00'
   template: drupal
   sha256: edab59e22397fcb7671264262ce191318276c107a129f656815b35aa7a700592
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## WALKING THE PLANES
 

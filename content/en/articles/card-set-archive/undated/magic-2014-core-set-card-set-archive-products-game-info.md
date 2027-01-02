@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-17 01:55:22+00'
   template: drupal
   sha256: be2ca51c84e426828c87ea9e7f97939caa1e7d8a70212ae21221631db02d616e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Play with fire! See for yourself why Magic: The Gathering is the world’s premier trading card game. Customize your own Magic™ deck with wild, powerful spells and creatures, then challenge your friends to see whose spark burns the brightest!
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/0c/2f/0c2ffdb47c7edb560123ff23f3b8d1c45880168493edbc5d461b0dbaf8da56b8.png)

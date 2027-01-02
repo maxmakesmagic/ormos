@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-20 01:07:34+00'
   template: drupal
   sha256: 3a2451009317fbeed3c818b135eebe5931c9da92398fb9c9224673ecc4d3c8f1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Welcome to *Sideboard Online's* ongoing coverage of Pro Tour-Washington D.C.
 

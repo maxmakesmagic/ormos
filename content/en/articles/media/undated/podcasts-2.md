@@ -42,8 +42,9 @@ render_recovery:
   labels:
   - Load more Podcasts
   occurrences: 1
-- code: broad_content_selector
 ---
+Listen to official Magic: The Gathering podcasts from Wizards of the Coast!
+
 #### MEDIA
 
 ### MARK ROSEWATER’S DRIVE TO WORK
@@ -53,16 +54,6 @@ Mark Rosewater can’t help himself: he just has to talk about Magic. So much so
 [SUBSCRIBE ON ITUNES](https://itunes.apple.com/us/podcast/magic-gathering-drive-to-work/id580709168?mt=2)
 
 ## COMPLETE LIST OF PODCASTS
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-*   Alphabetical
-
-Search by title
 
 Jan 14 2022 
 

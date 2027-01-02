@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2020-01-09 04:16:21+00'
   template: drupal
   sha256: 1ad0e0820507d18f5da9b2e18af952556a9fc20412d8aa18c4d088b2a865cc99
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="allen_zach_-_esper_dance">
 <h2>Allen, Zach - Esper Dance</h2>

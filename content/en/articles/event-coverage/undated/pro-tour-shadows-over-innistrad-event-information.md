@@ -52,9 +52,10 @@ archive_source:
   captured_at: '2022-05-23 14:43:29+00'
   template: drupal
   sha256: fdf349087d90093fcb17bbc5c92243151d6a846dbb0f8caf9c568a7a8ffebfb3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Congratulations to Steve Rubin, the winner of Pro Tour *Shadows over Innistrad*! The next Pro Tour takes place August 5-7, 2016.
+
 ## Overview
 
 The 2015-16 Premier Play season continues with a stop in Madrid, Spain for Pro Tour *Shadows over Innistrad*! The format for this Pro Tour is Standard Constructed and *Shadows over Innistrad* Booster Draft.

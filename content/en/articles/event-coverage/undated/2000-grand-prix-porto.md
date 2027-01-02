@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:19:31+00'
   template: drupal
   sha256: 353f8a98f0c37b3b96c454e61b21403db84e519de42c44c69d2c435c771313dc
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2000 Grand Prix Porto Coverage</h2>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

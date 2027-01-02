@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - See more results
   occurrences: 1
-- code: broad_content_selector
 ---
 [![](https://i.ormos.uk/1f/ff/1fff1a470756d19fd2d77bce6c100f57d153d4f49d874fc473b85c3de3cc8add.png)New Players](https://web.archive.org/web/20160602055125/http://magic.wizards.com/en/content/mtgo-new-players) [![](https://i.ormos.uk/77/f3/77f36cc168445591bb8ade6b580d430adaf84d38befdfcfac0f111eb97084909.png)General Resources](https://web.archive.org/web/20160602055125/http://magic.wizards.com/en/content/mtgo-general-resources) [![](https://i.ormos.uk/21/60/21603c5b3b3781d648b540bfd9f52ef0bb448dae2fb4bf2a21d4b56129344ebe.png)Event Info](https://web.archive.org/web/20160602055125/http://magic.wizards.com/en/content/mtgo-event-info) 
 
@@ -77,28 +76,6 @@ Users who have been to the Magic Online Account Creation site in the past may ha
 [Learn More](/en/articles/magiconline/2014/02-08-magic-online-creating-an-account)
 
 ## Archive Magic Online
-
-Refine
-
-From
-
-To
-
-Filter by
-
-*   MTGO Articles
-*   MTGO Event Info
-*   MTGO General Resources
-*   MTGO New Players
-
-Sort by
-
-Relevance
-
-*   Newest
-*   Oldest
-
-Search
 
 [![Vintage Super League Season 5 Decklists](https://i.ormos.uk/19/e8/19e8f8e034a0c109c84e2f298dde2714dcf67fa893607cea1877d98566b931ad.jpg)](/en/articles/magiconline/2016/08-31-vintage-super-league-season-5-decklists) 
 

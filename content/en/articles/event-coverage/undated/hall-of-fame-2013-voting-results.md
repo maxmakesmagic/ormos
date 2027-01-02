@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 02:43:08+00'
   template: drupal
   sha256: 581830b478e07c021b65e7caa6397e5670eef68b28b79b9cc45349bf9512bf5e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2013 VOTING RESULTS
 

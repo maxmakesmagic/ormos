@@ -41,7 +41,16 @@ sources:
   captured_at: '2007-01-02 21:03:01+00'
   capture_id: 2039088
   wayback_url: https://web.archive.org/web/20070102210301id_/http://www.wizards.com/default.asp?x=mtgevent/ennat04/t8decks
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: 8xr8jjx3
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/ennat04/t8decks,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/ennat04/t8decks,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-04 05:59:31+00'
+  capture_id: 3468601
+  wayback_url: https://web.archive.org/web/20051204055931id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/ennat04/t8decks,0
+  sha256: 17929a8acdbfc0baee0d3a8f523f3a7161ddbfeb0eed58f61daedef0f388a695
+source_selection: An alternate source supplies a usable body or more table rows. The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: wzedw9b1
   capture_id: 2039088

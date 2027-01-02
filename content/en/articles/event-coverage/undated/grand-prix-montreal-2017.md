@@ -57,8 +57,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## An American Marvel in Montreal!
+
+On Canada's turf, the Hawaiian-shirt-clad American Kevin Jones wins the Aetherworks Marvel mirror 2-0 over Toronto-repping Paul Dean.
+
 ## Grand Prix Montreal 2017
 
 Day 2 Coverage
@@ -1067,5 +1070,3 @@ The five trials of Amonkhet could hardly be more harrowing than the Grand Prix M
 [FACT SHEET](https://web.archive.org/web/20210503073731/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-04-2) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503073731/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-04-2)
-
-show more articles

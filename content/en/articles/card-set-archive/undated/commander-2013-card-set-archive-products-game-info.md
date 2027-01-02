@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-26 17:19:06+00'
   template: drupal
   sha256: 5c5d616c607c0e47ca43069d7f03f9daeda4e6d91e2ed3fccbd404b34ee4d335
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Magic: The Gathering Commander (2013 Edition) consists of five different 100-card singleton decks, each with a suggested retail price of $29.99. To continue the tradition of oversized cards associated with our multiplayer releases, each deck also includes three premium oversized legendary commander cards that can be used in lieu of the normal versions of the cards (which are also in the deck).
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/11/d9/11d9d379b78c2a590a4374ac8dcd4b8b8e604751857a473b1755536f96a330c3.png)

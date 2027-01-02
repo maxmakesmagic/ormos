@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2019-01-13 23:21:17+00'
   template: drupal
   sha256: a77fa01092b6bf07e6a6fdbca2a48a940f0dbb3b0dad6e700647fb77ddd83485
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Officially sanctioned events offer a variety of opportunities to play *Magic*. Even better, they create a place to meet new friends who enjoy the game just as much as you.
 

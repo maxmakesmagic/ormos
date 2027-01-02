@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:47:12+00'
   template: drupal
   sha256: 9b17b8a85a56315e9b9446a27beb2a61654dc320e9608ea23f7648c4c768fba3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Minneapolis Coverage
 

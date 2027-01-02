@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-16 11:07:36+00'
   template: drupal
   sha256: 4905d25274abb45ca7db16372a62aec7aa4dc6a6eb00a84c909e177c4c44604a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+It’s a world of adventure and reward … for those with enough courage to brave its perils. Here, mana works in ways never before experienced. Learn the value of allies, complete quests, face a new Planeswalker, and take advantage of mechanics like Landfall and Traps.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ef/cd/efcd1ae4d870cbe40f2192204a5f612bcca9a063e11a0da3b9860c41bc7fd8a0.png)

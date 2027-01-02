@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 01:18:45+00'
   template: drupal
   sha256: 1287ed1e4f414fa678d6f673b6c9d254cc8a3b44e94107fdbe563e02a0e60d2c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2009 CANDIDATE STATS
 

@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-01-23 15:50:23+00'
   template: drupal
   sha256: 01ca56b0dd8b6c7c8c47ba43e929cb84f456868de0eec7f854f69efb62a050fe
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="rei_satos_blue-green">
 <h2>Rei Sato's Blue-Green</h2>

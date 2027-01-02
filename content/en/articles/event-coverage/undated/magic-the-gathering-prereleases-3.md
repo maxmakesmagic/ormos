@@ -49,7 +49,16 @@ sources:
   captured_at: '2009-06-01 21:34:03+00'
   capture_id: 3996719
   wayback_url: https://web.archive.org/web/20090601213403id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prereleases&dcmp=ILC-MTGNTOP
-source_selection: The catalog's primary source rendered.
+- document_id: 670sgkrb
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgcom/events/prereleases,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/events/prereleases,0
+  lang: en
+  template: classic_asp
+  captured_at: '2020-01-30 05:55:52+00'
+  capture_id: 3468555
+  wayback_url: https://web.archive.org/web/20200130055552id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/events/prereleases,0
+  sha256: 711467beae1d685901f1e280b7a53b0c5bbb0c83315b80c30afde7ad0adb0a90
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 84b5kzwg
   capture_id: 257347

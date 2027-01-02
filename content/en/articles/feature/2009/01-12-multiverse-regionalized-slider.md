@@ -49,7 +49,7 @@ sources:
   captured_at: '2021-10-20 21:16:08+00'
   capture_id: 649205
   wayback_url: https://web.archive.org/web/20211020211608id_/https://magic.wizards.com/en/articles/archive/feature/multiverse-regionalized-slider-2009-01-12
-source_selection: The catalog's primary source rendered.
+source_selection: The Austrian slide contains an empty link to this registration address. The saved page has no slide image or text.
 archive_source:
   document_id: skypefck
   capture_id: 649205
@@ -58,7 +58,8 @@ archive_source:
   captured_at: '2021-10-20 21:16:08+00'
   template: drupal
   sha256: 73f351685f009353cc02d25bd2b28830bec8f878a8b9729e662962d636e251bb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
-[](http://www.wotc-direct/de_DE/register)
+Austria · Registration link from the original slider
+
+`http://www.wotc-direct/de_DE/register`

@@ -34,9 +34,17 @@ archive_source:
   captured_at: '2016-06-23 16:57:43+00'
   template: drupal
   sha256: 5e31d5977506964df092b9cd3129c687d0d77072d99788282ba126ed9f4f7bf4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 30 - November 1, 2015**
+
+[CCC Lyon](http://www.ccc-lyon.com/)\
+50, quai Charles de Gaulle\
+69463 Lyon\
+France
+
+**Official hashtag:** [#gplyon](https://twitter.com/search?f=realtime&q=%23gplyon&src=typd)
+
 ## GENERAL INFORMATION
 
 Welcome back to Lyon!  

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-08-15 19:09:23+00'
   template: drupal
   sha256: 59970b7a39b1e5e394e490de2590c4d090b05237cd15c36554f5c7b3d399d8a1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Pozzo/Salvatto/Berthoud Smash Santiago!
+
+Hearty congrats to Sebastian Pozzo, Luis Salvatto and Lucas Esper Berthoud for winning Grand Prix Santiago 2018!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX SANTIAGO IS #GPSANTIAGO. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gpsantiago&src=typd")

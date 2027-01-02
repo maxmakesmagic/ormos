@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:16:32+00'
   template: drupal
   sha256: 47efae6a3614b5adbf20349ce6665d069e8b7255fba112a1fed609726bf0bd85
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/86/7f/867f8399ae268a73febe2b347454523e0b9104a2b2d752c6bba2adfb6b0d2bb5.jpg) Thanks to Norman Woods’ insane green/red deck with Overrun, Centaur Chieftain and *three* Arcane Teachings, Eric James' double Butchers, and Kyle Rose's blue/white deck with a splash of green for Phantom Nishoba, The Jokas beat Illuminati 2-1 to claim the title of Grand Prix New Jersey Champions. As if that wasn't good enough, they are also headed for the Masters Series in Venice when March rolls around, and will have the chance to earn more money and glory.
 

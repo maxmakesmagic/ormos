@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-15 10:21:24+00'
   template: drupal
   sha256: b9555e3c0d3ecc7226aa75112f43efe7996f50a4e5c780306971feff770c9fa8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+This set takes a humorous look at serious competition. But don't let that fool you. Though only its land cards are tournament-legal, it’s full of Chicken cards, dice-rolling, and multiplayer fun. There’s even a secret message…
+
 ## Products
 
 ![](https://i.ormos.uk/99/d1/99d1e00e3cdfabe8043405cbd85a2629eee37285480d0cf4e848b7e254b2d573.png)

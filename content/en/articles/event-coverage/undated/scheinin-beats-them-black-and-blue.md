@@ -47,7 +47,6 @@ render_recovery:
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
-- code: broad_content_selector
 ---
 ## Grand Prix Barcelona 2011
 

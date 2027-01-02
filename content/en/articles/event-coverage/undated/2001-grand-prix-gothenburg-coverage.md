@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:34:58+00'
   template: drupal
   sha256: 07ab041f4a4fc1d338afdf5623aa8de03cd90ae8b7513f8e47ac57aff4ef3764
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2001 Grand Prix Gothenburg Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/24/02/24026c59954e054d36c65277bba5ee58753437c3873d0efae17851a0521f6d99.jpg"></td>&#10;		</tr></tbody></table>
 

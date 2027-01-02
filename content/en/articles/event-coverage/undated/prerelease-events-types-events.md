@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2015-09-12 21:43:30+00'
   template: drupal
   sha256: 94a58bb4c9da0699008714537932a78c581f0d5794565552a6d52ac87dd61c35
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Prereleases provide you with the earliest possible opportunity to play with the newest cards in Magic. Prereleases are enjoyable casual events that encourage fun over competition. You can plan to play all day in multiple events your store runs, or drop by for a single event.
+
 ## PRERELEASES NEAR YOU
 
 Be sure to check with your local store to see if you need to preregister!

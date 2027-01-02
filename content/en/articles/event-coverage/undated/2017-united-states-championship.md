@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2017-10-14 23:52:47+00'
   template: drupal
   sha256: 4c8878834129223e2e697a4520c9b8529dd79ea894cbe979110dd9722902213e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+It's an exciting weekend in Richmond, Virginia, as players from across the country compete for the title of U.S. National Champion and a spot on the World Magic Cup team.
+
 [###### LIVE VIDEO COVERAGE
 
 Live video coverage of U.S. Nationals 2017 is hosted on twitch.tv/magic and begins Saturday at 6 a.m. PT/9 a.m. ET/1 p.m. UTC.](https://go.twitch.tv/ "https://go.twitch.tv/")

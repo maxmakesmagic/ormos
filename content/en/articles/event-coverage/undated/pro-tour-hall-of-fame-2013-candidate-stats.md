@@ -25,7 +25,16 @@ sources:
   captured_at: '2017-08-31 01:44:35+00'
   capture_id: 1506068
   wayback_url: https://web.archive.org/web/20170831014435id_/http://magic.wizards.com/en/events/coverage/top-players/pthof/2013/stats
-source_selection: The catalog's primary source rendered.
+- document_id: 6g3r281y
+  url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2013/stats
+  page_key: magic.wizards.com/en/events/coverage/top-players/pthof/2013/stats
+  lang: swe
+  template: drupal
+  captured_at: '2022-01-22 23:43:14+00'
+  capture_id: 1506074
+  wayback_url: https://web.archive.org/web/20220122234314id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2013/stats
+  sha256: f741cf5dc2717a37f7ab64ef93227ed1a171e19260494d93ab21e4c452dc954b
+source_selection: Both captures contain the same results.
 archive_source:
   document_id: xxbs6x0a
   capture_id: 1506068
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2017-08-31 01:44:35+00'
   template: drupal
   sha256: f2894f688fb76e6039792b7d21e4390e4197b5e3f350a7621a29b5e767de5927
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2013 CANDIDATE STATS
 

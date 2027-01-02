@@ -14,6 +14,7 @@ sources:
   page_key: magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-3
   wayback_url: https://web.archive.org/web/20201027174248id_/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-3
   source_sha256: c162f03cf16a09d9efbcaefaa781e30c67718083840415641235023cec808768
+source_selection: The saved page ends inside the last deck widget. The archive keeps the card rows available in that copy.
 archive_source:
   document_id: 8hmc5gvv
   capture_id: 1442327
@@ -22,8 +23,7 @@ archive_source:
   captured_at: '2022-09-25 17:07:13+00'
   template: drupal
   sha256: bf594dc3346fce9f11d86f750e4e35245ce83cf13190627f0b5d63c8c86c3887
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="lagunas_brandon_-_bant_spirits">
 <h2>Lagunas, Brandon - Bant Spirits</h2>

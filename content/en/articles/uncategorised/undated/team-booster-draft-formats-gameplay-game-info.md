@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-06 03:13:28+00'
   template: drupal
   sha256: 95f3f6cf5e8543ef4c07662237ff3c37e429c7807a4c415a277424af2e36034b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 The main thing about Team Draft is the seating arrangement in the pod. Given two teams (Team A and Team B) each with three players, seating alternates between the teams as you go around the table. No communication, verbal or non-verbal, is allowed between players during the draft.
 

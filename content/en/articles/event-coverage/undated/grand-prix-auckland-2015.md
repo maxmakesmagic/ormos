@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Kakumae Conquers Auckland
+
+A new Dragonlord has emerged, and his name is Teruya Kakumae. Crushing Maitland Cameron in two quick games, Kakumae became the Grand Prix Auckland Champion in less time than it took to write this.
+
 ## GRAND PRIX AUCKLAND 2015
 
 TOP 8 COVERAGE
@@ -1504,5 +1507,3 @@ Isaac Egan, pillar of the Melbourne Magic community, with a Top 8 from GP Sydney
 [FACT SHEET](https://web.archive.org/web/20150906102936/http://magic.wizards.com/en/events/coverage/gpauc15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906102936/http://magic.wizards.com/en/events/coverage/gpauc15/fact-sheet)
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-02-09 07:42:52+00'
   template: drupal
   sha256: 58aca42a0374797d52b67548479ddb65502ac5d8ece5803f0a00dc9735a3b17a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Introducing the 2020 *Magic Online* Premier Play Program
 

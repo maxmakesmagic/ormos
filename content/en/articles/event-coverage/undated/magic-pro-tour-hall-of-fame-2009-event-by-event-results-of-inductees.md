@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 03:34:09+00'
   template: drupal
   sha256: 4958820d94b779fa52cb1be681f5434ec8136a1449396e65f80f5c3ad39dd778
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2009 HALL OF FAME EVENT BY EVENT RESULTS
 

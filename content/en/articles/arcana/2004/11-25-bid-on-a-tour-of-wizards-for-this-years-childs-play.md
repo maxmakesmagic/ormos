@@ -60,7 +60,16 @@ sources:
   capture_id: 153482
   wayback_url: https://web.archive.org/web/20220704035515id_/https://magic.wizards.com/en/articles/archive/arcana/bid-tour-wizards-years-childs-play-2004-11-25
   sha256: a241f3f5c2e5aec88770f27dca9a95e5d70dac19357c2d8c6a8fbc8d9b938213
-source_selection: Kept the illustrated capture and recorded both sources.
+- document_id: zepe67ew
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgcom/arcana/699,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/arcana/699,0
+  lang: en
+  template: classic_asp
+  captured_at: '2006-03-16 00:46:45+00'
+  capture_id: 3468341
+  wayback_url: https://web.archive.org/web/20060316004645id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/arcana/699,0
+  sha256: 3d7e74b7e1e7f6215cd7222c01a5e9f5c0e6a1a21c8ec280a0fec627269b1849
+source_selection: Kept the illustrated capture and recorded both sources. The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 0gbgxhhw
   capture_id: 1902479

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 12
-- code: broad_content_selector
 ---
+## Lantto Leads On!
+
+Magnus Lantto overruns the competition to become this year’s *Magic Online* Champion!
+
 ## 2014 MAGIC ONLINE CHAMPIONSHIP
 
 TOP 4 COVERAGE
@@ -1470,5 +1473,3 @@ The Magic Online Championship is almost upon us. From Friday, May 15, to Sunday,
 [by David Whitfield](/en/articles/magiconline/2015/02-16-2014-magic-online-championship-in-seattle)
 
 Seattle May 15–17, 2015 The Magic Online Championship features sixteen players battling for a share of more than $100,000 in cash prizes. Viewers can tune into Twitch.tv/magic to watch a live...
-
-show more articles

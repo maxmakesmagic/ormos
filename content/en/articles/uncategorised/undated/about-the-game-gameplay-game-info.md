@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-02 12:57:45+00'
   template: drupal
   sha256: d8b752392cf71261856671520d89ee86aa2e39a1011c9317d9015a15829c6adb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 In Magic: The Gathering, you are counted among the elite spellcasters of the Multiverse—the Planeswalkers. Your deck of cards represents your weapons, containing the spells you know and the creatures you can summon to fight for you. Games are played by two or more players, each of whom has a customized deck of Magic cards. Each player starts at 20 life. When you reduce your opponent to 0 life by attacking with creatures and playing spells, you win!
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:06:38+00'
   template: drupal
   sha256: f934bdee9056603f05df57d7f47b5a73270e4ec0e93ca2cfe9948eb43b0b49e9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Japan Nationals Coverage
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-01 00:05:40+00'
   template: drupal
   sha256: 9093e928a201cf259df5343731f98443584f90d8d9eaba05d74b48c2b0ad03c7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Invited Teams
 

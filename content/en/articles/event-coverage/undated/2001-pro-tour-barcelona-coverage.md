@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:53:34+00'
   template: drupal
   sha256: f95c6f7bb642feb5103b70d5a69eb179f2fefc41bfee6a78f0f6c857aa20d2be
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Pro Tour Barcelona Coverage
 

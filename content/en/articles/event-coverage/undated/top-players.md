@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-08-27 18:59:07+00'
   template: drupal
   sha256: 49f1241ea3d5d7bf56609fd60a03ef52881c9fd636a3d64c8bd5101cac4ce571
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 You’ve heard their names. You’ve seen their decks. You’ve watched them vie for trophies and history. They are the best of the best, the world’s top Magic players who traverse the globe to compete for prizes and their spot among the game’s elite. They live, eat, and sleep Magic, all for the chance to be recognized among the greatest ever to play the game.
 

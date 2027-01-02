@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 [日本語の記事へ](http://coverage.mtg-jp.com/gpkob12/)
 

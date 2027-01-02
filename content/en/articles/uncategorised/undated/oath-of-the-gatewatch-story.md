@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-14 22:30:32+00'
   template: drupal
   sha256: 804a26b1050a4d87f0bbf40f47267bac2b782c32de09f814ebd88d1623b0a1f3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Oath of the Gatewatch Story
 

@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:39:31+00'
   template: drupal
   sha256: 83ab91ea21262ab80ff4afc50ba37481760265ca3743f73842e83d625f936135
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The idyllic twilight of Lorywn is now the eerie eternal night of Shadowmoor. The gloom has seeped into the plane’s inhabitants, too, transforming creatures of fable into malicious monsters. The races and characters you know from Lorwyn are back, but with twisted allegiances and dark new powers. Even the new game mechanics are warped …
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/f2/8a/f28aa02bec42f7d4779c14d4689e0772dfb19aa28b1259c3795af9d575079ac1.png)

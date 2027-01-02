@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-08-31 11:49:36+00'
   capture_id: 2037218
   wayback_url: https://web.archive.org/web/20050831114936id_/http://www.wizards.com/default.asp?x=mtgevent/ennat04/d1wrap,,it
-source_selection: The catalog's primary source rendered.
+- document_id: a2pzq7jw
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/ennat04/d1wrap,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/ennat04/d1wrap,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-16 19:23:39+00'
+  capture_id: 3468597
+  wayback_url: https://web.archive.org/web/20051116192339id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/ennat04/d1wrap,0
+  sha256: 83310796a0ebafd68f8e96322b34bab61808aee965b73a93435f79f0cd7b517e
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: hkrbke35
   capture_id: 1008477

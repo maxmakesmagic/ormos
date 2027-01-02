@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 16
-- code: broad_content_selector
 ---
+## Kale Stampede in Jersey!
+
+The reigning Canadian National Champion Kale Thompson has boned up his bona fides, taking down both (16) MIke Sigrist and (1) Seth Manfield in the Top 8 to take home the New Jersey trophy!
+
 ## Video Playlist
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

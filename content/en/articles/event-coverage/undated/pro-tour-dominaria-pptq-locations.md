@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-23 18:45:06+00'
   template: drupal
   sha256: 7f63f3f99ce7840bd8cf58085aceda68248c295b79d14921450ca4f1149e9461
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Dominaria PPTQ Locations
 

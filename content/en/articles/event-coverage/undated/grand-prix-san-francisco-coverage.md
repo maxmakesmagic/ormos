@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:14:12+00'
   template: drupal
   sha256: b19910b7b9a6262ef97ac1a17520c6bb28654eba03033d36415f1ab563922944
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 *-Alex Shvartsman*
 

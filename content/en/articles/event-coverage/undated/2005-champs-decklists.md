@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-07-04 21:47:48+00'
   template: drupal
   sha256: 7e292f9f1b7f588617619ff678734c5c5e1ca45f57a9b48e98e098b24b402aa5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 The 2005 **Magic** State/Province/Territory/Island Champs assembled thousands of **Magic** players across dozens of states, provinces, territories, islands, cities, counties and prefectures, providing the first chance to play *Ravnica: City of Guilds* cards in a Standard event.
 

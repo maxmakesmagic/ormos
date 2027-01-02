@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-12-08 06:49:28+00'
   template: drupal
   sha256: 27523bf673a519607d1d88be69522ab769db3a4b60f66d4f23322efbf2917607
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour *Dominaria* take place from October 14, 2017 and January 7, 2018 in stores worldwide. The format for these PPTQs can be either Standard Constructed or Sealed Deck. Check with your local store for more details.
+
 ## Overview
 
 *   Preliminary Pro Tour Qualifiers for Pro Tour *Dominaria* start October 14, 2017 and will run until January 7, 2018.

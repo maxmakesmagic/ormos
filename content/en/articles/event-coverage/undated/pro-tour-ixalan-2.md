@@ -47,7 +47,6 @@ render_recovery:
   labels:
   - See more
   occurrences: 1
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/a5/c3/a5c3e9ed3fd37c115caebb04242335c81883b3b1bf9bf2c4078490349d95dd4d.png)
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:06:44+00'
   template: drupal
   sha256: a9868ee96de8d3c4d70c61ae4d8dc66678a8d88eb98c39549dbbccdab8c25158
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2012 VOTING RESULTS
 

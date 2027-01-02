@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:50:29+00'
   template: drupal
   sha256: c53cdd141252d1a0ea623266d0fc2265309e66f8d226a0848c9ac09bd877cfda
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+After the Brothers' War, Dominaria goes cold and dark, dominated by an overzealous church determined to ban magic. Two magic schools persevere in whispered fables and deep secrecy.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/3a/76/3a76f774cee68a25a658768697e27dff808496821ff54399fcfd971246158881.png)

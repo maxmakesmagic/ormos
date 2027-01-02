@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 20:04:14+00'
   template: drupal
   sha256: 04df59705a31769650e0fff84ccc1e7f00425d55b5642f7d20d004cdab8a283b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ![](https://i.ormos.uk/12/1e/121e218dae50802616710dc253c7625960f14c2df2fb14f7dbe3e3768f8f92db.jpg) Armed only with an Extended Sligh deck, newcomer Mark Gordon managed to duel his way to first place victory and $2,400 at Grand Prix Kansas City. Gordon won despite a teeming sea of blue control decks, many of which were wielded by the best players of the game. In addition to these praises, Gordon can boast having won the tournament without the advantage of the three-round bye afforded to much of his Top-8 competition.
 

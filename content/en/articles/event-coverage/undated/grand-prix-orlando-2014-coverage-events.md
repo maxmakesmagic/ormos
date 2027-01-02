@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Hwang Triumphant as Mardu Murders Orlando Top 8
+
+Eugene Hwang raided Khans of Tarkir Limited to take home his first Grand Prix trophy.
+
 ## GRAND PRIX ORLANDO 2014
 
 TOP 8 COVERAGE
@@ -1490,5 +1493,3 @@ Every Grand Prix has opportunities to earn byes for. At Grand Prix Orlando, thes
 [by Adam Styborski](/en/events/2014/gporl14/khans-of-tarkir-sample-sealed-pool)
 
 Limited Grand Prix always begin with Sealed: Opening six booster packs and building a 40 cards deck from it, including basic lands. At Grand Prix Orlando, it's Khans of Tarkir's time to shine...
-
-show more articles

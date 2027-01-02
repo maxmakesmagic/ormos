@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-25 21:36:54+00'
   template: drupal
   sha256: f421c5025aacf512ea3ca99f475bfc6f683bca9c1a4978611b6c5e41e7689448
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Marco Blume is the Grand Prix - Atlanta Champion! The imposing figure came as part of a European invasion that included such names as Jelger Wiegersma, Victor van den Broek, Jeroen Remie and Kai Budde. However, once the swiss was done, only Blume stood against seven Americans.
 

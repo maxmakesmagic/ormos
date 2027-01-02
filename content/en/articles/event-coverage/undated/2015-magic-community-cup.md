@@ -43,8 +43,11 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 2
-- code: broad_content_selector
 ---
+## Community Battles Back!
+
+The Community Team managed to battle back from a deficit to win the 2015 *Magic* Community Cup!
+
 ## 2015 *Magic* Community Cup
 
 DAY 2 COVERAGE
@@ -547,5 +550,3 @@ Yichao recently spent some time infiltrating the Community team, and he's here t
 [by Michael Yichao](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 
 It's time for the annual Community Cup! What kinds of strange events will we see as the Community Team squares off against the Wizards Team?
-
-show more articles

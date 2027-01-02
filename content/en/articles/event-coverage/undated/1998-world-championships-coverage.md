@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-10-23 05:34:31+00'
   template: drupal
   sha256: 0c9ddd58d131c1df97e723af38099f11791766a6457b2437f0a23f845da01fe9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [Wednesday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipswednesday-coverage-2015-11-05) | [Thursday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipsthursday-coverage-2015-11-05) | [Friday](/en/articles/event-coverage/undated/1998-world-championshipsfriday-coverage) | [Saturday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipssaturday-coverage-2015-11-05)
 

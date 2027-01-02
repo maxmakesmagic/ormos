@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2021-11-28 12:40:47+00'
   template: drupal
   sha256: 5f467717f467ab093bec7b57a539dc4013b45aee0805af46ae4fba5bbba97637
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2008/03-06-japanese-coverage-of-grand-prix-shizuoka-2008)
 

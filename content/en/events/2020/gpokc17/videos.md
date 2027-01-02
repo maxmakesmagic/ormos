@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 17
-- code: broad_content_selector
 ---
+## Titanic Shift for Modern as Li wins OKC
+
+Li rides Primeval Titan and Valakut, the Molten Pinnacle to victory at Grand Prix Oklahoma City!
+
 ## Video Playlist
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

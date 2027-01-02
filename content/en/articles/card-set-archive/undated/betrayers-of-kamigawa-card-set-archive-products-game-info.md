@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:50:03+00'
   template: drupal
   sha256: 3173b80df271dfc334d14fdcc1baa190eb353d69576d0f4fe281586c5ea59f48
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+As the spirit war raged on Kamigawa, those close to the daimyo Konda began to fear for his sanity. His isolation drove his willful daughter Michiko away to seek the truth about the war. To make matters worse, an unimaginably powerful kami, the O-Kagachi, had begun to manifest in the material world, devouring Kamigawa piece by piece.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/e4/51/e4513be10068a9c2bd6b70d39aaa8f355d2ed0a4e62e7b52926513b64e7348b3.png)

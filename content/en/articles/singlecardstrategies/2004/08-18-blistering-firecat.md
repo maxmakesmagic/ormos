@@ -560,7 +560,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-It's not going to be much longer now until [*Champions of Kamigawa*](/en/articles/arcana/2004/04-08-announcement-the-kamigawa-block-2) is released. While this is *Unglued* week, I'm not on theme this week so I'm taking this time to talk about something else. *Unglued* is a very unconventional set, and I think that you'll find that articles this week are of a slightly different mold. I'm taking a cue from that to write an article that is a bit different than what I normally cover. This one will be mostly about the strategic use of a card rather than mostly about the way to join it with other cards. In addition, it is perhaps my favorite card in all of the soon-to-be-departed *Onslaught* Block. That card is Blistering Firecat.
+It's not going to be much longer now until [*Champions of Kamigawa*](/en/articles/arcana/2004/04-08-announcement-the-kamigawa-block) is released. While this is *Unglued* week, I'm not on theme this week so I'm taking this time to talk about something else. *Unglued* is a very unconventional set, and I think that you'll find that articles this week are of a slightly different mold. I'm taking a cue from that to write an article that is a bit different than what I normally cover. This one will be mostly about the strategic use of a card rather than mostly about the way to join it with other cards. In addition, it is perhaps my favorite card in all of the soon-to-be-departed *Onslaught* Block. That card is Blistering Firecat.
 
 </div>
 

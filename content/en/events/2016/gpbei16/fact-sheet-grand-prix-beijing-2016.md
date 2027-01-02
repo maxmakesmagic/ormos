@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-01-20 18:32:37+00'
   template: drupal
   sha256: b2e3b74f84309d844693052fa9c5bf7dc4941bcf02472e2d50ca252dc3237b93
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**April 15-17, 2016**\
+[Presented by Panda Events](http://www.pandaevents.cn/en/)
+
+**Official hashtag:** [#gpbeijing](https://twitter.com/hashtag/gpbeijing?f=realtime&src=hash)
+
 ## Overview
 
 Grand Prix Beijing takes place **April 15-17, 2016**. The format for the main event is ***Shadows Over Innistrad* Limited**. The Grand Prix takes place at:

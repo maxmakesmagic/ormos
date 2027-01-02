@@ -25,7 +25,16 @@ sources:
   captured_at: '2022-03-07 20:23:56+00'
   capture_id: 1512098
   wayback_url: https://web.archive.org/web/20220307202356id_/https://magic.wizards.com/en/events/coverage/top-players/statistics/2016-17-leaderboard
-source_selection: The catalog's primary source rendered.
+- document_id: 90jx47tj
+  url: https://magic.wizards.com/en/events/coverage/top-players/statistics/2016-17-leaderboard
+  page_key: magic.wizards.com/en/events/coverage/top-players/statistics/2016-17-leaderboard
+  lang: it
+  template: drupal
+  captured_at: '2022-06-25 02:53:44+00'
+  capture_id: 1512099
+  wayback_url: https://web.archive.org/web/20220625025344id_/https://magic.wizards.com/en/events/coverage/top-players/statistics/2016-17-leaderboard
+  sha256: 5e8f9929c3dd14fc8a5b376f6f998ddceb2bb818535c966ec033d23611b57211
+source_selection: This copy includes the complete August standings. The other copy ends partway through a row.
 archive_source:
   document_id: re9a3y9w
   capture_id: 1512098
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2022-03-07 20:23:56+00'
   template: drupal
   sha256: 645ac84f6fe777a8e7246077cf6143c03d48f03079d326c2c9fc555d7910a185
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2016-17 Premier Play Leaderboard
 

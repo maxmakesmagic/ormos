@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: broad_content_selector
 ---
+## SHENHAR TWICE AS NICE
+
+Israel's Shahar Shenhar achieves multiple firsts with his second, back-to-back World Championship title!
+
 ## 2014 WORLD CHAMPIONSHIP
 
 DAY 3 COVERAGE
@@ -1745,5 +1748,3 @@ BDM discusses the top players as the World Championship draws nearer.
 [2014 WORLD CHAMPIONSHIP EVENT INFORMATION](https://web.archive.org/web/20210503020833/https://magic.wizards.com/en/events/coverage/2014WC/2014-world-championship-event-information-2014-12-02) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210503020833/https://magic.wizards.com/en/events/coverage/2014WC/2014-world-championship-event-information-2014-12-02)
-
-show more articles

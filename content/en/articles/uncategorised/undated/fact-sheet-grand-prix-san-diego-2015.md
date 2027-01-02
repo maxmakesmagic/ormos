@@ -34,9 +34,17 @@ archive_source:
   captured_at: '2016-06-29 14:56:07+00'
   template: drupal
   sha256: 9bda0c4841312c92b61ce588d530353e4fab63ac1c4e78bc1accec63c89d550f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**August 7-9, 2015**
+
+[San Diego Convention Center - Hall D](http://visitsandiego.com)\
+111 W Harbor Dr\
+San Diego, CA 92101\
+USA
+
+**Official hashtag:** [#gpsd](https://twitter.com/search?f=realtime&q=%23gpsd&src=typd)
+
 ## GENERAL INFORMATION
 
 Cascade Games LLC and ChannelFireball.com are headed to SoCal this Summer! Just 3 short weeks after the release of *Magic Origins*, the Grand Prix Circuit returns to San Diego for the 4th time!  

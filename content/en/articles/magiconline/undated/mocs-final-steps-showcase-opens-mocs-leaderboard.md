@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-20 13:25:14+00'
   template: drupal
   sha256: a3788fdd39ba4c1ecbd6430190a8957f768e37f25d5999a875bba75d64a4b5ce
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## SHOWCASE OPENS & MOCS LEADERBOARD
 

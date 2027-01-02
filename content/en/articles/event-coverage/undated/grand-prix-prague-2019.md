@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-06-27 16:04:15+00'
   template: drupal
   sha256: 480adcb8c4562dbfbef340833f1df70a6bd9168c6508349b16974e42d1ce2465
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Vieren Ultimate Master in Prague
+
+Defeating Alexander Rosdahl in the finals, Pascal Vieren proved the ultimate master of *Ultimate Masters* Limited!
+
 [###### Twitter
 
 The hashtag for Grand Prix Prague Is #MTGPrague. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23MTGPrague&src=typd")

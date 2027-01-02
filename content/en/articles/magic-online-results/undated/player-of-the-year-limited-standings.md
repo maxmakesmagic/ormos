@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-17 22:10:02+00'
   template: drupal
   sha256: 6b2a86683f7258e17fbbd00395f5ef04809fcba7496712193cfe38488896f8ee
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## MAGIC ONLINE PLAYER OF THE YEAR STANDINGS: LIMITED
 

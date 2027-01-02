@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-06-27 16:10:19+00'
   template: drupal
   sha256: 9cbbe3ce99d5cf7dc7b87d4e3755bb0945c09a26e7c8036ffe8364d359edf582
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Yukihiro/Sato/Yamamoto Number One In Nagoya!
+
+Calling themselves "Japanese Peach Garden Oath", Ken Yukuhiro, Rei Sato, and Kentaro Yamamoto clinched the top spot and earned their second Grand Prix title alongside one another!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX NAGOYA IS #GPNAGOYA. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23GPNagoya&src=typd")

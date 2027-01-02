@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-10-04 20:37:09+00'
   template: drupal
   sha256: 3b12198eb15de38db7c5e2a2fe2f4f53d62cf2291c82a4b8a6890120fe91b538
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Preliminary PTQs for Pro Tour Honolulu 2016 Schedule
 

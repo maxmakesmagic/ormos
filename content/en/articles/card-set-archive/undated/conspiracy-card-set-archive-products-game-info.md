@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-20 21:07:02+00'
   template: drupal
   sha256: 53634f843ada3d0bbd452abe8ea149d34a0c462640c081fe53beb9e33f59b48c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Pick. Plot. Play! Experience a Magic format where the intrigues begin long before the first spells are cast! Revolutionary new abilities impact every part of the play experience, starting with the draft itself. Do you have the ruthlessness and guile to prevail?
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/b9/ef/b9ef186d9c84f79466d3308aefa911f5e7ab4d18601b5a7f53ded9bbdde2cdbd.png)

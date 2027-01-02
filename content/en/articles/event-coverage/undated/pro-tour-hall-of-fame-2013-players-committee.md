@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 04:17:29+00'
   template: drupal
   sha256: 41d26b498573e5a8c0195a480be040ab051baaf8563f74d22880df049a999718
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PLAYERS COMMITTEE
 

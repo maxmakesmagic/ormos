@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 15
-- code: broad_content_selector
 ---
+## Danes Dominate Lyon
+
+In an all-Danish *Ixalan* Team Booster Draft finals, the trio of Thomas Enevoldsen, Christoffer Larsen, Michael Bonde bested Alexander Pasgaard, Kasper Nielsen, Marcus Hensing to become champions of Grand Prix Lyon 2017!
+
 ## Video Playlist
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

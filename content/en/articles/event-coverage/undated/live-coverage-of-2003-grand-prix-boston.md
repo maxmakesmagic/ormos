@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-11-27 14:34:13+00'
   template: drupal
   sha256: 40fcb617e290d44f6adc3e80593eeee8b3dbce4b39c77a5a90a6d909f512907c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 It's taken more than five years, but Brian Kibler has finally won a second Grand Prix title. The only player to commit to playing plains, he was rewarded with a deck that can only be described as "The Sickest Ever". In the quarters he took revenge on teammate Ben Rubin, who had beaten him twice in the swiss. That meant he faced Canada's Mark Zajdner, who'd just eliminated Zvi Mowshowitz. In an ironic twist, he'd done it on the backs of Quicksilver Dragon and Kilnmouth Dragon. Dragonmaster Kibler was not so easily beaten, and he advanced to the finals.
 

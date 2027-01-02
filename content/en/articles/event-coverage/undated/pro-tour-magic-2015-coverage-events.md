@@ -58,8 +58,12 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## FLOCH IMMORTALIZED AT PRO TOUR
+
+Ivan Floch locks up captaincy at the World Magic Cup, a World Championship seat, Platinum Pro Player status and\
+the trophy.
+
 ## PRO TOUR MAGIC 2015
 
 SUNDAY COVERAGE
@@ -2544,5 +2548,3 @@ Vying for a berth at the World Championship in the last week of the season.
 [by Brian David-Marshall](/en/articles/theweekthatwas/2014/07-11-world-magic-cup-mania)
 
 Some familiar faces who are likely to be heading to World *Magic* Cup 2014.
-
-show more articles

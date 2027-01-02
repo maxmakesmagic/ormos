@@ -25,7 +25,16 @@ sources:
   captured_at: '2017-08-31 01:44:14+00'
   capture_id: 1502874
   wayback_url: https://web.archive.org/web/20170831014414id_/http://magic.wizards.com/en/events/coverage/top-players/pthof/2009/ballot
-source_selection: The catalog's primary source rendered.
+- document_id: 21s5m62g
+  url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2009/ballot
+  page_key: magic.wizards.com/en/events/coverage/top-players/pthof/2009/ballot
+  lang: nl
+  template: drupal
+  captured_at: '2022-01-28 02:54:45+00'
+  capture_id: 1502881
+  wayback_url: https://web.archive.org/web/20220128025445id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2009/ballot
+  sha256: ecd65b653d98a8ffe90061d7e4d15e7a234ab34b8ca38b15948e59255037b993
+source_selection: Both captures contain the same ballot.
 archive_source:
   document_id: shgxxrwj
   capture_id: 1502874
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2017-08-31 01:44:14+00'
   template: drupal
   sha256: ce1be32732834f9d778290f68c5cc92631696ddfc9fafe1a0b91dee86d871bf5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2009 BALLOT
 

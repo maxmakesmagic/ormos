@@ -44,7 +44,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planes/fiora
   wayback_url: https://web.archive.org/web/20161210152403id_/http://magic.wizards.com:80/en/story/planes/fiora
@@ -214,8 +213,6 @@ Far from Theros, on the plane of Fiora, the High City of Paliano is home to coun
 [by Shawn Main](/en/articles/magic-story/2014/06-04-blood-will-have-blood)
 
 Some of the grubs were no bigger than a coin. Pale and fleshy, they squirmed their way along the cracks in the floor. Beetles with wiry, clicking legs scurried over them, hissing at each other as...
-
-show more articles
 
 
 <section id="other-planes">

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-03-07 20:11:16+00'
   template: drupal
   sha256: f9354c40a8403209cfa0fc6379613df54adb1a9c607d3d988ba8e6a5687b650d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## PRO TOURPLAYER AND ROOKIE OF THE YEAR WINNERS
 

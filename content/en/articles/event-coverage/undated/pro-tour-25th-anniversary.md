@@ -42,8 +42,11 @@ render_recovery:
   labels:
   - See more
   occurrences: 2
-- code: broad_content_selector
 ---
+## Hotsauce Takes Top Honors
+
+Allen Wu, Ben Hull, and Gregory Orange of Hotsauce Games cemented themselves in Pro Tour history, with their team winning $150,000 and the Pro Tour 25th Anniversary champion title!
+
 [###### TWITTER
 
 THE HASHTAG FOR PRO TOUR 25TH ANNIVERSARY IS #PT25A. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23PT25A&src=typd")

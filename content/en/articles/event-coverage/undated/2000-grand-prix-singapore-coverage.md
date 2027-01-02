@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:57:01+00'
   template: drupal
   sha256: 15a74a25b9d6fdbd36281ace24d8a29af6d3bee97a7a2cdbaf35dc6dcc76e60a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2000 Grand Prix Singapore Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/79/a5/79a5ceaa170e0add85d40711e0118c9d2634ebaeb4741b3db4036114f1f1b0ce.jpg"></td>&#10;		</tr></tbody></table>
 

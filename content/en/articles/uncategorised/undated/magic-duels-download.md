@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2016-06-15 11:05:36+00'
   template: drupal
   sha256: 1e9c3de3deb8772c7fe2bd949c65da14da9a1f24c6e3d40a0161367906e7622c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+*Shadows over Innistrad* has arrived to *Magic Duels*, available now for PC via Steam, iPad, iPhone, and Xbox One!
+
 ## Play Free Now
 
 Start playing Magic Duels today and take your place among tens of millions of Magic players worldwide.

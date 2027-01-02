@@ -58,8 +58,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## NELSON WAS CROWD'S FAVORITE IN SALT LAKE CITY
+
+Brandon Nelson took Charge and Warded off his finals opponent, Sam Butarseh, to claim the title at Grand Prix Salt Lake City.
+
 ## GRAND PRIX SALT LAKE CITY 2014
 
 TOP 8 COVERAGE
@@ -1535,5 +1538,3 @@ There are always perks to getting to the Grand Prix site early. Sure, you can pe
 [by Adam Styborski](/en/events/2014/gpslc14/magic-2015-sample-sealed-pool-1)
 
 Whether you're a veteran of Magic 2015 Sealed or you've just started opening packs, building the best Limited deck from just six packs of cards is a daunting challenge. Taking time to build...
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:53:19+00'
   template: drupal
   sha256: 64347ebdbe4c22a6a94a030398190212190b1500d90b6b06d1a6f126c5b6b5cb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/93/21/9321068e16f299ca8005033c88c84ddd2aa5bf2da645efcc37ccc10729a0255b.jpg"></td>&#10;			<td>&#10;			<h2>Latin America Championship 2000 Coverage</h2>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

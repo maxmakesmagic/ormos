@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Duke captures championship in cardinal country
+
+Advancing through a stacked Top 8 field that included world champion Brian Braun-Duin — whom he defeated in the semifinals — Reid Duke captures the title at Grand Prix Louisville!
+
 ## GRAND PRIX LOUISVILLE 2017
 
 TOP 8 COVERAGE
@@ -1086,5 +1089,3 @@ When you talk about Legacy, you're talking about Brainstorm. The one-mana cantri
 [FACT SHEET](https://web.archive.org/web/20170817165956/http://magic.wizards.com/en/articles/archive/fact-sheet-2016-12-23) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170817165956/http://magic.wizards.com/en/articles/archive/fact-sheet-2016-12-23)
-
-show more articles

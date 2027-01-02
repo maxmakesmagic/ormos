@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## D'Aniello Madrid's Marvelous Master
+
+Using the breakout deck of the tournament, Red-Green Marvel, Italy's Carmine D'Aniello bested all others, including Marco Cammilluzzi in a semifinals mirror and finally Nicolas Legendre playing Black-Red Aggro, to become champion of Grand Prix Madrid 2016!
+
 ## GRAND PRIX MADRID 2016
 
 TOP 8 COVERAGE
@@ -1182,5 +1185,3 @@ The main event only started on Saturday, but the action had already begun on Fri
 [FACT SHEET](https://web.archive.org/web/20170817144926/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-11-29) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170817144926/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-11-29)
-
-show more articles

@@ -34,9 +34,17 @@ archive_source:
   captured_at: '2016-06-04 14:46:36+00'
   template: drupal
   sha256: dca26eb67a4c7bf6206e61c353b2c93dec784a341d7e0f622d3bd9581457172c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**August 14-16, 2015**
+
+[Cobo Center](http://www.cobocenter.com/)\
+Wayne Hall\
+1 Washington Blvd.\
+Detroit, MI 48226
+
+**Official hashtag:** [#gpdetroit](https://twitter.com/search?f=realtime&q=%23gpdetroit&src=typd)
+
 ## GENERAL INFORMATION
 
 Professional Event Services is proud to present Grand Prix Detroit 2015! The Grand Prix circuit is returning to the Motor City in 2015 for three full days of *Magic*! You are going to want to tell your friends, because you are going to need them by your side as the main event is 3-player Team Sealed featuring the *Origins* set! Get your team together and join us Friday for some Team Sealed Practice events to get your tech ready for the GP!

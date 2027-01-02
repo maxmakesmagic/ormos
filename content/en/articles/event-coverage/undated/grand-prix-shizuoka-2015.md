@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## SHINODA UNMORPHS INTO CHAMPION AT SHIZUOKA!
+
+Akito Shinoda showed that greed is good in draft with his Five-Color Goodstuff deck, defeating China's Bo Sun and his Mardu Control in the finals of Grand Prix Shizuoka.
+
 ## GRAND PRIX SHIZUOKA 2015
 
 TOP 8 COVERAGE
@@ -1583,5 +1586,3 @@ The original Japanese wunderkind, Hall of Famer Kenji Tsumura is gradually makin
 [FACT SHEET](https://web.archive.org/web/20161127092443/http://magic.wizards.com/en/events/coverage/gpshi15/fact-sheet-2015-01-07) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127092443/http://magic.wizards.com/en/events/coverage/gpshi15/fact-sheet-2015-01-07)
-
-show more articles

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-03-07 20:54:47+00'
   template: drupal
   sha256: 0b4e288990337a0b2b691e22dacbe9393c4c882ec30aa04e4b278e831c2d6104
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Rookie of the Year Standings: 2016-17
 

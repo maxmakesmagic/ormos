@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-05-13 03:57:11+00'
   template: drupal
   sha256: 02f7bcabc1514006029dab1b01a7469187dbfb0e851733b78814f5e7872e7021
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="brad_nelsons_temur_energy">
 <h2>Brad Nelson's Temur Energy</h2>

@@ -25,7 +25,16 @@ sources:
   captured_at: '2017-10-28 19:16:36+00'
   capture_id: 1502374
   wayback_url: https://web.archive.org/web/20171028191636id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2007/ballot
-source_selection: The catalog's primary source rendered.
+- document_id: 8d7k9z1k
+  url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2007/ballot
+  page_key: magic.wizards.com/en/events/coverage/top-players/pthof/2007/ballot
+  lang: jav
+  template: drupal
+  captured_at: '2022-01-28 03:40:41+00'
+  capture_id: 1502380
+  wayback_url: https://web.archive.org/web/20220128034041id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2007/ballot
+  sha256: e7044133a16bea62d24f771313b07d3ae340ec47a361dba5e06457535fc7fd42
+source_selection: Both captures contain the same ballot.
 archive_source:
   document_id: 8vkgan3j
   capture_id: 1502374
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2017-10-28 19:16:36+00'
   template: drupal
   sha256: ed2213b2ace02a68d7c55ba5fc3a68f21f7697ce0c411c331c50319658e7ff3d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2007 Ballot
 

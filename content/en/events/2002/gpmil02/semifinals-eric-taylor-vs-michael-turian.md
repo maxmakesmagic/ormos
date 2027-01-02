@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-12-05 14:58:16+00'
   capture_id: 2259049
   wayback_url: https://web.archive.org/web/20051205145816id_/http://www.wizards.com/default.asp?x=sideboard/gpmil02/sf1,,es
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: br5qkmta
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/gpmil02/sf1,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/gpmil02/sf1,0
+  lang: fin
+  template: classic_asp
+  captured_at: '2005-11-15 08:22:47+00'
+  capture_id: 3468898
+  wayback_url: https://web.archive.org/web/20051115082247id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/gpmil02/sf1,0
+  sha256: b0c500b2ccf27c334b2dd434faf1deb8b8d3bba2e5f0bf9b6c0675f8010819d6
+source_selection: An alternate source supplies a usable body or more table rows. The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: xp89rs0a
   capture_id: 2259049

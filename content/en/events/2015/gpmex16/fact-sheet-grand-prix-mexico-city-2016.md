@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-09 10:19:32+00'
   template: drupal
   sha256: a25ec2a5bc53ee00355de10123322ff38302b4575f4e3d8ca89592b398f28710
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**January 29-31, 2016**\
+[Presented by Grupo Necrotower](http://www.gpmexico.mx/)
+
+**Official hashtag:**[#gpmex](http://twitter.com/hashtag/gpmex?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Mexico City takes place **January 29-31, 2016**. The format for the main event is ***Oath of the Gatewatch*/*Battle for Zendikar* Limited**. The Grand Prix takes place at:

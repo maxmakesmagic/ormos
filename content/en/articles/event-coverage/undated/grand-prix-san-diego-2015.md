@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Majors Draws Down Victory in San Diego!
+
+Michael Majors' reluctant deck choice proved to be the right one, as Blue-Red Tutelage takes down San Diego!
+
 ## GRAND PRIX SAN DIEGO 2015
 
 TOP 8 COVERAGE
@@ -1207,5 +1210,3 @@ Who’s going to win the World Championship? With Pro Tour Magic Origins settlin
 [FACT SHEET](https://web.archive.org/web/20160719223159/http://magic.wizards.com/en/events/coverage/gpsd15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160719223159/http://magic.wizards.com/en/events/coverage/gpsd15/fact-sheet)
-
-show more articles

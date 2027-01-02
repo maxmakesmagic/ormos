@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-08-14 06:06:55+00'
   template: drupal
   sha256: d55e1be98d0823ae854e34d808ee911f9648e3b91c1e9cb660c43a6ab060ce61
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Houston 2010
 

@@ -39,7 +39,6 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 4
-- code: broad_content_selector
 ---
 ## Prerelease: July 16-17
 

@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-09-28 00:25:16+00'
   template: drupal
   sha256: a4da1e0f4ab52ea3964d3ca8f9530bcccddac06b70b81ae50e95b85f3369389b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Rei Sato, Explorer of Hong Kong!
+
+Rei Sato explored his way to victory in Hong Kong with an innovative Blue-Green-Black deck!
+
 [###### TWITTER
 
 THE HASHTAG FOR GRAND PRIX HONG KONG IS #GPHK. JOIN THE CONVERSATION.](https://twitter.com/search "https://twitter.com/search?q=%23gphk&src=typd")

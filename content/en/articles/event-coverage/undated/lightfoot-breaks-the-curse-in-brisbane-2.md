@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/59/51/5951aef30c20aee75403e80bcc2d69cc5a3b13412fef178cc403515d091e07b7.jpg) A frequent finalist, Anatoli Lightfoot has finally broken his curse and won an Australian Grand Prix. Sweeping the rest of the Top 8 aside with his very aggressive Elves and Giants draft deck, he didn't even drop a game in the playoffs, battering his opponents repeatedly with [Incremental Growth](https://web.archive.org/web/20220528140006/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth) and [Elvish Handservant](https://web.archive.org/web/20220528140006/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Handservant). Anatoli told us before this weekend that he hoped to gain approximately 20 ratings points here to qualify him for the World Championships in New York, because he'd be over in that neck of the woods anyway. I think we can safely say he won't have a problem there.
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:25:27+00'
   template: drupal
   sha256: a3a6248af1e496ee13f4598574057bd00b9dfe079ca2ecfab5a807a1c0e764a3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2002 Grand Prix Lisbon Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/10/39/1039381001b4b2d762e69990992323068338df63f66043a79825268bcb65557e.gif"></td>&#10;		</tr></tbody></table>
 

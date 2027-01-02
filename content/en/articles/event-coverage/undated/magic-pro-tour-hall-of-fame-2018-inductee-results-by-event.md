@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:56:59+00'
   template: drupal
   sha256: 88e8837b8d8ba8aed81aa10416aa956a7e72060c90e44fd42586869784a2afab
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2018 Inductee Results By Event
 

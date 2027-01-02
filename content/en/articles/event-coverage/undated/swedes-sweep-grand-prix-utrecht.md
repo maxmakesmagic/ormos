@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-03 03:04:44+00'
   template: drupal
   sha256: fc9bfe73f4a01abbcf936e0453aebedf25d313f05de06a368d1ced2152090b62
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Utrecht 2013
 

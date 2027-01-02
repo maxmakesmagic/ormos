@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:45:54+00'
   template: drupal
   sha256: a964204f325400035c4fd3d65c8acf7a9f3c8c168c76af70ca8658a7e96a7c14
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Over 450 players braved the cold and gathered at the *Tête d'Or* Conference Center on February 7-8 in Lyon, France, for the second European Grand Prix tournament of 1998—and the first ever in France.
 

@@ -41,8 +41,7 @@ archive_source:
   captured_at: '2016-06-20 13:53:31+00'
   template: drupal
   sha256: 551f7f3f09ef5a7c4dba46114d792a03d276e7fcf6b8206009e7cf6c2d2220e1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 *   Shadows over Innistrad Block
 *   [![](https://i.ormos.uk/21/92/2192e3ba6de1c97d1fc47d6d1ececb0208698edae9c43acadaf346ffed3e2fa3.png) ![](https://i.ormos.uk/5a/9a/5a9aba97eda70bbe14423a6619dd9cd7b866f17fc783ee5274b3968f71af7f99.png) Shadows over Innistrad 297 cards April, 2016](/en/articles/uncategorised/undated/shadows-over-innistrad)

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:37:40+00'
   template: drupal
   sha256: b2b2f92f3a97bc41723e01811c28b921d828e27f7636a8a0fc459c918d41ca33
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2000 Pro Tour Chicago Coverage
 

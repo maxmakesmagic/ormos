@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Pozzo/Salvatto/Berthoud Smash Santiago!
+
+Hearty congrats to Sebastian Pozzo, Luis Salvatto and Lucas Esper Berthoud for winning Grand Prix Santiago 2018!
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2018/gpsan18/final-standings)

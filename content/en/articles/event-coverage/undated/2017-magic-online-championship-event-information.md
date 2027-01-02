@@ -34,9 +34,15 @@ archive_source:
   captured_at: '2022-11-10 04:30:32+00'
   template: drupal
   sha256: 89f53704d5b7f67bc125826f9ed358efe26d2cfc2637960bd5b90855e1b7b404
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Wizards of the Coast Headquarters\
+1600 Lind Ave SW\
+Renton, WA 98057\
+USA
+
+**Hashtag:** [#MTGOChamp](https://twitter.com/hashtag/MTGOChamp?src=hash)
+
 ## General Information
 
 24 of the world's top *Magic: The Gathering* players will play at Wizards of the Coast offices in the game’s digital platform, *Magic Online*, from March 2-4, 2018.

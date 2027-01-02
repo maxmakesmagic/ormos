@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-10-07 13:35:49+00'
   template: drupal
   sha256: 345222d65b601bba500c59e8706310b71155587fe8f063c29bd71a85a86802c6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Welcome to *Sideboard Online's* ongoing coverage of Pro Tour-Chicago 1999. Congratulations to Bob Maher Jr., winner of Pro Tour-Chicago!
 

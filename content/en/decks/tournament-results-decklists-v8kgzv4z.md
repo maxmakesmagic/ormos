@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-05-03 03:40:19+00'
   template: drupal
   sha256: 7305f7905a40b8367972552aad8657884fc9d5aaaeb6cf86f0b90fc9f1933bda
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="damo_da_rosa_paulo_vitor_-_ramunap_red">
 <h2>damo da rosa, paulo vitor - Ramunap Red</h2>

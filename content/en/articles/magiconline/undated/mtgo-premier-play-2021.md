@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-06-03 03:21:18+00'
   template: drupal
   sha256: 68462a11c30675f0029d29b2ec7f01f81271b5259ba8277f91b1073407fb3964
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2021 *Magic Online* Premier Play Program
 

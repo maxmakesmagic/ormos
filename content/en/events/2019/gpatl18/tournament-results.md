@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Zheng Soars in Atlanta
+
+Peiyuan Zheng makes it two GPs in a row for Bant Spirits
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2019/gpatl18/final-standings)

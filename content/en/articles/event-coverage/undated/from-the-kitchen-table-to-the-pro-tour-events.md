@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-02-26 01:47:26+00'
   template: drupal
   sha256: 5a50d5eb1063892921aa93c1e52703bc540b9046414b0d7012b65c6a4f8aacdd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Magic is challenging at many levels—that’s what makes it so fun. Master one level and you’ll still have plenty of excitement ahead as you move on to the next test. Are you ready to step up your game?
 

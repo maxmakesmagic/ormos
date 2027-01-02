@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2021-05-02 22:17:34+00'
   template: drupal
   sha256: 033b6278ac161a1a3f652ea05b86c7e42dda0c771b2233f74ec388bcf0b7d38e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="matt_nasss_krark-clan_ironworks__gp_vegas_top_8">
 <h2>Matt Nass's Krark-Clan Ironworks – GP Vegas Top 8</h2>

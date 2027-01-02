@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/91/7c/917c1a333aa906ca0717cb19ad02d44a9fc3f6565d48a73c1ce5dda8ad7b696e.jpg) Kamiel Cornelissen fought his way through a Top 8 full of **Magic** celebrities, first beating Alexandre Peset in the quarterfinals, then Raphael Levy in the semis, and finally besting Gabriel Nassif in an epic three-game match.
 

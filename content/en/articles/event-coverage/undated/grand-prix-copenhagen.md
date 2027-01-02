@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-25 18:57:44+00'
   template: drupal
   sha256: a99ec3a118d01c61b9cd045fd13c97719d2efe2cfe6ad196ed1f7ffea6c4c9ac
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 On June 17-18 2000, 383 players from around the World descended on Copenhagen for the last European Grand Prix over the current Pro Tour season.
 

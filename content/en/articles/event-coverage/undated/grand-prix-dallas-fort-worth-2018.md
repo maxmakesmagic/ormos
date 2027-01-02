@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-05-29 03:23:42+00'
   template: drupal
   sha256: b179f341cf105aeb7f6741eb03bbe1a717d5c6b04ed7d79b819674d492c9f667
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Professor Brown Teaches History
+
+Abilene, Texas's Robert Brown—a professor by day—tried his hand at a Grand Prix, and is now 1-for-1 as he defeated Will Craddock 2-0 in the Finals with his Red-White Aggro deck headlined by History of Benalia.
+
 [###### TWITCH
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

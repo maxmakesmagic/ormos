@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:34:10+00'
   template: drupal
   sha256: 348f5b0a22c3203df47c8d6308b41af6b1f76f06502835e9ba6849cf95243c36
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif"></td>&#10;			<td>&#10;			<h2>2001 Grand Prix Biarritz Coverage</h2>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/c7/1a/c71af2c6910fdd6df351157a956dfc27b40b00c5e39ce54bb7d29709daf21ef1.jpg"></td>&#10;		</tr></tbody></table>
 

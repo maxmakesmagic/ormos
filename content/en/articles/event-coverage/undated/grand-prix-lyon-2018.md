@@ -40,8 +40,11 @@ render_recovery:
   target: https://player.twitch.tv/?channel=magic&autoplay=false&start_volume=25
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: broad_content_selector
 ---
+## Kowalski's Smashing Victory in Lyon
+
+In a Top 8 overrun by Tron decks, Grzegorz Kowalski used R/G Eldrazi to defeat Abzan pilot (20) Márcio Carvalho in the finals, becoming champion of Grand Prix Lyon 2018!
+
 ![](https://i.ormos.uk/a5/c3/a5c3e9ed3fd37c115caebb04242335c81883b3b1bf9bf2c4078490349d95dd4d.png)
 
 [Watch Live on Twitch!](http://www.twitch.tv/magic) 

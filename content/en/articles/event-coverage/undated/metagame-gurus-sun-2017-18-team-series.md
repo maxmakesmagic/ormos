@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-02 23:25:42+00'
   template: drupal
   sha256: 88b831b00310f4dfe73b26089af24d99fa6fd814e245225382af12882013a062
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Legion includes half of last season’s Mutiny, plus a few familiar and passionate players from the Pro Club.
 

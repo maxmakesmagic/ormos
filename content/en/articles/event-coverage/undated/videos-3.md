@@ -43,8 +43,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 10
-- code: broad_content_selector
 ---
+## Bernat Beats All Challengers in Vegas
+
+More than 2,000 players turned out to battle in *Dominaria* Limited; and Bernat beat them all.
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

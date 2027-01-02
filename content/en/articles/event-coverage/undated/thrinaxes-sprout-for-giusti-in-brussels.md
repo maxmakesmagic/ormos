@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-08-15 19:50:13+00'
   template: drupal
   sha256: fd5cd4b09c6ef52035aa50d35b62a3cffd743528bdc32ff31e8e4d3b1e517bdb
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Brussels 2010
 

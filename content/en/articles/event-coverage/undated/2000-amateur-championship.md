@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:33:06+00'
   template: drupal
   sha256: 587d1779a6939024bf094df114473c84d1bed5f80fed845800ccac3fd4bc522d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/89/ba/89bac4811b8c0b6dc8c0e3102c51b714d9fa101001c8d73e1030c57233ad634a.jpg"></td>&#10;			<td>&#10;			<h2>2000 Amateur Championship Coverage</h2>&#10;			</td>&#10;		</tr></tbody></table>
 

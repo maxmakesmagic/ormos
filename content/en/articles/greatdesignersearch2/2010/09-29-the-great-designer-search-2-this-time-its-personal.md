@@ -146,7 +146,7 @@ Here are the [first essay test](https://web.archive.org/web/20101206062032/http:
 
 Finally, here are some of my articles talking about points that would be good to know:
 
-> *   [The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2) (my article on white's philosophy)
+> *   [The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way) (my article on white's philosophy)
 > *   [True Blue](/en/articles/makingmagic/2003/08-11-true-blue) (my article on blue's philosophy)
 > *   [In the Black](/en/articles/makingmagic/2004/02-02-in-the-black) (my article on black's philosophy)
 > *   [Seeing Red](/en/articles/makingmagic/2004/07-19-seeing-red) (my article on red's philosophy)

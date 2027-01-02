@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-05-18 12:08:12+00'
   template: drupal
   sha256: 10bfac421f161bdc7550e87f500c22a2817a2f02e03dc1f18ee242b5b4ff537b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Standard players return to play for a chance at the second GP Seattle trophy.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

@@ -45,9 +45,10 @@ archive_source:
   captured_at: '2020-01-30 02:30:36+00'
   template: drupal
   sha256: f948e1987cd29bc93a002d03f4efa623562e850ddc9405cc35c22b82439cc6bd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## WHAT IS A JUDGE?
+
 ## MAGIC JUDGES
 
 Magic judges are perhaps best known as arbiters of tournament rules, but they are also passionate members of the Magic community who endeavor to ensure that events are fair and players learn the game.

@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX MONTREAL 2014
 
@@ -1483,5 +1482,3 @@ Did you build your deck? Think you're ready to take on the field? If you haven't
 [by Adam Styborski](/en/articles/feature/2014/03-15-sample-sealed-pool-1)
 
 Whether you're a veteran of Grand Prix or you're looking forward to your first Prerelease, opening and building a deck from a Sealed pool is always a unique challenge. At Grand Prix Montreal, players will be challenged with their own pools – three packs each of Bor...
-
-show more articles

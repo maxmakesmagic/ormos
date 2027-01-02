@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-07 03:05:21+00'
   template: drupal
   sha256: b993ad256b681b38e769f99977236a14e4a152053eac985819123c26e92cca1a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Kale Stampede in Jersey!
+
+The reigning Canadian National Champion Kale Thompson has boned up his bona fides, taking down both (16) MIke Sigrist and (1) Seth Manfield in the Top 8 to take home the New Jersey trophy!
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

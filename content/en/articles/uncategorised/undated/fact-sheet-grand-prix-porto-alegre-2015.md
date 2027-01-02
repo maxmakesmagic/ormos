@@ -34,9 +34,17 @@ archive_source:
   captured_at: '2016-06-03 08:49:32+00'
   template: drupal
   sha256: 1ad8bc579e155239d1f4693880cb038e4bd5daf8733447270a7245802a0e9aba
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 30 - November 1, 2015**
+
+[Sogipa](http://www.sogipa.com.br/portal/)\
+Rua Barão do Cotegipe, 400, São João\
+Porto Alegre, RS, 90540-020\
+Brazil
+
+**Official hashtag:** [#gppoa](https://twitter.com/search?f=realtime&q=%23gpportoalegre&src=typd)
+
 ## GENERAL INFORMATION
 
 The biggest celebration of the world’s greatest card game is back to Porto Alegre! Come join us on a weekend of Modern craziness, with hundreds of events, international vendors, and *Magic* artists, at the capital of the famous Brazilian barbecue.

@@ -63,8 +63,11 @@ render_recovery:
   target: javascript:void(0)
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 24
-- code: broad_content_selector
 ---
+## Braun-Duin the Master
+
+Grand Prix Master Brian Braun-Duin kept a calm head through all four days of the 2016 *Magic: The Gathering* World Championship, overcoming some of the most epic games in the finals to win $70,000 and the title of World Champion!
+
 ## 2016 World Championship
 
 Top 4 Coverage
@@ -2012,5 +2015,3 @@ Excited to learn what *Magic* will be doing at PAX West? Step inside!
 [FACT SHEET](https://web.archive.org/web/20210501210436/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-08-26) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20210501210436/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-08-26)
-
-show more articles

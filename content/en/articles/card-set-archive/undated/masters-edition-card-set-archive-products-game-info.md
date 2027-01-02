@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-21 06:32:04+00'
   template: drupal
   sha256: 68847ad0787a532324c74a4f69f75bcfa41df685906105f105e59e39723ce506
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The first Magic Online-exclusive set, Masters Edition is composed entirely of cards originally printed before the Mirage set was released, all the way back to Alpha/Beta. Featuring many of the most popular cards from Magic past, each card features its original artwork and card frames.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/0d/c1/0dc1eaf00b8e4134cf8ddbe83866bde1bafcfa7d9feb6cc8ec1888e0f9710c85.png)

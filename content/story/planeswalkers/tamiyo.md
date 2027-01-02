@@ -46,7 +46,6 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planeswalkers/tamiyo
   wayback_url: https://web.archive.org/web/20161231170206id_/http://magic.wizards.com:80/en/story/planeswalkers/tamiyo

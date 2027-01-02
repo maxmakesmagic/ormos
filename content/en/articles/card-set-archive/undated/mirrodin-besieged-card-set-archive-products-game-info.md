@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:50:18+00'
   template: drupal
   sha256: 0740797d651862af81f3fa2010be92f87e7b2b2f355e4fa12478c4a90ff26767
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The Phyrexian assault on the metallic plane of Mirrodin intensifies, as its citizens rally to survive and overcome. Both sides bring the full might of their arsenals: artifacts, poison, equipment, and Myr. They have some deadly new tricks, too ...
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/ed/25/ed25a98f25c326d9239e17568b3f475a82ddd4a2faabf12bd180273e1e3503ec.png)

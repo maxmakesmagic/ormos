@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-08-15 09:27:41+00'
   template: drupal
   sha256: afe8c4a4c46f99c9c6b17e3d29d45abc578c0dd60daa3173d05f7adec1d65d8d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="seth_manfields_sultai_energy_-_pro_tour_ixalan">
 <h2>Seth Manfield's Sultai Energy - Pro Tour Ixalan</h2>

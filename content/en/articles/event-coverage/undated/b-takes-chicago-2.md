@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-08 01:03:10+00'
   template: drupal
   sha256: 2b9efe3657e499785e1c76a37ba1f0811e3df0de0252a6fa2d49806d7ecc8ee0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## GRAND PRIX CHICAGO 2004
 

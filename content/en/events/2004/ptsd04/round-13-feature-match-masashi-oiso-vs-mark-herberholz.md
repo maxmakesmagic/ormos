@@ -41,7 +41,16 @@ sources:
   captured_at: '2005-11-27 09:13:10+00'
   capture_id: 2105333
   wayback_url: https://web.archive.org/web/20051127091310id_/http://wizards.com/default.asp?x=mtgevent/ptsd04/fm25
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: vacxt1ym
+  url: http://wizards.com/magic/aconly.asp?x=mtgevent/ptsd04/fm25,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/ptsd04/fm25,0
+  lang: dan
+  template: classic_asp
+  captured_at: '2005-12-03 23:36:41+00'
+  capture_id: 3468769
+  wayback_url: https://web.archive.org/web/20051203233641id_/http://wizards.com/magic/aconly.asp?x=mtgevent/ptsd04/fm25,0
+  sha256: 3b5ec88fda7d777148c7d6cdc4a7dee2a4f24ddfe949ef98ea38ff55a0b192ad
+source_selection: An alternate source supplies a usable body or more table rows. The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: 3tvn73ks
   capture_id: 2105333
@@ -567,3 +576,28 @@ Mark Herberholz defeats Masashi Oiso 2-0
 </div>
 </div>
 </section>
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Clockwork Vorrac](https://i.ormos.uk/47/82/478263143061e8f4bf3c94cf6b7481759440248658ab2c138087054c598878c8.jpg)
+
+![Consume Spirit](https://i.ormos.uk/f5/3e/f53e443d3fec74027b2ca86a01078090433e5221966a2acc23749ba20872d9b7.jpg)
+
+![Domineer](https://i.ormos.uk/0f/29/0f294d0a0f15720e9f7dbc8201999ebe3bdafc88643c9222313bc1b7f26119a4.jpg)
+
+![Pulse of the Forge](https://i.ormos.uk/a2/d6/a2d61330bbc5e2c90594a76bdda449f8743d01186f3a84711e4f23e333ceea3a.jpg)
+
+![Shatter](https://i.ormos.uk/97/80/9780ae9b726278cc4ca13202ddc2ef72e336ba18f4eab7f43291886bf1373a5a.jpg)
+
+![Silver Myr](https://i.ormos.uk/7c/8d/7c8d61c3b0d323e82aed5d7205b3f5a5525791fdb469bcc054109d8eb9436349.jpg)
+
+![Somber Hoverguard](https://i.ormos.uk/96/09/9609b566bd43fb7e9ff39613b40be3c143ad7d6b0a8c316f7c9a08139b40138e.jpg)
+
+![Synod Sanctum](https://i.ormos.uk/4f/77/4f77e231bca5a74655c5c2c623aa7034f67528e0cb2cbc4f8a71093db3dec620.jpg)
+
+</div>
+
+</details>

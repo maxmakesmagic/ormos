@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-16 17:26:34+00'
   template: drupal
   sha256: f4ce6ca8d18959b2dc941279b5ae8c9f908d2d7f97d9adb2536c5f0153567397
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Amonkhet Invitation List
 

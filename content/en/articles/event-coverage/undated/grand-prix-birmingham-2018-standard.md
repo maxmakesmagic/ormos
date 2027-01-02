@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-08-18 07:53:29+00'
   template: drupal
   sha256: 8fbaee708ec70f00151182f0a4303d8f9d2629ef51c86b08fb43cfdb63278956
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Sleep-In Simon Slays Standard
+
+Piloting the most successful deck of the weekend, Black-Red Vehicles, Simon Nielsen defeated all comers, including Leo Lahonen in the finals, to become champion of Grand Prix Birmingham 2018 (Standard)!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

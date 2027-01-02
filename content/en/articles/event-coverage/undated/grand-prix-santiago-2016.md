@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Chavarria Quells Spells To Success
+
+Congratulations to John Chavarria, who piloted Blue-White Flash to a first-place finish at GP Santiago 2016.
+
 ## GRAND PRIX SANTIAGO 2016
 
 TOP 8 COVERAGE
@@ -1073,5 +1076,3 @@ A bye is one of the best way to get an advantage at a Grand Prix. A Grand Prix T
 [FACT SHEET](https://web.archive.org/web/20170816155521/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-21-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170816155521/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-10-21-0)
-
-show more articles

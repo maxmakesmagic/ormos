@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-06 01:00:15+00'
   template: drupal
   sha256: 372b45deb711b91e3280dcd38f3087964613daa21df7da48ce97e65b6d8ce621
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Severa Drives Through DC
+
+Matt Severa wins his second Grand Prix with Mardu Vehicles, taking down the trophy in Washington D.C.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

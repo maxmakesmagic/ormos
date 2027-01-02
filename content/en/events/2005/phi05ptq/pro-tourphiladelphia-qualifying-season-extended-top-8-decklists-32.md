@@ -33,7 +33,16 @@ sources:
   captured_at: '2006-01-12 13:48:56+00'
   capture_id: 2091577
   wayback_url: https://web.archive.org/web/20060112134856id_/http://www.wizards.com/default.asp?x=mtgevent/phi05ptq/0212waco
-source_selection: The catalog's primary source rendered.
+- document_id: jw2e37as
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0212waco,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0212waco,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-15 09:31:33+00'
+  capture_id: 3468688
+  wayback_url: https://web.archive.org/web/20051115093133id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/phi05ptq/0212waco,0
+  sha256: b98c17df3b596239abb64bd1ecee108d1d26ef91e2b6d5a0d659b2cc769b45c6
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 8s8435tq
   capture_id: 2091577

@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-03-22 00:39:15+00'
   template: drupal
   sha256: ee8e5c99406db3390bc7c6a10ff8e91dd781c12d0a1df659ef0c553d098150bf
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## 2018 Candidate Statistics
+
+Take a dive into the statistics of the 2018 *Magic* Pro Tour Hall of Fame candidates.
+
 ## 2018 Candidate Stats
 
 The following is a breakdown of the candidates for induction in the 2018 *Magic* Pro Tour Hall of Fame. **All statistics are through August 5, 2018.**

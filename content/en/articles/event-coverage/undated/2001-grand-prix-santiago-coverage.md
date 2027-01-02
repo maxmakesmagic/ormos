@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 05:05:22+00'
   template: drupal
   sha256: c255f665b8ac726965726a1db5cd3e10b32afa6a13e1418431a3af02805234f1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Santiago Coverage
 

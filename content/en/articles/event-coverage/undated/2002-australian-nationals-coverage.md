@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:41:31+00'
   template: drupal
   sha256: d5b6f2daa76af6aa6e01137adba15413d58eeaeb09489d835acbb11fcfefba7e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Justin West defeated Dante Rosati in the finals to become the 2002 Australian National Champion.
 

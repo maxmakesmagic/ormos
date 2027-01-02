@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Duffee Dashes to his Trophy
+
+Daniel Duffee played a blistering deck to his first Grand Prix title.
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2018/gppro18/final-standings)

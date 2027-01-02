@@ -42,8 +42,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Atsushi Nakashima Finds Finality!
+
+Congratulations to Atsushi Nakashima for winning Grand Prix Shizuoka (Standard) 2018 with Golgari Midrange!
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/articles/event-coverage/2018/12-03-final-standings)

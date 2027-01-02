@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:54:01+00'
   template: drupal
   sha256: 53db701cbf4b007d6f7e941440fabdd0736f54513c4213ca73743d3f65fb8f3c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Asia Pacific Championship Coverage
 

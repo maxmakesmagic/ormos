@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## In Brussels Blohon Beat Them All
+
+Playing Esper Dragons in Standard, Team Cabin Crew's Lukas Blohon destroyed all opposition in Brussels, including Team Eureka's Simon Nielsen and his Rally the Ancestors in the finals, to become champion of Grand Prix Brussels 2015!
+
 ## GRAND PRIX BRUSSELS 2015
 
 TOP 8 COVERAGE
@@ -1202,5 +1205,3 @@ As always, the Friday before the Grand Prix had hundreds of players taking part 
 [Fact Sheet](https://web.archive.org/web/20160503023512/http://magic.wizards.com/en/events/coverage/gpbru15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160503023512/http://magic.wizards.com/en/events/coverage/gpbru15/fact-sheet)
-
-show more articles

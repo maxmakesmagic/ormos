@@ -41,9 +41,12 @@ archive_source:
   captured_at: '2016-07-07 02:11:55+00'
   template: drupal
   sha256: c32f06ea9365c34e877328fb76fe11d0c18a1291ec18a6c5c3738c3d9d2769db
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## MAGIC 2013 CORE SET
+
+Take on the mantle of a Planeswalker, a powerful mage. Play cards to unleash potent spells and fearsome creatures. Challenge your friends—and yourself—in this ultimate battle of wits.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/32/75/3275dd4698949cc721d4da9e995bfdd4a60176a8e4d15add4293a9b440180ddf.png)

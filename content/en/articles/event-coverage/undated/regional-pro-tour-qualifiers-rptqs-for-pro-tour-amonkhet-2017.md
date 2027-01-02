@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-01-20 15:20:57+00'
   template: drupal
   sha256: 6f17ea995dae14431f5a38d2c678c4adadb5ae7081cd912891a847ddb3ef42e1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Amonkhet* take place February 25-26, 2017 and March 4-5, 2017. The format for this round of RPTQs is Standard Constructed.
+
 ## Overview
 
 Bring your top strategies with you to a Regional Pro Tour Qualifier, and you may be one of the few to emerge from the event with an invitation and airfare to Pro Tour *Amonkhet*!

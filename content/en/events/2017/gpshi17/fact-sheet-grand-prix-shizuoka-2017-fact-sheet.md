@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-01-16 21:38:13+00'
   template: drupal
   sha256: 0ce0f5b37f36cbe9545368472dc075d456d11fa86522fefaca502bd475c68ccd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**Official Hashtag:** [#gpshizuoka](https://twitter.com/search?q=gpshizuoka&src=typd)
+
 ## OVERVIEW
 
 Grand Prix Shizuoka is presented by Big Magic and takes place **March 17-19, 2017**. The format for the main event is **[Standard Constructed](https://web.archive.org/web/20220116213813/http://magic.wizards.com/en/content/standard-formats-magic-gathering)**. 

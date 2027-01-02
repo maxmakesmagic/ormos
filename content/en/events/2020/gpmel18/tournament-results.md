@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Tsujikawa Triumphant in Melbourne!
+
+Taiga Tsujikawa has won Grand Prix Melbourne 2018! He was joined by Calvin Liu at 9-0 at the end of Day 1 and again in the Finals as they squared off in a gruelling Boros mirror match.
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2020/gpmel18/final-standings)

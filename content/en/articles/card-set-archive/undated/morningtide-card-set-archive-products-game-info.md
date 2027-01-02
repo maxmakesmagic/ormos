@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 05:03:14+00'
   template: drupal
   sha256: cd2397d46118c6a209f7747f24b97d88cf227aa2c73d9f339bbe829e9b9ccc20
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Conflict continues on the world of Lorwyn as mighty races find common ground—and power—by forming new tribes, based on classes. Wizards, Warriors, Shamans, Soldiers, and Rogues give a boost to their cohort and bring a new tool for battle: Tribal Equipment.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/b2/ce/b2ce87aa262cd7ca59d510124dbca17e12f635fa1160bd55baea216b9ba29e17.png)

@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-08-10 20:15:40+00'
   template: drupal
   sha256: b2a4463130cbe2abaf0576d1ea7c3c952d2b1495e0158a4baf6933eb72cf7420
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2005/10-19-live-coverage-of-2005-pro-tour-los-angeles)
 

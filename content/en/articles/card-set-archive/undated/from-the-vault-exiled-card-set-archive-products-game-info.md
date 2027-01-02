@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-09 20:48:13+00'
   template: drupal
   sha256: fe4950a6943ced7a10fbf60d1b1071311074308c98a79ca6d57a12a3e3eaf2fd
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Each of these fifteen cards was once considered so potent that it was banned or restricted. Now they’re in play again: Wield their power wisely and you could give your opponent a beating of historic proportions.
+
 ## PRODUCT INFORMATION
 
 <img class="archive-float-left" src="https://i.ormos.uk/b7/14/b7143ed0ac41f44df8f8105b5f13ab783f88ceec83207f0589a874a5601f8a38.png" width="50" height="28" alt="">*From the Vault: Exiled* features 15 premium foil cards—each one previously banned or restricted from organized play at some point in Magic history—as well as a full-color collector's insert with information about each card, and a special-edition life counter. All cards are tournament-legal, and eight feature new artwork.

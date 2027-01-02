@@ -50,7 +50,6 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 4
-- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/46/a2/46a2c8dd753ffb17872d82352371cb35d20b318caae03fa1f38603b5fb47a9c3.png)
 

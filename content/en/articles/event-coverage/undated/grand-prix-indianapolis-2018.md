@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-10-12 18:53:13+00'
   template: drupal
   sha256: 44537ba32eaa3c3ba55ca93344125e1be0bd2234ddc5383359b94ec898325763
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Fei-Yeh-Zhou, Unrivaled in Indy!
+
+First-timers Fei Xinyu, Yeh Chih-Cheng, and Zhou Zirui pummeled through a star-studded Top 8 to win Grand Prix Indianapolis 2018!
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

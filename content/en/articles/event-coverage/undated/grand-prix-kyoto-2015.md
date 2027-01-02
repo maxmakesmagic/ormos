@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Takahashi Takes It All!
+
+Hearty congratulations to Yuuta Takahashi, Champion of Grand Prix Kyoto! Not christened “King of the Faeries” for no reason, he dealt the killing blow in the finals with Vendilion Clique, making it his third out of three Grand Prix victories with Faeries by his side!
+
 ## Grand Prix Kyōto 2015
 
 TOP 8 COVERAGE
@@ -1439,5 +1442,3 @@ As always, on the Friday before a Grand Prix there are last chance Grand Prix Tr
 [Fact Sheet](https://web.archive.org/web/20160614181846/http://magic.wizards.com/en/events/coverage/gpkyo15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160614181846/http://magic.wizards.com/en/events/coverage/gpkyo15/fact-sheet)
-
-show more articles

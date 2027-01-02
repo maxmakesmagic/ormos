@@ -33,7 +33,16 @@ sources:
   captured_at: '2005-10-01 04:40:01+00'
   capture_id: 2087276
   wayback_url: https://web.archive.org/web/20051001044001id_/http://www.wizards.com/default.asp?x=mtgevent/lon05ptq/0326edinburgh,,it
-source_selection: The catalog's primary source rendered.
+- document_id: v8ddk0ze
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgevent/lon05ptq/0326edinburgh,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/lon05ptq/0326edinburgh,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-03 03:07:28+00'
+  capture_id: 3468685
+  wayback_url: https://web.archive.org/web/20051203030728id_/http://www.wizards.com/magic/aconly.asp?x=mtgevent/lon05ptq/0326edinburgh,0
+  sha256: 38bba3bcb50d0056c43cc664f94b915964462d42000967898d53992c04fdb149
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: tjdp19yb
   capture_id: 2087276

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Vergoni Goes for Gold in Utrecht
+
+Among 3,613 competitors, it was Italian Davide Vergoni who stood tall at the very end, hoisting the trophy and claiming the title of champion of Grand Prix Utrecht 2015!
+
 ## GRAND PRIX UTRECHT 2015
 
 TOP 8 COVERAGE
@@ -1357,5 +1360,3 @@ Modern Masters Weekend is set to be one of the most memorable Magic events to ta
 [GRAND PRIX UTRECHT FACT SHEET](https://web.archive.org/web/20161127122011/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-utrecht-fact-sheet-2015-05-20) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127122011/http://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-utrecht-fact-sheet-2015-05-20)
-
-show more articles

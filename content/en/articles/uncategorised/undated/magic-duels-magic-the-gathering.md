@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-20 05:52:34+00'
   template: drupal
   sha256: 1a4b80a76a7fce525eda6b695cc619cbde28f16e9460d5370ac6097eef4c3730
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 There are over 700 unique cards available in *Magic Duels*. Summon mythical creatures and cast legendary spells in epic online duels. Build your deck and challenging your friends in ***Magic: The Gathering*** has never been more fun.
 

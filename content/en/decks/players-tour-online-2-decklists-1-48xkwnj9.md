@@ -14,6 +14,7 @@ sources:
   page_key: magic.wizards.com/en/events/coverage/players-tour-online-2-decklists-1
   wayback_url: https://web.archive.org/web/20200922004220id_/https://magic.wizards.com/en/events/coverage/players-tour-online-2-decklists-1
   source_sha256: 2736a1f3bfcdc64e990871d03a2b8d84e4b6603a04d83b678d35dceb02efa8b9
+source_selection: The saved page ends inside the last deck widget. The archive keeps the card rows available in that copy.
 archive_source:
   document_id: 48xkwnj9
   capture_id: 1442317
@@ -22,8 +23,7 @@ archive_source:
   captured_at: '2020-09-22 00:42:20+00'
   template: drupal
   sha256: 2736a1f3bfcdc64e990871d03a2b8d84e4b6603a04d83b678d35dceb02efa8b9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="aarts_bart_-_temur_reclamation">
 <h2>Aarts, Bart - Temur Reclamation</h2>
@@ -928,9 +928,10 @@ render_recovery:
 
 <section class="archive-deck" data-deck id="bellingrath_john_-_temur_reclamation">
 <h2>Bellingrath, John - Temur Reclamation</h2>
+<p class="archive-deck-subtitle">The saved page ends after the first five cards.</p>
 <div class="archive-deck-lists">
 <div class="archive-deck-main" data-deck-main>
-<h3>Main deck (5)</h3>
+<h3>Main deck (partial)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
 <h4>Creature (5)</h4>

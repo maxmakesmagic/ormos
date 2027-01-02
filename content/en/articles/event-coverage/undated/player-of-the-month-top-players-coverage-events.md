@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-17 20:36:46+00'
   template: drupal
   sha256: 3ad63eacaa422fd74ac53f5ce2517fc5741af96cbe06f466dd947fda4280ccf6
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 The Pro Player of the Month is awarded by Pro Tour Historian Brian David-Marshall in his The Week That Was column. A list of candidates is posted in the first column of each month for public discussion and the winner is announced in the second column of the month. Follow the discussion on Twitter with the hasthag [**#MTGPoM**](https://twitter.com/search?q=%23mtgpom).
 

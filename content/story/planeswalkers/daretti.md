@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-11 20:54:32+00'
   template: drupal
   sha256: e149c08cb7dd4563b06651967ace4a164ce6c36748494a1d4d5d7ab09813891a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planeswalkers/daretti
   wayback_url: https://web.archive.org/web/20161204105323id_/http://magic.wizards.com:80/en/story/planeswalkers/daretti

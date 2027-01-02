@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-09-05 08:39:56+00'
   template: drupal
   sha256: d39843286e237dbf49be4b042447f16a12dbf82cb0cdd5d9f1274f79fb83f2c1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Ravnica Allegiance PPTQ Locations
 

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Scott-Vargas, Froehlich, and Cheon Chew Up the Competition!
+
+Team Luis Scott-Vargas, (12) Eric Froehlich, and Paul Cheon (team “Pork Bun Oath”) defeated previous Grand Prix San Jose winners (21) Paul Rietzl, Matt Sperling, and Dave Williams to stop the run-back, and claim the title for themselves!
+
 ## GRAND PRIX SAN JOSE 2015
 
 TOP 4 COVERAGE
@@ -1059,5 +1062,3 @@ This weekend will be wonky fun for many reasons, but for two main ones. First, i
 [FACT SHEET](https://web.archive.org/web/20161127113834/http://magic.wizards.com/en//events/coverage/gpsj15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20161127113834/http://magic.wizards.com/en//events/coverage/gpsj15/fact-sheet)
-
-show more articles

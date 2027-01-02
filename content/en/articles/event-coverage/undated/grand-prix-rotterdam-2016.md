@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: broad_content_selector
 ---
+## Captains Carvalho & Co. Conquer Rotterdam
+
+O captain! My captain! My captain! Three of this year's national team captains joined forces to become champions of Grand Prix Rotterdam 2016. Congratulations to Javier Dominguez, Draft Master (12) Márcio Carvalho, and Luis Salvatto who beat Frank Karsten, Brent Vos, and Bas Melis in the finals!
+
 ## GRAND PRIX ROTTERDAM 2016
 
 Top 4 Coverage
@@ -837,5 +840,3 @@ This weekend and next, Rotterdam, the Netherlands' second largest city, played h
 [FACT SHEET](https://web.archive.org/web/20220819233937/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-11-10) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220819233937/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-11-10)
-
-show more articles

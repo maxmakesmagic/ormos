@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-18 09:48:06+00'
   template: drupal
   sha256: d686248e32d234af7b0159a5010c2491de254a9f0151c2750bc11839b3c66d3d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 **Clearly the crown is up for grabs. Will you claim it?**
 

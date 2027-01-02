@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2022-09-30 13:47:31+00'
   template: drupal
   sha256: da7624744b7b8601e983049a5a3d4899225f58ac00093fc17ab50fd5adfb68aa
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Hour of Devastation* take place June 3-4, 2017 through June 10-11, 2017. The format for this round of RPTQs is Sealed Deck with Top 8 Booster Draft.
+
 ## Overview
 
 Bring your top strategies with you to a Regional Pro Tour Qualifier, and you may be one of the few to emerge from the event with an invitation and airfare to Pro Tour *Hour of Devastation*!

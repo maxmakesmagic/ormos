@@ -42,7 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 32
-- code: broad_content_selector
 ---
 ## Grand Prix Ghent 2012
 

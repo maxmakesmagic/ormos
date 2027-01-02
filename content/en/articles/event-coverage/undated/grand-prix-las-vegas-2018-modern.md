@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-10-05 09:11:23+00'
   template: drupal
   sha256: 8dcfdebe39ecf0d32cd1c9e6f092ba3f6174fba744511de589d70c974a404d36
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Nass = Gas
+
+Matt Nass is now 36-6 in his last three Modern Grand Prix! He has three Top 8s and two trophies — all powered by the Krark Clan.
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](http://www.twitch.tv/magic "http://www.twitch.tv/magic")

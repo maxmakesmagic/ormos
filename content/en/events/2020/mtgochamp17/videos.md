@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 19
-- code: broad_content_selector
 ---
+## Butakov Returns to Glory
+
+Dmitriy Butakov has become the first ever two-time *Magic Online* Champion, crushing the competition all weekend with Bogles and winning $40,000 for his hard work!
+
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

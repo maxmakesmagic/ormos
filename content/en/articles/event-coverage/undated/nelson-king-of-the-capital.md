@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-05-29 03:27:26+00'
   template: drupal
   sha256: 86c02cd127a430c5976325930dee87802fdd63813ad981d87e650b9a95ec7406
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Grand Prix Washington D.C. 2010
 

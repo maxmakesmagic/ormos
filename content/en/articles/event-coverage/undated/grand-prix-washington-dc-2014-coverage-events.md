@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## SIGRIST STORMS TO VICTORY IN DC!
+
+Despite a star-studded and record-setting Top 8, it was Mike Sigrist who emerged as the champion of Grand Prix Washington DC.
+
 ## GRAND PRIX WASHINGTON DC 2014
 
 TOP 8 COVERAGE
@@ -1522,5 +1525,3 @@ If there's one thing that Hall of Famer William "Huey" Jensen and No. 1-ranked p
 [by Wizards of the Coast](/en/articles/uncategorised/2014/06-28-trial-winning-decklists)
 
 Who earned two valuable byes in the main event of Grand Prix Washington DC 2014? Check out the trial winners and their decks below! ...
-
-show more articles

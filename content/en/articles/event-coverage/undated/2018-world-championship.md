@@ -55,8 +55,11 @@ render_recovery:
   target: javascript:void(0)
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 24
-- code: broad_content_selector
 ---
+## Dominguez’s Fervent Finish
+
+Javier Dominguez topped his 2017 *Magic: The Gathering* World Championship finals performance, winning the 2018 tournament along with $100,000!
+
 [###### Twitter
 
 The hashtag for the 2018 World Championship is #MTGChamp. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23MTGChamp&src=typd")

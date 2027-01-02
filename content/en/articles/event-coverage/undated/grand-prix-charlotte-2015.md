@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Malone's Company marches to the top!
+
+Michael Malone and his Collected Company of Elves made Modern history, defeating Wesley See's Blue-Red Twin in the finals of Grand Prix Charlotte.
+
 ## GRAND PRIX CHARLOTTE 2015
 
 TOP 8 COVERAGE
@@ -1232,5 +1235,3 @@ Modern is a format of flux. The decks at the top of the metagame food chain shif
 [FACT SHEET](https://web.archive.org/web/20221007150206/https://magic.wizards.com/en/events/coverage/gpcha15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20221007150206/https://magic.wizards.com/en/events/coverage/gpcha15/fact-sheet)
-
-show more articles

@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Tasigur is Golden for Fogle at Grand Prix Memphis!
+
+Jack Fogle struck a chord with Sultai Control, turning Day 1 undefeated into Top 8 victory at Grand Prix Memphis.
+
 ## GRAND PRIX MEMPHIS 2015
 
 TOP 8 COVERAGE
@@ -1259,5 +1262,3 @@ The effect of Fate Reforged on Standard has been quick and powerful. Gone are ca
 [FACT SHEET](https://web.archive.org/web/20160812042450/http://magic.wizards.com/en/events/coverage/gpmem15/fact-sheet-2015-02-17-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160812042450/http://magic.wizards.com/en/events/coverage/gpmem15/fact-sheet-2015-02-17-0)
-
-show more articles

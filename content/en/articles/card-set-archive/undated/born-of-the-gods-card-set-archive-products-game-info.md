@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-06-23 12:13:53+00'
   template: drupal
   sha256: 4b6d532bc25b01cac88c16db2cd492f0a1c36e9377b22ef6f1c5620bec78e939
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+The pantheon of *Theros* is complete! Xenagos has become the god of revelry. Yet far from bringing peace to the god-realm of Nyx, the satyr's ascension to godhood has only flung it into chaos, and the ripples are being felt across the mortal realm.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/03/c4/03c4647c8fe51ab8c0ccdd1d22b997a1471dbcafe0a519f2e719152aa8717cb3.png)

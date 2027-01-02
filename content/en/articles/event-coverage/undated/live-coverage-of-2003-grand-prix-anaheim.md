@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-08-14 07:38:00+00'
   template: drupal
   sha256: 66f3247e227d8ea4e6616dddeb89922348ab5689b8809ab6780f3777178dd751
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2003 Grand Prix Anaheim
 

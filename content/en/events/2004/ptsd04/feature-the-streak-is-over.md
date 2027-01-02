@@ -41,7 +41,16 @@ sources:
   captured_at: '2006-01-04 10:29:09+00'
   capture_id: 2103960
   wayback_url: https://web.archive.org/web/20060104102909id_/http://www.wizards.com/default.asp?x=mtgevent/ptsd04/feat2
-source_selection: The catalog's primary source rendered.
+- document_id: ccbd3f80
+  url: http://wizards.com/magic/aconly.asp?x=mtgevent/ptsd04/feat2,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgevent/ptsd04/feat2,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-29 01:42:18+00'
+  capture_id: 3468729
+  wayback_url: https://web.archive.org/web/20051129014218id_/http://wizards.com/magic/aconly.asp?x=mtgevent/ptsd04/feat2,0
+  sha256: d1fd935efe42ccf6d038b715c8769e70f89d60920be10d0fc64773d77351c100
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: tp1gw3y7
   capture_id: 1116852

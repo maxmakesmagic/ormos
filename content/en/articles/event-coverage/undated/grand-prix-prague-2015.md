@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Boussaud Beats All in Prague
+
+Third time's the charm: Eliott Boussaud ended his third Top 8 with a win, using Black-Red Dragons in Standard to defeat Peter Vieren's Blue-Black Control in the finals to become champion of Grand Prix Prague 2015.
+
 ## GRAND PRIX PRAGUE 2015
 
 TOP 8 COVERAGE
@@ -1289,5 +1292,3 @@ As is tradition, the Friday before the Grand Prix already had the tournament hal
 [Fact Sheet](https://web.archive.org/web/20160505040050/http://magic.wizards.com/en/events/coverage/gppra15/fact-sheet) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20160505040050/http://magic.wizards.com/en/events/coverage/gppra15/fact-sheet)
-
-show more articles

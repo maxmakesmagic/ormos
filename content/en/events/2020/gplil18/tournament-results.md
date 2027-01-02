@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Busson Burns Bright in Lille
+
+In an epic final battle between an aggressive red and an aggressive blue deck, red mage Etienne Busson defeated Hall of Famer Gabriel Nassif to become champion of Grand Prix Lille 2018!
+
 ## Pairings, Results, and Standings
 
 [Final Standings](/en/events/2020/gplil18/final-standings)

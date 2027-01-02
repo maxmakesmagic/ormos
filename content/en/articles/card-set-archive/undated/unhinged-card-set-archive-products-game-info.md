@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-15 10:21:30+00'
   template: drupal
   sha256: 5456ef2b4c19787ac5fba7f5eb32b06c04f6f69e439e485b896f2dd05672267a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+There’s no logic to this non-tournament legal set—but logic has nothing to do with fun. From its Gotcha and Fractions mechanics to its armies of donkeys and monkeys, Unhinged is a lot like Unglued, but bigger, weirder, and funnier.
+
 ## PRODUCT INFORMATION
 
 ![](https://i.ormos.uk/6c/de/6cdead46b762a320db03a0613222e29d9e8d872118880ead8a9ef84f2264dc53.png)

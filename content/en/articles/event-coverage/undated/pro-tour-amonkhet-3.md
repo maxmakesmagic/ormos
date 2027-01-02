@@ -54,8 +54,11 @@ render_recovery:
   element: iframe
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 52
-- code: broad_content_selector
 ---
+## Thompson’s Relentless Run
+
+Gerry Thompson was relentless throughout this weekend, crushing the competition with Mono-Black Zombies to win $50,000, an invitation to the 2017 *Magic: The Gathering* World Championship, and the title of Pro Tour *Amonkhet* Champion!
+
 ## PRO TOUR AMONKHET
 
 Sunday Coverage
@@ -1495,5 +1498,3 @@ Rich updates us on Team Series standings and event coverage as we gear up for Pr
 [Fact Sheet](https://web.archive.org/web/20170519031337/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-08) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170519031337/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-08)
-
-show more articles

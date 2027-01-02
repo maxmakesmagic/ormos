@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2021-12-06 18:53:07+00'
   template: drupal
   sha256: dd53a366993d8ca9e7d45159c2b383deb80a38b3ea66e01bd1f80b027b2f010d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**October 21 - October 23 , 2016**\
+[Presented by TJ Collectibles](http://gppvd.com)
+
+**Official hashtag:** [#gppvd](http://twitter.com/hashtag/gppvd?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Providence takes place **October 21-23, 2016**. The format for the main event is [**Standard Constructed**](https://web.archive.org/web/20211206185307/http://magic.wizards.com/en/content/standard-formats-magic-gathering). The Grand Prix takes place at:

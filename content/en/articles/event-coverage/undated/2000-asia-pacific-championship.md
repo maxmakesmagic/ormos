@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:22:39+00'
   template: drupal
   sha256: a92cbd63f82ddd954cbe71a5b60abc5a3ce55b2c3c77b821d4c3cdc6fabc4d62
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/5d/1a/5d1a1c91b9276e8c962803e64549fd824fcabb4171d5f039bcbcf069d4d97009.jpg"></td>&#10;			<td>&#10;			<h2>2000 Asia Pacific Championship Coverage</h2>&#10;			</td>&#10;		</tr></tbody></table>
 

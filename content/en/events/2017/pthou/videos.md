@@ -51,8 +51,11 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 52
-- code: broad_content_selector
 ---
+## PV's Hour of Glory
+
+Paulo Vitor Damo da Rosa cements his legacy in *Magic* history with a second Pro Tour win in his twelfth Top 8!
+
 ## Interviews & Draft Sessions
 
 ![](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-placeholder-16x9.png)

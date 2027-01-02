@@ -14,6 +14,7 @@ sources:
   page_key: magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-2
   wayback_url: https://web.archive.org/web/20201027185925id_/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-2
   source_sha256: c1fee22e0f3351b4bc77210ec1320b80ffa85ff842af1d4f5e39a93c52a55471
+source_selection: The saved page ends inside the last deck widget. The archive keeps the card rows available in that copy.
 archive_source:
   document_id: 2drwemj6
   capture_id: 1442325
@@ -22,8 +23,7 @@ archive_source:
   captured_at: '2022-09-25 19:12:33+00'
   template: drupal
   sha256: 21348fa3efdff4aa22ab3e0d6a921f20200ae8cf8c4b2bc97337edb094a6292c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="eapen_roshen_-_dimir_inverter">
 <h2>Eapen, Roshen - Dimir Inverter</h2>

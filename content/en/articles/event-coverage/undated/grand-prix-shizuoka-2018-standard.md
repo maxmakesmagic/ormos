@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-05-23 15:27:34+00'
   template: drupal
   sha256: 08cfb9ebe5faf926ef679302a8dd339c9efec0b3519debebc6ed6891604f890f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Atsushi Nakashima Finds Finality!
+
+Congratulations to Atsushi Nakashima for winning Grand Prix Shizuoka (Standard) 2018 with Golgari Midrange!
+
 [###### Twitter
 
 The hashtag for Grand Prix Shizuoka is #GPShizuoka. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23GPShizuoka&src=typd")

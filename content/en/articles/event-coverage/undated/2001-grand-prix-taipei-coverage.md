@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-21 04:27:12+00'
   template: drupal
   sha256: cca7481d2332e2beaadc7b70f52d472ea15bba86302e544811335e32d5bdc688
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <table><tbody><tr><td>&#10;			<h2>2001 Grand Prix Taipei Coverage</h2>&#10;			</td>&#10;		</tr></tbody></table>
 

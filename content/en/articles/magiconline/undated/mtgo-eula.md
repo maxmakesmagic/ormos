@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-15 21:29:03+00'
   template: drupal
   sha256: 29c3328acd109dd156305acdc0f7e05d23bf95f8f52e0332298506f165fe60c4
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ***MAGIC ONLINE* END USER LICENSE AGREEMENT AND SOFTWARE LICENSE**
 

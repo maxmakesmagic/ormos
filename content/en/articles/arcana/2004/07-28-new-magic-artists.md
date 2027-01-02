@@ -320,7 +320,7 @@ Every time a new set releases, another **Magic** artist gets his or her first ar
 
 Got any favorites among the new recruits? [Go post](https://web.archive.org/web/20040728000000/http://boards1.wizards.com/showthread.php?s=&threadid=268155)! Think you have what it takes to be a **Magic** artist? Check out our [art submission guidelines](https://web.archive.org/web/20060726154350/http://wizards.com/default.asp?x=contactinfo/artsubmission). 
 
-Stay tuned for this fall: there are even more artists getting their first break into **Magic** illustration in the Kamigawa block beginning with *[Champions of Kamigawa](/en/articles/arcana/2004/04-08-announcement-the-kamigawa-block-2)*.
+Stay tuned for this fall: there are even more artists getting their first break into **Magic** illustration in the Kamigawa block beginning with *[Champions of Kamigawa](/en/articles/arcana/2004/04-08-announcement-the-kamigawa-block)*.
 
 Welcome, new **Magic** artists!
 

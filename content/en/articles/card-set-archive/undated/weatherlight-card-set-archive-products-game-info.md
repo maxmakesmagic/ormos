@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-19 04:39:35+00'
   template: drupal
   sha256: d87f6f9cff46d43b5a6b78482c3a02dd119e18969d809604947704ce1609752b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Four thousand years after Urza and Mishra reopened the portal to Phyrexia, the evil lord Yawgmoth sits poised to invade his one-time home, Dominaria. The plane's only hope for survival is a collection of powerful artifacts known as the Legacy—and at its center is the Weatherlight sky ship.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/8b/da/8bda39b25f77955123ad82fac8bd05c606be93a58012e3c099d3f88d38c68b3d.png)

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-27 16:51:52+00'
   template: drupal
   sha256: 0dcb453e220d27159d68491523df6729a97f5609f8ce00b3ce954e14fda2588d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Hour of Devastation List
 

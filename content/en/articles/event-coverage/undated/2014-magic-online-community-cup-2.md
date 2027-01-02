@@ -42,19 +42,12 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ![](http://magic.wizards.com/sites/mtg/files/styles/rotator/public/images/featured/CC14-Trophy.png?itok=HPo3Gaie)
 
 ![](http://magic.wizards.com/sites/mtg/files/styles/rotator/public/images/featured/graphic_CommunityCup_white.png?itok=QJySXPso)
 
 ### **COMMUNITY TEAM TRASHES WIZARDS!**
-
-[DAY 2 COVERAGE](#none) 
-
-[DAY 1 COVERAGE](#none) 
-
-[KHANS OF TARKIR CHALLENGE](#none) 
 
 ## DAY 2 COVERAGE
 
@@ -117,8 +110,6 @@ Here are all 16 Stipulations Draft decklists drafted by both the Community Team 
     8-PACK SEALED DECKLISTS by Wizards of the Coast
 
     Here are all 16 8-Pack Sealed decklists drafted by both the Community Team and Wizards of the Coast team. Commun...](http://magic.wizards.com/en/events/coverage/occ14/8-pack-sealed-decklists-2014-09-13)
-
-[SHOW MORE ARTICLES](#none) 
 
 ## DAY 1 COVERAGE
 
@@ -216,8 +207,6 @@ Here are all 16 Ironroot Chef decklists drafted by both the Community Team and W
     Community Cup Formats Announced by Wizards of the Coast
 
     The Magic Online 2014 Community Cup is coming up quickly. On September 12–14, the Community Team will face off agains...](http://magic.wizards.com/en/articles/archive/news/community-cup-formats-announced-2014-08-14)
-
-[SHOW MORE ARTICLES](#none) 
 
 ## KHANS OF TARKIR CHALLENGE
 
@@ -468,8 +457,6 @@ Magic Online Community Cup VMA Draft
 Vintage Masters Draft
 
 00:28:17
-
-[Previous](#none) [Next](#none) 
 
  
 
@@ -1734,5 +1721,3 @@ Worth Wollpert
     [NEWSCommunity Cup Formats Announcedby Wizards of the Coast
 
     The formats used in the 2014 Community Cup.](http://magic.wizards.com/en/articles/archive/news/community-cup-formats-announced-2014-08-14)
-
-[SHOW MORE ARTICLES](#none)

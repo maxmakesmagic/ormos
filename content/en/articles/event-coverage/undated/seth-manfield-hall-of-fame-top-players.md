@@ -50,7 +50,6 @@ render_recovery:
   element: svg
   reason: The preview omitted the inline SVG graphic.
   occurrences: 11
-- code: broad_content_selector
 ---
 ### Seth Manfield
 

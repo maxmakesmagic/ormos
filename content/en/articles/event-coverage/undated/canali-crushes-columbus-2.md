@@ -42,8 +42,7 @@ archive_source:
   captured_at: '2022-08-15 19:13:20+00'
   template: drupal
   sha256: 1e7b7c81042861fcbc19d3b8ccd8729849874d4bd46d2bd8788082eb3b242ad0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2004/10-29-canali-crushes-columbus)
 

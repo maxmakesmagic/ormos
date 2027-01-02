@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-07-11 20:04:46+00'
   template: drupal
   sha256: 6600a0a91a1ad8b21e71816e9f56ab6222cd107f9d5dc8babb4eb08dd178433b
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 **The set will feature five four-color, 100-card *Commander* decks, along with 56 new Magic cards legal in Eternal formats (Vintage and Legacy) but not legal in Standard, Block Constructed, or Modern.**
 

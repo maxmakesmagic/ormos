@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Peach Garden Oath Closes the Deal in Cleveland
+
+Reid Duke, Owen Turtenwald, and William Jensen claim second team title
+
 ## Grand Prix Cleveland 2017
 
 DAY 2 COVERAGE
@@ -867,5 +870,3 @@ Team Grand Prix bring out the best in the Magic community, from the most well-li
 [Fact Sheet](https://web.archive.org/web/20221005180416/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-06-07) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20221005180416/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-06-07)
-
-show more articles

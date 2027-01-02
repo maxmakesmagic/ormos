@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-04 03:34:05+00'
   template: drupal
   sha256: e7771170703fe6b59f4850805aec7f84e06d5167b106bfae2dd67230190df657
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2006 ROOKIE OF THE YEAR STANDINGS
 

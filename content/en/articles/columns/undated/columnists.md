@@ -40,7 +40,6 @@ render_recovery:
   target: javascript:void(0)
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 11
-- code: broad_content_selector
 ---
 ## Columnists
 

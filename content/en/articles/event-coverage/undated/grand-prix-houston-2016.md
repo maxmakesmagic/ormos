@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Turtenwald is Tops in Texas!
+
+In an all-Pantheon finals, first-ranked Owen Turtenwald takes a tight three games from Andrew Cuneo to win Grand Prix Houston 2016!
+
 ## GRAND PRIX HOUSTON 2016
 
 TOP 8 COVERAGE
@@ -1176,5 +1179,3 @@ Eldrazi may have taken the Pro Tour by storm, but that news didn't dissuade the 
 [FACT SHEET](https://web.archive.org/web/20170212191301/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-02-17) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20170212191301/http://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-02-17)
-
-show more articles

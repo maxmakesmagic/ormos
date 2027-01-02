@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-09-29 10:26:48+00'
   template: drupal
   sha256: bf8c1e66f6b486e1ef9535e44b856cce959c505ea744511e798c6fbf71e3d3b7
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Rivals of Ixalan PPTQ Locations
 

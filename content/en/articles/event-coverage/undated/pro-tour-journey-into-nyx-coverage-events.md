@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## CHAPIN'S JOURNEY TAKES HIM TO PRO TOUR TITLE
+
+Patrick Chapin defeated Nam Sung Wook in the finals to win Pro Tour Journey into Nyx, an accomplishment the Hall of Famer has been chasing his entire career.
+
 ## PRO TOUR JOURNEY INTO NYX
 
 SUNDAY COVERAGE
@@ -1719,5 +1722,3 @@ For nearly every block format, Limited archetypes often beget constructed ones. 
 [by Blake Rasmussen](/en/articles/feature/2014/05-16-round-1-ben-stark-vs-martin-juza)
 
 This is what happens at Pro Tours. As longtime teammates, friends, and two of the best Limited players in the world, few players in the room are as familiar with one another as ChannelFireball compatriots Martin Juza and No. 4 Ranked Player Ben Stark. They've test...
-
-show more articles

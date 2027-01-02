@@ -25,7 +25,16 @@ sources:
   captured_at: '2020-08-15 05:01:29+00'
   capture_id: 40775
   wayback_url: https://web.archive.org/web/20200815050129id_/https://magic.wizards.com/en/events/coverage/gpcur01
-source_selection: The catalog's primary source rendered.
+- document_id: z90a75sc
+  url: https://magic.wizards.com/en/events/coverage/gpcuri01
+  page_key: magic.wizards.com/en/events/coverage/gpcuri01
+  lang: en
+  template: drupal
+  captured_at: '2020-10-22 21:12:11+00'
+  capture_id: 40647
+  wayback_url: https://web.archive.org/web/20201022211211id_/https://magic.wizards.com/en/events/coverage/gpcuri01
+  sha256: f174f17b93b20e8f95331a7dd78b9485b24263f052ebceadfe97199078f9b231
+source_selection: Both captures contain the same results.
 archive_source:
   document_id: pbptfm8e
   capture_id: 40775
@@ -34,8 +43,7 @@ archive_source:
   captured_at: '2020-08-15 05:01:29+00'
   template: drupal
   sha256: 10331d218ca61f86b627fa20e6420f69fb9229b21f242ab6705124fc893e0a09
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Grand Prix Curitiba Coverage
 

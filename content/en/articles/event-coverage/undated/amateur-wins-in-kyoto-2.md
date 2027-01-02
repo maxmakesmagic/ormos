@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 [日本語の取材へ](/ja/articles/event-coverage/2007/03-16-live-coverage-of-2007-grand-prixkyoto)
 

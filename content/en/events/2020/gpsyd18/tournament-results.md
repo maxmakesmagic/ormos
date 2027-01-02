@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 12
-- code: broad_content_selector
 ---
+## Estephan, Lewis-Jonns, and Saunders Make History in Sydney!
+
+Jessica Estephan, Ryan Lewis-Jonns, and Lachlan Saunders have made *Magic* history in Sydney this weekend, keeping the trophies on home-turf and cementing Estephan as the first woman ever to win a *Magic* Grand Prix!
+
 ## Pairings, Results, and Standings
 
 [FINAL STANDINGS](/en/events/2020/gpsyd18/final-standings)

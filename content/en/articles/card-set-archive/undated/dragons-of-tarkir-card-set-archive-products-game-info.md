@@ -49,8 +49,9 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+*Dragons of Tarkir*, the third and final set in the *Khans of Tarkir* block, is available now!
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/dd/04/dd046ceefe4afd274b93265459372ce29a84cada6c118645f3db6be6de1eb611.png)
@@ -193,5 +194,3 @@ Explore Tarkir's altered present: a world where dragons rule the skies.
 [by The Magic Creative Team](/en/articles/magic-story/2015/03-18-planeswalkers-guide-to-dragons-of-tarkir-part-2)
 
 Explore Tarkir's altered present: a world where dragons rule the skies.
-
-show more articles

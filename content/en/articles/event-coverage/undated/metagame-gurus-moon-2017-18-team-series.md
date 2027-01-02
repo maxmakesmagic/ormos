@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-05-02 23:25:49+00'
   template: drupal
   sha256: da9e62e53cc699a05e8edf92bb8c8dff52f154ea6f813922da6a4c3f589f72c9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 MTGOTraders includes multiple Gold-level pros, with every competitor on the roster have had some success at the Grand Prix level.
 

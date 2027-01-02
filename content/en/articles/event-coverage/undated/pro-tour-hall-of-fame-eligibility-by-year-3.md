@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-28 09:10:58+00'
   template: drupal
   sha256: 273ddd365c53c9b6c21d5384b34be77afbf5f43d9380ed5cd788c4ffcb4d7f48
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Eligibility by Year
 

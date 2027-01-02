@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2020-10-22 21:31:28+00'
   template: drupal
   sha256: 7fbd523320cae49e2b63ab10f37e4cd3142b7082812a9bb1ec790ee5ddbb2041
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Bob Maher is the champion of GP Copenhagen!
 

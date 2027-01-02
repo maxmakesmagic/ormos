@@ -48,7 +48,16 @@ sources:
   captured_at: '2006-04-09 20:52:06+00'
   capture_id: 2178930
   wayback_url: https://web.archive.org/web/20060409205206id_/http://www.wizards.com/default.asp?x=sideboard/events/gpbos03
-source_selection: The catalog's primary source rendered.
+- document_id: pzk1z5cd
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/events/gpbos03,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/events/gpbos03,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-15 09:10:10+00'
+  capture_id: 3468815
+  wayback_url: https://web.archive.org/web/20051115091010id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/events/gpbos03,0
+  sha256: 22eb182dd20296a9f4e94f306080bf8a68340097532e0ee6a9abd576a22d0805
+source_selection: The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: sys0w52w
   capture_id: 261645

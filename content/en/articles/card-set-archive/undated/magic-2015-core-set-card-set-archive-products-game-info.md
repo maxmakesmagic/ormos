@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-12 04:07:51+00'
   template: drupal
   sha256: 9da8d3eb022e57b5e9e34354c4441ba6e03ffb7a4495b7b09a3e0f87e07163e5
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Garruk, hunter of the planes, has been corrupted. The twisted Chain Veil has darkened his mind. After hunting Liliana on Innistrad and escaping execution, Garruk now sees Planeswalkers as the greatest quarry. And Garruk isn't hunting just any Planeswalker: Garruk is hunting you.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/e8/30/e8307e04da4da0d7a5e1c0694d380f7ac19ca1a34066c6d97add1d9a93b6644c.png)

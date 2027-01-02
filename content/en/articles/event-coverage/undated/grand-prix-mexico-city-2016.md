@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Anteri crushes the competition in Mexico City
+
+No. 17 Fabrizio Anteri took down longtime pro Tomoharu Saito in intense finals match to claim victory at Grand Prix Mexico City.
+
 ## GRAND PRIX MEXICO CITY 2016
 
 TOP 8 COVERAGE
@@ -1037,5 +1040,3 @@ Nearly 800 players showed up to compete at Grand Prix Mexico City. And while all
 [Fact Sheet](https://web.archive.org/web/20171031055034/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-01-18-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20171031055034/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2016-01-18-0)
-
-show more articles

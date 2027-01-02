@@ -42,9 +42,12 @@ archive_source:
   captured_at: '2022-08-09 08:22:44+00'
   template: drupal
   sha256: 59ff26268f0b91a7ccf6791c018bec280db68623db68df8a97a710f49a2d54e1
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## GRAND PRIX BRISBANE 2017
+
+**Official hashtag:** [#gpbrisbane](http://twitter.com/hashtag/gpbrisbane?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Brisbane is presented by [Chain Links](http://brisbane.cleventsgp.com/) and takes place **February 17-19, 2017**. The format for the main event is [**Modern Constructed**](https://web.archive.org/web/20220809082244/http://magic.wizards.com/en/game-info/gameplay/formats/modern).

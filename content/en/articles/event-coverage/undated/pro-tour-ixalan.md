@@ -51,8 +51,11 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 5
-- code: broad_content_selector
 ---
+## Manfield Energizes Albuquerque
+
+2015 World Champion and Genesis team member Seth Manfield cements his place in modern *Magic* history, winning Pro Tour *Ixalan* to take home $50,000 and another revered trophy to add to his growing collection.
+
 [###### VIDEO COVERAGE
 
 Follow twitch.tv/magic for video coverage and archives of this event and many more!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")
@@ -894,5 +897,3 @@ Remember the World Championship? Forget the World Championship, it's time for Pr
 [Fact Sheet](https://web.archive.org/web/20220626000307/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-09-14) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220626000307/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-09-14)
-
-show more articles

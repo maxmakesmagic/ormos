@@ -37,8 +37,7 @@ archive_source:
   captured_at: '2016-07-01 12:15:42+00'
   template: drupal
   sha256: c537dcbf39bac985c28643b9518c3ea3bbf13b01eed2437303b130b7c6913b10
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 supplemental_sources:
 - url: http://magic.wizards.com:80/en/story/planes/alara
   wayback_url: https://web.archive.org/web/20161215132831id_/http://magic.wizards.com:80/en/story/planes/alara

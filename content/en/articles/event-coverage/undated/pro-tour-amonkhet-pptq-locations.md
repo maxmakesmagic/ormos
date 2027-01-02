@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-28 05:32:43+00'
   template: drupal
   sha256: ae24363b5151401492d311d51aff2bbcc0b5ba3affbd4f2997329e03d916205c
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Pro Tour Amonkhet PPTQ Locations
 

@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-01-23 00:56:00+00'
   template: drupal
   sha256: 85f3e2fdff195be337a97ebbe9ce9f4f93553dcbbb930328a415b25df27e8f0d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2013 Ballot
 

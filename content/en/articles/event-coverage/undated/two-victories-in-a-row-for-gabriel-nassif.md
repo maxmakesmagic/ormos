@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-22 10:42:23+00'
   template: drupal
   sha256: 00235cbf1dff1e9edec6671648a02723a5ef34a558eda9601d78904755c16faa
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2009 Grand Prix Chicago
 

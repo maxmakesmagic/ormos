@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-06-27 02:32:45+00'
   template: drupal
   sha256: 23302822dbf2213f5caa358330e50b5f78434e6143e94452bad81226c6f0aeaf
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## DRAFT MASTER STANDINGS: 2015-16
 

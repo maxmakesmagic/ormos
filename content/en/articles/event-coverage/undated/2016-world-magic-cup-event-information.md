@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-05-26 08:48:43+00'
   template: drupal
   sha256: 5cb1d52ebc7f4efe7dfb6ab1b3b918e02ae3ca248a320f373e2cffeadad4756e
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**Official hashtag:** [#MTGWMC](https://twitter.com/hashtag/MTGWMC?src=hash)
+
 ## General Information
 
 Over 70 countries will be represented in Rotterdam, the Netherlands for three days of team competition at the 2016 World *Magic* Cup November 18-20, 2016. With a $250,000 prize purse and invitations to *Pro Tour Aether Revolt* up for grabs, each country will be represented by four players per team as they play for big prizes and the glory of representing their country on one of *Magic*'s biggest stages.

@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX MADRID 2014
 
@@ -1381,5 +1380,3 @@ I can still remember the first time I saw Jeskai Ascendancy. I can remember it l
 [by Oliver Gehrmann](/en/articles/uncategorised/2014/11-15-grand-prix-trials-winning-decklists)
 
 As is tradition, Friday saw a number of Grand Prix Trials being played. These events marked the last chance for the players to earn some Byes for this weekend's tournament. At the same time, it...
-
-show more articles

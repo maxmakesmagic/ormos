@@ -50,8 +50,11 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
+## Peters' Pod Sowed Victory In Omaha!
+
+Through a Top 8 field of slippery Merfolk, flying Aberrations, and turn-one Titans, Erik Peters and his Birthing Pod chained wins together at Grand Prix Omaha to take home the trophy!
+
 ## GRAND PRIX OMAHA 2015
 
 TOP 8 COVERAGE
@@ -1347,5 +1350,3 @@ For a while, Modern was the least definable metagame.  With a staggering amount
 [FACT SHEET](https://web.archive.org/web/20150906071416/http://magic.wizards.com/en/articles/archive/fact-sheet-2015-01-07) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20150906071416/http://magic.wizards.com/en/articles/archive/fact-sheet-2015-01-07)
-
-show more articles

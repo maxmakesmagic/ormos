@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Tamada Quells Manila!
+
+Congratulations to Ryoichi Tamada for taking down Grand Prix Manila!
+
 ## Grand Prix Manila 2017
 
 DAY 2 COVERAGE
@@ -928,5 +931,3 @@ If you want an easier path ahead during any Grand Prix, one way to receive advan
 [Fact Sheet](https://web.archive.org/web/20220630150437/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-18-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220630150437/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-18-0)
-
-show more articles

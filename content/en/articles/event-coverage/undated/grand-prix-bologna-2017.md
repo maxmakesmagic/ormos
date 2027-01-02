@@ -57,8 +57,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## De Sio Takes Mighty Leap in Bologna
+
+On the back of a very Mighty Leap, Corrado De Sio defeated (22) Martin Jůza in the finals and became the second champion of this triple Grand Prix weekend, the first to feature *Amonkhet* Limited!
+
 ## GRAND PRIX BOLOGNA 2017
 
 Day 2 Coverage
@@ -823,5 +826,3 @@ The main event only started on Saturday morning, but the action already began on
 [FACT SHEET](https://web.archive.org/web/20171125194820/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-04-0) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20171125194820/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-04-0)
-
-show more articles

@@ -49,8 +49,11 @@ render_recovery:
   labels:
   - show more articles
   occurrences: 1
-- code: broad_content_selector
 ---
+## Davoudi Etched Champ in Vegas!
+
+On a mulligan to four cards, Mani Davoudi followed his 9-0 Day 1 with a trophy Day 2, defeating Theau Mery to become the final GP Vegas weekend champion.
+
 ![](https://i.ormos.uk/f4/bc/f4bc2bc401552ba7fab5f35545bc2b8b5a77e8a10f5ca5c73c75cbe81f397610.png)
 
 ### 
@@ -1048,5 +1051,3 @@ Grand Prix Vegas featured a full three days of Last Chance Trials across four di
 [Fact Sheet](https://web.archive.org/web/20220123010633/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-26) 
 
 [by Wizards of the Coast](https://web.archive.org/web/20220123010633/https://magic.wizards.com/en/articles/archive/event-coverage/fact-sheet-2017-05-26)
-
-show more articles

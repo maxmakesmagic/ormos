@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-09-26 02:54:58+00'
   template: drupal
   sha256: 59a72580996438d365a163c15bf53b9dbe6ffd4e5d9f64e555397a242ca84a97
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## MASTERS LIFETIME TOP 8 BY PLAYER
 

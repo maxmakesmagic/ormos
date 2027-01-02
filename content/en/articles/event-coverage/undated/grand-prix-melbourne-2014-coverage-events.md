@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX MELBOURNE 2014
 
@@ -1381,5 +1380,3 @@ Team MTG Mint Card Pro Huang Hao-Shan is a three-time Grand Prix Top 8 competito
 [by Chapman Sim](/en/articles/feature/2014/03-01-born-of-the-gods-in-standard)
 
 With Pro Tour Born of the Gods in the books, we are now ready to welcome the first Grand Prix featuring the latest expansion. 902 players are assembled here in Melbourne, showing the world what...
-
-show more articles

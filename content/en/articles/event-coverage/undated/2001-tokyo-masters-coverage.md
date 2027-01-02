@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-07-19 03:37:20+00'
   template: drupal
   sha256: de205000cd3319987ee87b617eec2b4990d7ec8d9c4bccb277b0e85d59fc3f8f
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## 2001 Tokyo Masters Coverage
 

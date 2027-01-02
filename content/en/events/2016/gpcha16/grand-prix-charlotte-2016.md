@@ -42,9 +42,13 @@ archive_source:
   captured_at: '2022-11-09 20:06:43+00'
   template: drupal
   sha256: 2b27b7edea47d972c29738bc26ba2e5be97160e0df035dd5afc40a7f76344c34
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**May 20 - May 22 , 2016**\
+[Presented by StarCityGames](http://gpcharlotte.starcitygames.com)
+
+**Official hashtag:** [#gpcharlotte](http://twitter.com/hashtag/gpcharlotte?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Charlotte takes place **May 20-22, 2016**. The format for the main event is[**Modern Constructed**](https://web.archive.org/web/20221109200643/http://magic.wizards.com/en/gameinfo/gameplay/formats/modern). The Grand Prix takes place at:

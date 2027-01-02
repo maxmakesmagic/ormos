@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2022-08-14 10:43:02+00'
   template: drupal
   sha256: 5ff315539dcf040fa3fee2775193c75626fdf78cdfd187bf21a1967db2a39b32
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 ## Magic Online Format Championship Invites
 

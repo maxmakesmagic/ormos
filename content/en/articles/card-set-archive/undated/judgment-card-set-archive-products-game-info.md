@@ -41,9 +41,12 @@ archive_source:
   captured_at: '2016-07-19 04:39:54+00'
   template: drupal
   sha256: 8f2c600548fdfbe6189af869d1d37c949dca78acc6fad96dbb6085c854c239d9
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## JUDGEMENT
+
+Deep within the Krosan Forest, the final showdown for the Mirari begins. The forces of white and green ascend to counter the black dominance of Torment. Plus, five powerful Wish cards allow you to seek any card you own and put it into your hand—a Magic player’s dream.
+
 ## PRODUCTS
 
 ![](https://i.ormos.uk/b2/e3/b2e3cfe38dddc863d98ebdda1a0927a6f415561e617e3d1741c8737ee04d2a09.png)

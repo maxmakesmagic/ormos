@@ -22,8 +22,7 @@ archive_source:
   captured_at: '2022-09-26 21:28:54+00'
   template: drupal
   sha256: f62cb680b699e926d84c255d84d8323e5cad53e4fb4e4617eb018befcca50520
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="krautmann_wenzel_-_mardu_knights">
 <h2>Krautmann, Wenzel - Mardu Knights</h2>

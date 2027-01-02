@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2022-09-27 08:47:20+00'
   template: drupal
   sha256: a73980e17470fe94b97ad78ed1f893bd5e57a6a55a4f6d6cc5f62a623f4a67a8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Logan Leaves his Mark in L.A.
+
+Feared Magic Online expert Logan Nettles defeats all comers in Los Angeles
+
 [###### LIVE VIDEO COVERAGE
 
 Follow live streaming video coverage of the Grand Prix on twitch.tv/magic!](https://www.twitch.tv/magic "https://www.twitch.tv/magic")

@@ -32,7 +32,16 @@ sources:
   captured_at: '2005-11-28 22:17:32+00'
   capture_id: 2407303
   wayback_url: https://web.archive.org/web/20051128221732id_/http://www.wizards.com/default.asp?x=sideboard/wir/20020208
-source_selection: The catalog's primary source rendered.
+- document_id: kzvaf0et
+  url: http://www.wizards.com/magic/aconly.asp?x=sideboard/wir/20020208,0
+  page_key: wizards.com/magic/aconly.asp?x=sideboard/wir/20020208,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-16 17:15:25+00'
+  capture_id: 3469069
+  wayback_url: https://web.archive.org/web/20051116171525id_/http://www.wizards.com/magic/aconly.asp?x=sideboard/wir/20020208,0
+  sha256: 0044fb92e9bd92ae2e83d4ec8d4c223fb5fb163d3d65143810914dea45902026
+source_selection: The article supplies the text. The Show Card Images page supplies the card list in its original order.
 archive_source:
   document_id: bwd0q28v
   capture_id: 2407303
@@ -194,3 +203,36 @@ Reported by Alex Anderson:
 *Jeff showed up at a Neutral Ground Grudge Match qualifier with a Rakavolver-based aggro-control deck. Things were going fairly well for him in game 3, Sacred Ground in play ensuring that he would no longer fear Price of Glory, a sideboard card he saw in the previous game. Despite Sacred Ground in play, Jeff's opponent cast Price of Glory anyway, allowing Jeff access to infinite mana. If that play sounds terrible to you, what do you think of the fact that Jeff, holding two Urza's Rages in hand, failed to recognize that fact, and never cast them with kicker to win the game.*
 
 Got an interesting news story, comment, quote, play of the week, or Magic trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.
+
+<details class="reveal">
+<summary>Show card images</summary>
+
+<div class="archive-image-links">
+
+![Accumulated Knowledge](https://i.ormos.uk/55/f7/55f7b292b6f169986c63926e1f5fa43b302ded500b33dce72939c07792aadea7.jpg)
+
+![Black Lotus](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)
+
+![Blaze](https://i.ormos.uk/a7/f6/a7f60557c8ce0112b4a64e4d97156c6b0c2d05f590311a01c4f15e00e0bc48e9.jpg)
+
+![Channel](https://i.ormos.uk/a5/97/a59745174aff5eb2871c15b68197b149eb946a64921c53f9b3a649b6e9ef6f19.jpg)
+
+![Fireball](https://i.ormos.uk/ed/a7/eda7b4fad9db2e6bf986cfc4d14ebc59526f65a877d8ffb3070d5dde2a8311f5.jpg)
+
+![Lobotomy](https://i.ormos.uk/7f/5d/7f5d20bf8ff22a81fa4482e031a9117979359d3fd65f5534528e493c7b9bbf3e.jpg)
+
+![Misdirection](https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg)
+
+![Nether Spirit](https://i.ormos.uk/e9/42/e94239ba742f7a81b0328fabc89c9e7671551304afe06cdc65c8bb17230b45f6.jpg)
+
+![Price of Glory](https://i.ormos.uk/84/f7/84f722ba8d2f537e676474b81598252a3c2a5facdde730998b65e4515e9184a9.jpg)
+
+![Sacred Ground](https://i.ormos.uk/b1/ad/b1adab4624b0e8ec1977ae5788ab958e245cf0fd997b1ccd3ad158c3868826f8.jpg)
+
+![Unmask](https://i.ormos.uk/c7/37/c7372c53a3011b6417106d5db0c6dc42750fceae731288ca8bb55dc09485b567.jpg)
+
+![Urza's Rage](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)
+
+</div>
+
+</details>

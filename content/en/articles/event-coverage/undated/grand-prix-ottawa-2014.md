@@ -50,7 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: broad_content_selector
 ---
 ## GRAND PRIX OTTAWA 2014
 
@@ -1361,5 +1360,3 @@ In a limited format as wide-open as Khans of Tarkir, the question of what makes 
 [by Wizards of the Coast](/en/articles/event-coverage/2014/11-23-trial-winning-decklists)
 
 Stephen Whelan - Boss Sligh ...
-
-show more articles

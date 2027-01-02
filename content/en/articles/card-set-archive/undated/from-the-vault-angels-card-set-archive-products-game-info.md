@@ -41,9 +41,10 @@ archive_source:
   captured_at: '2016-07-15 10:18:41+00'
   template: drupal
   sha256: 9d5c7a014719acc2414f47f230dbbbccce71ddf6c08850170775f241abf77bc0
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Appearing in the skies above the fiercest battles, Angels are known throughout the Multiverse for their awesome power and terrible fury. This limited-edition box set contains fifteen *Magic: The Gathering* cards featuring a host of the most formidable winged warriors to ever grace the game.
+
 **<img class="archive-float-left" src="https://i.ormos.uk/d2/2c/d22cc9cdf46d48fbae23f36a699b7f94e5cc94084648b523e958f26c0a0fdddc.png" width="80" height="60" alt="">Set Name:** *From The Vault: Angels*\
 **Twitter Hashtag:** [#MTGANGELS](http://twitter.com/hashtag/mtganh)  
 **Release Date:** August 21, 2015  

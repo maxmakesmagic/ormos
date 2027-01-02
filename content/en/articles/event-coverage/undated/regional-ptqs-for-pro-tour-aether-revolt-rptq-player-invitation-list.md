@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2017-08-17 19:10:51+00'
   template: drupal
   sha256: 78f96555f007aaaf2face68751f556eb49920b9f5b55dbaa87ccfb203c7f3fc8
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 [*Click here for event information on the Regional Pro Tour Qualifiers for Pro Tour Aether Revolt.*](/en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-dublin-2016)
 

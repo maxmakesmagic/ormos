@@ -42,9 +42,10 @@ archive_source:
   captured_at: '2022-08-14 16:39:09+00'
   template: drupal
   sha256: 8b5f1e746654d671b623dfac5f9df6bd06eea3a1c4d02c6e79f8e224b97e30de
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+**Official Hashtag:** [#gpvan](http://twitter.com/hashtag/gpvan?f=realtime&src=hash)
+
 ## OVERVIEW
 
 Grand Prix Vancouver is presented by [GameKeeper Onlne/Spellkeeper Events](http://gamekeeperonline.com/) and takes place **February 17-19, 2017**. The format for the main event is **[Modern Constructed](https://web.archive.org/web/20220814163909/http://magic.wizards.com/en/game-info/gameplay/formats/modern)**. 

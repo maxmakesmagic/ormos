@@ -14,6 +14,7 @@ sources:
   page_key: magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1
   wayback_url: https://web.archive.org/web/20201027185022id_/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1
   source_sha256: b4351a8953fb894687a58b04b7cbdde645f05cebb2ab61478fb7cf15db1eeb5e
+source_selection: The saved page ends inside the last deck widget. The archive keeps the card rows available in that copy.
 archive_source:
   document_id: ay75cc22
   capture_id: 1442323
@@ -22,8 +23,7 @@ archive_source:
   captured_at: '2022-09-25 18:57:28+00'
   template: drupal
   sha256: 5c64873306c0a34915b30b20288eb106be9b0a1529ff2c482f38e03a8e9578fa
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 <section class="archive-deck" data-deck id="abounorinejad_faraz_-_jund_delirium">
 <h2>Abounorinejad, Faraz - Jund Delirium</h2>

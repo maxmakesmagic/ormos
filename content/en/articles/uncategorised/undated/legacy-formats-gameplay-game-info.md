@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2016-06-05 15:02:21+00'
   template: drupal
   sha256: 00d7d54eca8c3ef0fed5373975c2de8da48c050b810ed4ff0f21663c251a0a6d
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Legacy is a constructed format and therefore adheres to the following constructed rules:
 

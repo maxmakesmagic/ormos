@@ -68,7 +68,16 @@ sources:
   capture_id: 175901
   wayback_url: https://web.archive.org/web/20211209053047id_/https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-interactive-encyclopedia-announcement-2002-12-03
   sha256: 36dd86762dd9714ef195a5606d7d7b8ed7a538b7e577fbfe82dc4f6f27f9c77c
-source_selection: Kept the illustrated capture and recorded both sources.
+- document_id: vjf5qy2r
+  url: http://www.wizards.com/magic/aconly.asp?x=mtgcom/arcana/240,0
+  page_key: wizards.com/magic/aconly.asp?x=mtgcom/arcana/240,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-14 03:33:11+00'
+  capture_id: 3468300
+  wayback_url: https://web.archive.org/web/20051114033311id_/http://www.wizards.com/magic/aconly.asp?x=mtgcom/arcana/240,0
+  sha256: bdd5b59d62ccbbd1d4098e87e587d579159bbba04369483cb3485c5ae246e950
+source_selection: Kept the illustrated capture and recorded both sources. The Show Card Images page contains only a heading and byline. The matching page supplies the full content.
 archive_source:
   document_id: 3caw4vr7
   capture_id: 751820

@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-11-28 06:40:55+00'
   template: drupal
   sha256: d4da8afd378ace35a5a5682725a0d16abd1fd97b21ca8c7166d1ef0b0a6aa70a
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## Williams Wins New Jersey
+
 [The hashtag for Grand Prix New Jersey is #MTGNJ. Join the conversation.](https://twitter.com/search "https://twitter.com/search?q=%23MTGNJ&src=typd")
 
  

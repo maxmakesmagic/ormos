@@ -223,7 +223,7 @@ In short, if you want to get on the short list for job openings, you have to dra
 
 As not to leave you empty handed, it just so happens that there are a number of interesting positions currently open including an R&D intern position, a **Magic** editor position, and a slot on the **Magic** brand team. If you’d like to read more about them, click [**here**](https://web.archive.org/web/20030804000000/http://archive.wizards.com/default.asp?x=company/jobs/all).
 
-The next letter was in response to my column on the flavor of white (“[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)”).
+The next letter was in response to my column on the flavor of white (“[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way)”).
 
 > Hi.
 > 

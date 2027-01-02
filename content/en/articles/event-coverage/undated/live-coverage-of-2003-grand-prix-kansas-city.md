@@ -34,8 +34,7 @@ archive_source:
   captured_at: '2021-12-06 08:47:09+00'
   template: drupal
   sha256: f820f91127cb5e0547402f23b8baef929e0c933589a172af5a0dd6768508f6ce
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
 Antonino DeRosa is the Grand Prix-Kansas City Champion!
 

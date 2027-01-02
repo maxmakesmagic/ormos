@@ -34,9 +34,10 @@ archive_source:
   captured_at: '2021-05-02 06:33:02+00'
   template: drupal
   sha256: 8e9a803cf6e27103ecbe9ce59d3a5daa9ab59f3f5f2342a50477b28f9a1a67e3
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+Pro Tours are the ultimate test of your skill as a Magic player. The players who have the most advanced understanding of Magic will have the best chance to succeed. Maybe one day your name will be atop the field at a future Pro Tour!
+
 ## PRO TOURS
 
 Pro Tour *Battle for Zendikar* takes place October 16-18, 2015. The formats for this Pro Tour are Standard and Limited.

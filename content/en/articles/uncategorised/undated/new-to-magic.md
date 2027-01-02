@@ -34,9 +34,12 @@ archive_source:
   captured_at: '2016-06-03 08:58:08+00'
   template: drupal
   sha256: 8d99bc819dc6b0bc12794ea2e40ef945df736c54f60d7d77624340febee66f19
-render_recovery:
-- code: broad_content_selector
+render_recovery: []
 ---
+## The Battle Begins
+
+*Magic Duels* is the best way to start playing *Magic*, offering virtually unlimited free gameplay, regular content updates, unlockable cards, and many exciting multiplayer modes. Now available on iPhone, iPad, Xbox One, and PC via Steam!
+
 ## What is Magic?
 
 [### **Magic is Strategy**
