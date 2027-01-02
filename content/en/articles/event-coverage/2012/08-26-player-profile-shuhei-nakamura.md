@@ -50,7 +50,7 @@ render_recovery: []
 **Lifetime Pro Points**: 470  
 **Professional Magic Accomplishments**:
 
-*   Member of the [**Magic** Pro Tour Hall of Fame](https://web.archive.org/web/20120826000000/http://archive.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hofplayer/snakamura)
+*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/2011/11-09-shuhei-nakamura-magic-pro-tour-hall-of-fame)
 *   Player of the Year in 2008
 *   Grand Prix St. Louis 2006 Champion
 *   Grand Prix Hiroshima 2006 Champion

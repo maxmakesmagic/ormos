@@ -39,7 +39,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/d8/62/d862ac3610a2bea333a21fddf129d93f5703bac492b8a92ade350479f357ba5a.jpg)
 
-Congratulations to [Ben Stark](/en/articles/event-coverage/2013/10-03-magic-the-gathering), [Luis Scott-Vargas](/en/articles/event-coverage/2013/10-03-magic-the-gathering-3), and [William Jensen](/en/articles/event-coverage/2013/10-03-magic-the-gathering-2) as the 2013 Pro Tour Hall of Fame class!
+Congratulations to [Ben Stark](/en/articles/event-coverage/2013/10-03-ben-stark-magic-pro-tour-hall-of-fame), [Luis Scott-Vargas](/en/articles/event-coverage/2013/10-03-luis-scott-vargas-magic-pro-tour-hall-of-fame), and [William Jensen](/en/articles/event-coverage/2013/10-03-william-jensen-magic-pro-tour-hall-of-fame) as the 2013 Pro Tour Hall of Fame class!
 
 The players were inducted into the Hall of Fame at a special ceremony at Pro Tour *Theros* in Dublin. Along with personalized commemorative rings, the inductees also earn qualification to each Pro Tour event.
 

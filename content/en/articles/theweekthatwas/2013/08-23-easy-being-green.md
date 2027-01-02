@@ -70,7 +70,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-The first time I ever recall hearing about eventual Pro Tour Hall of Famer [Raphaël Lévy](/en/articles/event-coverage/2006/11-16-magic-the-gathering) was when an odd little mono-green deck called Legion Land Loss started popping up on the late, lamented **Magic** Dojo. He had played the deck to a Grand Prix title in Lyon and it would not be the last time a mono-green deck would propel him to victory. Just a couple of weekends ago, in Amsterdam, Lévy was the captain of the French National team that won the [World **Magic** Cup](/en/articles/event-coverage/undated/levy-du-soleil-en-france), and his weapons of choice included Forests and an assortment of Elves. 
+The first time I ever recall hearing about eventual Pro Tour Hall of Famer [Raphaël Lévy](/en/articles/event-coverage/2006/11-16-raphael-levy-magic-pro-tour-hall-of-fame) was when an odd little mono-green deck called Legion Land Loss started popping up on the late, lamented **Magic** Dojo. He had played the deck to a Grand Prix title in Lyon and it would not be the last time a mono-green deck would propel him to victory. Just a couple of weekends ago, in Amsterdam, Lévy was the captain of the French National team that won the [World **Magic** Cup](/en/articles/event-coverage/undated/levy-du-soleil-en-france), and his weapons of choice included Forests and an assortment of Elves.
 
 </div>
 

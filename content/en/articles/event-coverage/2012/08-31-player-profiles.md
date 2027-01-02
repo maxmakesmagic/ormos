@@ -245,7 +245,7 @@ Paulo Vitor Damo da Rosa is part of Team ChannelFireball, and shows no signs of 
 
 :
 
-*   Member of the [**Magic** Pro Tour Hall of Fame](https://web.archive.org/web/20120831000000/http://archive.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hofplayer/jfinkel)
+*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/2005/11-16-jon-finkel-magic-pro-tour-hall-of-fame)
 *   Pro Tour New York 1997-98 Champion
 *   2000 World Championships Individual Champion
 *   Pro Tour Kuala Lumpur 2008 Champion
@@ -546,7 +546,7 @@ Juza has cemented his reputation in the game with his tireless travel and except
 
 :
 
-*   Member of the [*Magic* Pro Tour Hall of Fame](https://web.archive.org/web/20120831000000/http://archive.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hofplayer/bkibler)
+*   Member of the [*Magic* Pro Tour Hall of Fame](/en/articles/event-coverage/2010/11-24-brian-kibler-magic-pro-tour-hall-of-fame)
 *   Pro Tour Austin 2009 Champion
 *   Pro Tour *Dark Ascension* 2012 Champion
 *   Grand Prix Toronto 1997-98 Champion
@@ -652,7 +652,7 @@ The World *Magic* Cup gave Kuo a chance to finally get recognition for the incre
 
 :
 
-*   Member of the [**Magic** Pro Tour Hall of Fame](https://web.archive.org/web/20120831000000/http://archive.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hofplayer/snakamura)
+*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/2011/11-09-shuhei-nakamura-magic-pro-tour-hall-of-fame)
 *   Player of the Year in 2008
 *   Grand Prix St. Louis 2006 Champion
 *   Grand Prix Hiroshima 2006 Champion

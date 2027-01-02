@@ -61,7 +61,7 @@ render_recovery:
 
 **Professional Magic Accomplishments**:
 
-*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/brian-kibler-magic-pro-tour-hall-of-fame)
+*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/2010/11-24-brian-kibler-magic-pro-tour-hall-of-fame)
 *   Pro Tour Austin 2009 Champion
 *   Pro Tour *Dark Ascension* 2012 Champion
 *   Grand Prix Toronto 1997-98 Champion

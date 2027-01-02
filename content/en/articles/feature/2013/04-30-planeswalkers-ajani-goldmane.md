@@ -151,7 +151,7 @@ render_recovery: []
     *   [Top 25 Pro Rankings](https://web.archive.org/web/20130430000000/https://magic.wizards.com/en/articles/Magazine/Events.aspx?x=protour/rankings/top25 "Top 25 Pro Rankings")
     *   [Pro Tour Hall of Fame](https://web.archive.org/web/20130430000000/https://magic.wizards.com/en/articles/Magazine/HallOfFame.aspx?x=mtgevent/hof/welcome "Pro Tour Hall of Fame")
         *   [Rules](https://web.archive.org/web/20130430000000/https://magic.wizards.com/en/articles/Magazine/HallOfFame.aspx?x=mtgevent/hof/rules "Rules")
-        *   [Profiles](https://web.archive.org/web/20130430000000/https://magic.wizards.com/en/articles/Magazine/HallOfFame.aspx?x=mtgevent/hof/profiles "Profiles")
+        *   [Profiles](/en/articles/event-coverage/2005/11-22-magic-pro-tour-hall-of-fame-profiles "Profiles")
         *   [Features](https://web.archive.org/web/20130430000000/https://magic.wizards.com/en/articles/Magazine/HallOfFame.aspx?x=mtgevent/hof/features "Features")
         *   [Multimedia](https://web.archive.org/web/20130430000000/https://magic.wizards.com/en/articles/Magazine/HallOfFame.aspx?x=mtgevent/hof/multimedia "Multimedia")
     *   [2013-14 Player of the Year Race](https://web.archive.org/web/20130430000000/https://magic.wizards.com/en/articles/Magazine/events.aspx?x=protour/standings/poy201314 "POY race")

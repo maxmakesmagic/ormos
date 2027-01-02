@@ -167,7 +167,10 @@ _BODY_CLEANER = nh3.Cleaner(
             "class": {
                 "archive-image-links",
                 "archive-note",
+                "archive-profile",
+                "archive-portraits",
                 "archive-section-links",
+                "archive-tabs",
                 "archive-wallpaper",
                 "archive-deck-group",
                 "archive-deck-groups",

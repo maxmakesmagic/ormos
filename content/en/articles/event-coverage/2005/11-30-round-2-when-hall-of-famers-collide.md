@@ -56,7 +56,7 @@ I'm going to spare you the lengthy introductions and simply direct you to the [H
 
 </div>
 
-*   [Alan Comer Hall of Fame page](/en/articles/event-coverage/2005/11-22-magic-the-gathering-2)
+*   [Alan Comer Hall of Fame page](/en/articles/event-coverage/2005/11-22-alan-comer-magic-pro-tour-hall-of-fame)
 *   [Darwin Kastle Hall of Fame page](https://web.archive.org/web/20211208002400/https://magic.wizards.com/en/articles/archive/event-coverage/2005-11-22-3)
 
 As the competitors shuffled up, Darwin asked about Alan's first round. It was an unorthodox tale involving [Early Harvest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest)-fueled shenanigans culminating in a giant [Maga, Traitor to Mortals](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maga%2C+Traitor+to+Mortals) that ended Alan's life in one fell swoop. At the end of the story, he shrugged. "The problem was I didn't know it was combo, so I tapped out," he added with a sheepish grin.

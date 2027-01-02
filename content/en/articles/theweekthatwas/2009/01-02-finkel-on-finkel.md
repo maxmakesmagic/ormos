@@ -242,7 +242,7 @@ I had passed the [Thundercloud Shaman](https://web.archive.org/web/2009010200000
 
 ### Pro Tour Tidbits
 
-*   Jon wasn't the only Hall of Famer making bold predictions about his performance prior to the start of this Pro Tour. Just look at what Nicolai Herzog said in his [Hall of Fame profile](/en/articles/event-coverage/2007/11-27-magic-the-gathering-2) last fall when asked about his chances of making another Top 8:
+*   Jon wasn't the only Hall of Famer making bold predictions about his performance prior to the start of this Pro Tour. Just look at what Nicolai Herzog said in his [Hall of Fame profile](/en/articles/event-coverage/2007/11-27-nicolai-herzog-magic-pro-tour-hall-of-fame) last fall when asked about his chances of making another Top 8:
 
 "Oh and Sundays?" he added, "Absolutely. Next Limited PT. Wait and see! To everyone that voted for me! Thanks mates!"
 

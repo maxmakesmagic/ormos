@@ -102,19 +102,19 @@ While those two bodies and the way their votes are counted has remained consiste
 
 ### Class of 2005
 
-*   [Alan Comer](/en/articles/event-coverage/2005/11-22-magic-the-gathering-2)
-*   [Jon Finkel](/en/articles/event-coverage/2005/11-16-magic-the-gathering)
+*   [Alan Comer](/en/articles/event-coverage/2005/11-22-alan-comer-magic-pro-tour-hall-of-fame)
+*   [Jon Finkel](/en/articles/event-coverage/2005/11-16-jon-finkel-magic-pro-tour-hall-of-fame)
 *   [Darwin Kastle](https://web.archive.org/web/20211208002400/https://magic.wizards.com/en/articles/archive/event-coverage/2005-11-22-3)
-*   [Tommi Hovi](/en/articles/event-coverage/2005/11-22-magic-the-gathering-3)
-*   [Olle Råde](/en/articles/event-coverage/2005/11-22-magic-the-gathering)
+*   [Tommi Hovi](/en/articles/event-coverage/2005/11-22-tommi-hovi-magic-pro-tour-hall-of-fame)
+*   [Olle Råde](/en/articles/event-coverage/2005/11-22-olle-rade-magic-pro-tour-hall-of-fame)
 
 ### Class of 2006
 
-*   [Rob Dougherty](/en/articles/event-coverage/2006/11-16-magic-the-gathering-2)
-*   [Dave Humpherys](/en/articles/event-coverage/2006/11-15-magic-the-gathering)
-*   [Raphaël Lévy](/en/articles/event-coverage/2006/11-16-magic-the-gathering)
-*   [Bob Maher](/en/articles/event-coverage/2006/11-15-magic-the-gathering-2)
-*   [Gary Wise](/en/articles/event-coverage/2006/11-13-magic-the-gathering)
+*   [Rob Dougherty](/en/articles/event-coverage/2006/11-16-rob-dougherty-magic-pro-tour-hall-of-fame)
+*   [Dave Humpherys](/en/articles/event-coverage/2006/11-15-dave-humpherys-magic-pro-tour-hall-of-fame)
+*   [Raphaël Lévy](/en/articles/event-coverage/2006/11-16-raphael-levy-magic-pro-tour-hall-of-fame)
+*   [Bob Maher](/en/articles/event-coverage/2006/11-15-bob-maher-magic-pro-tour-hall-of-fame)
+*   [Gary Wise](/en/articles/event-coverage/2006/11-13-gary-wise-magic-pro-tour-hall-of-fame)
 
 "The big change is that you can be removed from the ballot," Scott revealed. "The reason we are doing this is to make sure that the ballot does not get too big. For the people who get few or no votes we want to figure out a way to not only take them off the ballot, but allow them to get back on."
 

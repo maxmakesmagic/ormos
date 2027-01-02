@@ -52,7 +52,7 @@ render_recovery: []
 
 **Professional Magic Accomplishments**:
 
-*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/shuhei-nakamura-magic-pro-tour-hall-of-fame)
+*   Member of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/2011/11-09-shuhei-nakamura-magic-pro-tour-hall-of-fame)
 *   Player of the Year in 2008
 *   Grand Prix St. Louis 2006 Champion
 *   Grand Prix Hiroshima 2006 Champion
