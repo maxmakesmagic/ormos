@@ -50,84 +50,7 @@ archive_source:
   captured_at: '2009-06-03 19:35:27+00'
   template: aspx
   sha256: 1990ebe49a4eba756b551f2aaee51e444da9dca059ebe2c90f762afedd372979
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:angus.foster@dnr.nsw.gov.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Angus.Foster@dnr.nsw.gov.au
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:fogginc@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - fogginc@hotmail.com
-  occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:michael@qldpe.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - michael@qldpe.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:glenn@mindgamesalbury.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - glenn@mindgamesalbury.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto:infinity@chariot .net.au '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - infinity@chariot .net.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ralphey@mtgmelb.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ralphey@mtgmelb.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:scott_paisley@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott_paisley@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:james@gameplayer.co.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - james@gameplayer.co.nz
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:bigbaddadnz@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bigbaddadnz@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:chris@nzmagic.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - chris@nzmagic.net.nz
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:genis@paradise.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - genis@paradise.net.nz
-  occurrences: 1
+render_recovery: []
 ---
  **[Prerelease (July 12-13)](#prerelease) | [Sneak Peek Weekend (July 19-20)](#sneakpeek)** 
 
@@ -176,7 +99,7 @@ render_recovery:
 
 ### Prerelease (July 12-13)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>Country</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>Date</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>City</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>Venue</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>T/O</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>Ph</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>email</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12-Jul</td>&#10;    <td>Armidale</td>&#10;    <td>Armidale PCYC, 176 Rusden St</td>&#10;    <td>Angus Foster</td>&#10;    <td>0439 847 611</td>&#10;    <td>&#10;      <a>Angus.Foster@dnr.nsw.gov.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>13-Jul</td>&#10;    <td>Dubbo</td>&#10;    <td>Dubbo RSL, cnr Brisbane &amp; Wingewarra Sts</td>&#10;    <td>Angus Foster</td>&#10;    <td>0439 847 611</td>&#10;    <td>&#10;      <a>Angus.Foster@dnr.nsw.gov.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12-Jul</td>&#10;    <td>Sydney</td>&#10;    <td>Bowlers Club of NSW, 95 York Street </td>&#10;    <td>Chris Foggin</td>&#10;    <td>0402 231 366</td>&#10;    <td>&#10;      <a>fogginc@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>13-Jul</td>&#10;    <td>Sydney</td>&#10;    <td>Parramatta RSL CNR Macquarie and O'Connell Sts</td>&#10;    <td>Chris Foggin</td>&#10;    <td>0402 231 366</td>&#10;    <td>&#10;      <a>fogginc@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>13-Jul</td>&#10;    <td>Woolongong</td>&#10;    <td>Illawarra Leagues Club, 97-99 Church St Wollongong </td>&#10;    <td>Chris Foggin</td>&#10;    <td>0402 231 366</td>&#10;    <td>&#10;      <a>fogginc@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>13-Jul</td>&#10;    <td>Gosford</td>&#10;    <td>Imperial Shopping Centre Food Court, 171 Mann St</td>&#10;    <td>Chris Foggin</td>&#10;    <td>0402 231 366</td>&#10;    <td>&#10;      <a>fogginc@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Brisbane</td>&#10;    <td>Wooloongabba Bridge Club, 67 Ipswich Rd, Brisbane</td>&#10;    <td>Michael Puccini</td>&#10;    <td>0424 585 701.</td>&#10;    <td>&#10;      <a>michael@qldpe.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Canberra</td>&#10;    <td>ANU John Deadman Room 101, Kingsley St, Acton</td>&#10;    <td>Glenn Doyle</td>&#10;    <td>612 6248 7722</td>&#10;    <td>&#10;      <a>glenn@mindgamesalbury.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Adelaide</td>&#10;    <td>The Irish Club, 11 Carrington Street</td>&#10;    <td>Lee Copus</td>&#10;    <td>0412 909 582</td>&#10;    <td>&#10;      <a>infinity@chariot .net.au </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Melbourne</td>&#10;    <td>The Abbotsford Convent, 1 St Hellier Street, Abbotsford, Melbourne</td>&#10;    <td>Russell Alphey</td>&#10;    <td>0401 994 352</td>&#10;    <td>&#10;      <a>ralphey@mtgmelb.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Perth</td>&#10;    <td>Stadium Function Room, 1120 Albany Highway, Bentley</td>&#10;    <td>Scott Pailsley</td>&#10;    <td>0431 895 475</td>&#10;    <td>&#10;      <a>scott_paisley@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Auckland</td>&#10;    <td>Parnell Conference Centre, 545 Parnell Rd</td>&#10;    <td>James White</td>&#10;    <td> 02 142 6366</td>&#10;    <td>&#10;      <a>james@gameplayer.co.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Hamilton</td>&#10;    <td>Bridge Club, Brookfield St, Hamilton East</td>&#10;    <td>David Williams</td>&#10;    <td>027 44 84877</td>&#10;    <td>&#10;      <a>bigbaddadnz@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Christchurch</td>&#10;    <td>Christchurch Bridge Club, Nova Place Christchurch</td>&#10;    <td>Chris Williams</td>&#10;    <td> 021 164 4561</td>&#10;    <td>&#10;      <a>chris@nzmagic.net.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Wellington</td>&#10;    <td>Turnbull House, 11 Bowen St, CBD Wellington</td>&#10;    <td>Gene Brumby</td>&#10;    <td> 021 259 4849</td>&#10;    <td>&#10;      <a>genis@paradise.net.nz</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>Country</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>Date</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>City</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>Venue</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>T/O</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>Ph</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations">&#10;        <b>email</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12-Jul</td>&#10;    <td>Armidale</td>&#10;    <td>Armidale PCYC, 176 Rusden St</td>&#10;    <td>Angus Foster</td>&#10;    <td>0439 847 611</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="angus.foster@dnr.nsw.gov.au">Angus.Foster@dnr.nsw.gov.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>13-Jul</td>&#10;    <td>Dubbo</td>&#10;    <td>Dubbo RSL, cnr Brisbane &amp; Wingewarra Sts</td>&#10;    <td>Angus Foster</td>&#10;    <td>0439 847 611</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="angus.foster@dnr.nsw.gov.au">Angus.Foster@dnr.nsw.gov.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12-Jul</td>&#10;    <td>Sydney</td>&#10;    <td>Bowlers Club of NSW, 95 York Street </td>&#10;    <td>Chris Foggin</td>&#10;    <td>0402 231 366</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="fogginc@hotmail.com">fogginc@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>13-Jul</td>&#10;    <td>Sydney</td>&#10;    <td>Parramatta RSL CNR Macquarie and O'Connell Sts</td>&#10;    <td>Chris Foggin</td>&#10;    <td>0402 231 366</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="fogginc@hotmail.com">fogginc@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>13-Jul</td>&#10;    <td>Woolongong</td>&#10;    <td>Illawarra Leagues Club, 97-99 Church St Wollongong </td>&#10;    <td>Chris Foggin</td>&#10;    <td>0402 231 366</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="fogginc@hotmail.com">fogginc@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>13-Jul</td>&#10;    <td>Gosford</td>&#10;    <td>Imperial Shopping Centre Food Court, 171 Mann St</td>&#10;    <td>Chris Foggin</td>&#10;    <td>0402 231 366</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="fogginc@hotmail.com">fogginc@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Brisbane</td>&#10;    <td>Wooloongabba Bridge Club, 67 Ipswich Rd, Brisbane</td>&#10;    <td>Michael Puccini</td>&#10;    <td>0424 585 701.</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="michael@qldpe.com">michael@qldpe.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Canberra</td>&#10;    <td>ANU John Deadman Room 101, Kingsley St, Acton</td>&#10;    <td>Glenn Doyle</td>&#10;    <td>612 6248 7722</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="glenn@mindgamesalbury.com">glenn@mindgamesalbury.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Adelaide</td>&#10;    <td>The Irish Club, 11 Carrington Street</td>&#10;    <td>Lee Copus</td>&#10;    <td>0412 909 582</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="infinity@chariot .net.au">infinity@chariot .net.au </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Melbourne</td>&#10;    <td>The Abbotsford Convent, 1 St Hellier Street, Abbotsford, Melbourne</td>&#10;    <td>Russell Alphey</td>&#10;    <td>0401 994 352</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ralphey@mtgmelb.com">ralphey@mtgmelb.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Perth</td>&#10;    <td>Stadium Function Room, 1120 Albany Highway, Bentley</td>&#10;    <td>Scott Pailsley</td>&#10;    <td>0431 895 475</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="scott_paisley@hotmail.com">scott_paisley@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Auckland</td>&#10;    <td>Parnell Conference Centre, 545 Parnell Rd</td>&#10;    <td>James White</td>&#10;    <td> 02 142 6366</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="james@gameplayer.co.nz">james@gameplayer.co.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Hamilton</td>&#10;    <td>Bridge Club, Brookfield St, Hamilton East</td>&#10;    <td>David Williams</td>&#10;    <td>027 44 84877</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="bigbaddadnz@hotmail.com">bigbaddadnz@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Christchurch</td>&#10;    <td>Christchurch Bridge Club, Nova Place Christchurch</td>&#10;    <td>Chris Williams</td>&#10;    <td> 021 164 4561</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="chris@nzmagic.net.nz">chris@nzmagic.net.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>12 July-13 July</td>&#10;    <td>Wellington</td>&#10;    <td>Turnbull House, 11 Bowen St, CBD Wellington</td>&#10;    <td>Gene Brumby</td>&#10;    <td> 021 259 4849</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="genis@paradise.net.nz">genis@paradise.net.nz</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Sneak Peek Weekend (July 19-20)
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:51:46+00'
   template: contentful
   sha256: a1b8b6c46b89d66a47c5ae62dc268384222beaf61116edb2fcf70386f7a21006
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* is a game of cascading choices. Where what you do in deck building affects what you can draw in the game which affects what you can or cannot cast.
 
@@ -181,7 +174,7 @@ Building your deck with your cards' casting costs in mind will make both your Co
 
 Hopefully you enjoyed this look at casting color-intensive cards. Apply this to deck building in a Prerelease at your [local game store](https://web.archive.org/web/20170113000000/http://locator.wizards.com/) this weekend!
 
-Have any thoughts or questions? You can always reach me my [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me in English at BeyondBasicsMagic@gmail.com.
+Have any thoughts or questions? You can always reach me my [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll talk with you again next week. Have a great Prerelease, and may all of your [Gifted Aetherborn](https://web.archive.org/web/20170113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifted+Aetherborn)s be castable!
 

@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:06:52+00'
   template: aspx
   sha256: 567aee9df4d1e77b4fc3a632b7f1a271cba80690f4abdeafeddd482945c146e0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:hegyigab@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - hegyigab@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 18-19 June 2011  
 **Event Location**: 10 Minutes  
@@ -119,5 +112,5 @@ Top8: Each player gets HUF25.000 voucher.
 ### Contact information
 
 **Telephone**: +36 20 9464552  
-**Email**: hegyigab@yahoo.com  
+**Email**: <a href="mailto:" data-archived-email="hegyigab@yahoo.com">hegyigab@yahoo.com</a>\
 **Website**: [http://mtgportal.hu](http://mtgportal.hu/)

@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: f4f26dcd76c93f4a4cdf305806b7245727f2a7fb44b05da97458bf824663efdf
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -333,7 +326,7 @@ Finally, here are some additional tips for us to keep in mind:
 
 ## "Go Play!"
 
-That brings us to the end of this year's "Nuts & Bolts" column. I hope it gave you a better insight into how Play Boosters differ from Draft Boosters. As always, if you have any feedback on today's column or on Play Boosters in general, you can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That brings us to the end of this year's "Nuts & Bolts" column. I hope it gave you a better insight into how Play Boosters differ from Draft Boosters. As always, if you have any feedback on today's column or on Play Boosters in general, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I go back into *Magic*'s past to pick the design innovation from each year of the game's 30-year history.
 

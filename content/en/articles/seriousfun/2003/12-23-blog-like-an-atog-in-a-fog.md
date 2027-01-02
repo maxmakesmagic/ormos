@@ -846,13 +846,6 @@ render_recovery:
   labels:
   - Temporal Distortion
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -1019,4 +1012,4 @@ Thanks for walking down a winding road with me.
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com. Regretfully, Anthony cannot help with decks any more. But he loves hearing from fellow players on just about any other topic.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Regretfully, Anthony cannot help with decks any more. But he loves hearing from fellow players on just about any other topic.*

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:13+00'
   template: contentful
   sha256: 2b13ed7faceb2f3f7e0da95c51790a51d6e218e54ac7696632729e0eb064c2d7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 [Two weeks ago](/en/articles/makingmagic/2016/09-05-kaladesh-ingredients-part-1), I began telling you the story of *Kaladesh*'s design. I took a week off to [introduce you to *Kaladesh Inventions*](/en/articles/makingmagic/2016/09-12-masterpiece-series) and the whole *Masterpiece Series*, but I'm back to finish the story. As we left it, I had introduced you to the design team and talked all about how energy first came about and how it eventually ended up in *Kaladesh*. So we're going to pick up where I left off—in exploratory design.
 
@@ -162,7 +155,7 @@ As I mentioned above, we made sure the set had a number of different themes, and
 
 I just want to end today by stressing how excited I am for *Kaladesh*. There's something about this world that spoke to me and I had a blast, as did the rest of my design team, creating the set. There's so much cool stuff here, and the set has a very modular design to allow you to mix and match it in fun and interesting ways. I'm dying to get a chance to see you all start playing it.
 
-That's it for today. I'm always excited for feedback, but as *Kaladesh* is so near and dear to my heart, I'm more eager than normal for feedback (constructively critical as well as positive). You can write to me through my email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254),[Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and[Instagram](http://instagram.com/mtgmaro)).
+That's it for today. I'm always excited for feedback, but as *Kaladesh* is so near and dear to my heart, I'm more eager than normal for feedback (constructively critical as well as positive). You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254),[Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and[Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for the start of the *Kaladesh* card-by-card stories.
 

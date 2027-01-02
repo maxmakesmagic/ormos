@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:05:53+00'
   template: contentful
   sha256: 8a3c4ba7437e98a7c81516d131c1c1c15e28c5296278102aadb1fdc45d9d7caf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/03-29-in-the-strixhaven-part-1), I started telling you the story of *Strixhaven*'s design, but there's more to tell, so today is the second half of that story. I'm going to walk through the rest of vision design, introduce the Set Design team, and then explain what major changes to the set happened in set design. So, sit down students, class is in session.
 
@@ -298,7 +291,7 @@ The one change that was made from *Time* *Spiral*'s bonus sheet was that we deci
 
 # That's the Bell
 
-And that is how *Strixhaven* design came to be. As always, I'm eager to hear your thoughts on this article or on any aspect of *Strixhaven*. I'm especially interested in what you think of the five colleges. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And that is how *Strixhaven* design came to be. As always, I'm eager to hear your thoughts on this article or on any aspect of *Strixhaven*. I'm especially interested in what you think of the five colleges. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I share some card-by-card design stories from the set.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2016-06-12 07:40:22+00'
   template: drupal
   sha256: 9771ecb95e05d44b1fbf32cd7335cfe2296132f1212b99205a7276e8c9a90f2e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello! I’m Lee Sharpe, the Digital Product Manager for *Magic Online* events here to talk to you about upcoming events on *Magic Online*! Today I want to talk about the new Power Nine Challenge events for Vintage, plus an Eerie *Innistrad* Flashback Draft to celebrate Halloween.
 
@@ -156,7 +149,7 @@ Here are the complete event details:
 
 So get ready to planeswalk to *Magic*’s spookiest plane . . . if you dare!
 
-As always, you can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), [my personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at magiconlinefeedback@wizards.com.
+As always, you can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), [my personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Lee Sharpe  
  Digital Product Manager—*Magic Online* Events

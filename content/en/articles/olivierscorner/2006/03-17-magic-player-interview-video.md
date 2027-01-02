@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2007-08-10 03:05:54+00'
   template: classic_asp
   sha256: 7de8b04de21b3a8b85c54c0cb8c1635a4c1e14c5c871766d39607056bb39d18e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            magiceurope@hasbro.be"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiceurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -81,7 +74,7 @@ We therefore wanted to share with you a [video](http://www.wizards.com/magic/ima
 
 Also, we really value your opinion and ideas – since the beginning of the year, you’ll find at each GP an idea box where you can share any feedback you have At GP Hasselt, Dara Butler came up with very good & pertinent ideas and we were very happy to send him a **Magic** body warmer as a reward for his contribution. Thanks again Dara for the good stuff! 
 
-Comments, suggestions? Send us an email at magiceurope@hasbro.be
+Comments, suggestions? Send us an email at <a href="mailto:" data-archived-email="magiceurope@hasbro.be">magiceurope@hasbro.be</a>
 
 More to come next week! 
 

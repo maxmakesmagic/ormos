@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 *"They just keep coming," he said to no one in particular, the hopelessness clear in the tone and timbre of his voice.*
 
@@ -197,4 +190,4 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/@manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

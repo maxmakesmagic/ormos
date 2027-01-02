@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-21 14:04:37+00'
   template: contentful
   sha256: 60430ad05fe4f6c6ac4bf405457353f6e4585d662e91e1c1790ed5d591c5dcf7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/11-15-the-here-and-vow-part-1), I started sharing some card-by-card design stories of cards from *Innistrad: Crimson Vow*. I had too many to fit in one article, so today, you get some more.
 
@@ -315,7 +308,7 @@ The final version makes a few tweaks. One, to make Toxrill more impressive, it g
 
 # Time for the Reception
 
-That's all the time I have for today. I hope you enjoyed my card-by-card design stories. As always, I'm eager to hear your feedback on this article, any of the cards I talked about, or on *Innistrad: Crimson Vow* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed my card-by-card design stories. As always, I'm eager to hear your feedback on this article, any of the cards I talked about, or on *Innistrad: Crimson Vow* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the first sneak peek at *Unfinity*, the next *Un-* set.
 

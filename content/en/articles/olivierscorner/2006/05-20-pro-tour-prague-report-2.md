@@ -417,13 +417,6 @@ render_recovery:
   labels:
   - Cytoshape
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tolivierscorner@hotmail.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - olivierscorner@hotmail.fr
-  occurrences: 1
 ---
 * * *
 
@@ -549,6 +542,6 @@ I end up in 20th place, disappointed I miss the Top 8, but still pretty happy ab
 
 *Olivier's Corner will soon fade away - instead, a new column 'Ask the Pro' will be created on the Tournament Center. You'll have the opportunity to ask me any question you have through this column and you'll find there my answers on a regular basis*
 
-You can already send your questions at olivierscorner@hotmail.fr
+You can already send your questions at <a href="mailto:" data-archived-email="olivierscorner@hotmail.fr">olivierscorner@hotmail.fr</a>
 
 Next article: Tuesday

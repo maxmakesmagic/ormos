@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-28 21:51:30+00'
   template: drupal
   sha256: 072ae0f8daaf0a2a409d5519047db55ab7ddf2355a5cde675830f011d3577d7a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello! I am Lee Sharpe, the Digital Product Manager for *Magic Online* events, and it's my job to plan the timing, structure, entry, prizes, and other details related to *Magic Online* events. I started this job at the beginning of the year. I'm excited by the challenges of this role, and I work really hard to make data-driven decisions that improve the event experiences for all *Magic Online* players.
 
@@ -135,7 +128,7 @@ I've saved the biggest stage for last! The *Magic Online* Championship Series ha
 
 # We Want Your Feedback !
 
-As always, we'd love to hear your thoughts on what you want to see more of and where you think we can improve. You can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or comment via email at MagicOnlineFeedback@wizards.com.
+As always, we'd love to hear your thoughts on what you want to see more of and where you think we can improve. You can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or comment via email at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>.
 
 Thanks for reading!
 

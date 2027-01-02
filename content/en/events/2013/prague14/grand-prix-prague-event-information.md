@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2014-01-12 23:03:43+00'
   template: aspx
   sha256: 9cfad396b1a61acd061e942921763cb57d8a574ca15fee4c708c5741e8a3df00
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@gordianknotgames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpprizes@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpprizes@gordianknotgames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/2d/1d/2d1defbfce0eb267b626a4408a1ad4cf775ca9dc73b032126b44820551b509f7.jpg) 
 
@@ -294,9 +280,9 @@ There are train connections to Prague from Berlin (4.5 hours), Munich (6 hours) 
 ### Contact Information
 
 Tournament Organizer: [Gordian Knot Games](http://www.gordianknotgames.co.uk/magicgrandprix.html)  
- Email: info@gordianknotgames.co.uk
+ Email: <a href="mailto:" data-archived-email="info@gordianknotgames.co.uk">info@gordianknotgames.co.uk</a>
 
-Top 64 payout information: gpprizes@gordianknotgames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="gpprizes@gordianknotgames.co.uk">gpprizes@gordianknotgames.co.uk</a>
 
 **Tournament Location**  
  

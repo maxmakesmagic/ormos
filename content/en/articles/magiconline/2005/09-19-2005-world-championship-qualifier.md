@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-12-22 09:28:55+00'
   template: classic_asp
   sha256: 96ee3967d5466583d4f0daa701876f89ddbcfb6dcd0cc443a99631f604ccca5e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmolworldsqt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -118,7 +111,7 @@ If a player wins that is ineligible to play in DCI®-sanctioned tournament (i.e.
 
 In either of the above cases, the booster pack prizes will not pass down.
 
-In order to remain eligible for Prizes, all qualified players **must** email molworldsqt@wizards.com by Thursday, October 13, 2005 at 5:00 PM PDT with the following information: DCI Number, Full Legal Name, Full Address, and Telephone number. If you do not have a DCI Number, put "No DCI Number" in the email. Player must put their MTG:O Username as the subject of the email. (Account passwords will not be requested--never give your password to anyone.) *Please do not email unless you have already qualified for the Championship.* Do not send an email for another player or account, and do not have another person send the email for you.
+In order to remain eligible for Prizes, all qualified players **must** email <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a> by Thursday, October 13, 2005 at 5:00 PM PDT with the following information: DCI Number, Full Legal Name, Full Address, and Telephone number. If you do not have a DCI Number, put "No DCI Number" in the email. Player must put their MTG:O Username as the subject of the email. (Account passwords will not be requested--never give your password to anyone.) *Please do not email unless you have already qualified for the Championship.* Do not send an email for another player or account, and do not have another person send the email for you.
 
 In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their name and/or contact information. Do not give out your information to anyone who is not a Wizards of the Coast Staff (marked with the Wizards logo beside their online name).
 

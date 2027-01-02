@@ -70,13 +70,6 @@ render_recovery:
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 ---
 What can you expect at the recently-announced [Standard Showdowns](https://web.archive.org/web/20161227000000/http://magic.wizards.com/en/content/standard-showdown)? That's the question I'll be answering today, as there's a wide range of decks you might face (or may want to play yourself). I'm going to take a look at decks categorized by midrange, control, aggro, and combo, giving you all sorts of options.
 
@@ -764,6 +757,6 @@ Looking for a Standard Showdown tournament near you? Use this locator to find yo
 
  
 
-Already been to an event and crushed it? Submit your name, deck list, record, store where you played, and any fun photos you have at standardshowdown@wizards.com or by filling out the form below.
+Already been to an event and crushed it? Submit your name, deck list, record, store where you played, and any fun photos you have at <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a> or by filling out the form below.
 
 [Content loading...](http://www.snapapp.com/)

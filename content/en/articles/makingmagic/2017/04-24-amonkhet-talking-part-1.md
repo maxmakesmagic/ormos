@@ -76,13 +76,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
 ---
 Previews are over, which means it's time to start the card-by-card *Amonkhet* design stories. Buckle in, faithful readers, and we'll get started.
 
@@ -288,7 +281,7 @@ It was ultimately this card and cards like it that doomed wither. It turned out 
 
 # *Amonkhet* Going
 
-That's all the time I have for today. As I only got to *D*, I'm obviously not quite done. I am interested, though, in any feedback on either this column or any cards I talked about today (or just *Amonkhet* in general). You can email me or reach me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. As I only got to *D*, I'm obviously not quite done. I am interested, though, in any feedback on either this column or any cards I talked about today (or just *Amonkhet* in general). You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or reach me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part 2.
 

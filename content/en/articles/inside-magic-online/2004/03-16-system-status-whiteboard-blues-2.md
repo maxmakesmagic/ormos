@@ -76,13 +76,6 @@ render_recovery:
   labels:
   - Fatespinner
   occurrences: 9
-- code: unsupported_link
-  element: a
-  target: mailto:techsupport@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - techsupport@wizards.com
-  occurrences: 1
 ---
 ### Where we go from here
 
@@ -112,7 +105,7 @@ No, not that finger. Some players took offense at my statement that we pulled qu
 
 For those that aren't aware, what the Fatespinner bug did was essentially ignore your opponent's choices when the ability triggered. The buttons would appear, but clicking them didn't allow the game to proceed. Instead, the game sat there waiting as if your opponent hadn't done anything. Your opponent's timer would continue ticking down and the only thing he or she could do at that point was concede or time out.
 
-If you lost a sanctioned game—draft or Constructed—due to the Fatespinner bug, please email Customer Service (techsupport@wizards.com). Include that you're writing in because you lost to Fatespinner, the game number it happened in, and whether it was a draft or Constructed queue game and we'll refund you the cost of entering the queue. I'm sorry that we allowed this bug to continue affecting games as long as we did. Had we acted faster, we certainly could've mitigated the problems Fatespinner caused.
+If you lost a sanctioned game—draft or Constructed—due to the Fatespinner bug, please email Customer Service (<a href="mailto:" data-archived-email="techsupport@wizards.com">techsupport@wizards.com</a>). Include that you're writing in because you lost to Fatespinner, the game number it happened in, and whether it was a draft or Constructed queue game and we'll refund you the cost of entering the queue. I'm sorry that we allowed this bug to continue affecting games as long as we did. Had we acted faster, we certainly could've mitigated the problems Fatespinner caused.
 
 Looking back on this weekend, it would've been better to ban Fatespinner before bringing the queues back up. At least we could've banned it instead of bringing queues down completely. We still have issues to iron out about handling card bugs while they're in the game.
 

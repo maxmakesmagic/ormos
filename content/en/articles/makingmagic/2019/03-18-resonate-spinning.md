@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:33:10+00'
   template: contentful
   sha256: d32536f77883b2f64982f37327be0bdbaebffb9873bcdef8f98978519da98e7d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Longtime readers know that I feel resonance is an important part of game design. For example, "Resonance is important" was one of my 20 lessons from my 2016 Game Developers Conference talk (here's the speech in article form—[Part 1](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1), [Part 2](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2), and [Part 3](/en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3)—and [video form](https://www.youtube.com/watch?v=QHHg99hwQGY)), but I realized the other day that I'd never written an article specifically about resonance, so I decided I'd fix that today. Before I'm done, I'll walk you through why I feel resonance is so important and talk about numerous ways we use resonance in making *Magic*.
 
@@ -183,7 +176,7 @@ Flavor text is the last bastion of communicating resonance. If the mechanics, ar
 
 # In Resonate Demand
 
-And that is why resonance is important and how we weave it into every set. I hope you enjoyed today's column, and I look forward to seeing any thoughts you have on it via email or on any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+And that is why resonance is important and how we weave it into every set. I hope you enjoyed today's column, and I look forward to seeing any thoughts you have on it via <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or on any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week for another Storm Scale article.
 

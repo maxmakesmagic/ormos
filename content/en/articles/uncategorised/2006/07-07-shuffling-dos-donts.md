@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2016-09-10 19:42:50+00'
   template: drupal
   sha256: ef74cefad852c95b3cd8e76142f53066862c84733d954401dd7f54aa989bbd58
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mrlee@neo.rr.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mrlee@neo.rr.com
-  occurrences: 1
+render_recovery: []
 ---
 One of the basic rules of Magic is that players are to start each game with a deck of cards in a random order. It's stated in the Universal Tournament Rules (UTR 21) that players are to sufficiently randomize their cards and while doing so, the card faces can’t be seen. Whether the deck is a 40 card limited deck, a 60 card Standard deck, or a 250 card Extended “Battle of Wits” deck, the players shouldn’t have a clue as to how the deck is organized.
 
@@ -94,4 +87,4 @@ You may ask, “Why not just ban X shuffle method?” Since many of the question
 Insufficiently randomizing a deck is something that sends up a warning flag to other players and judges alike. In the Penalty Guidelines the penalty for insufficient deck shuffling is a Warning. That is the penalty for an unintentional infraction. If a judge determines that the infraction was intentional, it will be upgraded to Cheating, which will result in disqualification and an investigation by the DCI.
 
 Lee McLain, Ohio, L3  
-mrlee@neo.rr.com
+<a href="mailto:" data-archived-email="mrlee@neo.rr.com">mrlee@neo.rr.com</a>

@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: ddebff6183a5a27a994055c07339f089a012a7e05c78e76323f8c68df8f8116d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -298,7 +291,7 @@ Sometimes a single card can inspire a lot. Figure of Destiny from *Eventide* was
 
 ## Halfway There
 
-We're out of time for today. I hope you enjoyed my look back at *Magic*'s past. As always, I'm eager for any feedback, be it on today's column or any of the design components I discussed. You can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+We're out of time for today. I hope you enjoyed my look back at *Magic*'s past. As always, I'm eager for any feedback, be it on today's column or any of the design components I discussed. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two.
 

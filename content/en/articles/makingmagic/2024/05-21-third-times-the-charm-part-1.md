@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: b6253ed11cc6f6664d592e01146150d07b7499c42765d68a763611a09e4f807d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -180,7 +173,7 @@ Invasion of Ikoria Tithing Blade 0189a\_MTGLCI\_Main: Huatli, Poet of Unity
 
 I'm happy that *Modern Horizons 3* has been able to use DFCs (it's not something most supplemental sets have access to), and I hope it will bring some new twists to the *Modern Horizons* formula.
 
-That's all the time I have for today. Next week, I'll get into the energy, colorless, and Eldrazi themes and talk through the ten draft archetypes. As always, I'm eager for any feedback on today's column or on *Modern Horizons 3*. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. Next week, I'll get into the energy, colorless, and Eldrazi themes and talk through the ten draft archetypes. As always, I'm eager for any feedback on today's column or on *Modern Horizons 3*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two.
 

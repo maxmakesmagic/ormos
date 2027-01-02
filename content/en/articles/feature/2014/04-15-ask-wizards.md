@@ -66,16 +66,9 @@ archive_source:
   captured_at: '2022-06-27 21:00:20+00'
   template: drupal
   sha256: 06d98beca27748bb3fc194bf8c2f1e218b5f6185a12946f57f8a4e15446b04ef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:askwizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="askwizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 ![](https://i.ormos.uk/5e/00/5e0062ba48e1153af7f0a7ca627518ecdc1a0c3c46465328bfd59730096f4afa.jpg)
 

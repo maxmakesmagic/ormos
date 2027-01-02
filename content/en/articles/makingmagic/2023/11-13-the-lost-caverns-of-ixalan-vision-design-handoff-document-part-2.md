@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 3de075e96ebd3b2453d06fb1e04573b80cf20c2789bae06eaf876eceb863db20
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -252,7 +245,7 @@ I want to applaud Erik Lauer, Jules Robins, and their Set Design team for figuri
 
 ## Going Down
 
-That finishes our look at the document. I hope you've enjoyed this peek at *The Lost Caverns of Ixalan* vision design handoff document over these last two weeks. As always, if you have any comments on the document, my articles, or *The Lost Caverns of Ixalan* itself, you can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That finishes our look at the document. I hope you've enjoyed this peek at *The Lost Caverns of Ixalan* vision design handoff document over these last two weeks. As always, if you have any comments on the document, my articles, or *The Lost Caverns of Ixalan* itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I start my card-by-card design stories from *The Lost Caverns of Ixalan*.
 

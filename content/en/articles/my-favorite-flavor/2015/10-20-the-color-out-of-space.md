@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2017-08-16 06:37:50+00'
   template: drupal
   sha256: 5c06a177a1a27a1c15bc664524bd7307184935e64b019b80a762be087018c891
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:candres@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - candres@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *When they looked back toward the valley and the distant Gardner place at the bottom they saw a fearsome sight. All the farm was shining with the hideous unknown blend of colour; trees, buildings, and even such grass and herbage as had not been wholly changed to lethal gray brittleness. The boughs were all straining skyward, tipped with tongues of foul flame, and lambent tricklings of the same monstrous fire were creeping about the ridgepoles of the house, barn, and sheds. It was a scene from a vision of Fuseli, and over all the rest reigned that riot of luminous amorphousness, that alien and undimensioned rainbow of cryptic poison from the well—seething, feeling, lapping, reaching, scintillating, straining, and malignly bubbling in its cosmic and unrecognizable chromaticism.*
 
@@ -134,7 +127,7 @@ There are a few cards from other sets that you might want to consider as well:
 
 Lastly, I'd be neglectful if I didn't bring up [Door to Nothingness](https://web.archive.org/web/20151020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness). It may not have anything to do with the Eldrazi or devoid in particular, but if you're looking to end the game in both a celebration and complete violation of the color pie, this is the card you're looking for. The flavor text even seems like it would be right at home in Lovecraft's story: *"Only a madman could create such a door. Only an imbecile would open it."*
 
-That's all for this week! Before I sign off, though, I'd like to put out a call for reader questions. If you have a Vorthos question, a deck you need help with, or even a flavor draft ruling, please email me at candres@gmail.com and you might be featured in a future column. Try to keep your questions answerable in one to three paragraphs, please—asking me whether it's okay to include a massive warhammer in your deck filled with tiny Goblins is a good question. Asking me to build you a Goblin deck using only a lighter, a discarded can of whipped cream, and a booster pack of *Onslaught* is not.
+That's all for this week! Before I sign off, though, I'd like to put out a call for reader questions. If you have a Vorthos question, a deck you need help with, or even a flavor draft ruling, please email me at <a href="mailto:" data-archived-email="candres@gmail.com">candres@gmail.com</a> and you might be featured in a future column. Try to keep your questions answerable in one to three paragraphs, please—asking me whether it's okay to include a massive warhammer in your deck filled with tiny Goblins is a good question. Asking me to build you a Goblin deck using only a lighter, a discarded can of whipped cream, and a booster pack of *Onslaught* is not.
 
 Until next time,
 

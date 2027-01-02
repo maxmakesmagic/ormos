@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-03 22:35:21+00'
   template: drupal
   sha256: f455744a8626b689e76da60cc6fa6cc26d6345b86f9ca9e7c2de67b82dd05958
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* has been around longer than some of you have been alive. While the recently released cards are exciting and offer all sorts of diversity and deck building options, many of the older cards continue to be amazing. A great many of these cards are simply lost to time. These older cards were often created in a time before the color pie was solidly established, giving colors access to abilities they don't get any more. I asked for your older, forgotten favorites on Twitter and received so many responses. Thanks to all who helped me out! These were just a few that caught my attention as cards I haven't used in a while, or cards I had never seen!
 
@@ -169,4 +162,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

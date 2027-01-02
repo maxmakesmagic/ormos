@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:01:44+00'
   template: contentful
   sha256: 0f040a2a626b7e52b8c041ffef6a6a89f2d9eab75d7e885f6054cf2f6a66fdd3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 It's time for another "Odds & Ends" column, where I answer questions from all of you about *Shadows over Innistrad*. Here's the tweet I posted on my Twitter account ([@maro254](https://twitter.com/maro254)):
 
@@ -251,7 +244,7 @@ We like to preview a lot of the set, but we choose to not preview everything bec
 
 # The End (for Now) of Odds & Ends
 
-That's all the time I have for today. Mailbags are important to me because I like to know what you all are interested in learning about. I'm also interested in what you think of my answers to your questions. Did you like today's column? Is there any way to make it better? Or perhaps things you like that I shouldn't change? Let me know. You can email me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Mailbags are important to me because I like to know what you all are interested in learning about. I'm also interested in what you think of my answers to your questions. Did you like today's column? Is there any way to make it better? Or perhaps things you like that I shouldn't change? Let me know. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I answer more of your questions in part two.
 

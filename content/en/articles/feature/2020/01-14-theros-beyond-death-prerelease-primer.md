@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-09-30 01:09:28+00'
   template: drupal
   sha256: 7de9b8a251813d395bcbbead616e73fa40584490f8744c63568110251ee976a7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Gods. Heroes. Monsters. And now . . . the Underworld. That can only mean one thing when it comes to *Magic* planes: we're on Theros!
 
@@ -268,7 +261,7 @@ Have any thoughts or questions on top of that? Please let me know! I'm always ha
 Have a great—and safe—time in Theros!
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  Tumblr: [GavInsight](http://www.gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

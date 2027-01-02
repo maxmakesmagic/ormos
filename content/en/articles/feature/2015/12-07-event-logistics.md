@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-03 07:54:15+00'
   template: drupal
   sha256: 5ff4baf83a901b9d0d1f3380b67cef09e8f09e5ca639de7896208a67bb053cb4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sagency@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sagency@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 ### The Art of Player Manipulation
 
@@ -119,4 +112,4 @@ Everyone is registered, has built a deck, and is playing, but when does the roun
 
 With the proper setup and execution every event should go smoothly. As time goes on, players should become accustomed to how a judge handles things, so providing ways for players to help themselves makes sense now and in the future. Obvious things like signs and logical room layouts help players move more efficiently at an event. Less obvious things such as strategic garbage can placement or table numbers that are as large as the squares they print into (and are therefore less likely to be torn up and used as scratch paper) also add to the overall event experience.
 
-John Carter, sagency@yahoo.com
+John Carter, <a href="mailto:" data-archived-email="sagency@yahoo.com">sagency@yahoo.com</a>

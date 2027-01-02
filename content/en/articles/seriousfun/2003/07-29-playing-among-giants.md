@@ -143,13 +143,6 @@ render_recovery:
   labels:
   - Seal of Fire
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:alongi@usinternet.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alongi@usinternet.com
-  occurrences: 1
 ---
 * * *
 
@@ -219,4 +212,4 @@ As it turned out, I failed my calculations completely, dissipated my energy too 
 
 * * *
 
-*You may reach Anthony Alongi at alongi@usinternet.com. He regrets that he does NOT have the time to help with your deck, so please don't ask. But he'll chat on just about any other topic.*
+*You may reach Anthony Alongi at <a href="mailto:" data-archived-email="alongi@usinternet.com">alongi@usinternet.com</a>. He regrets that he does NOT have the time to help with your deck, so please don't ask. But he'll chat on just about any other topic.*

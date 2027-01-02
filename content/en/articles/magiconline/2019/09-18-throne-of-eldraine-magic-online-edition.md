@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-10-20 06:54:27+00'
   template: drupal
   sha256: ca633660663518341727283fe29e22f0e805d64f8e84f880322558942ea6dd0c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 As September rolls to a close, the release of *Throne of Eldraine* looms ever closer. It's so soon now. And as we wind around the last bend in the forest path, you can practically hear the knights clashing at the lists. You'll be able to join them and play the set on *Magic Online* starting Thursday, September 26. As we've done with several sets recently, you'll be able to prepare for your tabletop Prerelease event before heading down there, or simply stay at home and play your heart's fill of *Throne of Eldraine*.
 
@@ -484,4 +477,4 @@ Finally, the MTGO Store has also been updated. Beyond updating the visuals, we'v
 
 There's never been a better time to get started in *Magic Online*. If you have your account, jump into *Throne of Eldraine* events starting September 26 at 10:00 am PT. If you're not on MTGO yet, there's no excuse for not creating an account and trying it out.
 
-As always, follow [@MagicOnline](http://www.twitter.com/MagicOnline) on Twitter to stay current with all the latest news and information, and if you have something to say, you can always send us feedback at magiconlinefeedback@wizards.com. Play well and have fun!
+As always, follow [@MagicOnline](http://www.twitter.com/MagicOnline) on Twitter to stay current with all the latest news and information, and if you have something to say, you can always send us feedback at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. Play well and have fun!

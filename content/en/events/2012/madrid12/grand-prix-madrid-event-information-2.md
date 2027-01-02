@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2012-01-12 17:42:35+00'
   template: aspx
   sha256: ce5659be603bd2ff0459fd1f660ff13c14ad77fe1c482204f78f67679462dbc8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:alfonsojudge@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alfonsojudge@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Information</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <ul>&#10;                    <li>&#10;                      <a href="#schedule">Tournament Schedule</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="#byes">Tournament Byes</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="#public">Public Events</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="#artist">Artist Information</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="#travel">Travel Information</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="#contact">Contact Information</a>&#10;                    </li>&#10;                    <li>&#10;                      <b>Official hashtag</b>: <a href="http://twitter.com/#!/search/%23gpmadrid">#gpmadrid</a></li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -127,7 +113,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judges for this tournament are Kevin Desprez and Riccardo Tessitori. If you want to become a judge or judge in this tournament, please contact Regional Judge Coordinator Alfonso Bueno at alfonsojudge@gmail.com.
+ The Head Judges for this tournament are Kevin Desprez and Riccardo Tessitori. If you want to become a judge or judge in this tournament, please contact Regional Judge Coordinator Alfonso Bueno at <a href="mailto:" data-archived-email="alfonsojudge@gmail.com">alfonsojudge@gmail.com</a>.
 
 **Notes**  
  
@@ -244,7 +230,7 @@ Please note that failure to obey these rules may result in all involved parties 
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Wouter Maenhaut (Dazzle Events)  
- Email: wizards@hasbro.be | [wouter@dazzle-events.be](https://web.archive.org/web/20120112174235/http://www.wizards.com/Magic/TCG/wouter@dazzle-events.be)  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a> | [wouter@dazzle-events.be](https://web.archive.org/web/20120112174235/http://www.wizards.com/Magic/TCG/wouter@dazzle-events.be)\
  Phone: +32 473289469
 
 **Venue Address** 

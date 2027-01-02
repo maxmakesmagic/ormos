@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-06-26 22:57:59+00'
   template: aspx
   sha256: 39e5c87763aa741a777d3843ca93a3e0973ff6b615b9a0e0bfe5759bd057b730
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Vancouver, Canada is one of the only places in the world where it is possible to ski and snowboard, hike, and golf all on the same day. The host city for the 2010 Winter Olympics, it’s a city that boasts beautiful coastline, beaches, a trendy urban lifestyle, the spectacle of the Coast Mountains, the world-famous Stanley Park, and a friendly atmosphere in one of Canada’s largest cities.
 
@@ -121,7 +114,7 @@ With their entry fee, each player will also receive a *Lorwyn* tournament pack a
 
 > The Head Judge for Grand Prix–Vancouver will be Seamus Campbell.
 > 
-> If you wish to volunteer as a judge at Grand Prix– Vancouver, please contact **Jason Ness at snoman321@hotmail.com.**
+> If you wish to volunteer as a judge at Grand Prix– Vancouver, please contact **Jason Ness at <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>.**
 
 ### Notes
 

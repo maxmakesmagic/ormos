@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2022-09-28 23:42:32+00'
   template: drupal
   sha256: e6555b925919971b73ccc16bba53d88226b4da89ba1071c4886d356b5ae9f3a1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings *Magic Online* players!
 
@@ -124,7 +117,7 @@ Beyond that, we'll be focusing on getting replays working correctly in all insta
 
 Further afield, we'll be looking at updating how event standings are shown, adding the ability to hide event and game windows, improving how the graveyard and other zones are displayed, exploring ways to increase card size on the battlefield, making further refinements to card display and chat.
 
-As always, we want to hear from you, as your feedback will continually help us prioritize outstanding work. You can continue to use our [feedback form](http://www.surveygizmo.com/s3/1028055/Magic-Online-Wide-Beta-Feedback-Form), [the forums](https://web.archive.org/web/20140716000000/http://community.wizards.com/go/forum/view/75846/135046/Magic_Online_General), email at MagicOnlineFeedback@wizards.com, or Twitter ([@MagicOnline](https://twitter.com/@MagicOnline)) to let us know what you think or what features are important to you.
+As always, we want to hear from you, as your feedback will continually help us prioritize outstanding work. You can continue to use our [feedback form](http://www.surveygizmo.com/s3/1028055/Magic-Online-Wide-Beta-Feedback-Form), [the forums](https://web.archive.org/web/20140716000000/http://community.wizards.com/go/forum/view/75846/135046/Magic_Online_General), email at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>, or Twitter ([@MagicOnline](https://twitter.com/@MagicOnline)) to let us know what you think or what features are important to you.
 
 Leagues!
 

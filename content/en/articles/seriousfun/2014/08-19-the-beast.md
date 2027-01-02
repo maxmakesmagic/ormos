@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-26 15:50:31+00'
   template: drupal
   sha256: c2ac91e738185383a68dd1334ddc0c20946ce04da7e7b81af579ce27407e4b3e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Magic** is a game that lends itself to variation. When a game asks you to build your own deck with cards that can alter the rules of the game itself, it is not surprising that so many of us are willing to try variations of a basic **Magic** game. I try to feature variants here, but decks and the games themselves are often so much fun I put discussion of variants off to the side for too long. This variant demanded to be front and center.
 
@@ -146,6 +139,6 @@ The Beast is not for everyone. A high tolerance for chaotic games and an amazing
 Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 *A special thank you to Uriah Oxford for bringing The Beast to my attention. He provided all the information about The Beast and the pictures as well. Without his efforts, The Beast would be little more than a side note in a different article. Thanks!*

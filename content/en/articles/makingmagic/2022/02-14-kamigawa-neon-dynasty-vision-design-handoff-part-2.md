@@ -76,14 +76,7 @@ archive_source:
   captured_at: '2022-05-19 00:36:34+00'
   template: drupal
   sha256: 5e996449f41380769622d87ca1eb7c6e5ce190ecc85c368a43ef7dd97c9296b4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2022/02-07-kamigawa-neon-dynasty-vision-design-handoff-part-1), I began showing off the *Kamigawa: Neon Dynasty* vision design handoff document, the document Vision Design creates to inform Set Design what work they've done. It was too long, so today is part two. As with last week, the text on the left is the official document as it was turned in and the text on the right is my commentary.
 
@@ -425,7 +418,7 @@ Mark Rosewater
 
 * * *
 
-I hope you enjoyed this peek behind the curtain. As always, I'm eager for any feedback—on this document, on my commentary, or on *Kamigawa: Neon Dynasty* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed this peek behind the curtain. As always, I'm eager for any feedback—on this document, on my commentary, or on *Kamigawa: Neon Dynasty* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for some card-by-card design stories from *Kamigawa: Neon Dynasty*.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:05:50+00'
   template: contentful
   sha256: 83c71a9c2b78e6d5e70b7cfc32243187a5d0b4ae72590c305fdf108b8f4d5b16
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second week of *Battle for Zendikar* previews. Today I will continue the story of the set's design and also show off another fun preview card. If you haven't read last week's column ([Part 1](/en/articles/makingmagic/2015/09-07-preparing-for-battle-part-1)), I urge you to do so, as I'll be proceeding under the assumption that you have. That said, let's jump back into the design story.
 
@@ -196,7 +189,7 @@ Erik and his development team stepped up though, and did amazing work finishing 
 
 # Let the Battle Commence
 
-And that, in a little over six thousand words, is how *Battle for Zendikar* came to be. The set is packed full of all sorts of cool stuff, so I'm very excited to see what you all think of it. Please feel free to email me or talk to me through any of my social media ([Tumblr](http://markrosewater.tumblr.com/), [Twitter](https://twitter.com/maro254), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) with your opinions on both the set and today (and last week's columns).
+And that, in a little over six thousand words, is how *Battle for Zendikar* came to be. The set is packed full of all sorts of cool stuff, so I'm very excited to see what you all think of it. Please feel free to <a href="mailto:" data-archived-email="making.magic@Hotmail.com">email me</a> or talk to me through any of my social media ([Tumblr](http://markrosewater.tumblr.com/), [Twitter](https://twitter.com/maro254), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) with your opinions on both the set and today (and last week's columns).
 
 Join me next week, when I start going through some card-by-card stories from the design of *Battle for Zendikar*.
 

@@ -65,13 +65,6 @@ render_recovery:
   occurrences: 2
 - code: unsupported_link
   element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindowSR('Obsessive[Search')
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -171,7 +164,7 @@ Finally, many of you wondered about the lack of Ichorid. The problem with Ichori
 
 ### A Call for Information
 
-Over the next few weeks, many countries will be having their Regional and National tournaments. I would like to cover the results in this column as much as possible. If you know of a web link that offers deck lists and/or final standings of any of these tournaments, please drop me a note at ashv80@hotmail.com.
+Over the next few weeks, many countries will be having their Regional and National tournaments. I would like to cover the results in this column as much as possible. If you know of a web link that offers deck lists and/or final standings of any of these tournaments, please drop me a note at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.
 
 ### Magic Trivia
 
@@ -205,4 +198,4 @@ Pro Tour-San Diego champion Farid Meraghni did not go to PT-Osaka. "I have enoug
 
 Invitations to Nice Masters were posted last week, with threshold being 40 points. Meraghni has 39 pro points to his name. Had he showed up in Osaka, he would earn at least 2 pro points and a minimum of $2000 in Nice. Sometimes, the worst play you can make is not to play at all.
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

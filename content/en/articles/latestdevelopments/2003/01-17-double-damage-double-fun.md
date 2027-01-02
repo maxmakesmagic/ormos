@@ -127,13 +127,6 @@ render_recovery:
   labels:
   - Clone
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:latestdevelopments@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - latestdevelopments@wizards.com
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -192,4 +185,4 @@ Well, I can't expect you to agree with me on everything.
 
 * * *
 
-*Randy may be reached at latestdevelopments@wizards.com.*
+*Randy may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*

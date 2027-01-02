@@ -123,13 +123,6 @@ render_recovery:
   labels:
   - Chrome Mox
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -232,4 +225,4 @@ I mentioned these a little before, and this is another scam and not really count
 
 ### Be Careful
 
-My parting words. Not everyone in the world has your best interests at heart. If something looks like it's too good to be true, it probably has a catch. So be careful and you can avoid falling victim to these scams. With today's world-wide computer auction network, where you can buy stuff online from all over, you have to be especially careful. If something seems hazy to you, take steps to attempt to protect yourself or back out if you are unsure. If you do fall victim to counterfeiters or one of these scams, feel free to contact us with details (Customer Service can be reached at 800-324-6496, or custserv@wizards.com). While we do not compensate individuals who fall prey to counterfeiters and scam artists, as a company we are concerned about these issues and will certainly assist local and foreign governments in their efforts to track down and prosecute the individuals involved in these crimes.
+My parting words. Not everyone in the world has your best interests at heart. If something looks like it's too good to be true, it probably has a catch. So be careful and you can avoid falling victim to these scams. With today's world-wide computer auction network, where you can buy stuff online from all over, you have to be especially careful. If something seems hazy to you, take steps to attempt to protect yourself or back out if you are unsure. If you do fall victim to counterfeiters or one of these scams, feel free to contact us with details (Customer Service can be reached at 800-324-6496, or <a href="mailto:" data-archived-email="custserv@wizards.com">custserv@wizards.com</a>). While we do not compensate individuals who fall prey to counterfeiters and scam artists, as a company we are concerned about these issues and will certainly assist local and foreign governments in their efforts to track down and prosecute the individuals involved in these crimes.

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-24 23:06:24+00'
   template: drupal
   sha256: f7498371e89882cdfbc7aa3d3d910fe68664e3de10c92f42ada304ed2b0e5e4d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:doriananders@comcast.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - doriananders@comcast.net
-  occurrences: 1
+render_recovery: []
 ---
 *Dorian Anders*
 
@@ -102,4 +95,4 @@ Finally, due to current limitations in our data accumulation, judges who are not
 **Question: If I change my address and/or email, who do I notify?**  
 **Answer**: You should contact the appropriate coordinator in the US, the UK, France, Italy, or Belgium depending on the responsible office for your region.
 
-If you have other areas that you would like information on, please send them to me at doriananders@comcast.net.
+If you have other areas that you would like information on, please send them to me at <a href="mailto:" data-archived-email="doriananders@comcast.net">doriananders@comcast.net</a>.

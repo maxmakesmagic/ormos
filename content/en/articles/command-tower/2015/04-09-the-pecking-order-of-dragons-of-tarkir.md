@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Whether you're physically carrying a suitcase of decks or avidly cranking out drafts online, *Dragons of Tarkir* is finally here in all its incarnations.
 
@@ -415,7 +408,7 @@ There's even more packed into the set that I didn't need to touch on—you'll di
 
 This week's question is for those that carry those suitcases of decks around: **Which Commander deck did you have the most fun building, and why?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the card and why you never use it as the commander
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

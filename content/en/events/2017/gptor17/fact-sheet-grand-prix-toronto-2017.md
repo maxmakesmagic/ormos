@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 532b809cc56e1f193d8f9bb76ee1a1ca5c5ce6ce91d7adeb362f6347abcf26e2
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@facetofacegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@facetofacegames.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -74,7 +67,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/PiFPtsRRUbK2)
 
 **Tournament Organizer:** [Face to Face Games](http://www.facetofacegames.com/)  
-**Email:** info@facetofacegames.com
+**Email:** <a href="mailto:" data-archived-email="info@facetofacegames.com">info@facetofacegames.com</a>
 
 **Main Event Registration Fee:** CA$90  
 **Maximum Main Event Capacity:** 2,500 Players  

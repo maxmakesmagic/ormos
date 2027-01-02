@@ -12,6 +12,20 @@ For articles, use the language, `column_slug` and publication year for the direc
 
 When you move a file, keep its ID. Update internal links and Wizards URL mappings. Replace the old URL in its existing position in `data/search-plan.json`. Redirect the old URL in `data/redirects.jsonl` and update any earlier redirects to point directly to the new URL.
 
+## Preserve an old email link
+
+Keep the original label. Put the part of the old URL after `mailto:` in
+`data-archived-email`, including any subject line. Escape quotes and ampersands
+as HTML. Leave the recipient out of `href`.
+
+```html
+<a href="mailto:" data-archived-email="store@example.org">Email</a>
+```
+
+The Markdown is public on GitHub. The site removes the attribute and the link
+opens a blank draft. If the original text showed the address, keep it visible.
+The same rule applies to addresses that Markdown turns into links automatically.
+
 ## Add an archivist's note
 
 Use an archivist's note to explain a gap or a reconstruction. Keep any editor's notes that Wizards published in the original text. Leave a blank line on each side of the note text so Markdown links work.

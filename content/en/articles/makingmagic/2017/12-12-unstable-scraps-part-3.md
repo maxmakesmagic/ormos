@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:42:36+00'
   template: contentful
   sha256: 744deb0bc1ea52ffcfbcb77163ae708e978059a39986b636144653e61b892f75
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me directly
-  occurrences: 1
+render_recovery: []
 ---
 The last [two](/en/articles/makingmagic/2017/11-28-unstable-scraps-part-1) [weeks](/en/articles/makingmagic/2017/12-05-unstable-scraps-part-2) I've been sharing card-by-card stories about *Unstable*. I have more stories to share, so that means Part 3!
 
@@ -241,7 +234,7 @@ The last thing is, I wrote flavor text that I loved for this card but there wasn
 
 # Unstable and Ready
 
-That's all the stories I have time for today. I hope you enjoyed hearing about how many of *Unstable*'s cards came to be. As always, I'm eager to hear feedback. You can email me directly or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the stories I have time for today. I hope you enjoyed hearing about how many of *Unstable*'s cards came to be. As always, I'm eager to hear feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me directly</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 This is going to be my last week of new content in 2017. The next two weeks will be best-of weeks where I share my favorite columns with all of you. In three weeks, I'll return with the start of *Rivals of Ixalan* previews.
 

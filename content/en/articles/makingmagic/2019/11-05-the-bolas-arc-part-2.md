@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:27:31+00'
   template: contentful
   sha256: a67fa013fbd1a5d26ecdbc383355728c375634d546773b1a6cf44b4155e7560e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/10-28-the-bolas-arc-part-1), I began telling the story of how the Bolas Arc (the three-year stretch from *Kaladesh* to *War of the Spark* with a connected story involving the Elder Dragon Planeswalker as antagonist) came to be. If you haven't read last week's article, I recommend doing that before continuing, as I'm going to pick up right where I left off.
 
@@ -259,7 +252,7 @@ The end result of the set wasn't too far from what we'd originally talked about,
 
 It's interesting looking back at our initial planning meeting. While we definitely were off on a few things and couldn't have anticipated some changes that would happen to the game along the way, the final product is actually pretty close to what we put together during the initial offsite. Doug and the Creative team did an amazing job weaving the story through the Planes we'd selected, and I feel that each world had a distinctive mechanical identity.
 
-I hope you enjoyed this peek at a slightly bigger slice of how I talk about design. If you all enjoy this, perhaps I'll do it again for another multi-year slice when the time comes. As always, I'm eager for your feedback. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you enjoyed this peek at a slightly bigger slice of how I talk about design. If you all enjoy this, perhaps I'll do it again for another multi-year slice when the time comes. As always, I'm eager for your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I begin to share the *Throne of Eldraine* vision design document.
 

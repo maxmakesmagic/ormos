@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:35:31+00'
   template: contentful
   sha256: 434fccf27096c0643f6c43acb266df36b5afe41f219afcfda462e2c045bd6d94
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Over the last two weeks, I've been telling card-by-card stories about *Guilds of Ravnica*. I have more stories to tell, so I'll continue today.
 
@@ -232,7 +225,7 @@ And scene.
 
 # The End Is Nigh
 
-And that's all the time I have for today. I hope you've enjoyed these last three weeks of card-by-card stories about *Guilds of Ravnica*. If you have feedback on the columns, any of the cards I talked about, or the set itself, please email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) with your thoughts.
+And that's all the time I have for today. I hope you've enjoyed these last three weeks of card-by-card stories about *Guilds of Ravnica*. If you have feedback on the columns, any of the cards I talked about, or the set itself, please <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) with your thoughts.
 
 Join me next time when I talk about how we make factions.
 

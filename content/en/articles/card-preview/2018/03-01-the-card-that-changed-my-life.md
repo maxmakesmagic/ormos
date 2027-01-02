@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2021-11-30 07:24:40+00'
   template: drupal
   sha256: ad6872cbd224a9c4c8486e2478a744481e40743b0a6adf2369afb8538081e4c3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 I remember when I started playing *Magic* seventeen years ago. Dinosaurs roamed the earth, civilization had yet to be fully built, and *Invasion* was the hottest set since the invention of fire.
 
@@ -186,7 +179,7 @@ I asked for this preview not because it's necessarily the flashiest card in the 
 
 *Masters 25* isn't just a collection of cards—it's a collection of memories.
 
-Have a story to share? I'd love to hear it! Feel free to send it to me on [Twitter](http://www.twitter.com/GavinVerhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or (in English, please) at BeyondBasicsMagic@gmail.com.
+Have a story to share? I'd love to hear it! Feel free to send it to me on [Twitter](http://www.twitter.com/GavinVerhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 May you find the [Mystic Snake](https://web.archive.org/web/20180301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) of your *Magic* life,
 

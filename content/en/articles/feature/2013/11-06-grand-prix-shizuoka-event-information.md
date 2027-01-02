@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-01 07:58:55+00'
   template: drupal
   sha256: 297069728dba790d3988e60d826ed450011c5365d3050aa0c48eb3a81053f182
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gp@bigmagic.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gp@bigmagic.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/63/45/6345c1a473012542f4e0166c7dd9bce3633bbc75360f2345c625f4fa09a1f31a.jpg)**Information**
 
@@ -254,7 +247,7 @@ The Twin Messe convention center is located approximately a 12-minute walk from 
 ### Contact Information
 
 Tournament Organizer: [BIG MAGIC](http://www.bigmagic.net/)  
- Email: gp@bigmagic.net 
+ Email: <a href="mailto:" data-archived-email="gp@bigmagic.net">gp@bigmagic.net</a>
 
 **Venue Information:**
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-09-30 19:04:42+00'
   template: drupal
   sha256: bbac60fea160c4d8afeac2123d250391dc1b7be2254062b4353c8db6d0c5d98a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sending me an email
-  occurrences: 1
+render_recovery: []
 ---
 As the *Ixalan* preview weeks are over, it's time to start the card-by-card design stories. I have a lot of stories to tell, so let's get started.
 
@@ -273,7 +266,7 @@ In one cycle of the basic lands (there are four of each basic land in *Ixalan*),
 
 # The Cards Have Been Dealt
 
-That's all the time I have for today. I hope you've enjoyed the stories. As always, I would love your input about today's column or any of the cards I talked about, either by sending me an email or by contacting me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you've enjoyed the stories. As always, I would love your input about today's column or any of the cards I talked about, either by <a href="mailto:" data-archived-email="making.magic@hotmail.com">sending me an email</a> or by contacting me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two of my card-by-card stories.
 

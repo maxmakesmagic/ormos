@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-09-27 01:43:12+00'
   template: drupal
   sha256: db318ef8334e86e8c82094e7c3f6a902acd514cf913a7885d2bdce19370590e1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings!
 
@@ -89,7 +82,7 @@ And I'm a long-time *Magic* player. A *really* long time, actually; the ad that 
 
 I even met my fiancée through *Magic*: her dating profile said that she played Friday Night *Magic* regularly, so I reasoned that I could get a first date if I told her that I worked in *Magic* R&D. Our second date was a Two-Headed Giant *Conspiracy*-*Conspiracy: Take the Crown* multiplayer draft. And these days, she plays almost more than I do; I don't think she's missed a daily reward in the *MTG Arena* Closed Beta in months.
 
-That might be oversharing, I'll admit. But that gets to one of my personal goals: forthrightness. I'm available on Twitter ([@trulyaliem](https://twitter.com/trulyaliem)) and Reddit ([/u/trulyaliem](https://www.reddit.com/user/trulyaliem)), plus the MagicOnlineFeedback@wizards.com email. I try to be as responsive to the community as I can be. I can't tell you everything, but I want you guys to understand what's going on as best we can responsibly share.
+That might be oversharing, I'll admit. But that gets to one of my personal goals: forthrightness. I'm available on Twitter ([@trulyaliem](https://twitter.com/trulyaliem)) and Reddit ([/u/trulyaliem](https://www.reddit.com/user/trulyaliem)), plus the <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a> email. I try to be as responsive to the community as I can be. I can't tell you everything, but I want you guys to understand what's going on as best we can responsibly share.
 
 If you've got constructive feedback, I'm all ears. If you've got a problem that you want to tell me about, I want to know. Even if I can't do anything about it, or I can't respond, I promise I'll read and think about it.
 

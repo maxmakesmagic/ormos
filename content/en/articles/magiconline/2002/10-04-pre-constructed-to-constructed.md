@@ -587,13 +587,6 @@ render_recovery:
   labels:
   - Test of Endurance
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpoulidor@wanadoo.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - poulidor@wanadoo.fr
-  occurrences: 1
 ---
 ### Part 3: Altering Armada
 
@@ -804,4 +797,4 @@ Although this deck features more rares than the others, many strategies can be a
 That concludes this week's issue. Next week, we'll take a look at the black *Seventh Edition* theme deck and see how we can improve it. Until then, be creative!
 
 Manuel Bevand  
- (Comments welcome at poulidor@wanadoo.fr.)
+ (Comments welcome at <a href="mailto:" data-archived-email="poulidor@wanadoo.fr">poulidor@wanadoo.fr</a>.)

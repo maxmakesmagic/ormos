@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-08 20:09:58+00'
   template: drupal
   sha256: 0f595cbf1bc3216ebcd8db692e163da92d595fb8ae29bb130e58405ffa71e74e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judge.dci@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge.dci@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 For getting to my level 2, I had to work very hard.  
  I made lots of mistakes during the time I was preparing for it, because there were no Levels 2 in the nearby areas to ask for help, and I didn't find any article that fit into this case.  
@@ -139,7 +132,7 @@ To my mentors, thanks for your ideas.
  To Brian and Carlos, my editors, thanks for your time.  
  To all the judges in the GP and PT, thanks for your knowledge.
 
-If you want to share some opinions, please contact me at judge.dci@gmail.com  
+If you want to share some opinions, please contact me at <a href="mailto:" data-archived-email="judge.dci@gmail.com">judge.dci@gmail.com</a>\
  Thanks
 
 Niko.

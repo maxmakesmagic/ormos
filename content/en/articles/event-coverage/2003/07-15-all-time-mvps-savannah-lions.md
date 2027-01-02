@@ -478,13 +478,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Juzam_Djinn','/global/images/magic/general/Juzam_Djinn.jpg')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -602,6 +595,6 @@ Savannah Lions may have been the first, but it was not the only two-power one ma
 
 Which card do you think should be the next All-Time MVP? Please vote for which card you would like to be the next All-Time MVP. There are many cards that deserve to be included, but only three slots on the poll. Don’t worry; we’ll get to the rest of them soon! 
 
-The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at AllTimeMVPs@Hotmail.com and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column. 
+The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a> and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column.
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>Which card should be the next All-Time MVP?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/50/6a/506a81655d6f8e73a751a1459805e125bbc0f9a665920c3a74b8f7a7a16a7928.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>City of Brass<br><figure class="card-frame"><img src="https://i.ormos.uk/e5/ed/e5edc04a23be6b1226eec1d0afbabfa421f47e02bcd157d9fb711d27798c9d49.jpg"></figure><br>Juzam Djinn<br><figure class="card-frame"><a><img alt="Juzam Djinn" src="https://i.ormos.uk/82/24/8224b00bac6033ce32d54391ee46aed3e28b27fcb700316c5253d3346034449b.jpg"></a></figure><br>Library of Alexandria<br><figure class="card-frame"><a><img alt="Library of Alexandria" src="https://i.ormos.uk/01/62/0162de25f51aa433d48779350b6a58f6c2c4863d34e442cd4608d6659966e2a1.jpg"></a></figure><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

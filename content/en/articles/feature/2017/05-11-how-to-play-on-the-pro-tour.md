@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:47:50+00'
   template: contentful
   sha256: 0f139b98dd556c1e1f627c1f467bbc23f592ed840eea05619e503a6a4a941e3c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 There's nothing like the *Magic* Pro Tour.
 
@@ -213,7 +206,7 @@ With Pro Tour *Amonkhet* this weekend, if you want to be on top of your game for
 
 I hope you found this look helpful and inspiring on your quest to go qualify! If it's something that interests you at all, I recommend at least giving it a try.
 
-Do you have any questions at all on the process or perhaps other thoughts? Please, reach out to me! You can always find me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me in English at BeyondBasicsMagic@Gmail.com.
+Do you have any questions at all on the process or perhaps other thoughts? Please, reach out to me! You can always find me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 I'll talk with you again next week. Enjoy the Pro Tour. And may your road to get to the Pro Tour yourself begin well!
 

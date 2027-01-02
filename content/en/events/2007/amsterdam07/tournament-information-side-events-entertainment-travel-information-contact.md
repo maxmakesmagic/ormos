@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-07 09:32:00+00'
   template: aspx
   sha256: b2c85ee07ac96006b25ff2d96b71e5bc58b5ff2b1338c04931ff5b349ec2ae6d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 10 & 11 March 2007
 
@@ -184,4 +177,4 @@ Besides the main tournament and plenty of side events, GP Athens has a lot to of
 
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

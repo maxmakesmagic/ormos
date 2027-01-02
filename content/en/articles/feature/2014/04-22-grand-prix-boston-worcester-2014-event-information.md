@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 17:38:58+00'
   template: drupal
   sha256: 7e26d3859e4dfa5c2ad446ec2ae902975b0ead88ab0c97ba5019c805a2cf50eb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:tjcollect@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tjcollect@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpbos14/gp_boston_wide.jpg)**Information**
 
@@ -273,7 +266,7 @@ Grand Prix Boston-Worcester takes place in the DCU Convention Center, located in
 ### Contact Information
 
 Tournament Organizer: [TJ Collectibles](http://www.tjcollect.com/)  
- Email: tjcollect@aol.com  
+ Email: <a href="mailto:" data-archived-email="tjcollect@aol.com">tjcollect@aol.com</a>\
  Phone Number: 508-473-5874 
 
 **Tournament Location**  

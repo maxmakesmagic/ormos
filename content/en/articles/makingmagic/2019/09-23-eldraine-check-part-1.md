@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:28:40+00'
   template: contentful
   sha256: b70ee38ff4cb9f606bb9ea247b16e2e864d788f7314a9571c44b0dfb1d63292a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 It's time to start sharing some card-by-card design stories from *Throne of Eldraine*. I have a lot of fun stories, so let's just get started.
 
@@ -233,7 +226,7 @@ The answer to the design was to drop the crewing restriction and have the Vehicl
 
 # SoMany Tales to Tell
 
-That's all the time I have for today. I hope you're enjoying all the stories. As always, I'm eager to hear your thoughts on today's column or *Throne of Eldraine* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you're enjoying all the stories. As always, I'm eager to hear your thoughts on today's column or *Throne of Eldraine* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I'll continue telling more card-by-card design stories.
 

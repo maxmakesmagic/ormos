@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2021-10-19 04:13:57+00'
   template: drupal
   sha256: f728e5152281b68c885b8d72f76c0ec7c4f43754a0d10c340d70ce592cbb82b2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:kenneth.nagle@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Send me an email
-  occurrences: 1
+render_recovery: []
 ---
 ### May 30, 2008
 
@@ -554,7 +547,7 @@ Actually, **Magic Online** Vanguard Avatar final abilities involve quite a few p
 
 That said, it's no accident that two of my first ever card designs, [Stonehewer Giant](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonehewer+Giant) and [Maralen of the Mornsong](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maralen+of+the+Mornsong), ended up becoming the *Morningtide* avatars. How lucky! :D
 
-If you have any complements, complaints, or concerns regarding **Magic Online** Vanguard Avatars, I want to hear them. Send me an email!
+If you have any complements, complaints, or concerns regarding **Magic Online** Vanguard Avatars, I want to hear them. <a href="mailto:" data-archived-email="kenneth.nagle@wizards.com">Send me an email</a>!
 
   
 

@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 Whenever we get to a multicolored world, there's certainly one thing you can expect: a bunch of cards that are pushed as far as possible with raw power.
 
@@ -280,7 +273,7 @@ Now that I've shown that off, it's time to look ahead to two weeks from now and 
 **Restrictions:** None!  
 **Deadline:** September 16, at 6 p.m. Pacific Time 
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com.
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 
@@ -291,7 +284,7 @@ Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath sh
 
 ...and so on. Please don't use anything but a space to separate the card numbers and names—don't write "4x [Lightning Bolt](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)," for example. Well-formatted decklists have a much better chance of being read and making it into the column. Poorly formatted decklists are more likely to be ignored. (If I can't read your decklist, I certainly can't talk about it!)
 
-Also, take note that, for this week, please send your decks to reconstructeddecks@gmail.com. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+Also, take note that, for this week, please send your decks to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 Feel free to wait until next week when the entire [Card Image Gallery](/en/articles/card-image-gallery/2014/09-12-khans-of-tarkir) is up as well—the deadline isn't for a week, so you have some time to wait and see the entire picture. Of course, if you already have something exciting you've put together, feel free to send it right in! 
 

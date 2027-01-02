@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-27 01:10:35+00'
   template: drupal
   sha256: 9b22ef14078059eb9736c82f00544b5d9085485eded67db30142b630e8d08f39
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 # *MODERN HORIZONS*
 
@@ -215,7 +208,7 @@ Later in the year, *Magic Online* becomes free to download as we eliminate the $
 
 We're continuing to look at quality-of-life improvements and hope to introduce a few more after the Play Lobby update has been released. We're also investigating ways to better secure your account, though any changes in this department wouldn't be released until 2020 at the earliest.
 
-As always, feel free to reach out on Twitter [@MagicOnline](http://www.twitter.com/MagicOnline) or via email to magiconlinefeedback@wizards.com. Good luck, have fun, and see you in the *Modern Horizons* leagues!
+As always, feel free to reach out on Twitter [@MagicOnline](http://www.twitter.com/MagicOnline) or via email to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. Good luck, have fun, and see you in the *Modern Horizons* leagues!
 
 Chris Kiritz
 

@@ -58,18 +58,11 @@ archive_source:
   captured_at: '2022-09-27 13:42:22+00'
   template: drupal
   sha256: bd23c73de26349b7adc164f39f17f7c9d77bc85325d225b356205dd91e4370ff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 The Cube Spotlight Series is intended to showcase interesting, novel, and fun Cube experiences and bring them to *Magic Online*. While we began with my *Uncommon Cube*, the series is broader than that, and these cubes can come from many sources. This one, for example, comes from the 2016 You Make the Cube contest: Eric Klug's *Pro Tour Cube*. The cube may have been a runner-up, but it was too good an idea to pass on forever.
 
-If you have thoughts on the Cube Spotlight Series or any other *Magic Online* matter, please email us at MagicOnlineFeedback@wizards.com. Happy cubing!
+If you have thoughts on the Cube Spotlight Series or any other *Magic Online* matter, please email us at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>. Happy cubing!
 
 Alli Medwin  
  Digital Product Manager, *Magic Online*

@@ -34,35 +34,7 @@ archive_source:
   captured_at: '2009-06-02 08:58:03+00'
   template: aspx
   sha256: a638f480d9d1153a0fae156f406058ca44108c10f35a58541678dcfbe168de28
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:james@gameplayer.co.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - james@gameplayer.co.nz
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:genis@paradise.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - genis@paradise.net.nz
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:chris@nzmagic.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - chris@nzmagic.net.nz
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:bigbaddadnz@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bigbaddadnz@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering** New Zealand National Championship is an invitation-only event, open to citizens or foreign players resident in New Zealand from Jan 1st 2009. Invitations are awarded based on the following criteria:
 
@@ -78,7 +50,7 @@ The **Magic: The Gathering** New Zealand National Championship is an invitation-
 
 *   Top eight (8) finishers from the Regional Qualifying Tournaments in Auckland, Christchurch, Hamilton and Wellington. Regional tournaments take place on May 16 or 17, 2009 as follows:
 
-<table>&#10;  <tbody><tr>&#10;    <td>City</td>&#10;    <td>TO</td>&#10;    <td>Date</td>&#10;    <td>Phone </td>&#10;    <td>Email</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Auckland</td>&#10;    <td>James White</td>&#10;    <td>Saturday May 16</td>&#10;    <td>64 2 142 6366</td>&#10;    <td>&#10;      <a>james@gameplayer.co.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Wellington</td>&#10;    <td>Gene Brumby</td>&#10;    <td>Sunday May 17</td>&#10;    <td>64 21 259 4849</td>&#10;    <td>&#10;      <a>genis@paradise.net.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Christchurch</td>&#10;    <td>Chris Williams</td>&#10;    <td>Saturday May 16</td>&#10;    <td>64 21 164 4561</td>&#10;    <td>&#10;      <a>chris@nzmagic.net.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hamilton</td>&#10;    <td>Dave Williams</td>&#10;    <td>Sunday May 17</td>&#10;    <td>027 44 84877</td>&#10;    <td>&#10;      <a>bigbaddadnz@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>City</td>&#10;    <td>TO</td>&#10;    <td>Date</td>&#10;    <td>Phone </td>&#10;    <td>Email</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Auckland</td>&#10;    <td>James White</td>&#10;    <td>Saturday May 16</td>&#10;    <td>64 2 142 6366</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="james@gameplayer.co.nz">james@gameplayer.co.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Wellington</td>&#10;    <td>Gene Brumby</td>&#10;    <td>Sunday May 17</td>&#10;    <td>64 21 259 4849</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="genis@paradise.net.nz">genis@paradise.net.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Christchurch</td>&#10;    <td>Chris Williams</td>&#10;    <td>Saturday May 16</td>&#10;    <td>64 21 164 4561</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="chris@nzmagic.net.nz">chris@nzmagic.net.nz</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hamilton</td>&#10;    <td>Dave Williams</td>&#10;    <td>Sunday May 17</td>&#10;    <td>027 44 84877</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="bigbaddadnz@hotmail.com">bigbaddadnz@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   

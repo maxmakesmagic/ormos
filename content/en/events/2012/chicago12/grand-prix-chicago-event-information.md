@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-06-27 23:52:53+00'
   template: aspx
   sha256: 7e7a845b2ac41f6a7a776051a1121b85718a6e1a5b3790acfd83c036964fae78
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:staff@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - staff@pastimes.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:decklist@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - decklist@pastimes.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pastimes.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f6/0c/f60c8d7d1faa8d06627a8c1f90b74136e4001db8e4e5916b7b8cf3a9b2372ce4.jpg) 
 
@@ -141,7 +120,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Staff**  
- The Head Judges of this event are Jason Lemahieu (Level 5) and Chris Richter (Level 4), and are flanked by an all-star cast of great judges! For more information about judging, please [click here](http://apps.magicjudges.org/) or email staff@pastimes.net.
+ The Head Judges of this event are Jason Lemahieu (Level 5) and Chris Richter (Level 4), and are flanked by an all-star cast of great judges! For more information about judging, please [click here](http://apps.magicjudges.org/) or email <a href="mailto:" data-archived-email="staff@pastimes.net">staff@pastimes.net</a>.
 
 **Notes**  
  
@@ -199,7 +178,7 @@ For complete information about Grand Prix byes and their corresponding competiti
 
 ### Sleep-In Special
 
-Got some byes? Want to get an extra couple hours of sleep instead of showing up at the venue early for the player meeting? Have we got a deal for you! If you have byes and register Friday night, you will be allowed to verify your byes during registration. Once confirmed, you will be eligible for the “Sleep-In Special" for an additional charge of $20. Also, your decklist MUST be given to our registration staff before the end of the player meeting on Saturday morning. You may give this to our staff when you register or at any time on Friday, you may send it with a friend, or you may email your list to us at decklist@pastimes.net. **If we do not have a list, you will receive the appropriate penalties.**
+Got some byes? Want to get an extra couple hours of sleep instead of showing up at the venue early for the player meeting? Have we got a deal for you! If you have byes and register Friday night, you will be allowed to verify your byes during registration. Once confirmed, you will be eligible for the “Sleep-In Special" for an additional charge of $20. Also, your decklist MUST be given to our registration staff before the end of the player meeting on Saturday morning. You may give this to our staff when you register or at any time on Friday, you may send it with a friend, or you may email your list to us at <a href="mailto:" data-archived-email="decklist@pastimes.net">decklist@pastimes.net</a>. **If we do not have a list, you will receive the appropriate penalties.**
 
 You may ONLY skip the player meeting if you paid for the Sleep-In Special.
 
@@ -263,7 +242,7 @@ Public transportation to Navy Pier from multiple places in the city is fairly ea
 
 Tournament Organizer: Pastimes  
  Web site: [www.pastimes.net](http://www.pastimes.net/)  
- Email: info@pastimes.net
+ Email: <a href="mailto:" data-archived-email="info@pastimes.net">info@pastimes.net</a>
 
 **Venue Address** 
 

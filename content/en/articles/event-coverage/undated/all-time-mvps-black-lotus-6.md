@@ -224,13 +224,6 @@ render_recovery:
   labels:
   - Mox Diamond
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -278,6 +271,6 @@ Probably more than any other card on any other mechanic, Black Lotus has shaped 
 
 Which card do you think should be the next All-Time MVP? From now on, we’ll be using a poll system to determine the next MVP. This because I received hundreds of good suggestions for the next MVP… and almost all of the nominations were valid, MVP caliber cards. Please vote for which card you would like to be the next All-Time MVP. There are many cards that deserve to be included, but only three slots on the poll. Don’t worry; we’ll get to the rest of them soon! 
 
-The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at AllTimeMVPs@Hotmail.com and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column. 
+The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a> and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column.
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b> Which card should be the next All-Time MVP?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Balance<br><img src="https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg"><br>Erhnam Djinn<br><img src="https://i.ormos.uk/99/11/99110cda362fe6dd29fa03516df3aae0b5d7ecd860308e4d3762e9d914e41070.jpg"><br>Icy Manipulator<br><img src="https://i.ormos.uk/65/ca/65cac5182f52ec172c6fa7de1b9e1b875bcd088c1690daa14d62c94dd074f03c.jpg"><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

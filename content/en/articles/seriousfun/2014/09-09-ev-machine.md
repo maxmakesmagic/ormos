@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 You want the card? I want you to want the card. Here's the card!
 
@@ -221,7 +214,7 @@ With a card like Kheru Lich Lord, the options are huge. Let your Johnny run wild
 
 Bruce Richard  
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

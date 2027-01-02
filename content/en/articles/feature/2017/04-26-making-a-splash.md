@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:49:01+00'
   template: contentful
   sha256: 32a16681f8d58c6cac8974ab05344c5d6d6aea4ccf9284833a906143d455001f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 To splash, or not to splash in your Draft deck? That is the question.
 
@@ -197,7 +190,7 @@ On the other hand, if your mana base is really good with multiple pieces of mana
 
 And where to test this all out? Well, you're just in time to go draft some *Amonkhet*! With plenty of opportunities to [draft this week](https://web.archive.org/web/20170426000000/http://magic.wizards.com/en/event-types/draft-weekend), now is a good time to put this into practice. Go forth and splash!
 
-Do you have any thoughts or feedback? I'd love to hear from you! Reaching me is easy: you can always find me on my [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or, alternatively, by sending me an e-mail (in English, please) at BeyondBasicsMagic@gmail.com.
+Do you have any thoughts or feedback? I'd love to hear from you! Reaching me is easy: you can always find me on my [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or, alternatively, by sending me an e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back next week with more Beyond the Basics. Enjoy drafting this week, and I'll talk with you again then!
 

@@ -252,13 +252,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### A Tribute To Some Blue People In Seattle
 
@@ -288,5 +281,5 @@ Until next time, may you blow up the world for a mere ![8 Mana](http://wizards.c
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
 **nateheiss** on ***Magic** Online*

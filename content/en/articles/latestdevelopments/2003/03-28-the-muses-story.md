@@ -287,13 +287,6 @@ render_recovery:
   labels:
   - Whispers of the Muse
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tlatestdevelopments@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - latestdevelopments@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -370,4 +363,4 @@ I wonder sometimes if there are any old cards that you guys *don’t* want us to
 
 * * *
 
-*Randy may be reached at latestdevelopments@wizards.com.*
+*Randy may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*

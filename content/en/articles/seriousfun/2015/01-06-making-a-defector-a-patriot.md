@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Drawing cards in red has always come with some kind of a drawback. While blue gets card after card that just let it draw more cards, red always has to pay a price. [Wheel of Fortune](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fortune) and the cards of its ilk would let you draw cards, but you had to discard your hand and everyone else in the game would do the same. [Browbeat](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Browbeat) was a fun card if you were looking to deal 5 damage to a random opponent or, on the very rare occasion, draw three cards. Blue gets to "loot," named after [Merfolk Looter](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter), which allows you to draw a card, then discard a card from your hand. Red gets to "rummage," which forces you to discard a card, then draw a card. Not nearly as good as looting, since you may be discarding a better card than you are getting. In the end, red's card draw always seems to have a drawback. In spite of the drawbacks, people continue to choose to draw cards. It is just that good and that important.
 
@@ -199,4 +192,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

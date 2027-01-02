@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-10-03 01:40:44+00'
   template: drupal
   sha256: b8cf8f4080379c98ee35f3b49806c0a155f721e85be21beaf2052336310f3ffe
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:lauraw@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lauraw@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![Grand Prix](https://i.ormos.uk/fa/c5/fac5df1002e7a3436400d30e7f0c6285cf38df85a32025b62a58a2d94bc84a79.gif)
 
@@ -82,7 +75,7 @@ render_recovery:
 **Contact for Non-Japanese Players**  
  Laura Waniuk, Events Manager Asia Pacific & Latin America  
  Tel: (425) 204-7284  
- Email: lauraw@wizards.com 
+ Email: <a href="mailto:" data-archived-email="lauraw@wizards.com">lauraw@wizards.com</a>
 
 **Head Judge**  
  Chris Zantides, Level IV Judge 

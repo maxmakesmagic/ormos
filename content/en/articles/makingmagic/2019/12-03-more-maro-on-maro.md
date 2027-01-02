@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:28:46+00'
   template: contentful
   sha256: cd09be3f36253021bc73544fa85c669dfc80439f7379813e7ef95ccecf6f0ff2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 In my role as Head Designer and product spokesperson, I do a lot of interviews. I found that I was often asked the same questions, so, fourteen years ago, I wrote a column where I decided to be my own interviewer ("[Twenty Questions](/en/articles/makingmagic/2005/10-10-twenty-questions)") and ask the questions I wanted to answer. Ten years ago, I did a second interview ("[Maro on Maro, Part 1](/en/articles/makingmagic/2009/11-09-maro-on-maro-part-i)" and "[Part 2](/en/articles/makingmagic/2009/11-23-maro-on-maro-part-ii)"). It's been ten years, so I figured it was time to sit myself down again and ask some hard-hitting questions. As you'll see, I plan on pulling no punches.
 
@@ -167,7 +160,7 @@ I really do approach all my content as its own thing and enjoy how each allows m
 
 # "No More Questions"
 
-That's all the time I have for today, but I'll be continuing this interview next week. As always, I'm eager to hear your thoughts on anything I said today. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
+That's all the time I have for today, but I'll be continuing this interview next week. As always, I'm eager to hear your thoughts on anything I said today. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
 
 Join me next week as I continue interviewing myself.
 

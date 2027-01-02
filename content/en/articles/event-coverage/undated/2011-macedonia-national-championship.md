@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:24:23+00'
   template: aspx
   sha256: 53ed2880b13bf7e181333bf273ef9930ba4f32134218b08a5a29b38005bdfb47
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:contact@goblingames.com.mk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contact@goblingames.com.mk
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 26 June 2011  
 **Location**: City Council Skopje  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Macedonia National Championship is open to all citi
 
 ### Contact information
 
-**Email**: contact@goblingames.com.mk  
+**Email**: <a href="mailto:" data-archived-email="contact@goblingames.com.mk">contact@goblingames.com.mk</a>\
 **Telephone**: +38971331133  
 **Website**: [www.goblingames.com.mk](http://www.goblingames.com.mk/)
 

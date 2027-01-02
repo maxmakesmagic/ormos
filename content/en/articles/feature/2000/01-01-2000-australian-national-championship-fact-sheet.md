@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-21 07:01:04+00'
   template: drupal
   sha256: fb49ffd979b4127b77c0eacd0e30d685d6df4535fd64a5ef166b8fa1f37d6002
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:zantides@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - zantides@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 **What is the date for the AU National Championships?**
 
@@ -243,8 +236,8 @@ All persons who have been invited to AU National Championships, and actually att
 
 **If I am interested in Judging what do I do?**
 
-If you would like to judge at the AU National Championships, please contact Chris Zantides, by email, at zantides@wizards.com or by phone on (02) 9592 3684.
+If you would like to judge at the AU National Championships, please contact Chris Zantides, by email, at <a href="mailto:" data-archived-email="zantides@wizards.com">zantides@wizards.com</a> or by phone on (02) 9592 3684.
 
 **If I have further questions, whom do I contact?**
 
-You can phone Chris Zantides on (02) 9592 3684 or email <zantides@wizards.com\>.
+You can phone Chris Zantides on (02) 9592 3684 or email <<a href="mailto:" data-archived-email="zantides@wizards.com">zantides@wizards.com</a>\>.

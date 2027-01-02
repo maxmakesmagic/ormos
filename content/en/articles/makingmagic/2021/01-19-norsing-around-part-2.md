@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:11:52+00'
   template: contentful
   sha256: 91df30cab9e87c99cc5ccbfae1a9393367466de20cd8d04893b9fa922577a4c1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/01-12-norsing-around-part-1), I began telling you the story of *Kaldheim*'s design. I've structured my story in a way that looks at each of the eight topics we wrote up during our first meeting, things that we thought players would expect from a Norse-inspired set. They are:
 
@@ -276,7 +269,7 @@ Well, a Norse set always wanted to have a cold theme. If snow was back on the ta
 
 # A Norse of a Different Color
 
-That, in just two articles, is the full story of *Kaldheim*'s design. I hope you all enjoy the set, and I'm eager to hear any feedback, whether it be about any of the mechanics, themes, individual cards, or just the set as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That, in just two articles, is the full story of *Kaldheim*'s design. I hope you all enjoy the set, and I'm eager to hear any feedback, whether it be about any of the mechanics, themes, individual cards, or just the set as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for some card-by-card design stories from *Kaldheim*.
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2024-05-18 01:57:37+00'
   template: contentful
   sha256: b0dc6698bc7e77cc8683c6701c6e445f6c655b509d8abea98872f54d54756e75
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 It's time to go back to one of *Magic* players' favorite planes: Innistrad.
 
@@ -261,14 +254,14 @@ Whether a returning mechanic like flashback or a new one like disturb, there's p
 
 I started at Wizards 10 years ago—right when Innistrad was the newest set. Here we are, 10 years later, with a whole new Innistrad set that really feels like a return to the original . . . and I'm thrilled to see a whole new generation of players, and longtime fans, coming to check it out. I hope you have a blast with it!
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 Whenever and however you play with the set, have a blast! And . . . be careful out there. You never know what you might find on this plane.
 
 Talk with you again soon,
 
 Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

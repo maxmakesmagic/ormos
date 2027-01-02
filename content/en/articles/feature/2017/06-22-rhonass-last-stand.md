@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:55:13+00'
   template: contentful
   sha256: ea8dd7ccd615865c04679f12749d46799809fd2cc3f622826d355b44b5ef9e2a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 It is now the Hour of Devastation.
 
@@ -187,7 +180,7 @@ I wouldn't go into a match planning to definitely play Rhonas's Last Stand on tu
 
 Hopefully now you find yourself a bit more well-armed to make that decision.
 
-Have any questions or thoughts on anything here today? Let me know! It's always great to hear from you. You can [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or send me an e-mail (in English, please) at BeyondBasicsMagic@Gmail.com
+Have any questions or thoughts on anything here today? Let me know! It's always great to hear from you. You can [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or send me an e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>
 
 I'll be back next week with something that truly says *Hour of Devastation*. In the meantime, enjoy the rest of previews . . . and plotting how you're going to use these cards to cause the downfall of your enemies, Nicol Bolas–style.
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-05 09:19:06+00'
   template: drupal
   sha256: fdd07f27d7e24a4e6eb3e237b6b36102bf73681009dc4852f6db2b9bc422e539
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gpchicago@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpchicago@pastimes.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpchi14/gp_chicago_wide.jpg)**Information**
 
@@ -285,7 +278,7 @@ Provide the group name "Pastimes" (Block Code — PFD) to reserve using this spe
 ### Contact Information
 
 Tournament Organizer: [Pastimes](http://www.pastimes.net/)  
- Email: gpchicago@pastimes.net  
+ Email: <a href="mailto:" data-archived-email="gpchicago@pastimes.net">gpchicago@pastimes.net</a>\
  Phone Number: 847-470-9636 
 
 **Tournament Location**  

@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 14dd3af8ba67d56b4f0b85ac05a93970d72ad3f5ae214e1df2fb652392bfe4eb
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## WHAT IS THE MAGIC ONLINE CHAMPIONSHIP SERIES?
@@ -159,7 +152,7 @@ MOCS Season Finals
 
 The winner of each Season Finals will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the *Magic Online* Championship and verify your personal information.
+If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the *Magic Online* Championship and verify your personal information.
 
 ## MAGIC ONLINE CHAMPIONSHIP SERIES PLAYER OF THE YEAR CHAMPIONSHIP
 

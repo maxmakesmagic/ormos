@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:01:48+00'
   template: contentful
   sha256: 624368f8e720b8cec5e15a6200997ae4731e4c9254e58d4a980d6360ad826b9e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 In August of 2014, I wrote an article called "[Metamorphosis](/en/articles/makingmagic/2014/08-25-metamorphosis)" where I first explained our transition to the two-block model (aka two blocks a year, each with a large and small set). In that article, I told you all that we were going to stop producing core sets. Many were curious about how we expected beginners to learn to play without a core set as a ramp into the game. I said that as soon as we had information about what the replacement was going to be, I would tell you all. Well, today is that day.
 
@@ -216,7 +209,7 @@ The first Bundle will come out in conjunction with *Kaladesh* this fall.
 
 # Make New Products but Keep the Old
 
-My goal today was to introduce you to Planeswalker Decks (and the new Bundle) and explain some of reasoning behind how we put them together. I am very interested to hear your thoughts on the new products as well as this article. You can write me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+My goal today was to introduce you to Planeswalker Decks (and the new Bundle) and explain some of reasoning behind how we put them together. I am very interested to hear your thoughts on the new products as well as this article. You can write me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when I explain how we mastered the Eternal.
 

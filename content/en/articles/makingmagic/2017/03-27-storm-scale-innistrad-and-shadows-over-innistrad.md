@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:54+00'
   template: contentful
   sha256: b47c2eb4d2bac8b863953f9b00da5cd7fb80ebb6b650f8bcdde44bf24483104a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - send me an email
-  occurrences: 1
+render_recovery: []
 ---
 Last year, I introduced you all to something called the Storm Scale. It's a tool I invented on my blog to explain how likely I felt a mechanical element is to return in a Standard-legal set. (And let me stress, the entire Storm Scale is my and solely my opinion on the topic.) My first article was all about the mechanics of [*Khans of Tarkir* block](/en/articles/makingmagic/2016/12-20-storm-scale-khans-of-tarkir-block). Four months later I did a second Storm Scale article about the mechanics of the [*Ravnica* and *Return to Ravnica* blocks](/en/articles/makingmagic/2016/05-02-storm-scale-ravnica-and-return-to-ravnica). Then six months later I did another Storm Scale article about the mechanics from the [*Zendikar* and *Battle for Zendikar* blocks](/en/articles/makingmagic/2016/11-22-storm-scale-zendikar-and-battle-for-zendikar).
 
@@ -631,7 +624,7 @@ Meld is controversial, but it's also splashy and generates conversation. I'm pre
 
 # Writers of the Storm
 
-That's all for today. I hope today's Storm Scale article proves to be as popular as the previous ones I've done. As always I'm interested in hearing what you think, so if you have any comments about today's article or your take on what you think should or shouldn't come back, send me an email or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all for today. I hope today's Storm Scale article proves to be as popular as the previous ones I've done. As always I'm interested in hearing what you think, so if you have any comments about today's article or your take on what you think should or shouldn't come back, <a href="mailto:" data-archived-email="making.magic@hotmail.com">send me an email</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 A quick thanks to Ben Hayes for his help with today's article.
 

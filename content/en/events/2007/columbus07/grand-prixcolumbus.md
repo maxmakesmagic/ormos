@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-07-06 01:55:19+00'
   template: aspx
   sha256: 9f6b06cb533583327411cf29540b1e0facda8290643e9db8f2fecad0775cba52
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 **The **Magic: The Gathering**® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring $30,000 in cash prizes, invitations to the Pro Tour™ for the top 16 finishers, and exclusive foil promo cards for participants.** 
 
@@ -118,7 +111,7 @@ To Advance Register, please call 1-877-913-8881.
 
 **Judges**  
  The Head Judge for Grand Prix–Columbus will be Adam Cetnerowski.  
- If you wish to volunteer as a judge at Grand Prix–Columbus, please contact PES at questions@professional-events.com. Please include a brief summary of your judging experience as well as your judge level. At this time, there are no more room or travel sponsorships available for GP Columbus. However, you can still volunteer at GP Columbus but you would need to provide your own hotel and transportation.
+ If you wish to volunteer as a judge at Grand Prix–Columbus, please contact PES at <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>. Please include a brief summary of your judging experience as well as your judge level. At this time, there are no more room or travel sponsorships available for GP Columbus. However, you can still volunteer at GP Columbus but you would need to provide your own hotel and transportation.
 
 **Notes**  
  

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:52:37+00'
   template: contentful
   sha256: 6744bdfcd86418dcbed97a96bca0b5687803df233174408075a0580d3019e5d4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Flying. One of *Magic*'s most integral mechanics. It's been in every single set. You could argue it's the best mechanic ever made—simple, flavorful, and a massive aid to gameplay.
 
@@ -171,7 +164,7 @@ That wraps up our look at flying! Hopefully now you're able to soar with the bes
 
 If you liked this in-depth look at a mechanic (or if you didn't!), I'd love to hear from you! There are plenty of other evergreen mechanics I could do similar articles for if you enjoyed this one; your feedback is crucial to guiding me further.
 
-Let me know by sending me a message on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or an email in English at BeyondBasicsMagic@gmail.com.
+Let me know by sending me a message on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or an email in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back again next week! Talk with you again then.
 

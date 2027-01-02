@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2024-05-18 01:29:45+00'
   template: contentful
   sha256: b8ec021230b846d14c388646012adbff94628d10a7fc09537d7025906bbf85f7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:creators@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - creators@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ## Downtime This Thursday
 
@@ -96,7 +89,7 @@ You can get a first sampling of *The Brothers' War* in action on Thursday, Novem
 
 Are you a streamer or creator interested in Early Access for *The Brothers' War*? We may have room for you to join in the fun! Here's how to get in touch with the right folks for your location to let them know you're available for Early Access:
 
-*   North America: If you've participated in Early Access events in the past, you'll automatically receive an invitation to the *The Brothers' War* Early Access event. If you haven't participated in an Early Access event yet but would like to, email creators@wizards.com with links to your content to apply. *(Please note, not all applicants will receive a response. Thank you for your patience and understanding.)*
+*   North America: If you've participated in Early Access events in the past, you'll automatically receive an invitation to the *The Brothers' War* Early Access event. If you haven't participated in an Early Access event yet but would like to, email <a href="mailto:" data-archived-email="creators@wizards.com">creators@wizards.com</a> with links to your content to apply. *(Please note, not all applicants will receive a response. Thank you for your patience and understanding.)*
 *   Europe:[@Wizards\_MagicEU](https://twitter.com/Wizards_MagicEU), [@Wizards\_MagicFR](https://twitter.com/wizards_magicfr), [@Wizards\_MagicES](https://twitter.com/wizards_magices), [@Wizards\_MagicIT](https://twitter.com/wizards_magicit), [@Wizards\_MagicGR](https://twitter.com/wizards_magicDE)
 *   Japan: [@MTGArenaJP](https://twitter.com/MTGArenaJP), [@mtgJP](https://twitter.com/mtgjp)
 *   APAC: [MTG Facebook APAC](https://www.facebook.com/MagicTheGathering.apac/?eid=ARCcUzt4CMgWIamxVPXQoEi3UD2GsSFyCtRf7DVvhPHwqruwFjrO8IP60E-nzG2piSYyWTFO45MeD-iu), [MTG Facebook Korea](https://www.facebook.com/MagicTheGathering.kr/?eid=ARC7vDQUXwMxjjMDVxFSA_5vCf6CnXD04mEArAYZMX8ouqgyNqvjcH5zumnf6gACDUinBrfRvSu6YDyR), [KR Game Lounge](https://game.naver.com/lounge/mtgko/home)

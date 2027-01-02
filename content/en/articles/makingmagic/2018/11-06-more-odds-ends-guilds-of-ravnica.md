@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:35:35+00'
   template: contentful
   sha256: a0c66cded1303913db747d1df4c5cd706f076f6420f92f21ce46e0cd34ba47f3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2018/10-29-odds-ends-guilds-of-ravnica), I started answering your questions about *Guilds of Ravnica*. This week, I continue because you all asked so many interesting things.
 
@@ -221,7 +214,7 @@ Hopefully, one of these two answers will bring some peace to the many who have a
 
 # Tweet Nothings
 
-That's all the time we have for today. I hope you enjoyed all my answers. As always, if you have any feedback about today's column, about anything I said or about *Guilds of Ravnica* itself, you can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. I hope you enjoyed all my answers. As always, if you have any feedback about today's column, about anything I said or about *Guilds of Ravnica* itself, you can <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I introduce a new scale (well, new to this column anyway).
 

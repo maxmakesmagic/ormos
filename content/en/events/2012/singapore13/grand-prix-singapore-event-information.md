@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-05-29 22:14:55+00'
   template: aspx
   sha256: 74c7ee1793d68b50aa82c1da29e495c2efb22df0a633b88b5db6638f593ab37d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:clifford@playeventsllp.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - clifford@playeventsllp.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/d8/e2/d8e2d3c0d854b4b2b51a11b77b004b884c7a263ee32c46e3669f1d9a6a56360c.jpg) 
 
@@ -217,7 +210,7 @@ Visit [singaporeexpo.com.sg](http://singaporeexpo.com.sg/visit-directions-access
 ### Contact Information
 
 **Tournament Organiser**: Play! Events  
-**Email**: clifford@playeventsllp.com  
+**Email**: <a href="mailto:" data-archived-email="clifford@playeventsllp.com">clifford@playeventsllp.com</a>\
 **Phone**: +65 9763 9833 
 
 **Venue Address**

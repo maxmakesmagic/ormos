@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-05-05 04:00:17+00'
   template: drupal
   sha256: 8b242560a1dc9260b51d8040af2e51460a40315713e18de7550e50331626e979
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MTGPlayerExperience@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - our email
-  - MTGPlayerExperience@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 Hello and welcome! My name's David Lyford-Smith, although most know me as simply DLS. I've been a *Magic* player for about fifteen years and a judge for about half that. It's my pleasure to be talking to you today about something that really excites me—a major new initiative that I'm leading on behalf of the *Magic* Judge Program that's all about empowering you to improve your experience with Organized Play. It's called the Player Experience Sphere, and in this article I'll be introducing ways for you to have a real effect on tournament judging and let us know what you want to see from the judge program. If you've got some opinions about tournaments, read on to find out how you can make them count.
 
@@ -104,7 +96,7 @@ We love data, and this project exists to get us some! We will be running surveys
 
 *   *Producing articles and blog posts*
 
-Articles like this one, and the ones that will appear on our blog, will be written by this project. This is also the team that will be directly available for you to voice your ideas and concerns to via our email inbox.
+Articles like this one, and the ones that will appear on our blog, will be written by this project. This is also the team that will be directly available for you to voice your ideas and concerns to via <a href="mailto:" data-archived-email="MTGPlayerExperience@gmail.com">our email</a> inbox.
 
 *   *Organizing judge/player social events*
 
@@ -128,7 +120,7 @@ We will always be open to your input, and if you want to join one of the project
 
 Below are some links that you can use to find out more about what we're doing and how to get involved. Even if you don't think you have something to say, take a moment to reflect on the last memorable experience you had at an Organized Play event. What made it great? What could have been improved? How could a judge you interacted with have acted differently and made a positive impact on your day? Put a few words down and reach out to us at one of the links below.
 
-MTGPlayerExperience@gmail.com—Use this address to contact us with your comments, suggestions, offers of assistance, or anything else you want to communicate to the judge program about judging in general.
+<a href="mailto:" data-archived-email="MTGPlayerExperience@gmail.com">MTGPlayerExperience@gmail.com</a>—Use this address to contact us with your comments, suggestions, offers of assistance, or anything else you want to communicate to the judge program about judging in general.
 
 [blogs.magicjudges.org/PlayerExperience](http://blogs.magicjudges.org/PlayerExperience/)—The blog for what the project's been up to, including a "Welcome" post with more detail for players.
 

@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-26 10:59:20+00'
   template: drupal
   sha256: 3f63c08968755912b36a681cfe75026ea00cdd975580b6f56459a473edaaa76f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:singlel@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
+render_recovery: []
 ---
 **Tournament Date**  
   
@@ -94,7 +80,7 @@ render_recovery:
   
 **IRISH NATIONALS** players can register from 8:30 A.M – 9:15 A.M. on Saturday, 12th August.  
   
- If you anticipate any difficulty registering during the official registration hours, please contact Lee Singleton on 07884 232 593 or Email
+ If you anticipate any difficulty registering during the official registration hours, please contact Lee Singleton on 07884 232 593 or <a href="mailto:" data-archived-email="singlel@hasbro.co.uk">Email</a>
 
 **Tournament Format and Schedule**
 
@@ -178,8 +164,8 @@ For a full list of qualified players please click [here](https://web.archive.org
  Player Coordinator  
  Tom Russell  
  Tel.: 08457 125 599  
-Email  
+<a href="mailto:" data-archived-email="wizards@hasbro.co.uk">Email</a>
 
 Magic Rules Questions  
  Tel: 08457 125 599  
-Email
+<a href="mailto:" data-archived-email="wizards@hasbro.co.uk">Email</a>

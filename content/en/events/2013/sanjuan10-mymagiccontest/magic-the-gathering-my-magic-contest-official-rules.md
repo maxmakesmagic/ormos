@@ -42,21 +42,14 @@ archive_source:
   captured_at: '2013-04-05 03:04:02+00'
   template: aspx
   sha256: d3e71cd588d7f2f6fa585c1644dcd9f9ccaeab97e79270cb978cfe979987df00
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mymagic@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mymagic@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Official Rules  
 My Magic Contest
 
 **1\. Eligibility:** No purchase necessary. Must be 18 years of age to enter. Open to legal U.S. residents only. VOID WHERE PROHIBITED. By participating in this contest, contestants; (1) accept these rules and all restrictions contained herein (the "Official Rules"), and (2) acknowledge and agree that they solely authored the entry, and that the entry does not infringe any third party rights (including without limitation, copyright, trademark, trade dress rights, or rights of privacy or publicity). First Prize Winner's guest must also meet the eligibility requirements to participate in the contest prize awarded. The winners and the First Prize Winner's guest are required to sign an affidavit of eligibility/release of liability/prize acceptance ("Affidavit"), and such other documentation as may be reasonably required by the contest sponsor, Wizards of the Coast LLC ("Wizards"), within five (5) days of receipt of notification or forfeit the prize. Noncompliance with this requirement or failure to comply with any terms of the Official Rules will result in a winner's disqualification. Participants agree to Wizards' use of their names, and/or likenesses, and/or entries without restriction, for purposes of advertising, trade, or promotion without further notification or compensation. Employees of Wizards, its affiliates, and immediate family members of such employees are not eligible to participate in the contest.
 
-**2\. Entry:** Limited to one (1) entry per eligible person. To enter, send us by e-mail (a) a signed copy of the Participant's Release, available [here](https://media.ormos.uk/f7/5f/f75f6a8957ebce41446560422fbf08913a8d51b7db6f0ab0a58db0c7f73ed1af.pdf), and (b) your true story about how *Magic: The Gathering* is part of your life to mymagic@wizards.com. Your e-mail must also include your name, address, and phone number.
+**2\. Entry:** Limited to one (1) entry per eligible person. To enter, send us by e-mail (a) a signed copy of the Participant's Release, available [here](https://media.ormos.uk/f7/5f/f75f6a8957ebce41446560422fbf08913a8d51b7db6f0ab0a58db0c7f73ed1af.pdf), and (b) your true story about how *Magic: The Gathering* is part of your life to <a href="mailto:" data-archived-email="mymagic@wizards.com">mymagic@wizards.com</a>. Your e-mail must also include your name, address, and phone number.
 
 You may also enter by mailing physical copies of your story and signed Participant's Release, along with your name, address, and phone number, to Wizards of the Coast LLC, ATTN: My Magic Contest, P.O. Box 707, Renton, WA 98057*.* All entries become the exclusive property of Wizards and will not be acknowledged or returned.
 

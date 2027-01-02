@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Themes and mechanics are a mixed bag in Commander. On one hand, following a theme or mechanic through to its natural conclusion expedites an already complex deck-building process. Finding 60, 70, or more unique cards for a Commander deck can be tough, so looking down the lines of cards with [Elf as a subtype](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&subtype=+[%22Elf%22]) or ["token"](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&text=+[%22token%22]) in its text box narrows the field considerably.
 
@@ -259,7 +252,7 @@ We all have a friends like this, unless you're like me and you *are* that friend
 
 We've come to prey on the expectation. In a change from asking about your own deck, this one asks you to reach out to *that* friend of yours: **Which Commander deck does your friend play too predictably, and what have you done to prey on it?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain how your friend's deck works and what you do to attack it
 *   **Sample decklist is requested** (does not count against word limit; **please** get the decklist from a friend)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type, and be sure to include your commander. (Submissions with decklists that don't follow the deck formatting rule will be ignored.)

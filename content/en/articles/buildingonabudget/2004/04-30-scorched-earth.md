@@ -205,13 +205,6 @@ render_recovery:
   labels:
   - Chrome Mox
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -251,5 +244,5 @@ Blinkmoth Nexus is a great add – although it hurts your Oxidda Golems a bit, t
 This deck is very good for those of you who are beginners at **Magic**. It is fairly easy to play and is a great way to learn more about **Magic** theory. One of the most difficult concepts to grasp is that of ‘tempo'. This deck is a great tool to learn all about tempo and why it is powerful.
 
 -Nate Heiss  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
  NateHeiss on ***Magic** Online*

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-19 17:32:47+00'
   template: drupal
   sha256: bb026cd2c518a3e6d9190ec9c98b43def5670e71831888c25f4b1366610278d4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - via email
-  occurrences: 1
+render_recovery: []
 ---
 Greetings, *Magic Online* players, and happy *Magic Online* Takeover Week!
 
@@ -109,7 +102,7 @@ In addition to the awesomeness of Leagues, we're working on some more under-the-
 
 As for the rest of 2016, we're not ready to announce additional plans—but we have some cool content updates in the works and are exploring more ways to improve the general experience and make playing *Magic Online* awesome. As [Worth mentioned yesterday](/en/articles/magiconline/2015/11-09-magic-online-in-2015a-look-back), he'll have more info on our 2016 plans in an upcoming article.
 
-It's been a busy year, and I can't wait until Sealed Deck Leagues are available for all. As always, feel free to let us know what you think via email, on Twitter (using either [@ckiritz](http://www.twitter.com/ckiritz) or [@Magic\_Online](http://www.twitter.com/MagicOnline)), or on the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). Also, if you haven't taken our [Satisfaction Survey](http://www.surveygizmo.com/s3/2410924/18a8ae107cad) yet, please do. This is another outlet for you to tell us how we've done this year. Make your voice heard.
+It's been a busy year, and I can't wait until Sealed Deck Leagues are available for all. As always, feel free to let us know what you think <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">via email</a>, on Twitter (using either [@ckiritz](http://www.twitter.com/ckiritz) or [@Magic\_Online](http://www.twitter.com/MagicOnline)), or on the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). Also, if you haven't taken our [Satisfaction Survey](http://www.surveygizmo.com/s3/2410924/18a8ae107cad) yet, please do. This is another outlet for you to tell us how we've done this year. Make your voice heard.
 
 Thanks for being awesome, passionate fans and remember to have fun!
 

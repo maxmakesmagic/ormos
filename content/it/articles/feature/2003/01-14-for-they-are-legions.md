@@ -162,13 +162,6 @@ render_recovery:
   labels:
   - Jeska
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -210,4 +203,4 @@ Che cosa c’è di altro in preparazione per Otaria? Che cosa succederà nello s
 
 * * *
 
-*Send questions and comments to editor@wizards.com.*
+*Send questions and comments to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

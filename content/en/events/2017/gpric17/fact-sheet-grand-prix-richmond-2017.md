@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 3146a958a0916197c5717264602be747fadf7415f6b950bbcb4556583811f83c
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:president@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - president@starcitygames.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/B5FYY3Fo91v)
 
 **Tournament Organizer:** [StarCityGames](http://www.starcitygames.com/)  
-**Email:** president@starcitygames.com  
+**Email:** <a href="mailto:" data-archived-email="president@starcitygames.com">president@starcitygames.com</a>
   
 **Main Event Registration Fee:** $85  
 **Maximum Main Event Capacity:** 3,500 Players  

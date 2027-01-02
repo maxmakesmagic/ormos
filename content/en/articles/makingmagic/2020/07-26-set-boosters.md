@@ -98,14 +98,7 @@ archive_source:
   captured_at: '2024-05-18 02:18:41+00'
   template: contentful
   sha256: 4299fe0949a27f8532895a7bdca99be46a5f953fe62a05f1cb3def853e7af507
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Today, I'm going to talk about something we're premiering in *Zendikar Rising*—a brand-new type of booster. If the title didn't already give it away, it's called a Set Booster, and in today's column, I'm going to talk all about it.
 
@@ -257,7 +250,7 @@ We showed off the Set Booster image, so we might as well include the rest of the
 
 # All Set
 
-That's all the time we have for today. I hope you're excited about Set Boosters and will check them out when *Zendikar Rising* releases in September. If you have thoughts on the *Set Booster*, I would love to hear them. You can email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) and let me know what you think.
+That's all the time we have for today. I hope you're excited about Set Boosters and will check them out when *Zendikar Rising* releases in September. If you have thoughts on the *Set Booster*, I would love to hear them. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) and let me know what you think.
 
 Join me next week for *Double Masters* previews.
 

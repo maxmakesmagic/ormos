@@ -78,13 +78,6 @@ render_recovery:
   labels:
   - Barkhide Mauler
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\ttechsupport@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - techsupport@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Branchsnap_Lorian')
@@ -166,7 +159,7 @@ Chances of a live tournament ever getting cancelled due to a faulty phone line, 
 
 If your ISP is plagued with terrible lag or has a habit of disconnecting you for no apparent reason, it would be a good time to stick to casual games. The ***Magic** Online* servers have proven themselves to be as reliable as any, but depending upon circumstances such as massive tournaments or large invitational events, there could be issues. Large events are announced well prior to their dates, however, so it's easy enough to avoid Sanctioned matches during these times.
 
-One last note: if you are disconnected from a Sanctioned tourney and you think it had something to do with an issue on Wizards of the Coast's end, email techsupport@wizards.com with all of the pertinent information, including game numbers, draft numbers, date, and time.
+One last note: if you are disconnected from a Sanctioned tourney and you think it had something to do with an issue on Wizards of the Coast's end, email <a href="mailto:" data-archived-email="techsupport@wizards.com">techsupport@wizards.com</a> with all of the pertinent information, including game numbers, draft numbers, date, and time.
 
 ### Timing And The Stack
 

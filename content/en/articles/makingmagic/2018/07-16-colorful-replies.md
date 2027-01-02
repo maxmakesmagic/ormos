@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:37:49+00'
   template: contentful
   sha256: c9cf6c5101ec4939bd3d8872adeeb410cd0ca0de8d3f9624d87ad3671f57ea21
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email me
-  occurrences: 1
+render_recovery: []
 ---
 I've done a lot of mailbag columns, but this week, I'm doing things a little differently. Instead of asking questions for me to answer, I instead asked for questions for the five *Magic* colors to answer. Here's the tweet I posted.
 
@@ -361,7 +354,7 @@ I reject the premise. I save all five people.
 
 # Color Me Impressed
 
-That's all the time we have today for questions. I'm curious what you thought of today's mailbag experiment. Is this something you'd like me to do again, or was once enough (or too much)? Email me or talk to me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
+That's all the time we have today for questions. I'm curious what you thought of today's mailbag experiment. Is this something you'd like me to do again, or was once enough (or too much)? <a href="mailto:" data-archived-email="making.magic@hotmail.com">Email me</a> or talk to me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
 
 Join me next week when *Commander (2018 Edition)* previews begin.
 

@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2014-02-17 19:33:07+00'
   template: aspx
   sha256: 5d64a29a1146c8b9d1758d8ddcef058d47837b178beb9ee226fd85b5b9bbdad4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:alfonsojudge@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alfonsojudge@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wouter@dazzle-events.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wouter@dazzle-events.be
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/89/87/89878a96887f0f7a52e13883f0a38e334e9a3b6ba4b9db97cc53c579cc51a3ad.jpg) 
 
@@ -140,7 +119,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judges for this tournament are Kevin Desprez and Riccardo Tessitori. If you want to become a judge or judge in this tournament, please contact Regional Judge Coordinator Alfonso Bueno at alfonsojudge@gmail.com.
+ The Head Judges for this tournament are Kevin Desprez and Riccardo Tessitori. If you want to become a judge or judge in this tournament, please contact Regional Judge Coordinator Alfonso Bueno at <a href="mailto:" data-archived-email="alfonsojudge@gmail.com">alfonsojudge@gmail.com</a>.
 
 **Notes**  
  
@@ -260,7 +239,7 @@ Please note that failure to obey these rules may result in all involved parties 
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Wouter Maenhaut (Dazzle Events)  
- Email: wizards@hasbro.be | wouter@dazzle-events.be  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a> | <a href="mailto:" data-archived-email="wouter@dazzle-events.be">wouter@dazzle-events.be</a>\
  Phone: +32 473289469
 
 **Venue Address** 
@@ -269,4 +248,4 @@ Recinto Ferial Casa de Campo Pabellon de la Pipa
  Avenida Principal N°6  
  28011 Madrid, Spain 
 
-**Top 64 payout information**: wouter@dazzle-events.be
+**Top 64 payout information**: <a href="mailto:" data-archived-email="wouter@dazzle-events.be">wouter@dazzle-events.be</a>

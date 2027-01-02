@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 *Here in the United States, Thursday, November 27, is Thanksgiving, a national holiday. As such, DailyMTG is replaying some recent articles while we spend some time with friends and family. We’ll return Monday with our normal schedule.*
 
@@ -338,7 +331,7 @@ What does "a lot different cards" look like? I recently went back to my roots as
 
 What went into the deck, what the hard decisions were, and where the deck can go from here is an exercise for next week. For now, I have a question that comes with just five answers: **Which of the new *Magic: The Gathering—Commander* (2014 Edition) decks do you like the most, and why?** 
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain which deck and why
 *   Name and email required (non-personal information to be used in column)
 

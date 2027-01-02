@@ -58,28 +58,14 @@ archive_source:
   captured_at: '2022-07-02 13:28:27+00'
   template: drupal
   sha256: f5d6ec51b75a869c55c074bef2e05e7df73fc92cb1afe6e735053a0e5be51f54
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Kastberg@Vip.Cybercity.dk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Kastberg@Vip.Cybercity.dk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Kastberg@vip.cybercity.dk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Kastberg@vip.cybercity.dk
-  occurrences: 1
+render_recovery: []
 ---
 ### A Magic Rules Test
 
 *Michael Kastberg*
 
 By Michael Kastberg, Certified Lv. II judge, Denmark.  
-Kastberg@Vip.Cybercity.dk  
+<a href="mailto:" data-archived-email="Kastberg@Vip.Cybercity.dk">Kastberg@Vip.Cybercity.dk</a>\
  Delphi Test Project Manager
 
 Copyright (c) 1999 Michael Kastberg. All rights reserved. This test is freely distributable, but is for home use only. Any public showing of this test, requires the express written consent of the author. This test may not be sold nor included in any compilation (book, magazine, disk, CD-ROM, or otherwise) which is for sale, without the express written consent of the author. It may also not be a part of any official test, without the express written consent of the author.
@@ -723,4 +709,4 @@ The End...
 Take care,  
  Michael Kastberg  
  Law Student, University of Copenhagen  
-Kastberg@vip.cybercity.dk
+<a href="mailto:" data-archived-email="Kastberg@vip.cybercity.dk">Kastberg@vip.cybercity.dk</a>

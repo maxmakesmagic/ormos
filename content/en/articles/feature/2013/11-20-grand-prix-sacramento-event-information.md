@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-07 13:38:58+00'
   template: drupal
   sha256: be0b42943a06f620f9de53bb0427e210e7a13f03f02cebc520a3a3e508fff8ec
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/bf/59/bf599688413ab967b762d1c5546ae8ee9c21d5bf084892fd962d8a142868d909.jpg)**Information**
 
@@ -260,7 +253,7 @@ A star-studded roster of five famous **Magic** artists will be at Grand Prix Sac
 ### Contact Information
 
 Tournament Organizer: [ChannelFireball](http://www.channelfireball.com/) (Jon Saso)  
- Email: events@channelfireball.com  
+ Email: <a href="mailto:" data-archived-email="events@channelfireball.com">events@channelfireball.com</a>\
  Phone Number: 408-727-7827 
 
 **Venue Information**

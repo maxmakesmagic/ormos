@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-20 01:23:46+00'
   template: drupal
   sha256: 3af3e1708d100cdfbd5a00e4468f5a2871f024de47246ab06be8eb1f6bf2a3f9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:suzuken.mail@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - suzuken.mail@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/0e/f6/0ef6239bb55c7965573e7fa3f7b0a62c08a84384408e1b71e6cd059dcc7b11ce.jpg)**Information**
 
@@ -148,7 +134,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 
 **Judges**
 
-The head judge for Grand Prix Kobe will be James Mackay (Level 4, Australia). If you are interested in volunteering for Grand Prix Kobe as a judge, please contact Kenji Suzuki (suzuken.mail@gmail.com). 
+The head judge for Grand Prix Kobe will be James Mackay (Level 4, Australia). If you are interested in volunteering for Grand Prix Kobe as a judge, please contact Kenji Suzuki (<a href="mailto:" data-archived-email="suzuken.mail@gmail.com">suzuken.mail@gmail.com</a>).
 
 **Notes**  
 
@@ -267,7 +253,7 @@ The Portopia Hotel is conveniently located a short walk from the Kobe Internatio
 ### Contact Information
 
 Tournament Organizer: Ron Foster, Japan Premier Event Manager  
- Email: ron.foster@wizards.com
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **Venue Address**
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:56:27+00'
   template: contentful
   sha256: 4452471430739f1ffbb8879178ca88e2275a7d9b37bc9c7062e0d598ac35861e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2016/10-10-odds-and-ends-kaladesh-part-1) I started my "Odds & Ends" column for *Kaladesh*, where I began answering questions you all had about the set. I had so many questions that I decided to make it a three-parter. Today is part two.
 
@@ -221,7 +214,7 @@ The larger issue here is that we are constantly juggling lots of requests from l
 
 # Two down, One to Go
 
-Once again, I've run out of time. You guys have been providing so many great questions that it's taking me a number of columns to answer them all. As always, I am eager to hear your feedback on this column, on my answers to today's questions and to *Kaladesh* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+Once again, I've run out of time. You guys have been providing so many great questions that it's taking me a number of columns to answer them all. As always, I am eager to hear your feedback on this column, on my answers to today's questions and to *Kaladesh* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week for *Commander (2016 Edition)* previews. The third and final "Odds & Ends: *Kaladesh*" installment will follow the week after.
 

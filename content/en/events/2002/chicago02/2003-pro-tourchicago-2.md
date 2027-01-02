@@ -49,18 +49,11 @@ archive_source:
   captured_at: '2002-11-06 07:38:28+00'
   template: classic_asp
   sha256: 8ea9b167f8bb4190045b7bebef10c4968dcd67377e562969d801921928247cfb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - heckt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
-Please note that "Threshold" invites are contingent upon play at intervening Pro Tours, but do prevent these individuals from playing in Qualifiers. The top-50 previously uninvited ratings-based invitations for Pro Tour Chicago will be taken from the December 4th publication of the Limited Ratings. The Houston Pro Standing is used for Pro Standing Invitations. Questions? Contact your Organizer or Andy Heckt at heckt@wizards.com
+Please note that "Threshold" invites are contingent upon play at intervening Pro Tours, but do prevent these individuals from playing in Qualifiers. The top-50 previously uninvited ratings-based invitations for Pro Tour Chicago will be taken from the December 4th publication of the Limited Ratings. The Houston Pro Standing is used for Pro Standing Invitations. Questions? Contact your Organizer or Andy Heckt at <a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>
 
 **Problem Events**  
 

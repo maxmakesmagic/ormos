@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2014-05-24 15:49:10+00'
   template: aspx
   sha256: 10fdd126de624fdc4484b2a68e2c1eba431a94195f272a8959d1b524358b3afd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:steve@legionevents.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: August 5-7, 2011  
 **Event Location**: [GEN CON](http://www.gencon.com/2011/indy/default.aspx) - Indianapolis Convention Center  
@@ -148,5 +141,5 @@ All prizes are in USD
 ### Contact information
 
 **Telephone**: (608) 616-0841  
-**Email**: steve@legionevents.com  
+**Email**: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
 **Website**: [http://www.legionevents.com](http://www.legionevents.com/)

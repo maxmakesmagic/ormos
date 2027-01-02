@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-04-12 21:23:26+00'
   template: drupal
   sha256: 8571676015c4f2720e1afe91f0f878b9cad73c3112a96c0856fe3097d6a2ca80
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *Modern Masters 2015 Edition* is releasing soon! Playing in those drafts will enable you to collect some important Modern Constructed cards, so if you aren’t already playing Modern, it’s a great time to jump in the format. And if you’re already a Modern fan, it’s time for you to celebrate your favorite format.
 
@@ -97,7 +90,7 @@ The [Lightning Helix](https://web.archive.org/web/20150511000000/http://gatherer
 
 Have fun with *Modern Masters 2015 Edition* and the Modern Festival, and good luck qualifying for both the July 4th and July 5th Modern events!
 
-As always, if you have feedback related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](https://twitter.com/MagicOnline) or [@mtg\_lee](https://twitter.com/mtg_lee) on Twitter, or to magiconlinefeedback@wizards.com.
+As always, if you have feedback related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](https://twitter.com/MagicOnline) or [@mtg\_lee](https://twitter.com/mtg_lee) on Twitter, or to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Lee Sharpe  
  Digital Product Manager, *Magic Online* Events

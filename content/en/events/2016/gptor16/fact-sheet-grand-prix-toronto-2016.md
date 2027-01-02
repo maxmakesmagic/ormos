@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 8899d0708528303245bba3cfab9ea0b5018e6583ccd0a85647c472379ded1d2b
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gptoronto2016@facetofacegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gptoronto2016@facetofacegames.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -177,4 +170,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Face to Face Games](http://www.facetofacegames.com/)  
-**Email:** gptoronto2016@facetofacegames.com
+**Email:** <a href="mailto:" data-archived-email="gptoronto2016@facetofacegames.com">gptoronto2016@facetofacegames.com</a>

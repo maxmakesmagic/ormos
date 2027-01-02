@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:40:05+00'
   template: contentful
   sha256: e4606020c6fc817cee7ac43531aade459fd5d7eae3e00f59c2067e374bbf61bc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 For the last two weeks, I've been telling you card-by-card design stories from *Dominaria*. I had so many to tell, I ended up using three columns to tell them all. This is the third and final column.
 
@@ -217,7 +210,7 @@ Dominaria, the plane, means many things to many players. It was our goal when ma
 
 # Three Down, None to Go
 
-Whew! After three short weeks, I've told all my *Dominaria* stories (well, many of my *Dominaria* stories). As always, I'm eager to hear your feedback on today's column and *Dominaria* the set. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Whew! After three short weeks, I've told all my *Dominaria* stories (well, many of my *Dominaria* stories). As always, I'm eager to hear your feedback on today's column and *Dominaria* the set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I talk all about the evolution of Sagas from creation to print.
 

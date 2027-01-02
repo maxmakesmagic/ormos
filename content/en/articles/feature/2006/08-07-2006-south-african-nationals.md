@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-18 11:49:17+00'
   template: drupal
   sha256: ad398ef10601fe99fc3242c2c4876f284d2628d3a52fc5570462417a71081b2d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:savvas@imaginet.co.za
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - savvas@imaginet.co.za
-  occurrences: 2
+render_recovery: []
 ---
 **Tournament Location**
 
@@ -105,7 +98,7 @@ Friday August 18 10h00 am -17h00 pm
 
 Saturday August 19 8:00 am - 8:30 am
 
-If you anticipate any difficulty registering during the official registration hours, please contact Savvas Themistocleous at 0827881933 or savvas@imaginet.co.za
+If you anticipate any difficulty registering during the official registration hours, please contact Savvas Themistocleous at 0827881933 or <a href="mailto:" data-archived-email="savvas@imaginet.co.za">savvas@imaginet.co.za</a>
 
 Hall Hours
 
@@ -221,4 +214,4 @@ Savvas Themistocleous
 Games Emporium  
 DCI South Africa  
 0827881933  
-Email: savvas@imaginet.co.za
+Email: <a href="mailto:" data-archived-email="savvas@imaginet.co.za">savvas@imaginet.co.za</a>

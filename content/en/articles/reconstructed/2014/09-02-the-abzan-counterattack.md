@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 Welcome to Tarkir! You can call me Captain Abzan.
 
@@ -282,7 +275,7 @@ So, for this week's challenge, send me your most exciting new Standard decks!
 **Restrictions:** None!  
 **Deadline:** September 9, at 6 p.m. Pacific Time
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com.
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 
@@ -293,7 +286,7 @@ Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath sh
 
 ...and so on. Please don't use anything but a space to separate the card numbers and names—don't write "4x [Lightning Bolt](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)," for example. Well-formatted decklists have a much better chance of being read and making it into the column. Poorly formatted decklists are more likely to be ignored. (If I can't read your decklist, I certainly can't talk about it!)
 
-Also, take note that, for this week, please send your decks to reconstructeddecks@gmail.com. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+Also, take note that, for this week, please send your decks to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 I can't wait to see what you all send in! Note that I extended the deadline to next Tuesday so you have as much time to see new preview cards as I can give you. If nothing from *Khans of Tarkir* strikes your fancy yet, give it a few days and see what new shining gems fall from the skies!
 

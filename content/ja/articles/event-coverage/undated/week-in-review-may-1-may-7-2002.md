@@ -39,21 +39,7 @@ archive_source:
   captured_at: '2005-01-06 04:02:51+00'
   template: classic_asp
   sha256: a0981585ec6959c1e39ec20fb3092dce9541bf0d94178e391736c8c3a8303542
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmiyaken@iname.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - miyaken@iname.com
-  occurrences: 1
+render_recovery: []
 ---
 ### プロツアーニース
 
@@ -152,7 +138,7 @@ Miracle Grow を使った Witt は、このトーナメントで過去最高の�
 
 [Top 8 Decks （スペイン語）](https://web.archive.org/web/20050106040251/http://wizards.com/leaving.asp?url=http://www.metropolisusera.com/nacional2002mazos.htm&origin=sideboard_jpfeature_20020611b)
 
-National 記事のありかについて、ashv80@hotmail.com 宛にお知らせください。 
+National 記事のありかについて、<a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> 宛にお知らせください。
 
 ### マジック小噺 ― Magic Trivia
 
@@ -206,6 +192,6 @@ Alexander Witt はマスターズの準決勝で Kai Budde と戦っていた。
 
 《顔なしの解体者/Faceless Butcher(TO)》は素晴らしいカードだが、プロツアーニース初日の Ken Ho に対してプレイされた《顔なしの解体者》は、そんなに素晴らしいカードには見えなかった。 Ho は《影の形態/Shade's Form(TO)》をエンチャントした《気力あふれる放浪者/Resilient Wanderer(OD)》と、さらに別のクリーチャーをコントロールしていた。 《解体者》が場に出て対象を選ぶ前に、Ho は《放浪者》の能力を起動した。 彼は《狂気の力/Strength of Lunacy(TO)》を捨て、マッドネス宣言されたそれは《放浪者》にエンチャントされ、プロテクション（黒）が与えられた。 さて、《解体者》が場に出たとき、《影の形態》と《狂気の力》がエンチャントされた《放浪者》が場にいるのだが、Ho の対戦相手はもう一方を対象にするしかなかった。 そう、《気力あふれる放浪者》はプロテクション（黒）だったのだから。 
 
-おもしろいニュースや批評、今週のコトバ、今週の珍プレイ好プレイ、マジック小噺に出合ったら ashv80@hotmail.com へメールで連絡を。 
+おもしろいニュースや批評、今週のコトバ、今週の珍プレイ好プレイ、マジック小噺に出合ったら <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> へメールで連絡を。
 
-（邦訳へのツッコミや、日本語での投稿は miyaken@iname.com にて承ります）
+（邦訳へのツッコミや、日本語での投稿は <a href="mailto:" data-archived-email="miyaken@iname.com">miyaken@iname.com</a> にて承ります）

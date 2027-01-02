@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:50:34+00'
   template: contentful
   sha256: 674706768b506ca6067649ec92c32a1c83d312369f902eee2a1c1ff2c581d4b0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 It's *Modern Masters 2017 Edition* preview week, which means I get to show you a preview card. It's the first day, and I have a little pull behind the scenes, so I have a pretty cool preview for you. Everyone ready?
 
@@ -442,7 +435,7 @@ This is a different take on the fast lands. In this version, the land enters the
 
 # The Dual Is Over
 
-And that, my faithful readers, is every dual land we've ever printed . . . so far. I hope you enjoyed this jaunt through history and look forward to the enemy fetches returning in *Modern Masters 2017 Edition*. As always, I'm interested to hear your feedback on today's column. Do you all like history columns, and would you like to see more or would you rather see fewer? You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)) to let me know your thoughts.
+And that, my faithful readers, is every dual land we've ever printed . . . so far. I hope you enjoyed this jaunt through history and look forward to the enemy fetches returning in *Modern Masters 2017 Edition*. As always, I'm interested to hear your feedback on today's column. Do you all like history columns, and would you like to see more or would you rather see fewer? You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)) to let me know your thoughts.
 
 Join me next week as I share some card-by-card stories from long ago (and some maybe not so long ago).
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2017-08-17 18:15:12+00'
   template: drupal
   sha256: c6c792ab519c1eb60b9f09bf4f718cf19b17488628e93728e392395f28f122bc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:supplies@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - supplies@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Readers of this web site may have noticed by now that, well, *Torment* kinda likes black. It's a great set for the re-release of [Sengir Vampire](https://web.archive.org/web/20020115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire), and for a host of cards that run the gamut of black's strengths. We don't have any nonsense about favoring discard over recursion (*Mercadian Masques* block), or favoring recursion over discard (*Rath Cycle* or *Urza's* block), or doing none of it particularly well unless you use another color (Invasion block). Here in *Odyssey* block, and particularly *Torment*, we have recursion as good as [Chainer, Dementia Master](https://web.archive.org/web/20020115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master), discard as good as a couple of cards I can't tell you about…and [Pestilence](https://web.archive.org/web/20020115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence)-style damage, more devastating than ever, in [Last Laugh](https://web.archive.org/web/20020115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Laugh).
 
@@ -129,4 +122,4 @@ The only card that may still require an explanation is [Karmic Justice](https://
 
 And hey, check it out: if you add green to this deck, maybe you can actually use [Reclamation](https://web.archive.org/web/20020115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation)'s drawback in your own favor! (Plus, then you can run [Overgrown Estate](https://web.archive.org/web/20020115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Estate). I don't care if "Laughing Estate" never becomes a tier one Type II deck; it will still make your friends groan.) The possibilities are endless, and so are the laughs. Well, *your* laughs, anyway.
 
-Comments and suggestions on caring for domesticated Quagmire Lampreys are most welcome at lampreyfoodpellets'n'supplies@wizards.com. Um, perhaps not. Instead, send 'em to seriousfun@wizards.com.
+Comments and suggestions on caring for domesticated Quagmire Lampreys are most welcome at lampreyfoodpellets'n'<a href="mailto:" data-archived-email="supplies@wizards.com">supplies@wizards.com</a>. Um, perhaps not. Instead, send 'em to seriousfun@wizards.com.

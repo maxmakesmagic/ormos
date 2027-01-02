@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-06-30 06:42:29+00'
   template: aspx
   sha256: 7437231a62c28daf6f5c2af1e059662f747fbe3f17827488441485b1fb176f79
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:DCIeurope@hasbro.be"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
    
 
@@ -223,4 +216,4 @@ WotC has negotiated the highly reduced rate of 119€ per room + 1.10€ taxes p
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

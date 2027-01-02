@@ -50,21 +50,7 @@ archive_source:
   captured_at: '2013-07-02 09:54:11+00'
   template: aspx
   sha256: 663f1a23712c3224c156335105ff5c9a1687ff053e1b03ac9ee0d231cce8247d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:steve@legionevents.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:judge@legionevents.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering**® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro TourTM events.
 
@@ -131,7 +117,7 @@ Madison Marriott West
 $25 per player/$75 per team for advance registration  
  $30 per player/$90 per team on site
 
-For advance registration, contact steve@legionevents.com.  
+For advance registration, contact <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>.\
  Advance registration hours are as follows:  
  Online only! [http://www.legionevents.com/GPMsn.htm](https://web.archive.org/web/20130702095411/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.legionevents.com/GPMsn.htm&origin=)
 
@@ -144,7 +130,7 @@ The main tournament at Grand Prix–Madison is open to 3-person teams consisting
 *In the event that a team, which wins an invitation to a Pro Tour stop at a Grand Prix, has already qualified for an invitation, the invitation shall be extended to the next-best finishing team in that Grand Prix. Previous qualification May be through a Qualifier tournament, through performance at professional tournaments, **or** by being an invited DCITM team (valid upon the date of the official rank announcement for the appropriate professional tournament).* 
 
 *   **Judges**
-     The Head Judge for Grand Prix–Madison is level 3 judge Jason Ness. If you wish to volunteer as a judge at Grand Prix–Madison, please contact Chris Richter: judge@legionevents.com
+     The Head Judge for Grand Prix–Madison is level 3 judge Jason Ness. If you wish to volunteer as a judge at Grand Prix–Madison, please contact Chris Richter: <a href="mailto:" data-archived-email="judge@legionevents.com">judge@legionevents.com</a>
 *   **Tournament Divisions and Prizes**
      Grand Prix–Madison will feature the standard “main-tournament” prize schedule as well as a special “Amateur" prize schedule. The Amateur prizes will be paid to the highest-finishing amateur Teams *regardless of their standing in the Grand Prix*. All prizes are in U.S. Dollars.
 

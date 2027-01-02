@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:30+00'
   template: contentful
   sha256: ce2d5abc5b2b23438f08047207ba4ed7692052eb202ef58e7e6bf8090fbf4101
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2016/07-11-eldritch-perfect-part-1) I started with my card-by-card stories of *Eldritch Moon*. I had too many stories to tell for a single column, so I'm continuing my storytelling today. That said, let's get to it.
 
@@ -207,7 +200,7 @@ So when I say, "I'm happy *Eldritch Moon* is finally public," I really, really m
 
 # The *Moon* Drifts from Sight
 
-And those are all the stories I have to tell. (Well, for today at least.) As always, I'm eager to hear feedback on today's column and *Eldritch Moon*. Were there any cards you wanted to hear about that you didn't? How's the set playing? What are you enjoying and what would you like to see done differently in the future? Let me know through an email or on any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And those are all the stories I have to tell. (Well, for today at least.) As always, I'm eager to hear feedback on today's column and *Eldritch Moon*. Were there any cards you wanted to hear about that you didn't? How's the set playing? What are you enjoying and what would you like to see done differently in the future? Let me know through <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or on any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when I answer your questions all about *Eldritch Moon*.
 

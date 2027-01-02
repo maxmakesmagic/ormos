@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-14 23:53:02+00'
   template: drupal
   sha256: e779ca062827cea62a50ed4756a0ef1584666a5d70a8f374560f4963e9797c42
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 As part of Wizards of the Coast's dedication to creating safe and accommodating places to play *Magic*, *Magic Online* takes violations of the Wizards Code of Conduct seriously. We know the actions of a few individuals can disrupt that environment, and as an online game, we know the promise of anonymity can further enable harassment and bullying.
 
@@ -148,6 +141,6 @@ Appeals will be handled as quickly as possible, but due to the investigative nat
 
 # Keep It Classy
 
-We want you to have the best time possible when you're playing *Magic Online*, but we need your help. Please report conduct violations as they happen so we can investigate and act quickly. If you have comments, questions, or suggestions on how we can improve, please email us at magiconlinefeedback@wizards.com or find us on Twitter [@MagicOnline](https://twitter.com/MagicOnline).
+We want you to have the best time possible when you're playing *Magic Online*, but we need your help. Please report conduct violations as they happen so we can investigate and act quickly. If you have comments, questions, or suggestions on how we can improve, please email us at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a> or find us on Twitter [@MagicOnline](https://twitter.com/MagicOnline).
 
 Stay safe, and happy gaming.

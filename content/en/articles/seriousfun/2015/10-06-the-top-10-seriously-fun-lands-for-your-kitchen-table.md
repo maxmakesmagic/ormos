@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 I've been waiting for Lands Week for a long time. I'm a lands junkie. I run a lot of nonbasic lands in my decks. If I can get away with replacing a basic land with a nonbasic land, I usually do it. I regularly replace an Island with one of my copies of [Tolaria](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria). That's right, banding. It is a poor move to run a nonbasic land where a basic would be better, but that's just the way I like it. The thing people don't understand about taking banding from your opponent . . .
 
@@ -279,4 +272,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:53+00'
   template: contentful
   sha256: a3b135895f2fd9e7afa99b3e6a45cf18e83eddc6a50155262fc41606af64bb24
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Some card types in *Magic* are integral, showing up every game as the cornerstone of decks you build.
 
@@ -197,7 +190,7 @@ Enchanting creatures has been around since the beginning of *Magic*—and we've 
 
 Hopefully, this advice helps you tune into which Auras to check out and which to keep passing around the draft table. Certainly don't ignore them . . . especially in *Amonkhet* Limited! Cartouches can be quite impactful.
 
-Have any questions, thoughts, or comments? I'd love to hear from you! Feel free to send me a [tweet](http://www.twitter.com/gavinverhey), ask me a question on my [Tumblr](http://www.gavinverhey.tumblr.com/), or send me an email in English at Beyondbasicsmagic@gmail.com.
+Have any questions, thoughts, or comments? I'd love to hear from you! Feel free to send me a [tweet](http://www.twitter.com/gavinverhey), ask me a question on my [Tumblr](http://www.gavinverhey.tumblr.com/), or send me an email in English at <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">Beyondbasicsmagic@gmail.com</a>.
 
 Have fun, and I hope this enhanced both your creatures and your game alike. Talk with you again next week!
 

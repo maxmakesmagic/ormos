@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: 16e681c3acd5ca918a4bfd5f3070a044a24691bfcc0e5cd985a2c97bdb0cb230
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/3f75a985
@@ -269,7 +262,7 @@ Thirteen is a superstitiously unlucky number, so Innistrad sets like to make use
 
 # The *Hunt* Is Just Beginning
 
-And that is everything non-Werewolf-related mechanic in *Innistrad: Midnight Hunt*. As always, I'm eager to hear your feedback on today's column or the set in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And that is everything non-Werewolf-related mechanic in *Innistrad: Midnight Hunt*. As always, I'm eager to hear your feedback on today's column or the set in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for card-by-card design stories from *Innistrad: Midnight Hunt*.
 

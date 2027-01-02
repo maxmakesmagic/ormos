@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: b8c2883afa989bf6e8c7f2395fc2f1890817972f88ab43811810e49764dd2d66
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/gJd7geFjpQ72)
 
 **Tournament Organizer:** [ChannelFireball](http://www.channelfireball.com/)  
-**Email:** events@channelfireball.com  
+**Email:** <a href="mailto:" data-archived-email="events@channelfireball.com">events@channelfireball.com</a>
   
 **Main Event Registration Fee:** 550DKK/75€ (Early Bird price of 500DKK/67€ until April 27)  
 **Maximum Main Event Capacity:** 1,800 Players  

@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: f1bfd9177a1daa722a1ae678dc40b18fd21807b22f1e3fa0510b49b92cbb368b
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:taikai@bigmagic.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - taikai@bigmagic.net
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/AFadHwNcLBN2)
 
 **Tournament Organizer:** [Big Magic](http://bigmagic.net/)  
-**Email:** taikai@bigmagic.net  
+**Email:** <a href="mailto:" data-archived-email="taikai@bigmagic.net">taikai@bigmagic.net</a>\
 **Phone:** 06-6245-7767 (Mon-Fri 10:00-18:45)
 
 **Main Event Registration Fee:** JP¥11,000  

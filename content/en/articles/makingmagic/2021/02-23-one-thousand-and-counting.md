@@ -90,14 +90,7 @@ archive_source:
   captured_at: '2024-05-18 02:10:33+00'
   template: contentful
   sha256: fe4c6c6220325f4df7ce41f29e6204ba3eb855e874aec1de8c937cb2d556fa26
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Many years ago, I finished my 100th week of writing Making *Magic* and came up with an idea. What if I went back and reviewed every column I'd ever written and graded them? That article was "One Hundred and Counting." It went over well, so now, every hundred weeks, I write a new one. Today, I hit my 1,000th week, so it's time for another look back.
 
@@ -729,7 +722,7 @@ And we end on today's column. You were here, so hopefully you get what it's abou
 
 And that is one hundred more weeks of Making *Magic*. I hope you had as much fun looking back (or seeing things for the first time) as I did. As always in these columns, I want to thank all my editors and all the other people responsible for making this column happen week after week.
 
-As always, I'm eager to hear your thoughts on this column or any of the articles I talked about today. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) to give me feedback.
+As always, I'm eager to hear your thoughts on this column or any of the articles I talked about today. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) to give me feedback.
 
 Join me next week when *Time Spiral Remastered* previews begin.
 

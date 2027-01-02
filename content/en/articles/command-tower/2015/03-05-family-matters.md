@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 *Khans of Tarkir* was about the lack of Dragons. Khans, leading their clans, were the dominant force on the plane. *Fate Reforged* was about changing that. Sarkhan saw the Dragons of ancient Tarkir, and saved Ugin.
 
@@ -306,7 +299,7 @@ There's always a new darling I discover and try out.
 
 What makes a card "a Commander card" is a nebulous question, since we all have a different idea. I want to pull together all of your ideas: **What is the most quintessential Commander card, and why?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300-word limit to explain the card and reasons it represents the Commander format
 *   **Sample decklist, using your chosen card, is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

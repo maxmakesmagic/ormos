@@ -98,14 +98,7 @@ archive_source:
   captured_at: '2024-05-18 02:03:05+00'
   template: contentful
   sha256: 74c8ebb74a935a9bbfe3786fb55d38c2fee31735cb84d41d1f2f904b0b0b275e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 When I became the head designer back in 2003, I decided that I wanted to write an article each August (at the end of the *Magic* "year") where I talked about the state of *Magic* design. This series is loosely based on a talk the US president gives once a year about the state of the union. My first column appeared in 2005, as that was the year that the first full "*Magic* year" of sets I oversaw were released.
 
@@ -378,7 +371,7 @@ Whether or not the players enjoyed the flavor words, a common complaint was that
 
 And with that, we come to the end of this year's look back. We tried a lot of cool new things, most of which seemed successful but didn't come without some thoughtful feedback from the players. There's a lot to think about as we make *Magic*'s future.
 
-As always, just as I'm eager to hear your thoughts on sets, I'm also eager to hear your thoughts on my thoughts on your thoughts on sets. What did you think of this year's State of Design article and my take on the highlights and lessons? You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As always, just as I'm eager to hear your thoughts on sets, I'm also eager to hear your thoughts on my thoughts on your thoughts on sets. What did you think of this year's State of Design article and my take on the highlights and lessons? You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I show you the design handoff document from original *Innistrad*.
 

@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgcannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgcannon@gmail.com
-  occurrences: 1
 ---
 Hello, everyone! It's time for another exciting edition of From the Lab! *Khans of Tarkir* will be released later this week, but most folks have already had a chance to take the new cards for a spin at a local Prerelease event. Today I'll be exploring one of the clans I find most intriguing: the Sultai. 
 
@@ -275,7 +268,7 @@ At the end of my second preview article this month, I issued a [challenge](/en/a
 
 Frankly, the response so far has been underwhelming, to say the least. Therefore I'm leaving the contest open for one more week. Get those decks done and send them to me, and if yours strikes my fancy I'll show it off in a future article. Here's a quick rundown of the guidelines for those who missed them last time.
 
-*   All decks should be sent in to mtgcannon@gmail.com.
+*   All decks should be sent in to <a href="mailto:" data-archived-email="mtgcannon@gmail.com">mtgcannon@gmail.com</a>.
 *   Decks should be formatted with one card per line with just the numeric quantity and the name of the card. No "2x," etc. Do not separate cards by type.
 *   Please include a name that I can use in the article if your submission is chosen, as well as a description of the deck.
 

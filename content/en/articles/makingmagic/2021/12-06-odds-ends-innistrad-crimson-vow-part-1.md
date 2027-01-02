@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:53:22+00'
   template: contentful
   sha256: b66a5327d1b661fe354b430d2249ed1e1aec064cb875b3c140cf33c4f955e1d7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 With each expansion, I like to do a mailbag column or two as a chance to answer your questions about the set. Today and next week, I'll be answering many of your questions about *Innistrad: Crimson Vow*.
 
@@ -210,7 +203,7 @@ Innistrad's world building absorbed that into the cosmology of the plane, so vam
 
 # Here Comes the Moon
 
-That's all the time I have for today. Thanks to everyone who sent in questions. If you have any feedback on any of my answers or on *Innistrad: Crimson Vow* itself, you can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. Thanks to everyone who sent in questions. If you have any feedback on any of my answers or on *Innistrad: Crimson Vow* itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I answer more of your *Innistrad: Crimson Vow* questions.
 

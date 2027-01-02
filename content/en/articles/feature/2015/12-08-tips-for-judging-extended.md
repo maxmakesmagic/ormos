@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-26 00:06:38+00'
   template: drupal
   sha256: d8ac9ea7170eed933823c396a0d1f93d324f85386aa8f0432191227348faa682
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:g.e.hoogendijk@student.utwente.nl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - g.e.hoogendijk@student.utwente.nl
-  occurrences: 1
+render_recovery: []
 ---
 *Gijsbert Hoogendijk*
 
@@ -89,6 +82,6 @@ Another problem which will come up with newer players is the fact that they don'
 
 I don't think there should be a lot of other major issues specific to extended PTQs. The ball is in your court to make it a smooth tournament.
 
-If you have any comments please send them to g.e.hoogendijk@student.utwente.nl
+If you have any comments please send them to <a href="mailto:" data-archived-email="g.e.hoogendijk@student.utwente.nl">g.e.hoogendijk@student.utwente.nl</a>
 
    

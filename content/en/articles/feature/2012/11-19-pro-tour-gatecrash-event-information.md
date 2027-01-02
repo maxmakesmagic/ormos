@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-19 03:03:02+00'
   template: drupal
   sha256: f2fce1446e48d0537898b76ab1573f2fdb592f85b782c670e609c636575d2557
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c0/8d/c08d1d8d3f7239108f339f5dc24a855a15738b6f0677f36ce8f7946f7e04bd79.jpg)
 
@@ -117,9 +103,9 @@ The official Twitter hashtag for Pro Tour *Gatecrash* is [#ptgtc](http://twitter
 Pro Tour *Gatecrash* also features the [**Fantasy Pro Tour on Facebook**](https://apps.facebook.com/magicfantasyprotour/). Pick your roster of cards by type and earn points based on how many times those cards show up in decks that record at least 18 points in the 10 Constructed rounds of Swiss play. Compete against your friends to see who can best predict the Standard metagame! The new season of the Fantasy Pro Tour launches the week of January 28.
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Gatecrash*. Wizards of the Coast asks that all media requests be submitted by February 1 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Gatecrash*. Wizards of the Coast asks that all media requests be submitted by February 1 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, February 14 from 6 p.m. - 9 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, February 14 from 6 p.m. - 9 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -180,7 +166,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on February 15, 2013 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 **Tournament Length**  
 

@@ -91,13 +91,6 @@ archive_source:
   template: contentful
   sha256: 83c3b84d338d77fdff8997748d00f79ed779baee6a8741f7d1da704363dc74df
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -238,7 +231,7 @@ While we have had a lengthy run of premier sets with double-faced cards (DFCs), 
 
 # "No More Questions, Please"
 
-That's all the time I have for today. As always, I'm eager to hear your feedback on this article, any answers I gave, or on *Kamigawa: Neon Dynasty* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager to hear your feedback on this article, any answers I gave, or on *Kamigawa: Neon Dynasty* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week, for this year's "Nuts & Bolts" column.
 

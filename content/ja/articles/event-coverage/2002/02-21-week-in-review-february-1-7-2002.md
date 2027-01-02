@@ -135,13 +135,6 @@ render_recovery:
   labels:
   - Urza's Rage
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### Coming Up: グランプリ－ハイデルベルグ
 
@@ -196,4 +189,4 @@ Alex Anderson の報告：
 
 *Jeff は Neutral Ground Grudge Match 予選にラッカカラーのアグロコントロールデッキを持って現れた。 前のゲームで見たサイドボードカード 《栄光の代価/Price of Glory(OD)》 に対する恐怖をシャットアウトするために 《聖なる場/Sacred Ground(7E)》 をプレイしたし、3 ゲーム目は事がうまく運んでいたよ。 にっくき 《聖なる場/Sacred Ground(7E)》 が場にあるにもかかわらず、Jeff の対戦相手はとにかく 《栄光の代価/Price of Glory(OD)》 をキャストして…… Jeff に無限マナを使うことを許すハメになったんだ。 それなのに。 Jeff は手札に 2 枚の 《ウルザの激怒/Urza's Rage(IN)》 を持っていたのに、キッカーで両方キャストすれば勝てるのに、そうしなかったんだ。 こんなことを認識してない Jeff をキミはどう思う？* 
 
-誰かに知らせたい、おもしろいニュース記事、批評、今週のコトバ、今週のプレイ、マジック小噺はありませんか？ ashv80@hotmail.com（訳注：英語）までメールしてください。
+誰かに知らせたい、おもしろいニュース記事、批評、今週のコトバ、今週のプレイ、マジック小噺はありませんか？ <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>（訳注：英語）までメールしてください。

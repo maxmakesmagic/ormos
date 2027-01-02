@@ -34,35 +34,7 @@ archive_source:
   captured_at: '2009-06-04 04:42:33+00'
   template: aspx
   sha256: d2a41aa1ed3771dd1802843891f0eef3498412bb04ba6736d0e5b228359053cb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:office@magiccorner.at
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@agentab.at
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:office@spielraum.co.at
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:salzburg@spielraum.co.at
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 *Alle Universal Tournament Rules und Magic: the Gathering Floor Rules sind für dieses Turnier gültig solange sie nicht durch dieses Dokument modifiziert werden.* 
 
@@ -86,4 +58,4 @@ render_recovery:
 
 **Termine:** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>Datum</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b> Veranstaltungsort</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>Adresse</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>PLZ</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>Stadt</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>E-Mail</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4/19/2009</td>&#10;    <td>Magiccorner</td>&#10;    <td>Newaldgasse 3</td>&#10;    <td>1090</td>&#10;    <td>Wien</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5/9/2009</td>&#10;    <td>Sozialsprengel</td>&#10;    <td>Drei-Heiligen-Str. 11</td>&#10;    <td>6020</td>&#10;    <td>Innsbruck</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5/10/2009</td>&#10;    <td>SpielRaum Wien</td>&#10;    <td>Otto Bauer Gasse 17</td>&#10;    <td>1060</td>&#10;    <td>Wien</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5/16/2009</td>&#10;    <td>SpielRaum Salzburg</td>&#10;    <td>Ursulinenplatz 8</td>&#10;    <td>5020</td>&#10;    <td>Salzburg</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>Datum</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b> Veranstaltungsort</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>Adresse</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>PLZ</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>Stadt</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/de/articles/event-coverage/undated/austria-2009-national-qualifier-standard-format">&#10;        <b>E-Mail</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4/19/2009</td>&#10;    <td>Magiccorner</td>&#10;    <td>Newaldgasse 3</td>&#10;    <td>1090</td>&#10;    <td>Wien</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="office@magiccorner.at">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5/9/2009</td>&#10;    <td>Sozialsprengel</td>&#10;    <td>Drei-Heiligen-Str. 11</td>&#10;    <td>6020</td>&#10;    <td>Innsbruck</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="info@agentab.at">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5/10/2009</td>&#10;    <td>SpielRaum Wien</td>&#10;    <td>Otto Bauer Gasse 17</td>&#10;    <td>1060</td>&#10;    <td>Wien</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="office@spielraum.co.at">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5/16/2009</td>&#10;    <td>SpielRaum Salzburg</td>&#10;    <td>Ursulinenplatz 8</td>&#10;    <td>5020</td>&#10;    <td>Salzburg</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="salzburg@spielraum.co.at">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

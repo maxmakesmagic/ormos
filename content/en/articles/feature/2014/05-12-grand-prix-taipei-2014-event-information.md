@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 16:41:24+00'
   template: drupal
   sha256: 7cbba2856e9fd7a12d40e783b87c7aaacedbd88cac56ec919fb9d17cb0b7ccad
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:clifford@playeventsllp.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - clifford@playeventsllp.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gptai14/gp_taipei_wide.jpg)**Information**
 
@@ -258,7 +251,7 @@ Taipei Metro map:
 ### Contact Information
 
 Tournament Organizer: [Play! Events](http://www.playeventsasia.com/)  
- Email: clifford@playeventsllp.com  
+ Email: <a href="mailto:" data-archived-email="clifford@playeventsllp.com">clifford@playeventsllp.com</a>\
  Phone Number: +65 9763 9833 
 
 **Tournament Location**  

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-04 17:28:12+00'
   template: drupal
   sha256: 89d11c9924b6de3e7a232745a8aec0261af337d0cccb2ed873c76a7cbca123d5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Hey brawlers!
 
@@ -171,7 +164,7 @@ These changes both go into effect everywhere, including *Magic Online*, starting
 
 So get your new *Core Set 2019* legends (might I suggest some Elder Dragons?), shuffle up, and get ready to play! Also, please keep the feedback coming. The changes and notes from this article wouldn't be here without your honest thoughts.
 
-Please let me know what you think! If you have any questions or thoughts, you can reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at Beyondbasicsmagic@gmail.com.
+Please let me know what you think! If you have any questions or thoughts, you can reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">Beyondbasicsmagic@gmail.com</a>.
 
 Happy brawling!
 

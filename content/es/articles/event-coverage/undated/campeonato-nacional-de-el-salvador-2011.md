@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:32:20+00'
   template: aspx
   sha256: 5fba4b33e6eb265c5867615fd24d4ceea2897632fd672f9f07b778252e3a2c70
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:akatsukihc@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - akatsukihc@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 24 Julio  
 **Ubicación**: Siesta Hotel, Final boulevard los proceres, Antiguo Cuscatlan  
@@ -52,7 +45,7 @@ El Campeonato Nacional de El Salvador de **Magic: The Gathering** está abierto 
 
 ### Información de Contacto
 
-**Email**: akatsukihc@hotmail.com  
+**Email**: <a href="mailto:" data-archived-email="akatsukihc@hotmail.com">akatsukihc@hotmail.com</a>\
 **Telefono**: (503) 22889612  
 **Website**: [www.akatsukihc.com](http://www.akatsukihc.com/)
 

@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-07-05 22:44:56+00'
   template: drupal
   sha256: 09e6704d70ad32fb7626c52d0b26e9c21762234714fd91836bcbaba8f4128de4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:esports@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - esports@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 # Eligibility
 
@@ -113,7 +106,7 @@ The Top 128 players at the end of Day 1’s event will receive an invitation to 
 *   In the event a player is tied across all ranked seasons for breaking a tie, then the tie will be broken by the player with the fewest number of losses in Day 1, followed by the person who took their first loss latest in their completion of Day 1, and then the person who took their second loss latest in their completion of Day 1
 *   In the event players are still tied, then the tie will be broken through random determination
 
-All players in the Top 128 will receive an email from esports@wizards.com after the completion of Day 1 with details on how to participate in Day 2, and will be given a deadline of midnight (Sunday, 07:00 UTC) to submit required information to participate in Day 2. The event is currently scheduled to begin at 8AM PT (15:00 UTC).
+All players in the Top 128 will receive an email from <a href="mailto:" data-archived-email="esports@wizards.com">esports@wizards.com</a> after the completion of Day 1 with details on how to participate in Day 2, and will be given a deadline of midnight (Sunday, 07:00 UTC) to submit required information to participate in Day 2. The event is currently scheduled to begin at 8AM PT (15:00 UTC).
 
 ## IMPORTANT DATES AND TIMES
 

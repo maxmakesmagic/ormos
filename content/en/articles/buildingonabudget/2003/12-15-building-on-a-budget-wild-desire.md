@@ -263,13 +263,6 @@ render_recovery:
   labels:
   - Trash for Treasure
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### No Tinker? No Problem.
 
@@ -332,5 +325,5 @@ Until next time, make sure all players draw X cards.
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
 **NateHeiss** on ***Magic** Online*

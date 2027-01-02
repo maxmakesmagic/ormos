@@ -366,13 +366,6 @@ render_recovery:
   - Call of the Herd
   - Call
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### Red-Green Burn
 
@@ -427,4 +420,4 @@ That wraps things up for budget Red-Green. Until next time, may all of your dogs
 Nate Heiss  
  Team CMU  
  nateheiss on ***Magic** Online*  
-nateheiss@yahoo.com
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>

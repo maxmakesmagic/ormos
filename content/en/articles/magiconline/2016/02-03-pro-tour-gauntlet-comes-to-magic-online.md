@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2022-09-16 18:43:44+00'
   template: drupal
   sha256: 9ee0f8a4d5fed49b93de1f890a67d16b16d5e44fed18d18cc7ff94ae2df37fa3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 This weekend, the top *Magic* players from around the world will be gathering in Atlanta for [Pro Tour *Oath of the Gatewatch*](https://web.archive.org/web/20160203000000/http://magic.wizards.com/en/protour/ogw). Featuring the Modern format, this Pro Tour will have live coverage at [twitch.tv/magic](http://twitch.tv/magic) on Friday, Saturday, and Sunday!
 
@@ -143,7 +136,7 @@ A: Yes, but we strongly recommend using the decklist the way it loads, which wil
 
 **Q: I have some feedback on the Pro Tour Gauntlet. Where should I send it?**
 
-A: You can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), [my personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at MagicOnlineFeedback@wizards.com.
+A: You can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), [my personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>.
 
 We are excited to help give everyone an opportunity to play like the pros, and we hope all of you are excited as well!
 

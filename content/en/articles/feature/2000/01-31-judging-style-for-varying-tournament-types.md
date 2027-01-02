@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-03 04:09:32+00'
   template: drupal
   sha256: 058213476c85743350cfbff1fb9cb5294df3c52e7c2d7009eca66e8d6082ef02
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:corwin@go2.pl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - corwin@go2.pl
-  occurrences: 1
+render_recovery: []
 ---
 *Jakub Wysoczanski*
 
@@ -112,4 +105,4 @@ Remember about objectivity when issuing rulings. You will win respect if you do 
 It is obvious that the above guidelines have to be applied using a common sense. With increasing experience it will be easier and easier for you to develop one of the most important judge skills: empathy.
 
 Jakub Wysoczanski  
-corwin@go2.pl
+<a href="mailto:" data-archived-email="corwin@go2.pl">corwin@go2.pl</a>

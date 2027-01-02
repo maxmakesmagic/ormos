@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Commander is unlike any other constructed format out there, and I don't mean the sky-high decks or compelling conundrums around colors and creatures.
 
@@ -316,7 +309,7 @@ It's an admirable desire to make every Commander game a good one. Banned list or
 
 This week's question is a fun one I hope you answer playfully: **What's the most surprising-yet-successful play you've ever seen in Commander?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the play and its effect
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

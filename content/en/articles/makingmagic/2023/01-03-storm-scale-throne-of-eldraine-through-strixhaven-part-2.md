@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 4a29b2e0706db7abd550514119bf741bf8cec8c98c5311ddb39e0285dc8377d8
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -368,7 +361,7 @@ The popularity of bonus sheets means I expect us to repeatedly use them, althoug
 
 ## "The Storm Has Passed"
 
-It took two columns, but that's the Storm Scale for *Throne of Eldraine*, *Ikoria: Lair of Behemoths*, *Zendikar Rising*, *Kaldheim*, and *Strixhaven: School of Mages*. I get a lot of requests for Storm Scale articles, so I hope you all enjoyed it. As always, I'm eager to hear your feedback about today's column and any of my ratings. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+It took two columns, but that's the Storm Scale for *Throne of Eldraine*, *Ikoria: Lair of Behemoths*, *Zendikar Rising*, *Kaldheim*, and *Strixhaven: School of Mages*. I get a lot of requests for Storm Scale articles, so I hope you all enjoyed it. As always, I'm eager to hear your feedback about today's column and any of my ratings. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for some trivia!
 

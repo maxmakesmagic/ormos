@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -120,7 +113,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>October 31, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/d5/77/d577174465a6216c4498875eafb3da2b3211ea99f3f114f05b0965ac4275f693.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Don't get me wrong, I like the change, but don't you think that reprinting <a>Yotian Soldier</a> with creature type Soldier was a mistake? I'm a regular player who owns the old version, and not all my opponents are fully up to date. How am I supposed to convince them that it is a Soldier, even though the card doesn't say so? (Hey, a card that is something it doesn't say it is? Yeah right.)&quot;<br>--Stefan Vermeulen</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Worth Wollpert</b>, Research &amp; Development:<br>&quot;The reason we changed it was mostly because of the name. Since it was a reprinted card, obviously we couldn't change the name, and the average <b>Magic</b> player would see the card and expect the word 'Soldier' in the type line. Since we thought changing it to Soldier would make more people happy than the small level of confusion would make them upset, we went ahead with the change.</p>&#10;                  <p>&quot;To address the second part of your question, the easy answer is that you can do what some of us in R&amp;D do when you're trying to get people to agree with you, and that's to simply keep raising your voice until your adversary caves from the decibel level. Or you can try the slightly less easy way of getting on the web and checking out the <a href="https://web.archive.org/web/20121111182619/http://www.wizards.com/Magic/TCG/Events.aspx?x=dci/oracle">Oracle</a>. This is where you can find (and prove) up to date rulings and card changes for all of your soon-to-be apologizing friends. If all that fails, you can always email Wizards customer service via the form at <a href="https://web.archive.org/web/20031001000000/http://custhelp.wizards.com/">http://custhelp.wizards.com</a>.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

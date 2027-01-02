@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: f18fe066744ef2e0ddbdfdb377e94ed9abab1edd59349624b2e1170adae32ff8
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pastimes.net
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -74,7 +67,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/7LDNSrtDCF62)
 
 **Tournament Organizer:** [Pastimes](http://www.pastimes.net/)  
-**Email:** info@pastimes.net  
+**Email:** <a href="mailto:" data-archived-email="info@pastimes.net">info@pastimes.net</a>\
 **Phone:** 872-BEMAGIC (872-896-8448)  
   
 **Main Event Registration Fee:** $225/team  

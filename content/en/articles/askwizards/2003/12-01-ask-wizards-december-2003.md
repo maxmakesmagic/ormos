@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: e25a403e70c241e202cbe6c55864e46cd7b73bf129b6cdf9b956fbdd98aa6c7d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\task@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Glorious_Anthem')
@@ -203,7 +196,7 @@ render_recovery:
 
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg)
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.*
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>December 15, 2003</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/50/6a/506a81655d6f8e73a751a1459805e125bbc0f9a665920c3a74b8f7a7a16a7928.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><p><b>Q:</b> &quot;I was reading a list of <b>Magic</b> promo cards listed on another website, and found one named 'Shichifukujin Dragon.' I collect dragon cards, so I want to know if this card is real. If so where can I find a picture of it?&quot;<br> --Jamie, Jacksonville, FL </p>&#10;<p>A: From <b>Ron Foster</b>, Japan Organized Play Manager:<br> &quot;The Shichifukujin Dragon card is indeed real. It was created as a special commemorative card for the opening of the DCI Japan Tournament Center several years ago, in 1996. The card was based on a Japanese legendary lucky dragon, and Christopher Rush was commissioned to do the art. The card text reads: </p>&#10;<p>Shichifukujin Dragon<br><img alt="6 Mana" src="https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"><br> Summon Dragon (0/0)<br> When Shichifukujin Dragon comes into play, put seven +1/+1 counters on it.<br><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif"><img alt="Red Mana" src="https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif">, Sacrifice two +1/+1 counters: Put three +1/+1 counters on Shichifukujin Dragon at end of turn. Play this ability as a sorcery.</p>&#10;<p>&quot;(At the time the card was created, the rules were different--with the rules as they are now, as the card is written it would immediately die upon coming into play!)</p>&#10;<p>&quot;All copies except for one were destroyed. The remaining Shichifukujin Dragon card was encased at the Tournament Center for public view. The Tournament Center was closed on February 28th, 2003, and the card was moved to the Hobby Japan Head Office where it currently resides. Hobby Japan has made a set of life counters and deck boxes featuring the art on the card, but these are only available in Japan. You can see a picture of the Shichifukujin Dragon at The Magic Library (<a href="https://web.archive.org/web/20031201000000/http://wizards.com/leaving.asp?url=http://www.magiclibrary.net/rarities-unique-images.html&amp;origin=mtgcom_askwizards_1203">www.magiclibrary.net</a>), an independent fan site that tracks promo and other rare cards.&quot;</p>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

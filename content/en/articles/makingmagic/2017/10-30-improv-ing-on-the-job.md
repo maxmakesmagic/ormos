@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:55+00'
   template: contentful
   sha256: e390004bd422e43ea87d987e8ff65c059352784b4a89b5b552e8a3409dcc2baa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 I've always been a very holistic thinker in that I believe all the pieces affect the whole. What has shaped me as a *Magic* designer is not just the sets I've designed, but the life I've lived, the things I've done. Today's column is about a set of skills I acquired and how I've applied them to game design. That set of skills is something called improvisation (or improv, for short).
 
@@ -195,7 +188,7 @@ One of the things I still say to design teams is "Surprise me."
 
 # And Scene
 
-I haven't done any improv scenes in over 20 years, yet I feel in many ways I still do improv all the time, be it on social media or my blog or my podcast, live at events, and in all the design teams I lead. I hope today was both a fun peek into improv and a look at some different aspects of how we do design. As always, I'm eager for your feedback on today's column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I haven't done any improv scenes in over 20 years, yet I feel in many ways I still do improv all the time, be it on social media or my blog or my podcast, live at events, and in all the design teams I lead. I hope today was both a fun peek into improv and a look at some different aspects of how we do design. As always, I'm eager for your feedback on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I start talking about *Unstable*. (Note that the preview week is two weeks away; I just have a lot of stories to tell.)
 

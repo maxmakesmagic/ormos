@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 # The Other Colorless Permanent
 
@@ -294,4 +287,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-Mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="Mtgseriousfun@gmail.com">Mtgseriousfun@gmail.com</a>

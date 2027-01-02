@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:27:34+00'
   template: contentful
   sha256: 0f899b3d9347734dae810b6b0bd5af3ca2b5aa2b99d30abc6e06d40506ee71ab
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 This week I'm answering more reader questions about the design of *Throne of Eldraine*, so let's get right to it.
 
@@ -219,7 +212,7 @@ There are a number of reasons that there aren't a lot of legendary fairy-tale ch
 
 # No More Questions
 
-That's all the time I have for today. I want to thank everyone who sent in a question. I apologize if I wasn't able to get to yours. As always, I'm eager to hear your thoughts on my answers or *Throne of Eldraine* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I want to thank everyone who sent in a question. I apologize if I wasn't able to get to yours. As always, I'm eager to hear your thoughts on my answers or *Throne of Eldraine* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I tell the story behind the making of the Bolas Arc.
 

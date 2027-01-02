@@ -73,13 +73,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 Today's preview card has quite the lineage behind it.
 
@@ -232,7 +225,7 @@ You've had a chance now to see quite a bit of what *Magic 2015* has to offer! So
 **Restrictions:** You must use one of the fifteen "designer cards" from *Magic 2015* in your deck.  
 **Deadline:** July 8, at 6 p.m. Pacific Time.
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com. Please submit decklists using the following template. **(The specific numbers below are arbitrary, so please don't feel a need to use them—it's just how an example of how a decklist should look when laid out.)**
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. Please submit decklists using the following template. **(The specific numbers below are arbitrary, so please don't feel a need to use them—it's just how an example of how a decklist should look when laid out.)**
 
 **Yourname's Deckname**  
  Standard  
@@ -246,7 +239,7 @@ Submit all decklists by emailing me at reconstructeddecks@gmail.com. Please subm
 
 I'm excited to see what kind of shenanigans are in store. All of these cards are so unique that I'm looking forward to being sent some cool decks to take advantage of them.
 
-**Also, take note that for this week, please send your decks to** **reconstructeddecks@gmail.com****.** There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+**Also, take note that for this week, please send your decks to** **<a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.** There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 In the meantime, if you have any thoughts or comments on this article, I'd love to hear from you! Please send me a [tweet](https://twitter.com/@GavinVerhey) or ask me a question on my [Tumblr](http://gavinverhey.tumblr.com/) if you have anything you want to let me know, or even just general excitement you want to share.
 

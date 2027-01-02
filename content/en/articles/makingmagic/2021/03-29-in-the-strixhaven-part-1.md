@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:07:27+00'
   template: contentful
   sha256: a3cb5591b768ca6561b2ad347ced9a19eecd3c1020acb55e0d81b54f86fe64cf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Strixhaven: School of Mages* previews. I'm going to introduce you to the *Strixhaven* Vision Design team, start telling the story of the set's design, and show off some cool new cards. I hope you get a lot out of it! That said, on with the story.
 
@@ -221,7 +214,7 @@ My final preview is a Lesson card that works with the new learn mechanic (more o
 
 That's all the previews I have for today.
 
-I hope you enjoyed the first part of the story of *Strixhaven*'s design. As always, I'm eager to hear your feedback on today's article or on any part of *Strixhaven* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed the first part of the story of *Strixhaven*'s design. As always, I'm eager to hear your feedback on today's article or on any part of *Strixhaven* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of *Strixhaven*'s design story.
 

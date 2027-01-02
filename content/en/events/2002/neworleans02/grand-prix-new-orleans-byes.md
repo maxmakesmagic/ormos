@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2002-12-21 20:07:00+00'
   template: classic_asp
   sha256: 55b9ce33f8522b73eb79737710c95b5a00551f9d554b6b0e0988038806cc617e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jgrant@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-New Orleans, go to the approp
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20041102131019/http://www.wizards.com/default.asp?x=grandprix/byes/euna1a">A-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-october-november-2004-season">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2003-january-2004-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

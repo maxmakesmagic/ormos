@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:32:32+00'
   template: contentful
   sha256: de73c494b0577294780164a000bd6e870774213110482569115126bf75263323
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of [*Unfinity*](https://web.archive.org/web/20220920000000/https://magic.wizards.com/products/unfinity) card previews. It feels so good to write that. Today, I'm going introduce all the design teams, walk through how we designed the two main mechanics, and show off a bunch of card previews. So, strap in, it's finally time to talk *Unfinity*.
 
@@ -347,7 +340,7 @@ I've always wanted to make a Commander that allows you to build around a charact
 
 # Space, the Final Frontier
 
-At over 6,000 words, this column is a little longer than most, but I have a lot to say and only so many columns to say it in. I hope my passion for this set comes through as I tell you the story of its design. Even more so than normal, I'm eager for feedback. What do you think of stickers? Of Attractions? Of the preview cards? Of [*Unfinity*](https://web.archive.org/web/20220920000000/https://magic.wizards.com/products/unfinity) in general? You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
+At over 6,000 words, this column is a little longer than most, but I have a lot to say and only so many columns to say it in. I hope my passion for this set comes through as I tell you the story of its design. Even more so than normal, I'm eager for feedback. What do you think of stickers? Of Attractions? Of the preview cards? Of [*Unfinity*](https://web.archive.org/web/20220920000000/https://magic.wizards.com/products/unfinity) in general? You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
 
 Join me next week when I talk about the rest of the set's design and show off more preview cards.
 

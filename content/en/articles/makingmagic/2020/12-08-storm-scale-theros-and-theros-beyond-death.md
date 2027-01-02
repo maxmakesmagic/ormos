@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:15:52+00'
   template: contentful
   sha256: ce33469d02d3d155360da5f688b9bc295789a396c3d076467797609edbf24e2e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 The Storm Scale is something I created years ago on my blog (Blogatog on [Tumblr](https://markrosewater.tumblr.com/)) as a fun way to predict the likelihood of certain mechanics or other features returning to a premier set (something legal in Standard). I named it the Storm Scale after the mechanic storm which I felt was unlikely to return to Standard. The scale became popular enough that I've done a number of them in "Making *Magic*":
 
@@ -708,7 +701,7 @@ I have high hopes for the future of Sagas. I even think there is a potential of 
 
 # Any Port in a Storm Scale
 
-That's all the mechanics and themes from *Theros* block and *Theros Beyond Death*. I've been getting a bunch of requests for another Storm Scale article on my social media channels, so I hope you all enjoyed it. As always, I'm eager for feedback on today's article or any of the mechanics I talked about. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the mechanics and themes from *Theros* block and *Theros Beyond Death*. I've been getting a bunch of requests for another Storm Scale article on my social media channels, so I hope you all enjoyed it. As always, I'm eager for feedback on today's article or any of the mechanics I talked about. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 I'll be on holiday for the next few weeks, but join me in January for *Kaldheim* previews.
 

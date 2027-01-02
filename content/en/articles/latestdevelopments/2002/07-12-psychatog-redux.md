@@ -115,13 +115,6 @@ render_recovery:
   labels:
   - Upheaval
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tlatestdevelopments@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - latestdevelopments@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -163,4 +156,4 @@ On the other hand, which color -- on average over the course of the years -- has
 
 * * *
 
-*Randy may be reached at latestdevelopments@wizards.com.*
+*Randy may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*

@@ -73,13 +73,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Hello laboratorians! This week I started digging a bit deeper into *Magic 2015* in an attempt to discover some combo cards that weren't quite as obvious at first glance. It was surprisingly easy to gather ideas, confirming my belief that *M15* is the best core set in several years. In fact, I didn't even make it through white before I had enough ideas for my article today. The other colors will have to wait for now, because it's time to put the W in WUBRG.
 
@@ -304,4 +297,4 @@ Now comes the choice of what creatures to abuse, now that their detrimental ente
 
 Cutting Costs
 
-There are plenty more ideas to explore in *Magic 2015*. After all, I haven't even gotten out of the first color. However, the other colors will have to be put on hold for a bit, as next week I'll be taking a look at *M15's* returning mechanic: convoke. While not traditionally considered a Johnny mechanic, you'd be surprised what shenanigans you can pull off if you put your mind to it. Remember to keep sending in those deck ideas to MTGCannon@gmail.com, and until next time, may you always find more than you were looking for. See ya!
+There are plenty more ideas to explore in *Magic 2015*. After all, I haven't even gotten out of the first color. However, the other colors will have to be put on hold for a bit, as next week I'll be taking a look at *M15's* returning mechanic: convoke. While not traditionally considered a Johnny mechanic, you'd be surprised what shenanigans you can pull off if you put your mind to it. Remember to keep sending in those deck ideas to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>, and until next time, may you always find more than you were looking for. See ya!

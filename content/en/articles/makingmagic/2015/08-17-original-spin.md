@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:09:58+00'
   template: contentful
   sha256: 74bdba4eb0e4f9f8b950c1515cb41a29cceffafcb3b02763be69b5bde4352b8c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's just about time to wind down the *Magic Origins* talk—but before I do, I wanted to quickly get in a column of card-by-card design stories and discussions. I have a lot to say and only one column to say it in, so let's get started.
 
@@ -291,7 +284,7 @@ Well, green has always been good with mana. What if the change swapped what card
 
 **The End of the Beginning**
 
-I hope you enjoyed my jaunt through the various card design stories of *Magic Origins*. As always, I'm curious for feedback on today's column. You can write me through email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you enjoyed my jaunt through the various card design stories of *Magic Origins*. As always, I'm curious for feedback on today's column. You can write me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for this year's State of Design column, where I will talk all about how I feel the last year of design went.
 

@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-06 08:09:57+00'
   template: aspx
   sha256: 9576cee84208cfb2d1c284ab54cf76911e3a2d5aef54ec7082f39f2b15438997
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 3rd & 4th May
 
@@ -207,4 +200,4 @@ There will be Last Chance Trials in the region of the tournament venue
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

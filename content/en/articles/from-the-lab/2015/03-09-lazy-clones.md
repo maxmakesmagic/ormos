@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Hello, and welcome to another edition of From the Lab! With *Dragons of Tarkir* swiftly approaching, it's time for me to show off another exclusive preview card, and this one is really something special. Blue has a long history of copying creatures, dating all the way back to the original [Clone](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) in alpha. However, this latest addition to the family does things a bit differently. Say hello to Mirror Mockery.
 
@@ -256,4 +249,4 @@ To get the mana you need faster, I added in a few special tools. [Rampant Growth
 
 # Making a Mockery of This Subheading
 
-I'm afraid that's all I have for today, but fear not! The fun isn't over just yet. For starters, if you have any deck ideas of your own you'd like to share, whether about Mirror Mockery or something else entirely, feel free to send them in to MTGCannon@gmail.com. I'll also be back next week with even more cool deck ideas using some of the standout cards of *Dragons of Tarkir*, so check in on Monday to see what else I've cooked up. See ya!
+I'm afraid that's all I have for today, but fear not! The fun isn't over just yet. For starters, if you have any deck ideas of your own you'd like to share, whether about Mirror Mockery or something else entirely, feel free to send them in to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. I'll also be back next week with even more cool deck ideas using some of the standout cards of *Dragons of Tarkir*, so check in on Monday to see what else I've cooked up. See ya!

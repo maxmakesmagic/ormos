@@ -127,13 +127,6 @@ render_recovery:
   - Counterspell
   - Gaea's Blessing
   occurrences: 75
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:bleiweiss1@cox.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bleiweiss1@cox.net
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -270,4 +263,4 @@ Next week: Damage on the stack.
 
 * * *
 
-*Ben may be reached at bleiweiss1@cox.net.*
+*Ben may be reached at <a href="mailto:" data-archived-email="bleiweiss1@cox.net">bleiweiss1@cox.net</a>.*

@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 01:49:59+00'
   template: contentful
   sha256: f239a69cdbfd35521ef67ccd46f78afeec8551e3884e33ce2e6e33c2be2ae1d3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 I love Pauper.
 
@@ -161,14 +154,14 @@ I'm very excited to welcome all six of these people into the PFP. And of course,
 
 Now that the PFP has been formed, we've just started discussing possible changes to the current Pauper format as of last week. We know many players have been asking for changes, and while we don't have anything to announce at this time, you can expect to hear more soon. We're unlikely to announce any changes while *Kamigawa: Neon Dynasty* previews are happening, so if there are changes to be made, I would expect them either before previews begin or after previews end.
 
-In the meantime, if you have any suggestions for the format, what we should ban, feedback on the PFP, or anything else, feel free to contact us. Everyone's Twitter handle is above, and you can find me on Twitter [@GavinVerhey](https://twitter.com/GavinVerhey) . . . as well as on my Tumblr, Instagram, TikTok, YouTube, or even by sending an email to BeyondBasicsMagic@gmail.com. I'd love to hear any thoughts you have.
+In the meantime, if you have any suggestions for the format, what we should ban, feedback on the PFP, or anything else, feel free to contact us. Everyone's Twitter handle is above, and you can find me on Twitter [@GavinVerhey](https://twitter.com/GavinVerhey) . . . as well as on my Tumblr, Instagram, TikTok, YouTube, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd love to hear any thoughts you have.
 
 This is a brand-new experiment, and I'm really excited to dig into the format with the rest of the group. I look forward to shaping a thriving Pauper format, one that people can fall in love with just as I did so many years ago.
 
 Talk with you more soon,
 
 Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

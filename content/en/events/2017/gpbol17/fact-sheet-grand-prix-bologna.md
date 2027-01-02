@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 444bfdb4b09ae9483e8daa2a7d989ef7533d36678318a70b6f2bdd8b033d8da6
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:support@legacygroup.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - support@legacygroup.eu
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -73,7 +66,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/rcb1Us5XxvH2)
 
 **Tournament Organizer:** Legacy Premier Events  
-**Email:** support@legacygroup.eu  
+**Email:** <a href="mailto:" data-archived-email="support@legacygroup.eu">support@legacygroup.eu</a>
   
 **Main Event Registration Fee:** 75€  
 **Maximum Main Event Capacity:** 1,750 Players  

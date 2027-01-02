@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2004-11-16 04:14:04+00'
   template: classic_asp
   sha256: 1eb2598839e1bda2db0e920ff0d387ac655cab75e16b999743d651e34d39344f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 3
+render_recovery: []
 ---
 ### 
 
@@ -102,7 +95,7 @@ The only team of international pros to show was "Breaking The Ruels," featuring 
 *Yugoslavia*  
  Isidor Nikolic won the tournament with Psychatog (Zev variant), Stevan Krkelic came second with u-g-r madness. Dusan Kamenov was third with b-g Braids and Andrej Krimer came in fourth with Squirrel Opposition. 
 
-Please continue to submit the National coverage links to me at ashv80@hotmail.com.
+Please continue to submit the National coverage links to me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.
 
 ### Coming Up: Judgment Prerelease
 
@@ -116,7 +109,7 @@ Magic is really getting popular these days - even the superheroes are playing it
 
 I finally got to see Spiderman this week. In the scene where Peter Parker, freshly bitten by the radioactive spider, goes up to his room for the first time, you can clearly see an *Invasion* poster on his wall! That's just cool. 
 
-Do you know of any other instances of **Magic** mentioned in movies, TV shows, or books? I would like to compile a list for this column or, if there are enough such sightings, perhaps a separate article. Drop me a note at ashv80@hotmail.com if you can think of anything.
+Do you know of any other instances of **Magic** mentioned in movies, TV shows, or books? I would like to compile a list for this column or, if there are enough such sightings, perhaps a separate article. Drop me a note at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> if you can think of anything.
 
 ### Magic Trivia
 
@@ -171,4 +164,4 @@ And flipped over an island, since he had boarded one Memory Lapse out. The islan
 
 It was really hard to lose that game for Roman, but through a series of mistakes he managed to do it with style."
 
-Got an interesting news story, comment, quote, play of the week, or Magic trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or Magic trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

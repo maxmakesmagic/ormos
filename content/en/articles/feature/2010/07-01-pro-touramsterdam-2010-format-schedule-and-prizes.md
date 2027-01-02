@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-06-15 00:37:44+00'
   template: drupal
   sha256: 756f5bdd59a75de66573123ad8819e229c2362da09e6ab45648def30658d28f0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document.*
 
@@ -91,7 +84,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on September 3 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 **Format**  
 

@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-06-11 23:51:22+00'
   template: aspx
   sha256: c04125cb3c99ee000c6e98683525f1221ecbc0b46daeb8198b3c3185027744af
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gpmos14/gp_moscow_wide.jpg) 
 
@@ -273,7 +266,7 @@ Leningradskaya Ul. Estate 39, Building 6
  Khimki  
  Moscow Region  
  Russia  
- Email: premierplay@hasbro.be
+ Email: <a href="mailto:" data-archived-email="premierplay@hasbro.be">premierplay@hasbro.be</a>
 
 **Tournament Location**  
  

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:26:28+00'
   template: contentful
   sha256: 9545760f3155abb55a97bef824339ae28fe0b4f29f7e6ffef0b8b5fd12984e1e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 For those who might be new to my column, today is an article I do every year called "State of Design." It is modeled after a speech the president of the United States gives each year, where he talks about how he feels the country is doing. My equivalent is to write an annual article where I look over the previous year of design, talk about what I felt went right and what went wrong, and then discuss how I feel *Magic* design is doing. Each year, I create three goals for the upcoming year and look back at the three goals from the previous year to see how we did. This is my tenth State of Design column (yeah, saying that makes me feel old).
 
@@ -225,7 +218,7 @@ Two years ago, I talked about how the trouble set of the *Return to Ravnica* blo
 
 And That's the Year That Was
 
-My "State of Design" articles are meant to be introspective, which means I'm very eager to find out how you all think the last year's worth of design went. Write me an email or connect to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)) to tell me your take on the current state of design.
+My "State of Design" articles are meant to be introspective, which means I'm very eager to find out how you all think the last year's worth of design went. Write me an <a href="mailto:" data-archived-email="making.magic@Hotmail.com">email</a> or connect to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)) to tell me your take on the current state of design.
 
 Join me next week for an article I guarantee you everyone is going to be talking about.
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2019-06-11 22:44:50+00'
   template: drupal
   sha256: cbf55ed2feaebf033ea93a3c0b7facba9d94cf0a46c1a6df515a0b728e120f1e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings, *Magic Online* players!
 
@@ -113,7 +106,7 @@ Other projects on the horizon revolve around updating our server hardware (likel
 
 We'll also be on the lookout for even more quality of life improvements, like being able to hide your username during a match, fixing some of the issues from the targeting, and other smaller features. And, of course, we'll continue to deliver card sets using the same cadence we settled on in 2018.
 
-As always, feel free to reach out on Twitter [@MagicOnline](http://www.twitter.com/MagicOnline) or via email to magiconlinefeedback@wizards.com. Good luck and have fun!
+As always, feel free to reach out on Twitter [@MagicOnline](http://www.twitter.com/MagicOnline) or via email to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. Good luck and have fun!
 
 Chris Kiritz  
  Senior Product Manager, *Magic Online*

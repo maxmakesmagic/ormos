@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:21:43+00'
   template: contentful
   sha256: c34fa6930f3b10ea9168fd7accc92d469ab84bb6a2872703128a402f7b01f062
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/04-06-more-than-meets-the-ikoria), I talked all about how the mutate mechanic came to be. This week I'll be discussing the creation of all the other major mechanics and themes from *Ikoria: Lair of Behemoths*. I have a lot to talk about, so let's get to it.
 
@@ -258,7 +251,7 @@ The three-color theme did lead to two major splashy cycles:
 
 # Seeing Eye to *Ikoria*
 
-So that's what *Ikoria* is up to. I'm excited for you all to play it and see it all come together. As always, I'm eager to hear your feedback both on today's and last week's column as well as on *Ikoria* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+So that's what *Ikoria* is up to. I'm excited for you all to play it and see it all come together. As always, I'm eager to hear your feedback both on today's and last week's column as well as on *Ikoria* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I start my card-by-card design stories from *Ikoria*.
 

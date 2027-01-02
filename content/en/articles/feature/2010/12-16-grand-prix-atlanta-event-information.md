@@ -68,21 +68,7 @@ archive_source:
   captured_at: '2022-05-21 13:00:32+00'
   template: drupal
   sha256: 098938fbbadfa489dcdaa0c7075dcaed8121141862eeefc7fbe5a299107b8d60
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Ben.McDole@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Ben.McDole@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@PhoenixGames.us
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@PhoenixGames.us
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a3/55/a35528bd5a105eb8a89130f7b69351085fc562a8489f0f0854ec9e80bdce4b1c.jpg)**Information**
 
@@ -148,7 +134,7 @@ The main tournament at Grand Prix Atlanta is open to **Magic** players of all ag
 
 **Judges**
 
-The If you wish to volunteer as a judge or supporting staff member for Grand Prix Atlanta, please contact Ben McDole at Ben.McDole@gmail.com.
+The If you wish to volunteer as a judge or supporting staff member for Grand Prix Atlanta, please contact Ben McDole at <a href="mailto:" data-archived-email="Ben.McDole@gmail.com">Ben.McDole@gmail.com</a>.
 
 **Notes**  
 
@@ -371,7 +357,7 @@ Further information on the Hilton Atlanta Hotel Venue for Grand Prix Atlanta is 
 
 Tournament Organizer: The Next Level Games  
  Web site: [www.PhoenixGames.us](http://www.phoenixgames.us/)  
- Email: info@PhoenixGames.us  
+ Email: <a href="mailto:" data-archived-email="info@PhoenixGames.us">info@PhoenixGames.us</a>\
  Phone: 407-668-4920
 
 **Venue Address**

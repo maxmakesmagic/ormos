@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-10-05 13:00:31+00'
   template: drupal
   sha256: 2003c0cab3a94dd772076b25e3be9e867837d96af4480abbc3c5c1a873b243c1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:guillaume@wafo-tapa.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - guillaume@wafo-tapa.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/1b/27/1b27b65c6406fc82100244d845e9892ee8937b23bfb76ce94f437771d14518dd.jpg)
 
@@ -128,7 +121,7 @@ I want Obama to win the election
  (According to the Ruels and Pierre Canali)  
  Young French man VVWM looking for a GF
 
-If interested please contact guillaume@wafo-tapa.com
+If interested please contact <a href="mailto:" data-archived-email="guillaume@wafo-tapa.com">guillaume@wafo-tapa.com</a>
 
 I love pasta, particularly since winning 40k in Yokohama allowed me to buy cheese.
 

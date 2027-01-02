@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-03-25 20:45:25+00'
   template: drupal
   sha256: 4d7710b2604759a261f4bf27390b09e7c3f9a2a7631c9f5a0015e7f9350656b6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 To those of you who missed yesterday's articles, welcome to Manifest Week! To those of you who read yesterday's articles, welcome to the continuation of Manifest Week! For those of you already sick of this gag, let's move on!
 
@@ -153,7 +146,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="Mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 In *Magic*, more is better. While there are exceptions, such as the combat damage you're about to take or the number of creatures you have to sacrifice, it's safe to say that getting a bigger bang for every buck spent is a good thing.
 
@@ -572,7 +565,7 @@ We each have our vices, after all.
 
 This week's question is less about vices and more about preferences for devices: **Which set has made the biggest different for you in Commander?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the set and cards that made it special
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

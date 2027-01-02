@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-19 22:30:55+00'
   template: drupal
   sha256: ea4b053dabbeb068e88a561bd7b7e4b0bc15f8e31f90af9a2ff2a3b17b7fae42
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/80/b4/80b456843d87f2f5249260f619ea8a83bc2931b5953fd3dfad2e5f310def11a1.jpg)**Information**
 
@@ -131,7 +124,7 @@ The main tournament at Grand Prix–Yokohama is open to **Magic** players of all
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The head judge for Grand Prix–Yokohama will be announced at a later date. If you are interested in volunteering for Grand Prix–Yokohama as a judge, please contact Ron Foster (ron.foster@wizards.com) by February 12, 2010.
+ The head judge for Grand Prix–Yokohama will be announced at a later date. If you are interested in volunteering for Grand Prix–Yokohama as a judge, please contact Ron Foster (<a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>) by February 12, 2010.
 
 **Notes**  
 
@@ -263,7 +256,7 @@ Yokohama is located approximately 30 minutes south of Tokyo, and is connected by
 
 ### Contact Information
 
-For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at ron.foster@wizards.com
+For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **Venue address**  
  Pacifico Yokohama  

@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 232c788399aaa0e60d66468d20f4dd43ef87e8dd689d4f5c13c0bd082d1e1ce0
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -173,6 +166,6 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [ChannelFireball](http://store.channelfireball.com/landing)  
-**Email:** events@channelfireball.com  
+**Email:** <a href="mailto:" data-archived-email="events@channelfireball.com">events@channelfireball.com</a>
   
   

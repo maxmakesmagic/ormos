@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2013-07-02 05:54:35+00'
   template: aspx
   sha256: c2074aeb818800ea954e816e71575d8504d58888ff4fdfe4f17cfb5120551bfc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:dci.es@devir.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci.es@devir.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:Judge.dci@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Judge.dci@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha:** 12-15 de agosto 2011  
 **Localización**: Llotja de Sant Jordi  
@@ -60,7 +46,7 @@ El Campeonato Nacional Español de **Magic: The Gathering** es un torneo al que 
 
 ### Requisitos de Registro
 
-Los jugadores deberán presentar una renuncia firmada y un formulario de consentimiento para poder competir en el Nacional Español. Estos formularios estarán disponibles en el torneo o se pueden obtener por petición escrita a dci.es@devir.com.
+Los jugadores deberán presentar una renuncia firmada y un formulario de consentimiento para poder competir en el Nacional Español. Estos formularios estarán disponibles en el torneo o se pueden obtener por petición escrita a <a href="mailto:" data-archived-email="dci.es@devir.com">dci.es@devir.com</a>.
 
 Los menores de edad (aquellos menores de 18 años de edad) deberán traer la firma de los padres o tutor legal en estos formularios. Los menores de edad no van a poder registrarse o jugar a menos que se reciba una renuncia firmada por los padres o tutores legales. ¡Sin excepciones!
 
@@ -124,7 +110,7 @@ Para poder registrarse en el Nacional el horario es el viernes 12 de Agosto de 1
 
 ### Información de contacto:
 
-Email: Judge.dci@gmail.com
+Email: <a href="mailto:" data-archived-email="Judge.dci@gmail.com">Judge.dci@gmail.com</a>
 
 ### Cómo llegar:
 

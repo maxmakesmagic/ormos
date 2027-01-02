@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:14:39+00'
   template: contentful
   sha256: 834118e045176438da4fb7ac56a69dffb2d5a147b5b2079ab23b9bf52505e6a5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second preview week of *Commander Legends*. [Last week](/en/articles/makingmagic/2020/10-26-your-wish-is-my-commander-legends-part-1), I talked about the vision design of *Commander Legends*. This week, I'll be continuing my story with the set design of *Commander Legends*. Also, before I'm done, I'll have a couple preview cards to show you.
 
@@ -233,7 +226,7 @@ In the time before the Ice Age, the lich Nevinyrral was the king of the City of 
 
 Gavin and Kelly had tagged Nevinyrral as a perfect candidate for a legendary creature card. [Nevinyrral's Disk](https://web.archive.org/web/20201103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) is a famous card from *Magic*'s beginning and seemed only appropriate in a set all about famous characters to finally give him a card. The early Nevinyrral was white-black (at the time, the set only had monocolor and two-color legendary creatures), but when Set Design added in three-color creatures, blue was added to Nevinyrral. The key to his design was to make a card that synergized with [Nevinyrral's Disk](https://web.archive.org/web/20201103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk). I hope you all have fun giving him a try.
 
-That's it for today. I hope you enjoyed my peek into the design of *Commander Legends*. If you have any thoughts on these last two columns or on the set in general, please feel free to email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's it for today. I hope you enjoyed my peek into the design of *Commander Legends*. If you have any thoughts on these last two columns or on the set in general, please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I take a look at the history of some of *Commander Legends*'s new legendary creatures.
 

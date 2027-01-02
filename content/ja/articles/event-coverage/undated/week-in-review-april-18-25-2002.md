@@ -121,13 +121,6 @@ render_recovery:
   labels:
   - Chainer's Edict
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### National Championships
 
@@ -213,4 +206,4 @@ Brett Allen の話：
 
 「これは、プロツアー大阪のサイドイベントでやっていたニース予選のシールドで、ボクの友人に起こった出来事です。 友人が《操作室/Chamber of Manipulation(OD)》をコントロールしているときに、対戦相手が《無垢の血/Innocent Blood(OD)》をプレイしたので、友人は相手の最強クリーチャーを盗ってきて、それを生け贄に捧げました。 もちろん、小さな見落としから誰にでも起きることですね。 しかし、彼は《チェイナーの布告/Chainer's Edict(TO)》をプレイすることで、ふたたびミスを繰り返してしまったのです。 ところが、この Bad Play of the Week の決定的瞬間は、まだ訪れちゃいなかった。 数ターン後、彼は《チェイナーの布告》をフラッシュバックして、さらに自分のクリーチャーを除去しちゃったんだから！」 
 
-おもしろいニュースや批評、今週のコトバ、今週の珍プレイ好プレイ、マジック小噺に出合ったら ashv80@hotmail.com へメールで連絡を。
+おもしろいニュースや批評、今週のコトバ、今週の珍プレイ好プレイ、マジック小噺に出合ったら <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> へメールで連絡を。

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:44:42+00'
   template: contentful
   sha256: 001a3a1484cbd71d10796523812a6230260da7538aae11e6944e7cc1acdcf063
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome back to week two of *Ixalan* previews. Last week I talked about how the block mechanical theme evolved over the course of design. This week and next, I'm going to focus on the creation of all the mechanics in the set. As you'll see, they went through a lot of changes. Also, I have a preview card showing off one of the coolest parts of the set. Hopefully that sounds fun, so let's get started.
 
@@ -188,7 +181,7 @@ Devign ended without a Pirate or Dinosaur mechanic that the team liked, although
 
 # Let's See What Develops
 
-That's all the time we have for today. Next week, I'll continue with the story of *Ixalan*'s design as we see how all the mechanics came to be. As always, I'm curious about how you're enjoying the story of the design so far. You can email me your thoughts on either the column or the set or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. Next week, I'll continue with the story of *Ixalan*'s design as we see how all the mechanics came to be. As always, I'm curious about how you're enjoying the story of the design so far. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> your thoughts on either the column or the set or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when we raid and enrage.
 

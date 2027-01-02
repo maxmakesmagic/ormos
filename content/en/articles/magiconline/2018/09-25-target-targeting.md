@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-08 04:45:16+00'
   template: drupal
   sha256: 032721a5e4d2992371e3cc2a894d5b36fff78687ba7325bda81b0a3a84ff77d9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Welcome back, fellow Planeswalkers and fans of *Magic Online*. This is Christopher Bellach again, client developer, and I have another exciting upgrade for *Magic Online* to share with you all. First, a little context as to why we decided to make this change.
 
@@ -111,4 +104,4 @@ On the battlefield, the icons will be large on the card and will always point up
 
 ![](https://i.ormos.uk/97/d7/97d730e1e8e2e799a95db4276daeaa3c636f7370abf3c9fa61981afd7d7dfded.jpg)
 
-That's all I have for this update. Thanks for reading, and I'm excited for you all to get a chance to use the new targeting system. Feel free to send your feedback to MagicOnlineFeedback@wizards.com, and I look forward to hearing what you all think of these changes. See you next time, and may all of your packs have epic foils!
+That's all I have for this update. Thanks for reading, and I'm excited for you all to get a chance to use the new targeting system. Feel free to send your feedback to <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>, and I look forward to hearing what you all think of these changes. See you next time, and may all of your packs have epic foils!

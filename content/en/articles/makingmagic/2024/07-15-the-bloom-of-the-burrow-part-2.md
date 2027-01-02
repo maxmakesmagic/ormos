@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 46a888b9720b3fce4ef8a7346d82100ab6463dd8a8739961ce6f1b19473e84fb
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -287,7 +280,7 @@ The effects are chosen to synergize with one another and allow for some big mome
 
 ## Animal Control
 
-That's all the time we have for today. I hope you enjoyed the designer introductions, the preview cards, and all the design stories. As always, I'm eager for any feedback on today's column, any of the mechanics I talked about, or the set itself. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope you enjoyed the designer introductions, the preview cards, and all the design stories. As always, I'm eager for any feedback on today's column, any of the mechanics I talked about, or the set itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the *Bloomburrow* Vision Design Handoff Document when I talk through two big vision design ideas that didn't make it to print.
 

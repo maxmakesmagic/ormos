@@ -50,74 +50,8 @@ archive_source:
   captured_at: '2009-06-03 14:44:15+00'
   template: aspx
   sha256: 6425a4b295909925466e80b5febef49ecce835bc1968795958b802c22b6a1b5a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:stephen.avann@ntlworld.com?=subject=pro tour yokohama qualifier (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:nick@dcijudge.co.uk?=subject=pro tour yokohama qualifier (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@theplaceforgames.com?=subject=pro tour yokohama qualifier
-    (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:play@thegamesclub.org?=subject=pro tour yokohama qualifier (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dibs_magic@yahoo.co.uk?=subject=pro tour yokohama qualifier (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:altrinchamgamers@supanet.com?=subject=pro tour yokohama qualifier
-    (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:kbrophy@iol.ie?=subject=pro tour yokohama qualifier (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jim@gamersrealm.ie?=subject=pro tour yokohama qualifier (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gary.campbell1@homecall.co.uk?=subject=pro tour yokohama qualifier
-    (magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 *Updated 2007-02-01* 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Country</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Location</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Date</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Organiser</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Website</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Email</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Phone</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Birmingham</td>&#10;    <td>17-Feb</td>&#10;    <td>Avann, Stephen J</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>07989 201 808</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Bradford</td>&#10;    <td>06-Jan</td>&#10;    <td>Sephton, Nick J</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>07975 310 551</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Colchester</td>&#10;    <td>24-Feb</td>&#10;    <td>The Place for Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.theplaceforgames.co.uk">Link</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>01844 355 730</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>High Wycombe</td>&#10;    <td>11-Feb</td>&#10;    <td>The Place for Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.theplaceforgames.co.uk">Link</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>01844 355 730</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>London</td>&#10;    <td>10-Mar</td>&#10;    <td>The Games Club</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.thegamesclub.org/mtg/tournaments/ptq/yokohama_07.htm">Link</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>07958 224 084</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Nottingham</td>&#10;    <td>13-Jan</td>&#10;    <td>Sisson, David A</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>07960 356 190</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Sale</td>&#10;    <td>04-Feb</td>&#10;    <td>Brennan, Richard G</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.altrinchamgamers.co.uk">Link</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>07903 458 692</td>&#10;  </tr>&#10;  <tr>&#10;    <td>IE</td>&#10;    <td>Dublin</td>&#10;    <td>18-Feb</td>&#10;    <td>Brophy, Jim</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>086 262 3952</td>&#10;  </tr>&#10;  <tr>&#10;    <td>IE</td>&#10;    <td>Galway</td>&#10;    <td>03-Feb</td>&#10;    <td>Gamers Realm</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.gamersrealm.ie">Link</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>091 563 006</td>&#10;  </tr>&#10;  <tr>&#10;    <td>SCO</td>&#10;    <td>Dundee</td>&#10;    <td>18-Feb</td>&#10;    <td>Highlander Games</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>-</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Country</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Location</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Date</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Organiser</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Website</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Email</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers">Phone</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Birmingham</td>&#10;    <td>17-Feb</td>&#10;    <td>Avann, Stephen J</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="stephen.avann@ntlworld.com?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>07989 201 808</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Bradford</td>&#10;    <td>06-Jan</td>&#10;    <td>Sephton, Nick J</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="nick@dcijudge.co.uk?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>07975 310 551</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Colchester</td>&#10;    <td>24-Feb</td>&#10;    <td>The Place for Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.theplaceforgames.co.uk">Link</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@theplaceforgames.com?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>01844 355 730</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>High Wycombe</td>&#10;    <td>11-Feb</td>&#10;    <td>The Place for Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.theplaceforgames.co.uk">Link</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@theplaceforgames.com?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>01844 355 730</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>London</td>&#10;    <td>10-Mar</td>&#10;    <td>The Games Club</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.thegamesclub.org/mtg/tournaments/ptq/yokohama_07.htm">Link</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="play@thegamesclub.org?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>07958 224 084</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Nottingham</td>&#10;    <td>13-Jan</td>&#10;    <td>Sisson, David A</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="dibs_magic@yahoo.co.uk?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>07960 356 190</td>&#10;  </tr>&#10;  <tr>&#10;    <td>ENG</td>&#10;    <td>Sale</td>&#10;    <td>04-Feb</td>&#10;    <td>Brennan, Richard G</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.altrinchamgamers.co.uk">Link</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="altrinchamgamers@supanet.com?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>07903 458 692</td>&#10;  </tr>&#10;  <tr>&#10;    <td>IE</td>&#10;    <td>Dublin</td>&#10;    <td>18-Feb</td>&#10;    <td>Brophy, Jim</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="kbrophy@iol.ie?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>086 262 3952</td>&#10;  </tr>&#10;  <tr>&#10;    <td>IE</td>&#10;    <td>Galway</td>&#10;    <td>03-Feb</td>&#10;    <td>Gamers Realm</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603144415/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.gamersrealm.ie">Link</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jim@gamersrealm.ie?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>091 563 006</td>&#10;  </tr>&#10;  <tr>&#10;    <td>SCO</td>&#10;    <td>Dundee</td>&#10;    <td>18-Feb</td>&#10;    <td>Highlander Games</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="gary.campbell1@homecall.co.uk?=subject=pro tour yokohama qualifier (magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>-</td>&#10;  </tr>&#10;</tbody></table>

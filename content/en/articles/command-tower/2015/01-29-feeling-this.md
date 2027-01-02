@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 New cards are among the greatest things in *Magic*. Each set is packed with new ideas to try and themes to explore, and while Draft and Standard get the lion's share of attention I find it's Commander that gets to reach for the horizon next.
 
@@ -694,7 +687,7 @@ One of the features I've noticed in playing new cards is how often I find they a
 
 That leads us to this week's question: **What is a pair of cards you just can't help but put together in Commander decks, and why?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain the cards and reasons
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

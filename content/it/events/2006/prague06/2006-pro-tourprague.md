@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2007-01-02 13:17:39+00'
   template: classic_asp
   sha256: 4c0a73be262b58c54231a71440add9bf099f9309085d0911a96280a8a4fb2a35
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmagiceurope@hasbro.be"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiceurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -99,7 +92,7 @@ Sazka Arena è la più moderna struttura multieventi per sport, cultura, intratt
 
 **PLAYER FORUM:**  
 *Se hai idee o aneddoti che vuoi condividere con noi o se c’è qualcosa di cui vuoi davvero leggere, contattaci. Dai un’occhiata anche a [Olivier's Corner](https://web.archive.org/web/20070102131550/http://www.wizards.com/default.asp?x=events/olivierscorner/main) dove troverai alcune storie molto interessanti su giocatori più o meno conosciuti.  
- Puoi scriverci inviando una mail a: magiceurope@hasbro.be*
+ Puoi scriverci inviando una mail a: <a href="mailto:" data-archived-email="magiceurope@hasbro.be">magiceurope@hasbro.be</a>*
 
   
 ![](https://i.ormos.uk/78/a5/78a5ee3bd7d3c08810f65ab0c2ade5be93461dcc816e45eaca303cefef67a4dc.jpg)

@@ -587,13 +587,6 @@ render_recovery:
   labels:
   - Infest
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpbs@andrew.cmu.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pbs@andrew.cmu.edu
-  occurrences: 1
 ---
 ### Blue-Black, Blue-Green, And Blue-Red
 
@@ -677,4 +670,4 @@ Next time I'll talk about drafting everyone's favorite color of death and decay,
 
 Paul Sottosanti  
  Team CMU  
-pbs@andrew.cmu.edu
+<a href="mailto:" data-archived-email="pbs@andrew.cmu.edu">pbs@andrew.cmu.edu</a>

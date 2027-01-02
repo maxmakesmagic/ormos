@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-03 16:15:52+00'
   template: aspx
   sha256: 79232e3944caa6159d3a3bdcbdf8316382e46da75cb4a777daa354b52f49e7da
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 26th & 27th July
 
@@ -196,4 +189,4 @@ Besides the main tournament and plenty of side events, GP Madrid has a lot to of
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

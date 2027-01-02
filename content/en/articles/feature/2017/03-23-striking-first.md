@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:36+00'
   template: contentful
   sha256: bd6e3cca184863176b29bbaf9f0c792012d191ad75c3fa3089eb740c1bce50c2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 First strike. It's a mechanic that has been a part of *Magic* since the very beginning.
 
@@ -167,7 +160,7 @@ Hopefully, you learned something about how to use first strike strategically tod
 
 While the mechanic can be hit or miss in Constructed depending on the matchup, in Limited it's almost always going to be relevant—and it is certainly a strong ability to factor in, regardless of whether you're playing offense or defense.
 
-If you have any thoughts or questions on any of this, it's always great to hear from you! You can reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me a good ol'-fashioned e-mail (in English, please) at BeyondBasicsMagic@gmail.com.
+If you have any thoughts or questions on any of this, it's always great to hear from you! You can reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me a good ol'-fashioned e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Talk with you again next week. Until then, may you always strike first!
 

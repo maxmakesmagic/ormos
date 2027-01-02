@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:48:49+00'
   template: contentful
   sha256: a62d92219d78e3c98197becc8de39ca21117e72468bee6b21d3cec275be3502a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/greatdesignersearch3/2018/02-13-make-a-choice-part-1), I started talking about the second trial of the *Great Designer Search 3*, the multiple-choice test. Be sure to check out that article if you want to take the test for yourself.
 
@@ -571,7 +564,7 @@ The difference between an instant and a sorcery is whether or not you want the s
 
 # Pencils Down
 
-Whew! And that wraps up the multiple-choice trial for the *Great Designer Search 3*. I'm eager to hear what you think about all the answers as well as the questions and the *GDS3* itself. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Whew! And that wraps up the multiple-choice trial for the *Great Designer Search 3*. I'm eager to hear what you think about all the answers as well as the questions and the *GDS3* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 If the *Great Designer Search 3* has caught your interest, please make sure to check in on Friday, March 9, when the "show" officially begins.
 

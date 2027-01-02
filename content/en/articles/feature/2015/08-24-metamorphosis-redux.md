@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-15 10:00:36+00'
   template: drupal
   sha256: 74d017dd46a3880722c561b4bda4556ac4990508858f384e9a0fadb985cf0c3e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 *With* Battle for Zendikar *releasing soon and* Theros *and* Magic 2015 *rotating out of Standard, we wanted to revisit Mark Rosewater’s very important article from 2014 about the new Standard rotation and the two-block structure. We’ve updated the article and the graphics to represent set names that are known now that were not known at the time.*
 
@@ -215,6 +208,6 @@ Finally, I want to stress what I'm most excited about the change. One of the thi
 
 Whew! That was a lot of information in not a lot of space. I hope I did a good job breaking it all down.
 
-I always end every article saying that I'm interested in feedback, and while that's always true, I'm very, very interested today. What do all of you think of the Two-Block Paradigm? Please feel free to email me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)) and share your thoughts or ask any questions.
+I always end every article saying that I'm interested in feedback, and while that's always true, I'm very, very interested today. What do all of you think of the Two-Block Paradigm? Please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)) and share your thoughts or ask any questions.
 
 Join me next week when *Khans of Tarkir* previews begin!

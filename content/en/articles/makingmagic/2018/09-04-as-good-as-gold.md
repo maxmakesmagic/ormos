@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-20 06:43:00+00'
   template: contentful
   sha256: 7892b2630bc3b66b2e454fe09e8b322323cfa25d580f275dd271ebc8d3def6b7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Next week is the first *Guilds of Ravnica* Preview Week. [Last week](/en/articles/makingmagic/2018/08-27-founding-of-the-city), I ran through the designs of *Ravnica* and *Return to Ravnica* blocks. Today, I thought I'd take a look at the design of some iconic cards, one from each of the ten guilds. I got these cards by going on Twitter and asking what you all thought were the most iconic multicolor cards from each guild. I'm going to discuss the top pick for each one.
 
@@ -219,7 +212,7 @@ If we made a 1/1 that looked at the top card of your library when it entered the
 
 # Going for the Gold
 
-That's all the time I have for today. I hope you enjoyed my peek back at some famous guild cards from yesteryear. As always, I'm eager to hear your feedback on my column or on any of the cards I talked about. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you enjoyed my peek back at some famous guild cards from yesteryear. As always, I'm eager to hear your feedback on my column or on any of the cards I talked about. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I start to tell the design story of *Guilds of Ravnica*.
 

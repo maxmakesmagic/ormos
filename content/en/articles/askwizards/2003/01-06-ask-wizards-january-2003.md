@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -124,7 +117,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>January 31, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;I have noticed something that somewhat confuses me... I just bought some <i>Seventh Edition</i> product and noticed the card <a>Sage Owl</a> and I thought to myself... 'That looks like a <a>Spire Owl</a>,' so I went over my <i>Urza's </i>block collection and sure enough there was <a>Spire Owl</a>... the exact same card with a different name. What's the deal with that, and would a <a>Spire Owl</a> then count as a reprint for use in tournaments?&quot;<br> --Dustin Hertel, Alberta, Canada</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Elaine Chase,</b> Research &amp; Development:<br> &quot;We often print a card that is functionally identical to a previous card but with a different name. Sometimes we give a card a new name because the previous name makes no sense with the new storyline. Other times, we make different names because we want players to be able to use more than 4 copies of that card in their decks. And still other times, our creative team feels they just want to spice things up.</p>&#10;                  <p>&quot;As far as tournaments are concerned, a card needs to have the exact same name as a card printed in a legal set to be playable. So, if you were playing Standard, you could only play with <a>Sage Owl</a> (which is currently in <i>Seventh </i>but was originally printed in <i>Weatherlight</i>), and not <a>Spire Owl</a> (which was only printed in <i>Urza's Saga</i>).&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

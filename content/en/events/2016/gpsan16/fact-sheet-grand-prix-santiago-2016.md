@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 9c4d006bd3fec7ca9610a07bc24564f2e036f08775378951a4dc3374b046f9a0
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gpsantiagoproduccion@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpsantiagoproduccion@gmail.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -169,5 +162,5 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## Contact Information
 
 **Tournament Organizer:** [La Forja de Stone](https://www.facebook.com/torneosdcichile/)  
-**Email:** gpsantiagoproduccion@gmail.com  
+**Email:** <a href="mailto:" data-archived-email="gpsantiagoproduccion@gmail.com">gpsantiagoproduccion@gmail.com</a>\
   

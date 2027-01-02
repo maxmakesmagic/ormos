@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-11-21 02:57:59+00'
   template: drupal
   sha256: de489773b9f7ce0900c96da4eb8a300b6825cd3dddcd5fc3ebe7d721c68e101f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Earlier this year, we announced a new program that Pro Tour competitors have the option to participate in during their regular season. This program—which is in addition to any individual prizes or success players might earn—rewards the performance of a group of players—a team, if you will. And now it's time to discuss the details of how the first iteration of that program will work.
 
@@ -83,7 +76,7 @@ We'll be closely monitoring feedback on the Team Series from participants and vi
 
 [![](https://i.ormos.uk/b7/7d/b77da8a18972d64a81c93988ae3f53ded0d99c976d00f22a68ae879361019433.png)](https://media.ormos.uk/4a/0b/4a0b4ca2788d7bf07d711e7dd4834bb2a6ddfa7ae6115d08444beb61cb8d67fa.pdf)
 
-Teams can apply to participate in the *Magic: The Gathering* Pro Tour Team Series soft launch starting with Pro Tour *Aether Revolt* by having the team captain email premierplay@wizards.com with their team roster (names and DCI numbers), team name, and team logo by **January 13, 2017**. Any submissions after that date will be considered late registrations for Pro Tour *Amonkhet*, and the team will not score points through results at Pro Tour *Aether Revolt*.
+Teams can apply to participate in the *Magic: The Gathering* Pro Tour Team Series soft launch starting with Pro Tour *Aether Revolt* by having the team captain email <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a> with their team roster (names and DCI numbers), team name, and team logo by **January 13, 2017**. Any submissions after that date will be considered late registrations for Pro Tour *Amonkhet*, and the team will not score points through results at Pro Tour *Aether Revolt*.
 
 For all application requirements, please read the Pro Tour Team Series Eligibility and Rules.
 

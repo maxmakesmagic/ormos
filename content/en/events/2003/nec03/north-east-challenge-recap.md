@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-03-01 07:50:18+00'
   template: classic_asp
   sha256: 5eaedfadcac1b241fc05f355eeb2fd826cc07d66137756def6f43487e9f9df2c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\ttjcollect@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tjcollect@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 The North East Challenge is now finished. Still standing after the ordeal is Adam Chambers who defeated Anthony Ramasami in the finals. Both are very good if not well known players from JD’Z Games, located in Schenectady, NY (upstate NY, by Albany). Our little event is starting to build its reputation as a place to prove oneself. Last year it was Kush Patel (who went on to take 3rd at the JSS Nationals) taking home the money. 
 
@@ -63,7 +56,7 @@ The challenge is fast becoming a proving ground for many unknown players and/or 
 
 We were surprised that the larger prizes didn’t bring out very many of the top level pro tour players. It amazes me that $1700.00 to the winner simply isn’t enough? It wasn’t for Tom Guevin (the 2001 NEC Champion). The top 40 players all got some $$$ with the top 16 all getting at least $100.00! It was tremendous to get to see many high level junior and PTQ level players getting to play for some real $$$. Hopefully we will see Mr. Chambers doing well at the Pro Tour level someday. This tournament series helps local stores bring big time magic to their area. The finals were sanctioned at 32 K. Nat Fairbanks ( Level 4) was the head judge. He was aptly assisted by Mike Canu (Level 2) and Peter Rochet. 
 
-The organizers of this event are looking for more stores to participate. If you are a store owner looking to get involved please email Tom Shea at tjcollect@aol.com. 
+The organizers of this event are looking for more stores to participate. If you are a store owner looking to get involved please email Tom Shea at <a href="mailto:" data-archived-email="tjcollect@aol.com">tjcollect@aol.com</a>.
 
 Below is a list of the participating stores and the total prize payout:
 

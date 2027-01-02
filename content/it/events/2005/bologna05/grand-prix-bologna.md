@@ -43,21 +43,7 @@ archive_source:
   captured_at: '2005-05-28 22:30:29+00'
   template: classic_asp
   sha256: 5907d42276ede6bb02cd1a3aec1f9e8715eea5f0f8f2d71811fb208fc2420351
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tDCIeurope@hasbro.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tvalentinadichiaro@magicacademy.it"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - valentinadichiaro@magicacademy.it
-  occurrences: 1
+render_recovery: []
 ---
 ### Magic: The Gathering Pro Tour-London Qualifier  
 11-12 Giugno, 2005
@@ -154,7 +140,7 @@ Ben Thompson
 
 **Per maggiori informazioni contattare WOTC Europe  
  Tel: +32 70/233.277  
- E-mail: DCIeurope@hasbro.co.uk**  
+ E-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.co.uk">DCIeurope@hasbro.co.uk</a>**\
  oppure  
 **Servizio Clienti WOTC Italy 199.111.543  
- E-mail: valentinadichiaro@magicacademy.it**
+ E-mail: <a href="mailto:" data-archived-email="valentinadichiaro@magicacademy.it">valentinadichiaro@magicacademy.it</a>**

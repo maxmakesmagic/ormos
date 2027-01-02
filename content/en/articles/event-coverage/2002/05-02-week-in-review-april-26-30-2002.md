@@ -50,13 +50,6 @@ render_recovery:
   labels:
   - Oath of Druids
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Psychatog')
@@ -158,7 +151,7 @@ Zvi Mowshowitz will be sporting his "I am going to draft white" t-shirt. Will th
 
 ### National Championships
 
-This column is somewhat abbreviated as I rush to send it in, before leaving for Pro Tour-Nice. Please continue to submit the National coverage links to me at ashv80@hotmail.com - I will post all of them in future columns. I would also like to thank everyone who sent me links to their Nationals coverage to date.
+This column is somewhat abbreviated as I rush to send it in, before leaving for Pro Tour-Nice. Please continue to submit the National coverage links to me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> - I will post all of them in future columns. I would also like to thank everyone who sent me links to their Nationals coverage to date.
 
 *Austria*  
 ![](https://i.ormos.uk/0c/71/0c713013d04955f9d55c2012e94339737712233f1ae37dd90621e184a50ae3fd.gif)Stephan Genser was crowned national champion after he navigated a creature-heavy Psychatog variant to victory, winning a mirror match against Philip Reich in the finals. Horst Winkelmann made the National Team yet again, with Psychatog. Pro players Ben Klauser (Psychatog) and Helmut Summersberger (u-r) both made the Top 8 but did not win a place on their National Team.
@@ -233,4 +226,4 @@ Please do not email answers to me. The correct answer will be posted in the next
 
 This portion of the column will resume next week. It's that, or I miss my plane to the Pro Tour. 
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

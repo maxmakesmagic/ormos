@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -129,7 +122,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>September 30</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/d5/77/d577174465a6216c4498875eafb3da2b3211ea99f3f114f05b0965ac4275f693.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q: </b>&quot;What is the wire-winged angel creature fighting the female <a>Llanowar Elf</a> in the <i><a href="https://web.archive.org/web/20080627113718/http://www.wizards.com/default.asp?x=magic/magiconline"><b>Magic </b>Online</a></i> banner? Except in reference with <i><b>Magic </b>Online</i>, I don't think I've seen that creature before. Is she the mascot for <i><b>Magic </b>Online</i>? Will she ever be a card? I hope so; she looks cool and powerful.&quot;<br>-- James Frank Stonestreet IV, Temple, TX</p>&#10;                  <p>&#10;                    <b>A: </b>From <b>Jeremy Cranford</b>, <b>Magic </b>Artistic Director:<br> &quot;The creature fighting the <a>Llanowar Elf</a> on the cover of the box and on the <i><b>Magic </b>Online </i>banner was a concept design for <a>Fallen Angel</a>. This design never made it to the card but we thought she should get out in the public eye somehow. When were deciding what should be fighting the female Llanowar Elf we decide it should be this alternate <a>Fallen Angel</a>. I don't know if this version will ever end up on a card, but I hope so. I think she kicks ass.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

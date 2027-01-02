@@ -41,16 +41,9 @@ archive_source:
   captured_at: '2014-11-24 13:59:59+00'
   template: drupal
   sha256: c8ecbe47beea3ddb4827e99f4dd699712054802b7fcbf1f30d9c45e21e82a6eb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a monthly feature that gives you a chance to ask us questions and have them answered. If you'd like to submit a question, please email it to AskWizards@wizards.com. We aren't able to answer every question we receive, [but if we can](/en/articles/uncategorised/2014/06-17-ask-wizards-tuesday-june-17), it might show up in the coming months!
+Ask Wizards is a monthly feature that gives you a chance to ask us questions and have them answered. If you'd like to submit a question, please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive, [but if we can](/en/articles/uncategorised/2014/06-17-ask-wizards-tuesday-june-17), it might show up in the coming months!
 
 This month, *Magic* Rules Manager Matt Tabak answers a number of rules-related questions.
 

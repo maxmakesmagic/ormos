@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:35:49+00'
   template: aspx
   sha256: e63f0864144cbde372c01369f18ed2bd720d3bec31b9973351c6bcec9b91db1d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:zetasio@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - zetasio@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 21 de agosto de 2011  
 **Ubicación**: Espacio Pliegues, Bulevar España 2697  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Uruguay de **Magic: The Gathering** está abierto a to
 
 ### Información de Contacto
 
-**Email**: zetasio@gmail.com  
+**Email**: <a href="mailto:" data-archived-email="zetasio@gmail.com">zetasio@gmail.com</a>\
 **Telefono**: 099 14 70 79  
 **Website**: [www.wirewoodcity.com](http://www.wirewoodcity.com/)
 

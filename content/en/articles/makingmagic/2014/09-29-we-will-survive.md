@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:23:23+00'
   template: contentful
   sha256: 6ca91e6371e43024367151cab6eca5617cf2e17783385990b858a71d5dc7edfa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Abzan Week! This week, we'll be talking about the White-Black-Green wedge. For this and the following four clan theme weeks (which will be happening over a number of months), I thought I'd take yet another look at the colors and how they interact with one another. You can go to my [color pie page](https://web.archive.org/web/20140929000000/http://archive.wizards.com/Magic/magazine/features.aspx?tag=color%20pie), which has my articles on single-color philosophy, two different sets of articles on two-color pairs, and my cycle of articles from the shard theme weeks. In addition, there are a few other articles where I talk color pie.
 
@@ -591,7 +584,7 @@ It is the simple blade of grass and not the mighty oak tree that best survives t
 
 [Siege Rhino](https://web.archive.org/web/20140929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) | Art by [Volkan Baga](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan%20Baga%22%5D)
 
-I hope you all found this discussion interesting. As always, I would love to hear your feedback through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+I hope you all found this discussion interesting. As always, I would love to hear your feedback through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when I explore a design concept I've never written about before.
 

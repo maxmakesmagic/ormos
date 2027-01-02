@@ -67,13 +67,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            contestweasel@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contestweasel@gmail.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Tarmogoyf')
@@ -924,7 +917,7 @@ Nous allons organiser notre défi multijoueurs habituel, bien sûr ! Posons-nous
 1.  Choisissez une carte de *Lorwyn.*
 2.  Expliquez la raison pour laquelle *vous pensez* que c'est la carte de *Lorwyn* la plus puissante en multijoueurs. Comme il est fort probable que quelqu'un d'autre choisisse la même carte, il serait judicieux d'étayer votre choix avec un deck qui montre comment gagner avec cette carte (ou en abuser de façon croustillante). Ou si vous préférez, vous pouvez expliquer les problèmes résolus par cette carte, ou me dire pourquoi la deuxième saison de 'Heroes' a commencé si lentement.
 3.  Plus ce sera long, plus ce sera bon. J'aime les gens qui m’écrivent des pages et des pages.
-4.  Envoyez votre argument à contestweasel@gmail.com avec le titre 'Lorwyn POWERFUL !' pour être sûr que je ne confonde pas votre missive avec la tentative désespérée d'un spammer qui m’offre des photos cochonnes de sa femme si je lui donne les détails de ma carte de crédit. N'oubliez pas de l'envoyer avant minuit, le vendredi 9 novembre 2007.
+4.  Envoyez votre argument à <a href="mailto:" data-archived-email="contestweasel@gmail.com">contestweasel@gmail.com</a> avec le titre 'Lorwyn POWERFUL !' pour être sûr que je ne confonde pas votre missive avec la tentative désespérée d'un spammer qui m’offre des photos cochonnes de sa femme si je lui donne les détails de ma carte de crédit. N'oubliez pas de l'envoyer avant minuit, le vendredi 9 novembre 2007.
 5.  The Ferrett choisira alors un vainqueur. Non seulement il obtiendra la satisfaction de montrer à tous les lecteurs de **magicthegathering.com** qu'il a correctement identifié la carte de *Lorwyn* la plus puissante en multijoueurs, mais il recevra aussi un exemplaire dédicacé de *cette carte*. (Si c'est une courante, j’en enverrai une série de quatre pour votre deck.) Si vous pensez que la carte aura plus de valeur sans mon autographe, je ne la signerai pas.
 
 Quelques notes à prendre en considération : 

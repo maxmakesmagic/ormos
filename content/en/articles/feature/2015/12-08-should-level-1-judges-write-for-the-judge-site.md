@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-04 05:57:38+00'
   template: drupal
   sha256: 6b8cc7fdfbbf85aa91ad74015876d61de07be0ab31bd6b23099bb55713ae6cde
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:doriananders@comcast.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - doriananders@comcast.net
-  occurrences: 1
+render_recovery: []
 ---
 *Henk Claassen*
 
@@ -103,7 +96,7 @@ The document isn't called the **Penalty Guidelines** for nothing; they are Guide
 
 It is kind of liberating to write about a decision you made, which in your heart was right, but according to the "law" should have been different.
 
-*If any reader would like to present a different viewpoint on how to handle the situation described in this article, please send your comments to doriananders@comcast.net.*
+*If any reader would like to present a different viewpoint on how to handle the situation described in this article, please send your comments to <a href="mailto:" data-archived-email="doriananders@comcast.net">doriananders@comcast.net</a>.*
 
 * * *
 

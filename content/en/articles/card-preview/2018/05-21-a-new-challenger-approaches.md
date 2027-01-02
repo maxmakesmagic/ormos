@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2022-08-10 19:49:34+00'
   template: drupal
   sha256: 2c9118b21f97fe2246f2d1a9a74171fe161c0c8f132ea1c02071382971e66c32
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *It's finally time for* Battlebond*!*
 
@@ -534,7 +527,7 @@ I am so proud of this set, and I really hope you take the opportunity to go and 
 
 Those are questions only you and your teammate can answer.
 
-In the meantime, if you have any thoughts or feedback, I'd love to hear it! Feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or use good ol' fashioned e-mail at BeyondBasicsMagic@Gmail.com.
+In the meantime, if you have any thoughts or feedback, I'd love to hear it! Feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or use good ol' fashioned e-mail at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 Grab a friend—experienced or not—then get out there and have a blast against all of your foes. Enjoy!
 

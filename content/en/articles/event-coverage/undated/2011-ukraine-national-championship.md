@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:48:05+00'
   template: aspx
   sha256: 1271ca58f257af595ed2673c80f5e67863e4a53f8fae9e41f9ab47cb999d17f1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:avatarmtg@bigmir.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - avatarmtg@bigmir.net
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 2-3 July 2011  
 **Event Location**: “Foxtrot” Conference Hall  
@@ -115,5 +108,5 @@ Registration will take place at event venue from 9:00 to 9:30 on July, 2nd
 
 ### Contact information
 
-**Email**: avatarmtg@bigmir.net  
+**Email**: <a href="mailto:" data-archived-email="avatarmtg@bigmir.net">avatarmtg@bigmir.net</a>\
 **Telephone**: 067-501-8829

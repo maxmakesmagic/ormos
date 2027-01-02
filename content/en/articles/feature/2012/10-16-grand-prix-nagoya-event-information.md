@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-21 02:29:15+00'
   template: drupal
   sha256: c720d159a2da36fc6132c8b96fc146d9cb2336542d9b6f3d3a4568020e6b898b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:rebeccaguay@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rebeccaguay@yahoo.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:shibuya@bigmagic.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - shibuya@bigmagic.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/4d/41/4d41d584be54c7a1d2b2244075b1fadc3b9d164e24d4417f9ccbae3bfdab455f.jpg)**Information**
 
@@ -212,7 +198,7 @@ Rebecca Guay’s (pronounced “GAY”) illustrations have been called romantic,
 
 Currently Rebecca divides her time between illustration, gallery work and running her professional art/illustration intensive mentorship programs The Illustration Master Class, and SmArt School. She currently resides in Amherst, Massachusetts with her artist-husband, Matthew Mitchell, and daughter, Vivian.
 
-Rebecca can be contacted through her web sites: rebeccaguay@yahoo.com, [smarterartschool.com](http://smarterartschool.com/), and [illustrationmasterclass.com](http://illustrationmasterclass.com/).
+Rebecca can be contacted through her web sites: <a href="mailto:" data-archived-email="rebeccaguay@yahoo.com">rebeccaguay@yahoo.com</a>, [smarterartschool.com](http://smarterartschool.com/), and [illustrationmasterclass.com](http://illustrationmasterclass.com/).
 
 *   [**Magic** card art by Rebecca Guay](https://web.archive.org/web/20121016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5brebecca%5d+%5bguay%5d)
 
@@ -227,7 +213,7 @@ Located in central Japan, Nagoya is serviced by the Chubu Centrair Airport. The 
 ### Contact Information
 
 Tournament Organizer: BIG MAGIC  
- Email: shibuya@bigmagic.net  
+ Email: <a href="mailto:" data-archived-email="shibuya@bigmagic.net">shibuya@bigmagic.net</a>\
  Phone: 06-6245-7767
 
 **Venue Address**

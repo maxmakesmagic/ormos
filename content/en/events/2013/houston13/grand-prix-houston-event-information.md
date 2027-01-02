@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-06-20 15:11:22+00'
   template: aspx
   sha256: 790f536281b6116baf62f294f423a8af709bcf8d79939ef75eb5a9cb3de88bab
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Info@Pastimes.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gphou13/gp_Houston_wide.jpg) 
 
@@ -259,7 +252,7 @@ The Event is at the George Brown Convention Center. Here is information about ge
 ### Contact Information
 
 Tournament Organizer: [Pastimes](http://www.pastimes.net/)  
- Email: Info@Pastimes.net  
+ Email: <a href="mailto:" data-archived-email="wizards@info@pastimes.net">Info@Pastimes.net</a>\
  Phone: 847-470-9636 
 
 **Venue Address**

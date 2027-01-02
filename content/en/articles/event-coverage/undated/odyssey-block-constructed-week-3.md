@@ -203,13 +203,6 @@ render_recovery:
   labels:
   - Psychatog
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -340,4 +333,4 @@ Compulsion has been nothing short of excellent in u-g, and Breakthrough has left
 
 Early next week I will post the final update of this series, pre-Osaka. I am leaving for Japan on Tuesday and will submit an article with my decks, as they stand at that time, before I leave. After I return from Osaka, I intend to write a summary, comparing the decks in these articles to those that end up succeeding at the Pro Tour and seeing how close - or how far - this public testing idea got me.
 
-Please email deck lists, testing results and ideas to me at ashv80@hotmail.com. I would also like to encourage you to post your ideas and discuss mine on the message boards linked to at the bottom of this article.
+Please email deck lists, testing results and ideas to me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>. I would also like to encourage you to post your ideas and discuss mine on the message boards linked to at the bottom of this article.

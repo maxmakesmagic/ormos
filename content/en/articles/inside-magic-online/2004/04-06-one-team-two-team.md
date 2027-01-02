@@ -63,13 +63,6 @@ archive_source:
   template: classic_asp
   sha256: 9ef6fd2e0deeaef1d0493a66b5ad59db30384649edefce58a347f528a3d276b8
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:techsupport@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Technical Support
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Viridian[Zealot')
@@ -93,7 +86,7 @@ As we'd done mass grants before, we were concerned with what seemed a well-forme
 
 Result? Christmas in March for some players and a delay getting the compensation to folks in the queues. We're sorry for the continued wait, but players in the crashed queues aren't going to get their compensation until we've made sure the script is working correctly. I'll let you all know when we're ready to push the button.
 
-Once we realized this problem was only associated with the 8-player queues, we went ahead with the league compensation grants. Those finished up last week, so if you're a person who was in a league that was lost during the *Darksteel* Release Events, you should have your product by now. If you don't please contact Technical Support and let them know what league you were in.
+Once we realized this problem was only associated with the 8-player queues, we went ahead with the league compensation grants. Those finished up last week, so if you're a person who was in a league that was lost during the *Darksteel* Release Events, you should have your product by now. If you don't please contact <a href="mailto:" data-archived-email="techsupport@wizards.com">Technical Support</a> and let them know what league you were in.
 
 ![](https://i.ormos.uk/71/ae/71ae7150501a35e22356e7fcb3baa9d023620cddab5c65253203f0c9ae8fc19e.jpg)
 

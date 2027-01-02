@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 01d89e0c02244f75d18800898aad0b28f60a40d59558fa91a158c67dfaee69c6
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com?subject=Grand%20Prix%20Oakland%202016%20Inquiry
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/1gBzXmqQyuu)
 
 **Tournament Organizer:** [ChannelFireball](http://www.channelfireball.com/)  
-**Email:** events@channelfireball.com  
+**Email:** <a href="mailto:" data-archived-email="events@channelfireball.com?subject=Grand%20Prix%20Oakland%202016%20Inquiry">events@channelfireball.com</a>\
 **Phone:** 1-408-727-7827  
   
 **Main Event Registration Fee:** $80 main event registration; $100 main event package  

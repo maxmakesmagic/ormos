@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:28:35+00'
   template: contentful
   sha256: 2ab1893a025798aacfe2e3f74fe668f49a6ed3135dffb05f1c9b5ba2c91420fa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You look up from your planeswalk to see a strange, yet inviting, world all around you.
 
@@ -268,7 +261,7 @@ Have any thoughts or questions on top of that? Please let me know! I'm always ha
 Enjoy this amazing trip into a brand-new world. Enjoy Eldraine!
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  Tumblr: [GavInsight](http://www.gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

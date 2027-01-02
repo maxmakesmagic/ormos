@@ -605,13 +605,6 @@ render_recovery:
   labels:
   - Pernicious Deed
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 If getting to sleep at 4 AM before Day 1 was harsh, waking up at 3:30 before Day 2 was brutal. With no visible clock in the room, I assumed it had to be closer to a reasonable time to be waking up, so I got out of bed and took a shower before Dave kindly informed me that it was still the middle of the night. Unable to get back to sleep, I made my way to the hotel fitness center to at least make some productive use of my time. After a bit of biking and some brief weight lifting, I head down to the tournament area to see if anyone is afflicted with similar jet lag to my own. I find, to my amusement, Gary Wise and U.S. Champ Josh Wagener involved in a side draft. After Josh loses in the first round and Gary makes some less-than-stellar plays to nearly lose his own match – no, Gary, Pemmin's Aura doesn't automatically give the creature flying – I head up to change and once again enjoy the hotel's free breakfast buffet.
 
@@ -737,4 +730,4 @@ I take my opportunity to sleep in on Saturday and don't wake up until sometime i
 
 I crash around three and get up at eight to get my talk on. You can check out the commentary [here](/en/events/2003/worlds03/2003-world-championships-webcast-archive-index). All I can really say about it is that it was long. Thankfully, I'd gone along with Mark's and Randy's recommendations and gotten some sleep, because otherwise I think I would've crashed by the six hour mark or so – and with our day going twelve and a half, that wouldn't have even been half way! I try to stay entertaining throughout, but it was pretty hard – by the end I was just senselessly babbling prayers that Zink would draw his Brushhoppers and finish the whole thing. Feel free to check it out – and if you're ever in the area of a Pro Tour on Sunday, come by to check out the action live. It's worth it if only for the witty banter, clever remarks, and stunning insights into the game. Oh, and Randy talks now and then too.
 
-As for now… I'm in Holland hanging out at Victor van de Broek's place until Grand Prix-London, then it's back to the states for Grand Prix-Atlanta. Hopefully the second leg of my European Tour will go better than the first and I can defend the honor of my hometown when I return. Either way, though, I'll tell you all about it. Hope you enjoyed reading – any questions or comments regarding this article, feel free to email me at majesk@aol.com. Until next time – good luck, and have fun.
+As for now… I'm in Holland hanging out at Victor van de Broek's place until Grand Prix-London, then it's back to the states for Grand Prix-Atlanta. Hopefully the second leg of my European Tour will go better than the first and I can defend the honor of my hometown when I return. Either way, though, I'll tell you all about it. Hope you enjoyed reading – any questions or comments regarding this article, feel free to email me at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>. Until next time – good luck, and have fun.

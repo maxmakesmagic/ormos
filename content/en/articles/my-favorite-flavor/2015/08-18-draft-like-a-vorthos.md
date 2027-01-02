@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:candres@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email me
-  occurrences: 1
 ---
 Hello! My name is Chas, and I'm a draftaholic.
 
@@ -216,4 +209,4 @@ One of the biggest benefits of pulling off a flavor-based draft is that your car
 
 Unfortunately, the deck had too many subpar cards to take me any further. I lost Round 2 to a well-tuned red-white brew that took advantage of renown to establish an early lead that it never relinquished. There weren't enough [Bone to Ash](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+to+Ash)es in the world to stop that deck, and after just eleven minutes, I found myself staring at my empty desktop once more. I had a blast in that first round, though, and I can't wait to see what persona I come up with next time I draft.
 
-Do you have a fun Draft-related Vorthos story? Email me! I'm also taking article suggestions, so if you have an idea for a flavor-based subject you'd like me to write or a format you'd like me to explore, let me know!
+Do you have a fun Draft-related Vorthos story? <a href="mailto:" data-archived-email="candres@gmail.com">Email me</a>! I'm also taking article suggestions, so if you have an idea for a flavor-based subject you'd like me to write or a format you'd like me to explore, let me know!

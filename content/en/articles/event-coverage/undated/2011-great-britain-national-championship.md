@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-07-02 20:44:41+00'
   template: aspx
   sha256: cac0caa70deea9c8941c3f30dfc00c5d7d0c7e6ff73495179a5edf858e46674e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:Wizards@hasbro.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Wizards@hasbro.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 19-21 August 2011  
 **Event Location**: Ponds Forge International Sports Centre  
@@ -127,4 +120,4 @@ Prizes will be announced soon
 ### Contact information
 
 **Glen White**  
- Email: Wizards@hasbro.co.uk
+ Email: <a href="mailto:" data-archived-email="Wizards@hasbro.co.uk">Wizards@hasbro.co.uk</a>

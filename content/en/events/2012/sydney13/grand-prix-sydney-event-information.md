@@ -55,13 +55,6 @@ render_recovery:
   - Primeval Titan
   - Tombstalker
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: mailto:lindsay@topdeckevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lindsay@topdeckevents.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/c1/a2/c1a2dc15e148a1b381ebbfca0a703fa48afbc5c1dde834a0189452d394471cff.jpg) 
 
@@ -294,7 +287,7 @@ The Convention Centre is located in the middle of Darling Harbour. It is a 10-mi
 ### Contact Information
 
 Tournament Organizer: Top Deck Events  
- Email: lindsay@topdeckevents.com  
+ Email: <a href="mailto:" data-archived-email="lindsay@topdeckevents.com">lindsay@topdeckevents.com</a>\
  Phone: +61 423 311 178 
 
 **Venue Address**

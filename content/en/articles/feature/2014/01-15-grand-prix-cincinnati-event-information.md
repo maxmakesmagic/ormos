@@ -49,21 +49,7 @@ archive_source:
   captured_at: '2022-07-01 04:20:59+00'
   template: drupal
   sha256: 97e7a4d339860ec2d0cdb86951cee618769ed6ce3cdae1f309a2eaafba23c403
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:rodetryp@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rodetryp@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://wizards.com/mtg/images/daily/events/gpcin14/gp_cincinnati_wide.jpg)  
 
@@ -168,7 +154,7 @@ Players must have a signed waiver and consent form to compete at Grand Prix Cinc
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix Cincinnati is TBD. Applications for stage staff are now closed. Applications for judge staff are available until January 24, 2014 and you can apply [here](http://apps.magicjudges.org/events/756/). Judge certification will be available on site. Please contact John Alderfer at rodetryp@gmail.com for details and to arrange your certification. 
+ The Head Judge for Grand Prix Cincinnati is TBD. Applications for stage staff are now closed. Applications for judge staff are available until January 24, 2014 and you can apply [here](http://apps.magicjudges.org/events/756/). Judge certification will be available on site. Please contact John Alderfer at <a href="mailto:" data-archived-email="rodetryp@gmail.com">rodetryp@gmail.com</a> for details and to arrange your certification.
 
 **Notes**  
 
@@ -336,7 +322,7 @@ Travel Information
 Contact Information
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/Magic/)  
-Email: questions@professional-events.com  
+Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone Number: 1-877-913-8881 
 
 **Tournament Location**  

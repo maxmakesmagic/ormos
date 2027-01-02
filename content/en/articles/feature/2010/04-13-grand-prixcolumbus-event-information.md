@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2017-07-19 23:10:10+00'
   template: drupal
   sha256: 2e3a079e2772b93bff9d56c46d6b2c6d7c1b1ad548bbeaf6da1a72cb1846b4a6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mguptil@ix.netcom.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mguptil@ix.netcom.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:rodetryp@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rodetryp@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/52/77/52771cbbe0f6ea09fa06b3032b81c2db7e26c1b5c02eeb2e18ecb093bfec08f2.jpg)**Information**
 
@@ -162,7 +141,7 @@ Name:
  (Friday/Saturday/Sunday):  
  Any special requirements or concerns you have:
 
-If you have any questions related to the event, please send them to mguptil@ix.netcom.com. Questions related to judging at the Grand Prix should be directed to the Grand Prix–Columbus Judge Manager John Alderfer at rodetryp@gmail.com.
+If you have any questions related to the event, please send them to <a href="mailto:" data-archived-email="mguptil@ix.netcom.com">mguptil@ix.netcom.com</a>. Questions related to judging at the Grand Prix should be directed to the Grand Prix–Columbus Judge Manager John Alderfer at <a href="mailto:" data-archived-email="rodetryp@gmail.com">rodetryp@gmail.com</a>.
 
 **Notes**  
 
@@ -351,7 +330,7 @@ Go birding at the [Grange Insurance Audubon Center](http://grange.audubon.org/),
 
 Tournament Organizer: Mike Guptil  
  Web site: [www.professional-events.com](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 1-877-913-8881 (toll free US and Canada) 
 
 **Venue Address**

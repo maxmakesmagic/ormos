@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-11-24 22:25:51+00'
   template: aspx
   sha256: 0b304ea7ec092d9aa7f68e224a15ad1278a2ef1dedba2345261eb7ac2d4be1db
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:glen@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpprizes@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f2/04/f204447d70dce2acaeee669cadf991fdacc868f111ac70adeae0db308c729b75.jpg) 
 
@@ -270,7 +256,7 @@ From SÜD/OSTBAHNHOF take the underground line U6 towards Floridsdorf to Längen
 ### Contact Information
 
 Tournament Organizer: Glen White (Gordian Knot Games)  
- Email: Glen@GordianKnotGames.co.uk  
+ Email: <a href="mailto:" data-archived-email="glen@gordianknotgames.co.uk">Glen@GordianKnotGames.co.uk</a>\
  Phone: +44207 193 6603 
 
 **Venue Address**
@@ -282,4 +268,4 @@ Tournament Organizer: Glen White (Gordian Knot Games)
  Vienna, Austria  
 [Click here for map.](http://goo.gl/maps/9vaFs)
 
-Top 64 payout information: GPPrizes@GordianKnotGames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="gpprizes@gordianknotgames.co.uk">GPPrizes@GordianKnotGames.co.uk</a>

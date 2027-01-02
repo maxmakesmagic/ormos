@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-09-26 22:21:09+00'
   template: drupal
   sha256: 36d97c4faf143a048ffede4723fa827d1057c07e43157f4c581ae101d769c671
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *   [**Complete Magic Weekend Philadelphia Event Information**](https://web.archive.org/web/20110715000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/magicweekend/philadelphia11)
 
@@ -97,7 +90,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on September 2, 2011 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 **Format**  
 

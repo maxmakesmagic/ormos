@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:37+00'
   template: contentful
   sha256: df88d52abda2383b8309acdbfcdabe6a123c13cd98e12eef9f9ed835faa61f66
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/feature/2017/03-10-the-meaning-of-life), we took a look at the bright side of life: life gain.
 
@@ -173,7 +166,7 @@ Hopefully you enjoyed this look at losing life! It's not always quite as scary a
 
 Between this week and last week's discussion of gaining life, you now have a big picture look at what makes both life gain and life loss tick—and how you might be able to build decks using them in unison!
 
-There may still be some lingering questions—and if so, I'm always happy to hear from you! If you have any questions or thoughts, please, feel free to fire them my way. You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or via e-mail (in English) at BeyondBasicsMagic@gmail.com.
+There may still be some lingering questions—and if so, I'm always happy to hear from you! If you have any questions or thoughts, please, feel free to fire them my way. You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or via e-mail (in English) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll talk with you again next week. Until then, have fun paying life!
 

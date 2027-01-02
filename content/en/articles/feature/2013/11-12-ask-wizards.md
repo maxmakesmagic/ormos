@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2022-01-24 20:23:32+00'
   template: drupal
   sha256: 690121169df6bc96ae668f699d5d3ff3b8bb7f9e99a775119c8d49055ff32eed
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 This week, we dove into Senior Creative Designer [Doug Beyer's Tumblr](http://dougbeyermtg.tumblr.com/), dedicated to those of the Vorthosian persuasion (i.e., those who enjoy the flavor aspects of **Magic**), for a smattering of questions on various topics. If you have flavor-related questions, that is an excellent place to get them answered!
 

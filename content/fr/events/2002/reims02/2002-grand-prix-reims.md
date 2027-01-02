@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2004-12-26 19:20:31+00'
   template: classic_asp
   sha256: c42b1ff1211260dd2077d545ea2ba144a42a8b56e0546e9c21073a71a08f0904
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcustserv-fr@hasbro.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv-fr@hasbro.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 **Qualificatif au Pro Tour de Venise**  
 *30 Novembre – 1er Décembre 2002* 
@@ -67,7 +60,7 @@ Notez que les préinscriptions seront cloturées 7 jours avant l’événement.*
   
 
 France : 04 79 96 47 61  
-**e-mail :** custserv-fr@hasbro.co.uk
+**e-mail :** <a href="mailto:" data-archived-email="custserv-fr@hasbro.co.uk">custserv-fr@hasbro.co.uk</a>
 
 **Format du tournoi et horaires**  
 **Vendredi 29 novembre :**  

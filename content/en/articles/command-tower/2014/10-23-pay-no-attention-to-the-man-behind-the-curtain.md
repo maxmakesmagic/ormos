@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 You sit down and shuffle up your favorite Commander deck. While [Ghave, Guru of Spores](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghave%2C+Guru+of+Spores) isn't the most explosive or powerful of choices, the synergy and value engines surrounding it make Ghave a force in long games. Given time and a few spells, any board state can be reopened.
 
@@ -438,7 +431,7 @@ Just because we *think* we know what something's about doesn't mean we're right.
 
 This week's question calls less for decklists and more for pithy one-liners: **What is the most valuable tip about Commander you've ever received?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain the tip and why
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

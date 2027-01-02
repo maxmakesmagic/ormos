@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2021-12-08 15:50:53+00'
   template: drupal
   sha256: a42e5ca725c6c05ab2da8c346472c95d2466adeb647f79aae6854fcd93ceec99
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 [![Magic: the Gathering Grand Prix](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)](https://web.archive.org/web/20000101000000/http://archive.wizards.com/grandprix/main.asp?x=welcome)
 
@@ -65,4 +58,4 @@ To find the number of byes you have for Grand Prix-Detroit, go to the appropriat
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20000101000000/http://archive.wizards.com/grandprix/main.asp?x=GP_Detroit_2001_Byes_AG">&lt;A - G&gt;</a></td><td><a href="https://web.archive.org/web/20000101000000/http://archive.wizards.com/grandprix/main.asp?x=GP_Detroit_2001_Byes_HO">&lt;H - O&gt;</a></td><td><a href="https://web.archive.org/web/20000101000000/http://archive.wizards.com/grandprix/main.asp?x=GP_Detroit_2001_Byes_PZ">&lt;P - Z&gt;</a></td>&#10;</tr></tbody></table>
 
-For questions about this page, please email Scott Larabee at scott@wizards.com.
+For questions about this page, please email Scott Larabee at <a href="mailto:" data-archived-email="scott@wizards.com">scott@wizards.com</a>.

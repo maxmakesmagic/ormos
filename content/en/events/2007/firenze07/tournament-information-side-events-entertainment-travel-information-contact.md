@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-06 08:34:12+00'
   template: aspx
   sha256: a63572b1d105d1782006a9cf781ec20f005e3300935972d7a409eed44882c0f1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 8 & 9 September 2007
 
@@ -253,4 +246,4 @@ The venue can hold several events at once. The GP will be held in the Piano Atti
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

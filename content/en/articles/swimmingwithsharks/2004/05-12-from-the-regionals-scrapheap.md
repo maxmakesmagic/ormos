@@ -753,13 +753,6 @@ render_recovery:
   labels:
   - Smother
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 ### Seething Song and Furnace Dragon: a good idea
 
@@ -1030,4 +1023,4 @@ There were a number of different versions. Some featured Leonin Abunas and other
 
 * * *
 
-Brian may be reached at brian@fightlikeapes.com.
+Brian may be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.

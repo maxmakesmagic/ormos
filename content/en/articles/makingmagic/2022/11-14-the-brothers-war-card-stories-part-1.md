@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: f50c5b23db74078520b064f8c124269a5dda8b05c6fb401a623b0e4bfa78f591
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/7f4318c8
@@ -254,7 +247,7 @@ Here's the art description for Mishra's melded version (I especially like how th
 
 I hope you enjoyed today's tale of how we designed Mishra's melded card. Not a lot of sets have a period of design before exploratory, let alone a component that makes it all the way through to print, so it was especially fun looking back.
 
-As always, I'm eager to hear your feedback on today's column, on Mishra, or on *The Brothers' War*. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As always, I'm eager to hear your feedback on today's column, on Mishra, or on *The Brothers' War*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about a new Jumpstart Booster by telling the story of a creature type that kind of dates back to *Alpha*. Then in two weeks, I'll tell the story of Urza's meld card.
 

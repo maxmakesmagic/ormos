@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2009-06-03 15:11:26+00'
   template: aspx
   sha256: 5b705650afab6483bb6d8a37ea72932690e933b4da70eb78dad301905e2574ba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ianhelio@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
+render_recovery: []
 ---
 ### Invitation List
 
@@ -58,7 +51,7 @@ render_recovery:
 
 Regional( June 7) and National Qualifier( July 5) tournaments take place as follows:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>City </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>TO </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>Date </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>Location</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>Email </b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hong Kong</td>&#10;    <td>Helio Ian</td>&#10;    <td>7-Jun</td>&#10;    <td>Loftstage</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hong Kong</td>&#10;    <td>Helio Ian</td>&#10;    <td>5-Jul</td>&#10;    <td>Loftstage</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>City </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>TO </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>Date </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>Location</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-hong-kong-national-championship">&#10;        <b>Email </b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hong Kong</td>&#10;    <td>Helio Ian</td>&#10;    <td>7-Jun</td>&#10;    <td>Loftstage</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ianhelio@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hong Kong</td>&#10;    <td>Helio Ian</td>&#10;    <td>5-Jul</td>&#10;    <td>Loftstage</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ianhelio@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

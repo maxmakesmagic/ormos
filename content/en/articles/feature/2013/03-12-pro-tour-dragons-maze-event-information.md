@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-20 05:00:46+00'
   template: drupal
   sha256: 513a0182f8011be13f3b4985d63fc8daa35917a67f4a67715d17fa667072725f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/2c/c3/2cc35c1a469402bb69961ccb2e16cc8099d939fe65b4938e6cc9bf3cf42d19eb.jpg)
 
@@ -115,9 +101,9 @@ The official Twitter hashtag for Pro Tour *Dragon's Maze* is [#ptdgm](http://twi
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](https://web.archive.org/web/20130312000000/https://magic.wizards.com/en/articles/archive/magicthegatheringcom-author-archive-magicthegatheringcom-staff-2003-02-06): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Dragon's Maze*. Wizards of the Coast asks that all media requests be submitted by May 3 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Dragon's Maze*. Wizards of the Coast asks that all media requests be submitted by May 3 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, May 16 from 6 p.m. - 9 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, May 16 from 6 p.m. - 9 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -180,7 +166,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on May 17, 2013 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 **Tournament Length**  
 

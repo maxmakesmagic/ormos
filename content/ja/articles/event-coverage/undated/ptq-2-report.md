@@ -105,13 +105,6 @@ render_recovery:
   labels:
   - Back to Basics
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tkeita-mori@hkg.odn.ne.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - keita-mori@hkg.odn.ne.jp
-  occurrences: 1
 ---
 2002 年 1 月 19 日。  
  例によって Alex Shvartsman やら Mikey P やらが [Grandprix Lisbon](https://web.archive.org/web/20050127004655/http://www.wizards.com/sideboard/event.asp?event=GPLIS02) に遠征している頃、地球の反対側にある東京では国内で最後の Extended PTQ が行われていた。ちなみに、大阪 3 次予選決勝ラウンドは森田雅彦、八朔人平、長岡崇之といったそうそうたる面々によって争われ、見事森田（優勝：Wild Zombie）と長岡（準優勝：Oath）が権利を獲得している。[Lisbon](https://web.archive.org/web/20050127004655/http://www.wizards.com/sideboard/event.asp?event=GPLIS02) に関しては真木孝一郎の Headline や Shvartman の Week in Review(翻訳版掲載予定)らに詳細をまかせるとして、東京 2 次予選について Report させていただこう。
@@ -850,6 +843,6 @@ Swiss 8 Round で争われたこの PTQ。
 
 上記 2 点へのご応募と問い合わせ、また、その他ご意見ご要望がございましたら、下記の Mail Address までご一報くださいませ。
 
-keita-mori@hkg.odn.ne.jp
+<a href="mailto:" data-archived-email="keita-mori@hkg.odn.ne.jp">keita-mori@hkg.odn.ne.jp</a>
 
 サイドボードオンライン日本語版編集者　森慶太

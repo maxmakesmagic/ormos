@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 8ea93dc475e50347c39c369b665d236186e515a9f44b7457833b9ff78423c044
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com?subject=Grand%20Prix%20Oakland%202016%20Inquiry
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -192,5 +185,5 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [ChannelFireball](http://www.channelfireball.com/)  
-**Email:** events@channelfireball.com  
+**Email:** <a href="mailto:" data-archived-email="events@channelfireball.com?subject=Grand%20Prix%20Oakland%202016%20Inquiry">events@channelfireball.com</a>\
 **Phone:** 1-408-727-7827

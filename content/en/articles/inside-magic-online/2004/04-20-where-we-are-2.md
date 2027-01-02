@@ -62,14 +62,7 @@ archive_source:
   captured_at: '2005-03-02 20:06:15+00'
   template: classic_asp
   sha256: d146fbbff4057bf3ef28a5873fcb3cf3a10b77310c6234e500b7d966e45e7f0c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:techsupport@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - techsupport@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -83,7 +76,7 @@ Our new brand manager, Justin, is an old hand at ***Magic** Online*. He's been a
 
 I don't have any new information about beta compensation this week. When I do have information I'll get it posted to the Announcements folder. The plan to award prizes to players who won them in beta is still in place. The only administrative issue I know we're concerned with is making sure everyone who is supposed to get boosters does, which requires both data checking and testing.
 
-The Viridian Zealot avatars went out last week. If you were in a *Darksteel* league that crashed and you haven't gotten your avatar yet, please contact Customer Service (techsupport@wizards.com).
+The Viridian Zealot avatars went out last week. If you were in a *Darksteel* league that crashed and you haven't gotten your avatar yet, please contact Customer Service (<a href="mailto:" data-archived-email="techsupport@wizards.com">techsupport@wizards.com</a>).
 
 I know many of you are concerned about general compensation and so are we. In particular, we feel the same way as the community does: players should get product for the hassle, not for the number of accounts they own. We've been working out a plan to try and eliminate accounts that aren't “active”.
 

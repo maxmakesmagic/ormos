@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 7c03ac0b65b4470bb84ce188140f8866f11b711bd335f63d333d89701352a865
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:lee.sharpe@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lee.sharpe@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## What is the Magic Online Championship Series?
@@ -236,7 +229,7 @@ For more information on stability and connection issues in *Magic Online* Premie
 
 ## INVITATIONS
 
-Players who qualify for the *Magic Online* Championship, Pro Tour, and/or Pro Tour Challenge will be contacted by Wizards of the Coast via email to verify their identity and confirm the invitation within one week of the invitation being earned. If you win such an invite and have not heard from Wizards of the Coast after one week has passed, please email lee.sharpe@wizards.com.
+Players who qualify for the *Magic Online* Championship, Pro Tour, and/or Pro Tour Challenge will be contacted by Wizards of the Coast via email to verify their identity and confirm the invitation within one week of the invitation being earned. If you win such an invite and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="lee.sharpe@wizards.com">lee.sharpe@wizards.com</a>.
 
 ## TECHNICAL OR ADMINISTRATIVE ERRORS
 

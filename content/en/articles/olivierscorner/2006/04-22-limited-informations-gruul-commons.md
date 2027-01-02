@@ -235,13 +235,6 @@ render_recovery:
   labels:
   - Glare of Subdual
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            olivierscorner@hotmail.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - olivierscorner@hotmail.fr
-  occurrences: 1
 ---
 * * *
 
@@ -303,4 +296,4 @@ The other two guilds seem much more interesting to draft in *Ravnica*. Indeed, i
 
 Next week, I'll share my first thoughts about the cards themselves.
 
-*Send your impressions and thoughts to Olivier Ruel @ olivierscorner@hotmail.fr. Olivier wrote this article while listening to Clap your hands say yeah/CLAP YOU HANDS SAY YEAH (with such a cool name, how could the record not be eponymous?) and The Notwist/NEON GOLDEN*
+*Send your impressions and thoughts to Olivier Ruel @ <a href="mailto:" data-archived-email="olivierscorner@hotmail.fr">olivierscorner@hotmail.fr</a>. Olivier wrote this article while listening to Clap your hands say yeah/CLAP YOU HANDS SAY YEAH (with such a cool name, how could the record not be eponymous?) and The Notwist/NEON GOLDEN*

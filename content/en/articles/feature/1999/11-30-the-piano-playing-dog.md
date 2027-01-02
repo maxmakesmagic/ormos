@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-07 04:27:40+00'
   template: drupal
   sha256: 09232ea1524cd83e0b7ba010aa9880182238ce671c90088083a7ab2cebe75c57
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:kastberg@vip.cybercity.dk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kastberg@vip.cybercity.dk
-  occurrences: 1
+render_recovery: []
 ---
 ### An Experiment in Judge Mentoring
 
@@ -113,4 +106,4 @@ If Wizards chose to send me a foil 'Stroke' for this article, I'll be sending it
 
 Steve Griffin
 
-Michael Kastberg has subsequently revised the rules questions we worked through - Rules-test V2.0 is available by e-mail from Michael at the following address kastberg@vip.cybercity.dk
+Michael Kastberg has subsequently revised the rules questions we worked through - Rules-test V2.0 is available by e-mail from Michael at the following address <a href="mailto:" data-archived-email="kastberg@vip.cybercity.dk">kastberg@vip.cybercity.dk</a>

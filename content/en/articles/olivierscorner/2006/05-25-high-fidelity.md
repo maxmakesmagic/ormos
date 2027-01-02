@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2007-08-10 13:51:53+00'
   template: classic_asp
   sha256: 538c9c42ca248900e6c1688b9f4815b1d22771ae95df90ab6cb80d8c327b3faf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            olivierscorner@hotmail.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - olivierscorner@hotmail.fr
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -150,4 +143,4 @@ Have you ever seen the movie “High Fidelity” by Stephen Frears?
 
 *Olivier's Corner will soon fade away - instead, a new column 'Ask the Pro' will be created on the Tournament Center. You'll have the opportunity to ask me any question you have through this column and you'll find there my answers on a regular basis*
 
-You can already send your questions at olivierscorner@hotmail.fr
+You can already send your questions at <a href="mailto:" data-archived-email="olivierscorner@hotmail.fr">olivierscorner@hotmail.fr</a>

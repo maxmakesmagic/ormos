@@ -70,18 +70,11 @@ archive_source:
   captured_at: '2022-01-18 10:04:54+00'
   template: drupal
   sha256: 4e3b4a94a421c6794b9d618a88e660f12e31bcb864d56d08d31bca9769d9f9de
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ask@wizards.com?subject=Rules
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
-Send your rules questions to level 4 judge Rune Horvik at ask@wizards.com. He answers approximately 30 questions every week.
+Send your rules questions to level 4 judge Rune Horvik at <a href="mailto:" data-archived-email="ask@wizards.com?subject=Rules">ask@wizards.com</a>. He answers approximately 30 questions every week.
 
 </div>
 

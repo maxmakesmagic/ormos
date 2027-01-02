@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:04:23+00'
   template: contentful
   sha256: de31d6086ab92c531e97ee94a8211ce1950c8194a1a650b970df595da8ee4aa3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - through email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second week of *Shadows over Innistrad* previews. [Last week](/en/articles/makingmagic/2016/03-14-chasing-shadows-part-1) I introduced the design team and started explaining how the set came to be. Today, I'm going to tell the second half of that story as well as show off two cool new preview cards (and a new noncreature token card). I hope that sounds like fun. On with part two.
 
@@ -171,7 +164,7 @@ Art by [Eric Deschamps](https://web.archive.org/web/20160321000000/http://gather
 
 # Afraid of Your Own *Shadow*
 
-That's all the time we have for today. I hope this week and last gave you a better sense of how the design of *Shadows over Innistrad* was put together. As always, I'm eager for feedback both on this column and the set. You can send feedback to me through email or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. I hope this week and last gave you a better sense of how the design of *Shadows over Innistrad* was put together. As always, I'm eager for feedback both on this column and the set. You can send feedback to me <a href="mailto:" data-archived-email="making.magic@hotmail.com">through email</a> or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I tell some card-by-card stories about *Shadows over Innistrad*.
 

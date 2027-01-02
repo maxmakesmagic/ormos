@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-21 09:28:27+00'
   template: drupal
   sha256: ed1d8ed282133369625082a4f216c5eeb89e0f505730f1fb83d59ea575f69cee
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Teams Week. It's time for the World *Magic* Cup, where teams from countries around the world come together to compete at the highest level of *Magic* team competition to see which country will become the reigning world champion. While most everyone else is going to be talking about that, I've decided to take this theme in a slightly different direction and talk about what teams have to do with the making of *Magic*.
 
@@ -227,7 +220,7 @@ Let me end by noting that many of our meetings are not one single example but ra
 
 # No "I" in Team
 
-I hope today's column has given you a better idea of both why we have teams to design *Magic* and how we go about it. As always, I am eager to hear your feedback. You can write me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope today's column has given you a better idea of both why we have teams to design *Magic* and how we go about it. As always, I am eager to hear your feedback. You can write me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when it's time for another Topical Blend.
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-24 23:27:09+00'
   template: drupal
   sha256: 8ceebbc2e574b02d312ff5b5f6f38c989976ad5b89379bd1e3df26412cdf0285
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 One of the things I love most about Prereleases is how they bring everyone out to play. Prereleases are tournaments where casual players will come out. The older guys and the younger players all tend to take part. Several years ago, my son and a couple of his friends formed their own *Magic* group, meeting every Thursday and Saturday at the local community library to play *Magic*. They ran mini-tournaments and began to build a solid group of sixteen or so players. I looked into the Wizards Play Network as a way for them to get prizes without having to pilfer their own collections, and things just started to take off from there. Within a year, I hosted our first Prerelease, and the kids loved it. I sold out weeks in advance and things just took off from there. Now, six years later, every Prerelease has sold out and it is more popular than ever.
 
@@ -159,7 +152,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

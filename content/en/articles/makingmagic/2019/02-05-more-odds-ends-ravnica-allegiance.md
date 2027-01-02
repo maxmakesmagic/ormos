@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:18+00'
   template: contentful
   sha256: e58856c03c371f8e690cd5a60b3937bba33b18e9b2dad01298c8aed2a8b08320
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/01-29-odds-ends-ravnica-allegiance), I started answering your questions about *Ravnica Allegiance*. I had so many good questions that I decided to continue answering more today.
 
@@ -191,7 +184,7 @@ Humor in flavor text is definitely something that's done a lot of ebbing and flo
 
 # The Final Answer
 
-And that's all the time I have for today to answer questions. As always, I'm interested to hear your thoughts on any of my answers or today's column in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+And that's all the time I have for today to answer questions. As always, I'm interested to hear your thoughts on any of my answers or today's column in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me next week for this year's "Nuts & Bolts" column.
 

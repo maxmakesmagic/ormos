@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2022-01-21 20:49:38+00'
   template: drupal
   sha256: 068a950e36523880b77062ca6a3aabe5597c901bcf902f3f42cd1543036160d9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
  **Q: As someone who wants to get more involved in competitive Magic, I would like to attend a Grand Prix or two in the coming year. When will the schedule for next year be released so I may be able to start planning? —Peter v** 
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-27 21:06:13+00'
   template: drupal
   sha256: df7b425173108ed57ee1b1238f77df5eb99f6b490854c0eb8fdaf22bab6d2bba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Kendall@professor-oak.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Kendall@professor-oak.com
-  occurrences: 1
+render_recovery: []
 ---
 *Kendall Redburn*
 
@@ -135,6 +128,6 @@ Some mini web browsers do not include a find function, so some documents are har
 
 I will be adding the local server time to the top of each page, plus stopping some pages from caching. I will also be looking into adding independent round clocks for the events. The head judge for an event would be able to start the web clock and other judges with connected devices would be able to access one single clock. Each judge, including the one at the head computer, would have a page showing all running event clocks on one screen.
 
-I do want this web to be available for the general Magic judge population to use, and for Wizards of the Coast to distribute it on their DCI CD-ROM. I plan to maintain and improve the site, and hope to work with the DCI Reporter software to better integrate the two. I am going to continue to develop and maintain this technology. I don't know where this is going to end up, but I'm excited about it. I am willing to answer questions and to a limited extent provide technical support. Contact me at Kendall@professor-oak.com.
+I do want this web to be available for the general Magic judge population to use, and for Wizards of the Coast to distribute it on their DCI CD-ROM. I plan to maintain and improve the site, and hope to work with the DCI Reporter software to better integrate the two. I am going to continue to develop and maintain this technology. I don't know where this is going to end up, but I'm excited about it. I am willing to answer questions and to a limited extent provide technical support. Contact me at <a href="mailto:" data-archived-email="Kendall@professor-oak.com">Kendall@professor-oak.com</a>.
 
 *Editor's note: I have to admit that I was a bit skeptical as to how useful this would be until I saw it in action. Now I am considering buying myself a PDA. To have at my fingertips the answers to the most frequently asked player questions (How much time is left in the round? Did my opponent report our results? Did the T2 event start yet? etc.) is quite a temptation. -Dorian Anders*

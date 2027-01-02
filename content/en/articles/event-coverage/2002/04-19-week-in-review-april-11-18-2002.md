@@ -82,13 +82,6 @@ render_recovery:
   labels:
   - Thought Devourer
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Serra[Avatar')
@@ -190,7 +183,7 @@ You can find the results and coverage of this tournament on head judge Rune Horv
 
 ### Coming Up: More Nationals
 
-If your Nationals already took place, please drop me a note to ashv80@hotmail.com with a link to where coverage and winning deck lists may be found.
+If your Nationals already took place, please drop me a note to <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> with a link to where coverage and winning deck lists may be found.
 
 ### Magic Trivia
 
@@ -225,4 +218,4 @@ Courtesy of Raphael Levy:
 
 *He couldn't attack as I had my Shade ready to block, and he couldn't deal enough damage to me this turn. He passed the turn, and I just attacked with the Shade that he kindly reanimated for me, dealing the 5 damage I needed to finish him off."*
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

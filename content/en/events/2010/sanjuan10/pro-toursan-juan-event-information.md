@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-01 23:42:52+00'
   template: aspx
   sha256: c9c6642846050e41100fe1839e95944870cd22e2c07b1d5a52558c80924510c4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3c/5c/3c5c48e8b21aaf3ca9f6dbd6e0163ebefa6406dbc9384877083e0f1d4cd7dad1.jpg) 
 
@@ -105,7 +91,7 @@ For more about Puerto Rico, visit [gotopuertorico.com](http://www.gotopuertorico
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Registration and Player Party</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Join your fellow players for the Pro Tour–San Juan Player Party! Come enjoy the great food and <b>Magic </b> drafting!</p>&#10;                  <p>&#10;                    <b>Puerto Rico Convention Center</b>&#10;                    <br> 100 Convention Blvd. <br> San Juan, PR 00907 <br><a href="http://www.prconvention.com/">Website</a><br><b>Time:</b> 6 p.m. - 10 p.m., Thursday, May 27 (Registration ends at 9 p.m.) <br></p>&#10;                  <p>Players must have a signed waiver and consent form to compete at Pro Tour–San Juan. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                  <p>&#10;                    <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                  </p>&#10;                  <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                  <p>To register, all participants must present one of the following forms of identification:</p>&#10;                  <ul>&#10;                    <li>a driver’s license, or</li>&#10;                    <li>a passport, or</li>&#10;                    <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                  </ul>&#10;                  <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                  <p>Players not registered by 8:30 a.m. on May 28 may be denied entry to the Pro Tour.</p>&#10;                  <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a>scott.larabee@wizards.com</a>.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Registration and Player Party</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Join your fellow players for the Pro Tour–San Juan Player Party! Come enjoy the great food and <b>Magic </b> drafting!</p>&#10;                  <p>&#10;                    <b>Puerto Rico Convention Center</b>&#10;                    <br> 100 Convention Blvd. <br> San Juan, PR 00907 <br><a href="http://www.prconvention.com/">Website</a><br><b>Time:</b> 6 p.m. - 10 p.m., Thursday, May 27 (Registration ends at 9 p.m.) <br></p>&#10;                  <p>Players must have a signed waiver and consent form to compete at Pro Tour–San Juan. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                  <p>&#10;                    <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                  </p>&#10;                  <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                  <p>To register, all participants must present one of the following forms of identification:</p>&#10;                  <ul>&#10;                    <li>a driver’s license, or</li>&#10;                    <li>a passport, or</li>&#10;                    <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                  </ul>&#10;                  <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                  <p>Players not registered by 8:30 a.m. on May 28 may be denied entry to the Pro Tour.</p>&#10;                  <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Tournament Location
 
@@ -131,7 +117,7 @@ Want to schedule a meetup at the Pro Tour? Find a roommate? Just chat about the 
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a press credential for Pro Tour–San Juan. Wizards asks that all media requests be submitted by May 21 (one week prior to the event).
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a press credential for Pro Tour–San Juan. Wizards asks that all media requests be submitted by May 21 (one week prior to the event).
 
 ### Site Attractions
 

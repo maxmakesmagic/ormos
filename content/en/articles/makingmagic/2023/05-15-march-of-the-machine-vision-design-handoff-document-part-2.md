@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 56528c88ab6de390be4b317e8af5eeca43e3abbea8059ecd070acc2a2096df9d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -368,7 +361,7 @@ Mark Rosewater
 
 I'm very proud of how *March of the Machine* turned out. I think this document and all the work of the Exploratory Design and Vision Design teams had a big impact on the set. I want to thank Dave Humpherys and his Set Design team for taking all the ideas in this document and making them even better. Also, a nod to all the other hard-working teams downstream of us that did stellar work to make *March of the Machine* shine as much as it did.
 
-And that, in slightly over 7,000 words, is the annotated version of the *March of the Machine* vision design handoff document. I hope you all enjoyed seeing it, and as always, I'm eager for any feedback on the article, the document, or *March of the Machine* itself. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And that, in slightly over 7,000 words, is the annotated version of the *March of the Machine* vision design handoff document. I hope you all enjoyed seeing it, and as always, I'm eager for any feedback on the article, the document, or *March of the Machine* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I share another article in my "Lessons Learned" series.
 

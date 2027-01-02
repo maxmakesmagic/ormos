@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 87fbd772d05d6e38d06e319ff132105dd612f9e9b1649d32310be0a9d961f840
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@cl-consultations.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cl-consultations.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/gJrJS9AifXC2)
 
 **Tournament Organizer:** [Chain Links](https://cleventsgp.com/)  
-**Email:** info@cl-consultations.com  
+**Email:** <a href="mailto:" data-archived-email="info@cl-consultations.com">info@cl-consultations.com</a>\
 **Phone:** +603-7931-2448
 
 **Main Event Registration Fee:** SG$120  

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:31+00'
   template: contentful
   sha256: 9b4fabc651d870ed8847269b737b0c9dfefc387e33f27dde9a4a0550dda098ee
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Two summers ago, I wrote five articles where I revisited the color pie philosophies of [white](/en/articles/makingmagic/2015/07-13-the-great-white-way-revisited), [blue](/en/articles/makingmagic/2015/07-20-true-blue-revisited), [black](/en/articles/makingmagic/2015/07-27-in-the-black-revisited), [red](/en/articles/makingmagic/2015/08-03-seeing-red-revisited), and [green](/en/articles/makingmagic/2015/08-10-its-not-easy-being-green-revisited). The color pie is crucial to *Magic* because it's the backbone for both the mechanics and flavor.
 
@@ -261,7 +254,7 @@ The key to understanding a color's motivations is to see the intersection of its
 
 # Playing Nicely
 
-And that, in about four thousand words, is why each of the allies get along. I obviously love the color pie, so I'm extra eager to hear what you all have to say about today's theme and column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that, in about four thousand words, is why each of the allies get along. I obviously love the color pie, so I'm extra eager to hear what you all have to say about today's theme and column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I do a Storm Scale on the two Innistrad blocks.
 

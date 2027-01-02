@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-28 16:41:39+00'
   template: drupal
   sha256: 57020da579589c6f8029ed96113b004102b1189a1c0566a2efdbabd01f296478
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - making.magic@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 A few months ago, I was invited to speak at a company called Walt Disney Imagineering (WDI). These are the people who create the rides and experiences for all the Walt Disney parks and facilities around the world. Their R&D department was hosting a series of talks on game design and I was asked to come down and give a speech. The topic they were interested in hearing me talk about was how we work story into our game design. As this is a topic I've spent a lot of time on, I was very excited to talk about it.
 
@@ -319,7 +312,7 @@ Happily Ever After
 
 My goal at my talk at WDI was the same as this article. I wanted to make the listener/reader think. I've thrown a lot of information at you and I'm hoping you will process it in your own time. I think you will see that, as you absorb it all, the art of storytelling in *Magic* is a complex one, but an exciting challenge that I'm eager to keep working on.
 
-As always, I'm very interested to hear your opinion on what I've talked about today. You can email me making.magic@hotmail.com or respond through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)). This was an extra-meaty article so I'm even more eager to hear your feedback.
+As always, I'm very interested to hear your opinion on what I've talked about today. You can email me <a href="mailto:" data-archived-email="making.magic@hotmail.com">making.magic@hotmail.com</a> or respond through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)). This was an extra-meaty article so I'm even more eager to hear your feedback.
 
 Join me next week when the hunt is on.
 

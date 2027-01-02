@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 1e9bb17c450bde6b0b168a6db0834d27f05514387ad8413e7ae25f601831a89b
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -709,7 +702,7 @@ This is the first of a two-part column about the design of *Phyrexia: All Will B
 
 And that's one hundred more weeks of Making *Magic*. As always, I'd like to take this opportunity to thank Kendall and Adam (and everyone else behind the scenes) for all their hard work helping to put this column together and to all my readers for continuing to check in every Monday.
 
-I'm eager to hear your feedback on this column, on any of my ratings, or on any of the columns I talked about and linked to. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I'm eager to hear your feedback on this column, on any of my ratings, or on any of the columns I talked about and linked to. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for this year's "Nuts & Bolts" column.
 

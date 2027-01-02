@@ -138,13 +138,6 @@ render_recovery:
   labels:
   - Urza's Rage
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### Coming Up: Grand Prix-Heidelberg
 
@@ -200,4 +193,4 @@ Reported by Alex Anderson:
 
 *Jeff showed up at a Neutral Ground Grudge Match qualifier with a Rakavolver-based aggro-control deck. Things were going fairly well for him in game 3, Sacred Ground in play ensuring that he would no longer fear Price of Glory, a sideboard card he saw in the previous game. Despite Sacred Ground in play, Jeff's opponent cast Price of Glory anyway, allowing Jeff access to infinite mana. If that play sounds terrible to you, what do you think of the fact that Jeff, holding two Urza's Rages in hand, failed to recognize that fact, and never cast them with kicker to win the game.*
 
-Got an interesting news story, comment, quote, play of the week, or Magic trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or Magic trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-13 19:21:45+00'
   template: drupal
   sha256: b3482842441b753ce1a621e13993552d53f0c75ae9bac8b22ce139d3742de220
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicCommunityTeam@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicCommunityTeam@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 With Prerelease of *Theros Beyond Death* later this week, what better way to celebrate than another community contest? Which is why we are thrilled to announce the Theros International Film Festival!
 
@@ -99,7 +92,7 @@ By entering the Wizards of the Coast LLC (“Wizards”) *Theros: Beyond Death C
 
 Void where prohibited by law. YOU ARE NOT REQUIRED TO MAKE A PURCHASE OR PROVIDE OTHER CONSIDERATION TO ENTER OR WIN.
 
-**2.** **How to enter:** To enter this Contest, send your video to Wizards via email to MagicCommunityTeam@wizards.com. Include your name, email address, postal address, and daytime and evening telephone numbers. Limit one entry per person. If Wizards receives more than one entry from you, the entry received first is the only entry that will be eligible for consideration.
+**2.** **How to enter:** To enter this Contest, send your video to Wizards via email to <a href="mailto:" data-archived-email="MagicCommunityTeam@wizards.com">MagicCommunityTeam@wizards.com</a>. Include your name, email address, postal address, and daytime and evening telephone numbers. Limit one entry per person. If Wizards receives more than one entry from you, the entry received first is the only entry that will be eligible for consideration.
 
 **Submissions**: Videos must be fifteen seconds in length or less. The file type submitted for judging must be mp4 or MOV.
 

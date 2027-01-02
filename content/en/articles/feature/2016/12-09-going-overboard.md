@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:53:43+00'
   template: contentful
   sha256: fbe4d674a45809cf9c31228632460b0371c0703231c0aaf6e27e0c565fd7f95a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Sideboarding is an art form in and of itself.
 
@@ -157,7 +150,7 @@ Building a Standard sideboard can be a tricky thing, and hopefully this gives yo
 
 There's a lot more to talk about with sideboarding, and this is just the tip of the iceberg. So, if you enjoyed this, please let me know and I can cover more on sideboarding in the future. (Or not, if the opposite is true.)
 
-How can you let me know? Well, you can always reach me by sending me a [tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an email (in English, please) at BeyondBasicsMagic@gmail.com.
+How can you let me know? Well, you can always reach me by sending me a [tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an email (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Talk with you again next week! Until then, may you sideboard *exactly* the number of cards you need to.
 

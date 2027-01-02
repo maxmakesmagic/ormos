@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2022-05-22 13:46:24+00'
   template: drupal
   sha256: 43a0e2d79f128078cac7cbd33a40efca4737fee0fee308204d792ed583367cef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
  **Q: So why is the reprint of [Phage](https://web.archive.org/web/20140603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) an Avatar Minion? — [katduckcrossing](http://markrosewater.tumblr.com/post/87616037793/so-why-is-the-reprint-of-phage-an-avatar-minion)** 
 

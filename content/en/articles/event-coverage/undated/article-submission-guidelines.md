@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2008-09-17 17:04:58+00'
   template: aspx
   sha256: 547ca51e6d43a983eef515124779f42dcc732eb6e89bc2b3e5e399610c5244bf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:bryan.zembruski@wizards.com?subject=judge article
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - submit it to an editor
-  occurrences: 1
+render_recovery: []
 ---
 Do you have knowledge, wisdom, or experience that you'd like to share with the judge community at large? Do you want your words immortalized on the judge site? Here are a few DO's and DON'T's to observe when writing your article, before you submit it to an editor: 
 
@@ -75,4 +68,4 @@ Do you have knowledge, wisdom, or experience that you'd like to share with the j
 
 **DON'T** worry about your level. Judges of every level have knowledge to share. 
 
-Once you've got a finished product that you're happy with, please submit it to an editor. We appreciate your contributions to the judge community and thank you for taking the time to share with everyone.
+Once you've got a finished product that you're happy with, please <a href="mailto:" data-archived-email="bryan.zembruski@wizards.com?subject=judge article">submit it to an editor</a>. We appreciate your contributions to the judge community and thank you for taking the time to share with everyone.

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-28 10:36:39+00'
   template: drupal
   sha256: eb9fa9fc74f39daa0f301fc07c132e81793458ad1a5cba2356b74c56136897a0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 Welcome back to the core set! This revitalized annual tradition is one of *Magic*'s oldest: a set focused on the heart and fundamentals of *Magic*, packed with reprints of sweet cards as well as introducing some instant classics. This year's *Core Set 2020* is themed around Chandra, and you can check out all the cards in the [Card Image Gallery](/en/articles/card-image-gallery/2019/06-25-core-set-2020). The [Release Notes](/en/articles/feature/2019/06-25-core-set-2020-release-notes) may also be of interest.
 
@@ -83,7 +76,7 @@ Pauper is one of the most popular formats on *Magic Online*, and we couldn't be 
 
 *Magic Online* has over 18,000 cards implemented and available within the system. For most purposes, this is more than sufficient to allow a full range of brewing and creativity. However, with the expansion of Pauper, we recognize that this might not be true for what this new evolution of the format becomes. There are slightly more than 300 common cards not in the *Magic Online* system. Most of these are probably not going to be relevant to any semi-competitive deck in the format, but *Magic* players tend to be a clever bunch and find unexpected uses for cards. If the format evolves in a direction that includes cards not yet on *Magic Online*, we'll explore ways to deliver them as quickly as we can.
 
-Players with concerns about specific cards (or any concerns, really) are welcome to email us at MagicOnlineFeedback@wizards.com. All messages are read by the *Magic Online* leadership team, though, we cannot promise a response.
+Players with concerns about specific cards (or any concerns, really) are welcome to email us at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>. All messages are read by the *Magic Online* leadership team, though, we cannot promise a response.
 
 # The Horizon of *Modern Horizons*
 
@@ -268,6 +261,6 @@ There's a lot going on this season, but it's not *quite* as crowded as *War of t
 
 # Feedback
 
-As always, we invite you to share your thoughts and concerns with us at MagicOnlineFeedback@wizards.com. Getting your opinions, whether sent to us via email or posted on Reddit or Twitter, is an important part of the continuing development of *Magic Online*.
+As always, we invite you to share your thoughts and concerns with us at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>. Getting your opinions, whether sent to us via email or posted on Reddit or Twitter, is an important part of the continuing development of *Magic Online*.
 
 Thanks for reading, and happy gaming!

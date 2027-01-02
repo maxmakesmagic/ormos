@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:17:22+00'
   template: contentful
   sha256: 9d57a6b614e22b0940b9b781eadd27a5daad8bad5a9827614e3db5ef0f159b4d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/09-01-zendikar-rising-to-the-challenge-part-1), I began previewing *Zendikar Rising* and talking about how the set got designed. There's more to tell and more to preview, so let's continue with the story.
 
@@ -262,7 +255,7 @@ As I said above. We liked having a few small nods to the Eldrazi even though the
 
 # *Zendikar Rising* Tides
 
-I hope you have all enjoyed the story of *Zendikar Rising*'s design. As always, I'm eager to hear your feedback, on this article, on *Zendikar Rising* itself, or on any of the mechanics I've talked about today or last week. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you have all enjoyed the story of *Zendikar Rising*'s design. As always, I'm eager to hear your feedback, on this article, on *Zendikar Rising* itself, or on any of the mechanics I've talked about today or last week. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for some *Zendikar Rising* card-by-card design stories.
 

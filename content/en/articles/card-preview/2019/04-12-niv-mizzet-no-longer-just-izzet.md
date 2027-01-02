@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-08-14 07:20:29+00'
   template: drupal
   sha256: 8af12e6e6a56c5d692eebc9bc01fa36b3a9cd707d885a81134ade2f508a1349a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 The very first *Ravnica* block introduced us a new world, featuring a whole slew of mechanics, cards, and, of course, guilds. The guilds were more compelling than any faction *Magic* had ever made up to that point, and players latched onto these identities—and the legendary characters that embodied them.
 
@@ -174,7 +167,7 @@ Talk with you soon!
 
 —Gavin
 
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey)  
  Tumblr: [GavInsight](http://gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](https://twitter.com/gavinverhey)

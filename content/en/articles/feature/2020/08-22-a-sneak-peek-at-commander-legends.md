@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:17:35+00'
   template: contentful
   sha256: 98fc7360a96c7641353f225e0039a91091a1cd9b783f22cb72ef4da237259130
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Last year, I went on the [Command Zone with Jimmy Wong and Josh lee Kwai](https://www.youtube.com/watch?v=T1ncWcr7Pks) and talked about how it's the Year of Commander, announcing a slew of Commander products—including *Commander Collection: Green* and, the big one, *Commander Legends*.
 
@@ -315,7 +308,7 @@ Stay safe, love you all, and have fun at the CommandFest this weekend—I'm so h
 Talk with you soon,
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 7927a9b4c593ccb871d439e5c716ce45419fceef8c1d410d523e3a0560dac54e
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magic@mindsportsacademy.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magic@mindsportsacademy.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -169,4 +162,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Mind Sports Academy](https://www.mindsportsacademy.com/)  
-**Email:** magic@mindsportsacademy.com
+**Email:** <a href="mailto:" data-archived-email="magic@mindsportsacademy.com">magic@mindsportsacademy.com</a>

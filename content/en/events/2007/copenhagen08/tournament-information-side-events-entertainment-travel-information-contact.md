@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-04 05:04:29+00'
   template: aspx
   sha256: 985ad206e85eb128d2f68e32b2a762e8fed8d0d3903e71d4a5ba23e75052565b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 23rd & 24th August
 
@@ -210,4 +203,4 @@ Besides the main tournament and plenty of side events, GP Copenhagen has a lot t
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

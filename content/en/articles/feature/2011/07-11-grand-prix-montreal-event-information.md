@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-24 13:23:33+00'
   template: drupal
   sha256: f92ea9a0a2d25295953a55e460e6c73c478022dc81a67e6d44335b60e5e04c06
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sfuoblogjr@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sfuoblogjr@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/98/8b/988b165765987fdda32bde8ed4e6ef497d73ca9fb850f15c51b62b55fec066dd.jpg)**Information**
 
@@ -139,7 +125,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix Montréal is Jeff Morrow. If you wish to volunteer as a judge at Grand Prix Montréal, please apply on the [DCI Family website](http://www.dcifamily.org/). If you encounter difficulties with your application, please contact Kyle Ryc at sfuoblogjr@gmail.com.
+ The Head Judge for Grand Prix Montréal is Jeff Morrow. If you wish to volunteer as a judge at Grand Prix Montréal, please apply on the [DCI Family website](http://www.dcifamily.org/). If you encounter difficulties with your application, please contact Kyle Ryc at <a href="mailto:" data-archived-email="sfuoblogjr@gmail.com">sfuoblogjr@gmail.com</a>.
 
 **Notes**  
 
@@ -207,7 +193,7 @@ Attendees travelling by car are encouraged to visit the [venue’s travel site](
 
 Tournament Organizer: Jason Ness  
  Web site: [www.westcanevents.com](http://www.westcanevents.com/gpmontreal.htm)  
- Email: snoman321@hotmail.com  
+ Email: <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>\
  Phone: (403) 554-4388
 
 **Venue Address**

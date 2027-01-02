@@ -58,20 +58,6 @@ archive_source:
   template: drupal
   sha256: 544d7596f949a953e7adf2463e37cd841e994fb72d1a638d3422454d00d21e3d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:StandardShowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - StandardShowdown@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -80,7 +66,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-The Daily *Magic* Update is a roundup of everything *Magic* you should know on November 28, 2016. Today's Update is brought to you by the [Standard Showdown](https://web.archive.org/web/20161128000000/http://magic.wizards.com/en/content/standard-showdown), which fired off this past weekend and resulted in a lot of players sending in their decklists and records to StandardShowdown@wizards.com. What'd you play?
+The Daily *Magic* Update is a roundup of everything *Magic* you should know on November 28, 2016. Today's Update is brought to you by the [Standard Showdown](https://web.archive.org/web/20161128000000/http://magic.wizards.com/en/content/standard-showdown), which fired off this past weekend and resulted in a lot of players sending in their decklists and records to <a href="mailto:" data-archived-email="StandardShowdown@wizards.com">StandardShowdown@wizards.com</a>. What'd you play?
 
 # What You Might Have Missed This Weekend
 
@@ -128,7 +114,7 @@ Baby Jace!
     >
     > — Zac Elsik (@utdzac) [November 27, 2016](https://twitter.com/utdzac/status/802716636956553220)
 
-Zac Elsik, for those who don't know, is the originator of the Lantern Control deck in Modern, so the guy knows his oddball control decks. I asked him to send in his list to standardshowdown@wizards.com, and, well...
+Zac Elsik, for those who don't know, is the originator of the Lantern Control deck in Modern, so the guy knows his oddball control decks. I asked him to send in his list to <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a>, and, well...
 
 # Deck of the Day
 

@@ -83,13 +83,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 12
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -1000,7 +993,7 @@ In just a little over two weeks, the focus of the **Magic**-playing world will s
 **Format:** Standard  
 **Restrictions:** Your deck should be competitively focused, as though you were playing at the Pro Tour.  
 **Deadline:** Sunday, February 3, at 6 p.m. Pacific Time  
- **Submit all decklists to "reconstructeddecks@gmail.com. Please submit decklists in a format that looks like the following, except with your name and deck instead of mine."** 
+ **Submit all decklists to "<a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. Please submit decklists in a format that looks like the following, except with your name and deck instead of mine."**
 
 > **Gavin Verhey's Awesome Deck for Awesome People**  
 >  Standard  
@@ -1008,7 +1001,7 @@ In just a little over two weeks, the focus of the **Magic**-playing world will s
 >  59 Island  
 >  1 Snapcaster Mage
 
-Please keep in mind that for this week you should send all decklists to reconstructeddecks@gmail.com. There's a technical issue that is keeping me from receiving your decklists as normal, so you'll need to send them there for now. 
+Please keep in mind that for this week you should send all decklists to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There's a technical issue that is keeping me from receiving your decklists as normal, so you'll need to send them there for now.
 
 For that week, we're going to be looking at Standard from a competitive angle. What deck is right for the metagame? How should you sideboard? Which new *Gatecrash* card is going to be the card to play? All of these questions will be brought up two weeks from now. 
 

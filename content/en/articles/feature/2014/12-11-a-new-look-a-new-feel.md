@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-04 12:06:58+00'
   template: drupal
   sha256: a83d8deb38066ccd7e7dbc586affdfe2b9a139a096ebd8f7eacc83c1fc2fdd4e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:NewMagicWebsite@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - NewMagicWebsite@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 As you no doubt have noticed, the *Magic* site has a new look and feel today. We're very excited to launch this! Today's look and feel is a fairly stark contrast to the previous site.
 
@@ -100,6 +93,6 @@ Search functionality has been updated and improved as well, but full implementat
 
 * * *
 
-As with previous updates, I want to remind you all that the email inbox for feedback is still open: NewMagicWebsite@wizards.com. Please send us any bugs you receive and include information about your browser, a link to the page, and a description of what's happening. Screenshots are always helpful.
+As with previous updates, I want to remind you all that the email inbox for feedback is still open: <a href="mailto:" data-archived-email="NewMagicWebsite@wizards.com">NewMagicWebsite@wizards.com</a>. Please send us any bugs you receive and include information about your browser, a link to the page, and a description of what's happening. Screenshots are always helpful.
 
 //Trick

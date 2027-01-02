@@ -161,13 +161,6 @@ render_recovery:
   - Memory's Journey
   - Treasured Find
   occurrences: 192
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:reconstructeddecks@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -724,7 +717,7 @@ Ready? Here's the challenge!
 **Format:** Future Standard (*Gatecrash* is legal!)  
 **Restrictions:** None!  
 **Deadline:** Sunday, January 20th, at 6 p.m. Pacific Time  
-**Submit all decklists to reconstructeddecks@gmail.com. Please submit decklists in a format that looks like the following, except with your name and deck instead of mine.**
+**Submit all decklists to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. Please submit decklists in a format that looks like the following, except with your name and deck instead of mine.**
 
 > **Gavin Verhey's Awesome Deck for Awesome People**  
 >  Standard

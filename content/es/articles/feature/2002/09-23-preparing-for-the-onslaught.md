@@ -131,13 +131,6 @@ render_recovery:
   labels:
   - Gato de Fuego Candente
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -177,4 +170,4 @@ La guerra entre esos dos hombres no es sólo por Phage. Pronto implicará al res
 
 * * *
 
-*Send questions and comments to editor@wizards.com.*
+*Send questions and comments to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

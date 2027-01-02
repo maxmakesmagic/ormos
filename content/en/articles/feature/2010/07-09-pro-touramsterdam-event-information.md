@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2021-12-04 22:08:20+00'
   template: drupal
   sha256: 3dfa52b5093443d48f090bed09eac3ae43b1bfe8da5a1812c509f97a5ce7eadb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/65/38/65389231aaf2e39935ca38f386485c24d59de48c171d6b1365d4f424830e5032.jpg)
 
@@ -123,7 +116,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a press credential for Pro Tour–Amsterdam. Wizards asks that all media requests be submitted by August 20 (two weeks prior to the event).
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a press credential for Pro Tour–Amsterdam. Wizards asks that all media requests be submitted by August 20 (two weeks prior to the event).
 
 ### Site Attractions
 

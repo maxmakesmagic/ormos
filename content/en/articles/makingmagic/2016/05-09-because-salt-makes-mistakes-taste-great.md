@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-07-14 01:53:37+00'
   template: contentful
   sha256: e07686de619cda2b6222095a4488545470b43c897807ecdddb1caf8a2e3835d4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Success doesn't always lead to improvement. Success most often leads to repetition, where people try to recreate what worked so well the first time. Failure, on the other hand, is a much better motivator when it comes to improvement. When something fails, you're motivated to figure out what went wrong and then change it. I bring this up because today I'm going to talk about a bunch of big lessons I've learned concerning *Magic* and how in each case one or more larger mistakes led me to the breakthrough. This will lead up to a big breakthrough I've had recently, based on a recent mistake, that I've yet to share with all of you.
 
@@ -183,7 +176,7 @@ Looking forward, I know that returning to worlds is something we're planning to 
 
 The day I stop making mistakes is the day I stop learning. I've learned not to be afraid of mistakes but rather to be willing to recognize them when they happen and take the time and energy to learn from them. Today was just another column trying to demonstrate that making *Magic* is hard and we don't always get it right, but we're trying our hardest and are constantly learning how to get better. That's especially true for me now, working on my 21st year on the game.
 
-As always, I'm eager to hear your thoughts on today's column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Are there mistakes we've made that you don't think we've recognized? Or are there things we think of as mistakes that you don't? If so, please let me know.
+As always, I'm eager to hear your thoughts on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Are there mistakes we've made that you don't think we've recognized? Or are there things we think of as mistakes that you don't? If so, please let me know.
 
 Join me next week, when I'll finally get around to telling you what our new introductory product is going to be.
 

@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-07-07 09:36:36+00'
   template: aspx
   sha256: 193cac2a2cd332c0507b09892c2852bcfac814bbf3f5f9af008c4fc066d5a8f9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:DCIeurope@hasbro.be"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
    
 
@@ -232,4 +225,4 @@ Besides the main tournament and plenty of side events, GP Rimini has a lot to of
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

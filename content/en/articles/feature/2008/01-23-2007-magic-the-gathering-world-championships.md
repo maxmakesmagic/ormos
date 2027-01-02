@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-04-29 12:51:25+00'
   template: drupal
   sha256: 28c7ee3ed670c4cfcb342547bd5258961edda570039e3cceaaab90556bc218eb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:pr.wizards@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pr.wizards@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *   [**Complete coverage of the 2007 Magic World Championships**](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2)
 
@@ -92,7 +78,7 @@ Wizards of the Coast and the CBS Early Show are looking for 200+ **Magic** fans 
 
 \*Competing in Worlds? Don’t worry; you’ll make it back in time! A separate bus will depart the CBS Studios at 8:15 a.m. and have you back to the Javits Center by 8:45 a.m. 
 
-If you’re interested in participating, please contact pr.wizards@gmail.com.
+If you’re interested in participating, please contact <a href="mailto:" data-archived-email="pr.wizards@gmail.com">pr.wizards@gmail.com</a>.
 
 ### Tournament Information
 
@@ -134,7 +120,7 @@ A free shuttle bus will travel from the Javits Center to Neutral Ground on Thurs
 
 For a full schedule of Neutral Ground late-night tournaments, please visit [www.neutralground.com](http://www.neutralground.com/).
 
-<table><tbody><tr><td>&#10;						<h3>Player Registration</h3>&#10;						<p><b>Date:</b> Wednesday, December 5<br><b>Time:</b> 5 p.m. – 7 p.m.<br><b>Location:</b> Jacob Javits Center, Entry Area of Hall C</p>&#10;						<p>NOTE: There will be a mandatory flag ceremony rehearsal for all National Champions at 6 p.m.</p>&#10;						<p>Players must have a signed waiver and consent form to compete at the 2007 World Championships. Forms can be downloaded at <a href="/en/articles/feature/2010/08-26-pro-touramsterdam-artists">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms.</p>&#10;						<p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;						<p>At registration, all participants must present one of the following forms of identification upon request:</p>&#10;						<li>a driver’s license, or </li>&#10;						<li>a passport, or </li>&#10;						<li>a copy of their birth certificates and photo IDs (school IDs are acceptable). </li>&#10;						<p>We encourage players to attend mandatory registration on Wednesday. However we understand that delays might cause players to miss this and we have a registration on Thursday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;						<p> Players not registered by 8:30 a.m. on December 6 may be denied entry to the World Championships.</p>&#10;						<p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at (206) 793-3534 or <a>scott.larabee@wizards.com</a>.</p>&#10;					</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;						<h3>Player Registration</h3>&#10;						<p><b>Date:</b> Wednesday, December 5<br><b>Time:</b> 5 p.m. – 7 p.m.<br><b>Location:</b> Jacob Javits Center, Entry Area of Hall C</p>&#10;						<p>NOTE: There will be a mandatory flag ceremony rehearsal for all National Champions at 6 p.m.</p>&#10;						<p>Players must have a signed waiver and consent form to compete at the 2007 World Championships. Forms can be downloaded at <a href="/en/articles/feature/2010/08-26-pro-touramsterdam-artists">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms.</p>&#10;						<p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;						<p>At registration, all participants must present one of the following forms of identification upon request:</p>&#10;						<li>a driver’s license, or </li>&#10;						<li>a passport, or </li>&#10;						<li>a copy of their birth certificates and photo IDs (school IDs are acceptable). </li>&#10;						<p>We encourage players to attend mandatory registration on Wednesday. However we understand that delays might cause players to miss this and we have a registration on Thursday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;						<p> Players not registered by 8:30 a.m. on December 6 may be denied entry to the World Championships.</p>&#10;						<p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;					</td></tr></tbody></table>
 
 ### Hotel Information
 

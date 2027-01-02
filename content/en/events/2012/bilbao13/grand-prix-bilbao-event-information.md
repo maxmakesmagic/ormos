@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2014-02-18 22:39:41+00'
   template: aspx
   sha256: b93e6345f59bb24813b881e5510a705e09e8c9fd44124efe5d52b389935dae56
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:glen@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/cf/36/cf367edf2aa63724a66d5e227271ff95d21aebf41992bdfc203afb838e47858d.jpg) 
 
@@ -278,7 +264,7 @@ Steve Argyle and Jesper Ejsing will be in attendance at Grand Prix Bilbao.
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Glen White (Gordian Knot Games)  
- Email: wizards@hasbro.co.uk | Glen@GordianKnotGames.co.uk  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a> | <a href="mailto:" data-archived-email="glen@gordianknotgames.co.uk">Glen@GordianKnotGames.co.uk</a>\
  Phone: +44207 193 6603 
 
 **Venue Address**

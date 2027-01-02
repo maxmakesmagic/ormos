@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:44:41+00'
   template: contentful
   sha256: 96f8c139ce5efe1756623552179a94f2a96ef51020353cea4bdf7991ade29d15
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 When I became head designer, I decided that once each year I wanted to write a column where I looked back at the previous year and analyzed how I felt the design went. I called it the State of Design, as it's modeled after the US president's State of the Union address. This is my thirteenth "State of Design" column. (Note while I became head designer in 2003, I didn't begin writing the column until 2005 when the work I had overseen started coming out.) Here are links to the first twelve columns below:
 
@@ -274,7 +267,7 @@ The good news moving forward is I think we're starting to get a handle on the co
 
 All in all, this was a good year, but not a great one.
 
-As always with my State of Design columns, I'm eager to hear from all of you both about my criticisms and your thoughts on the blocks in question. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always with my State of Design columns, I'm eager to hear from all of you both about my criticisms and your thoughts on the blocks in question. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for the beginning of *Ixalan* previews.
 

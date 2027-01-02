@@ -643,13 +643,6 @@ render_recovery:
   labels:
   - Winter's Night
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -724,4 +717,4 @@ Yeah, that's right—the only reason I have snow-covered lands is to "power up" 
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

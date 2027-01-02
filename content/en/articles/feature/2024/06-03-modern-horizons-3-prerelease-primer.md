@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2024-06-11 13:00:44+00'
   template: contentful
   sha256: 339059b326e6729b22f0ec142dfe79c7b6c183bae9cd13b787a221b5b71ad6af
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 It's time for a truly wild *Magic* set.
 
@@ -183,7 +176,7 @@ I hope this helped you on your Prerelease journey. And, as always, if you have a
 Enjoy the set and have fun!
 
 Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

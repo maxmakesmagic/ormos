@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2017-08-16 19:39:55+00'
   template: drupal
   sha256: 1bb77fa1bcd99c01e127406b33ed9706ca3b51be5a904e831f635e5309ea209f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Every set, I—Alli Medwin from the *Magic Online* design team in R&D—review the ways in which we implemented the new set and take you through a tour of some of the work we did. For *Aether Revolt*, we had no major mechanics that were complex for *Magic Online* to implement: revolt is a variant of *Innistrad*'s morbid, and improvise is so close to *Ravnica: City of Guilds* and *Magic 2015*'s convoke that it was a fairly straightforward task. We took this opportunity, then, to revisit some of *Kaladesh*'s mechanics, plus make a few more broadly useful improvements to the game. I'm stoked about what's coming, and I think there's something here for just about every *Magic Online* player to appreciate.
 
@@ -169,6 +162,6 @@ And yes, it works with partners. And multiplayer games. And people playing partn
 
 # Concluding Unscientific Prospect
 
-Between the commander damage indicator, improving the yield options available to players, updating *Kaladesh* mechanics, and creating systems to support some potentially complex *Aether Revolt* cards, we kept the cardset team busy for this release. We'd love to hear what you have to say about this set and these changes. You can always send feedback to MagicOnlineFeedback@wizards.com, and if you've got a question, that can be directed to the official [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/).
+Between the commander damage indicator, improving the yield options available to players, updating *Kaladesh* mechanics, and creating systems to support some potentially complex *Aether Revolt* cards, we kept the cardset team busy for this release. We'd love to hear what you have to say about this set and these changes. You can always send feedback to <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>, and if you've got a question, that can be directed to the official [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/).
 
 Until next time, when I'll talk to you all about the value of a token effort.

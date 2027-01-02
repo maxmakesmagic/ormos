@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 13:58:41+00'
   template: contentful
   sha256: 1fdf60562de467fd1136437fe0b84bd17628f6b7ed641ecb19057496debdf768
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Core Set 2020* previews. This week, I'm going the talk about the design of the set and then show off three preview cards. I should start by stressing that I had nothing to do with the design of this set, as it did not have separate Vision Design and Set Design teams. The whole design was run by Yoni Skolnik, who I talked with to get the full story behind the set's design.
 
@@ -191,7 +184,7 @@ I'm hoping all the Chandra fans out there are excited by the cool Chandra deck *
 
 # Good to the *Core*
 
-That's all the time I have for today. There's a bunch more to say about the set, but luckily, I have a whole other article next week to talk about it along with a bunch more preview cards. I'm hoping today's article whet your appetite for *Core Set 2020*. As always, I'm interested to hear any feedback on today's article, on any of the cards I previewed, or on *Core Set 2020* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) with your thoughts on any of the above.
+That's all the time I have for today. There's a bunch more to say about the set, but luckily, I have a whole other article next week to talk about it along with a bunch more preview cards. I'm hoping today's article whet your appetite for *Core Set 2020*. As always, I'm interested to hear any feedback on today's article, on any of the cards I previewed, or on *Core Set 2020* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) with your thoughts on any of the above.
 
 Join me next week for more on the design of *Core Set 2020*.
 

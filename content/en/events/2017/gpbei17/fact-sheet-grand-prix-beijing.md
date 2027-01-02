@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 7a6a1fb686b3735f735f96a311534e2478ed07e32e2b7cd8010bda7f9ae1dc24
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@pandaevents.cn
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pandaevents.cn
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/SXKji1jnrh52)
 
 **Tournament Organizer:** [Panda Events](http://www.pandaevents.cn/en/)  
-**Email:** info@pandaevents.cn  
+**Email:** <a href="mailto:" data-archived-email="info@pandaevents.cn">info@pandaevents.cn</a>\
 **Phone:** +86-139-5929-8323  
   
 **Main Event Registration Fee:** US$75 (PayPal only)| Onsite CN¥550  

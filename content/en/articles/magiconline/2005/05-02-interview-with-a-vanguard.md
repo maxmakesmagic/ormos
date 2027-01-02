@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:john.klauk@wotcdelegates.org
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - john.klauk@wotcdelegates.org
-  occurrences: 1
 ---
 First, the facts. As many are already aware, the old fan favorite, *Vanguard*, is coming to ***Magic: the Gathering**® Online*. For many, that brings forth cheers of excitement and delight. It’s been far too long for most since they last took part in any *Vanguard* shenanigans and miracles. For others, it simply makes them tilt their head sideways and say, “What is this? I must know.” Well, let me explain. No, there is not enough time for that. Let me summarize. *Vanguard* is a casual format where you construct a deck based around the abilities of a *Vanguard* Avatar. The Avatars you have available are dependent upon which online Avatars you have in your collection. Simple enough so far, right? Good, let’s continue. Depending upon the Avatar’s ability, your Starting and Max hand size is adjusted either up or down, as is your Starting Life total. Here’s an example:
 
@@ -224,7 +217,7 @@ Now… if they would only release an Armageddon Klauk Avatar…
 Catch Ya’ll Later,  
  John H. Klauk  
  Klaukwork Wizard on ***Magic** Online*  
- Email: john.klauk@wotcdelegates.org
+ Email: <a href="mailto:" data-archived-email="john.klauk@wotcdelegates.org">john.klauk@wotcdelegates.org</a>
 
 > \*Darth Vader, Dark Lord of the Sith: Starting/Max Hand Size (6), Starting Life (16), Ability (3: Pay 1 Life. Destroy target non-black creature with power less than your current life total. Pay half your life rounding up: Target black creature becomes non-black until end of turn. Oh…and 0: Destroy target Rebel.)
 

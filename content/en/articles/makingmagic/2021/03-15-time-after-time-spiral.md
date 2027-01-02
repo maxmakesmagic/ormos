@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:09:22+00'
   template: contentful
   sha256: 6c76ca52331647dcbe5b3345a15ead290343698652735bfca79c7ab09d8611d9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 This is my last column about *Time Spiral Remastered*, so I thought I would share a bunch of stories about how some of these cards originally got designed.
 
@@ -191,7 +184,7 @@ This led to the next question. What cool and flavorful thing could we do for sev
 
 # *Time*'s Up
 
-That's all the time I have for today. I hope you enjoyed my stories. As always, I'm eager to hear any feedback on this column, the cards I talked about today, or on *Time Spiral Remastered* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed my stories. As always, I'm eager to hear any feedback on this column, the cards I talked about today, or on *Time Spiral Remastered* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for this year's "Nuts & Bolts."
 

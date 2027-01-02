@@ -49,21 +49,7 @@ archive_source:
   captured_at: '2022-06-26 14:00:35+00'
   template: drupal
   sha256: 7339fe5761db439dc9ddeaefe4d2222ecbfdf18db82ba3f2a7b29e4213ca22b1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:rodetryp@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rodetryp@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/78/68/786827c6f86f9f66bb715b6c181c9e20312dc7cf453e9041fa64f36734280491.jpg)  
 
@@ -180,7 +166,7 @@ Players must have a signed waiver and consent form to compete at Grand Prix Phil
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix Philadelphia is TBD. Applications for stage staff are now closed. Applications for judge staff are available until February 14, 2014 and you can apply [here](http://apps.magicjudges.org/events/757/). Judge certification will be available on site. Please contact John Alderfer at rodetryp@gmail.com for details and to arrange your certification. 
+ The Head Judge for Grand Prix Philadelphia is TBD. Applications for stage staff are now closed. Applications for judge staff are available until February 14, 2014 and you can apply [here](http://apps.magicjudges.org/events/757/). Judge certification will be available on site. Please contact John Alderfer at <a href="mailto:" data-archived-email="rodetryp@gmail.com">rodetryp@gmail.com</a> for details and to arrange your certification.
 
 **Notes**  
 
@@ -337,7 +323,7 @@ Travel Information
 Contact Information
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone Number: 1-877-913-8881 
 
 **Tournament Location**  

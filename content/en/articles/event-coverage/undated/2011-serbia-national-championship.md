@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:22:47+00'
   template: aspx
   sha256: 21fe395b0141450c7b3c15613dea7891f0cac4dae0ae33ea04dcdd0b12515248
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:dragongamesdoo@gmail.com "
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dragongamesdoo@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 21 August 2011  
 **Location**: C22, Narodnih heroja 7  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Serbia Championship is open to all citizens or perm
 
 ### Contact information
 
-**Email**: dragongamesdoo@gmail.com  
+**Email**: <a href="mailto:" data-archived-email="dragongamesdoo@gmail.com">dragongamesdoo@gmail.com</a>\
 **Telephone**: 063624038  
 **Website**: [www.dragon.rs](http://www.dragon.rs/)
 

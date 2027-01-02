@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-05-02 23:34:36+00'
   template: drupal
   sha256: a5eda0f5e78452cca000f1a9822bc33a254068c57adadb88d7f5e33218204f81
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:eshukan1@rcn.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - eshukan1@rcn.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:GrandPrixBoston@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GrandPrixBoston@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a2/b9/a2b99be84289350a2345c800e6380b527394a0264fd98d8ad372524fad384517.jpg)**Information**
 
@@ -139,7 +125,7 @@ The main tournament at Grand Prix–Boston is open to **Magic** players of all a
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix–Boston is Frank Wareman. If you wish to volunteer as a judge at Grand Prix–Boston, please contact Eric Shukan at eshukan1@rcn.com.
+ The Head Judge for Grand Prix–Boston is Frank Wareman. If you wish to volunteer as a judge at Grand Prix–Boston, please contact Eric Shukan at <a href="mailto:" data-archived-email="eshukan1@rcn.com">eshukan1@rcn.com</a>.
 
 **Notes**  
 
@@ -410,7 +396,7 @@ Within a three-block walk of the Hynes Convention Center are numerous parking ga
 ### Contact Information
 
 Rob Dougherty  
- Email: GrandPrixBoston@gmail.com  
+ Email: <a href="mailto:" data-archived-email="GrandPrixBoston@gmail.com">GrandPrixBoston@gmail.com</a>\
  Telephone: 617-666-5799 (Your Move Games)
 
 **Venue Address**

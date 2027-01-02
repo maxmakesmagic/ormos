@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:50:38+00'
   template: contentful
   sha256: 43c8fe022e68be8d2cd1915ee2f457da944a43465dc255325ca4ec4b2e5f3d21
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Dear reader,
 
@@ -229,7 +222,7 @@ In any case, with cards like these, as long as the primary effect is something y
 
 Regrettably, you have now read all the information contained in this article. If you are not driven mad by its echoes, I hope you will use it to guide your own *Magic* performance going forward and mill only when appropriate.
 
-If you have any inquiries, questions, complaints, or tales of terror or otherwise, they are always most welcome. You can reach me in my vile village on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an email (in English, please) to BeyondBasicsMagic@gmail.com.
+If you have any inquiries, questions, complaints, or tales of terror or otherwise, they are always most welcome. You can reach me in my vile village on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an email (in English, please) to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I will return with another tale next week. Until then, it is my sincere hope that you go read something nice and full of sunshine that makes the world seem lighter and more wonderful than the vast doldrums listed in this awful article. Best wishes on your quest.
 

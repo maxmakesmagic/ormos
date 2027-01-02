@@ -147,13 +147,6 @@ render_recovery:
   labels:
   - Possessed Aven
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -227,7 +220,7 @@ Courtesy of Ryan Ross
 
 ![](https://i.ormos.uk/75/a2/75a2ff903a651c4c710c88d49ccf69b2395529e0ba2568ef8be590cc21933f9e.jpg)*"My friend and I were playing an all-*Torment* draft. He had Pyromania out with enough mana to activate it three times. I cast Faceless Butcher, targeting his 4/4 Possessed Aven. In response to the Butcher's ability, he activated Pyromania three times targeting it. He did not realize that the Butcher's "remove from the game" ability was last on the stack, so he lost his Aven for good. This cost my friend the match, and the tournament."*
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.
 
 * * *
 

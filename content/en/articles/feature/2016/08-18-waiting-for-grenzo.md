@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:47+00'
   template: contentful
   sha256: ac6e4b6b1c3395342cb30ec6cb3d105642463be8e6c454b8715143e5ccc535ab
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 He's baaaaaack!
 
@@ -203,7 +196,7 @@ He makes a great commander as a hard-to-find source of red card advantage, and a
 
 So, where will he end up? Well, there's one place I know you for sure you can find him—and that's *Conspiracy: Take the Crown*! Be sure to check out the set. It was a true pleasure getting to work on the teams for both *Conspiracy* sets, and I'm thrilled to have another one coming out for you to all enjoy. If you liked the first *Conspiracy*, you'll love this one. And if you've never tried *Conspiracy* before, welcome into the fold.
 
-I'll be back next week with more Beyond the Basics. In the meantime, if you have any thoughts, comments, or questions about Grenzo, creature evaluation, or anything else, please feel free to send your thoughts my way! You can reach me on [Twitter](http://www.twitter.com/gavinverhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail at BeyondBasicsMagic@gmail.com.
+I'll be back next week with more Beyond the Basics. In the meantime, if you have any thoughts, comments, or questions about Grenzo, creature evaluation, or anything else, please feel free to send your thoughts my way! You can reach me on [Twitter](http://www.twitter.com/gavinverhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Talk with you again soon! May you be the one launching a conspiracy rather than the one being conspired against.
 

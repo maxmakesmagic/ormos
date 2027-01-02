@@ -59,14 +59,7 @@ archive_source:
   captured_at: '2004-10-30 16:20:55+00'
   template: classic_asp
   sha256: 0161f93d443a9669bb6358fceb4ce6f81612bda94a5f1462174b62740f0b98d6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmolworldsqt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -152,7 +145,7 @@ Magic Online のプレイヤーのためだけに用意された、ベルリン�
 
 ### 参加する際に偽名を使っても大丈夫？
 
-求められた場合には、プレイヤーは本名を返答する必要があります。参加権利の入手資格を有効にするために、全ての決勝トーナメント参加者は 、molworldsqt@wizards.com に以下の情報をメールで送って頂きます。本名・住所・電話番号・DCI ナンバー。メールを送る際には、題名にアカウント名を記入して下さい。（注意：アカウントパスワードを記入する必要は有りません。他人には決してパスワードを教えないで下さい。）　これに加えて、Wizards of the Coast のスタッフが大会中にプレイヤーに本名を尋ね留事になります。  
+求められた場合には、プレイヤーは本名を返答する必要があります。参加権利の入手資格を有効にするために、全ての決勝トーナメント参加者は 、<a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a> に以下の情報をメールで送って頂きます。本名・住所・電話番号・DCI ナンバー。メールを送る際には、題名にアカウント名を記入して下さい。（注意：アカウントパスワードを記入する必要は有りません。他人には決してパスワードを教えないで下さい。）　これに加えて、Wizards of the Coast のスタッフが大会中にプレイヤーに本名を尋ね留事になります。\
  もし偽名を使った事が判明した場合、そのプレイヤーはリアルでの資格停止を含む厳しい処分を受けることになるでしょう。正偽を確認する絶対に確実な方法はありませんが、我々は偽の情報を使ったプレイヤーが勝利する事が出来るだないように様々な手段を講じる予定です。
 
 ### Online 予選以外に世界選手権の参加権利を手にする方法は？

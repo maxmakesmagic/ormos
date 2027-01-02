@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-06-28 11:34:46+00'
   template: drupal
   sha256: 654f1954352c03f81a799c52349b9e8ae0eea725e0024b8f27da1751cf658f39
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@gamershelpinggamers.org
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@gamershelpinggamers.org
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -119,7 +112,7 @@ Knowing the pool of applicants was out there, combined with a collection of succ
 
 The scholarships are working out to be around $5,000 a year for the recipients and there are two this year. One is finishing his last year of undergraduate studies and the other is about to embark on his freshman year of college. Both of them will be fully funded to complete their educations thanks to this program.
 
-"We always accept donations. The site can take donations from Paypal or Google Checkout. If a person wants to make a more substantial donation they should probably just email info@gamershelpinggamers.org," said McKenna, who also explained that the next wave of applicants would be able to start working on their submissions this fall.
+"We always accept donations. The site can take donations from Paypal or Google Checkout. If a person wants to make a more substantial donation they should probably just email <a href="mailto:" data-archived-email="info@gamershelpinggamers.org">info@gamershelpinggamers.org</a>," said McKenna, who also explained that the next wave of applicants would be able to start working on their submissions this fall.
 
 "The big thing that stood out about both of our recipients were their essay responses. Our essay questions were 'a little unusual' in that they are **Magic** themed and you don't get asked about that for a scholarship application very often. The thing that was make or break for us were the questions about what cards and mechanics they liked/didn't like. We got a wide array of answers—some didn't like things because of their implications for the rules or some of them were pure design-themed responses. That part of the application was what made us most interested."
 

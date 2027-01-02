@@ -58,98 +58,7 @@ archive_source:
   captured_at: '2022-08-07 21:55:56+00'
   template: drupal
   sha256: ca1d69c2c7decf76cd5ffb036704aa1a2b43e8096129a8873d31b55de17837d0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:legendtony@elong.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - legendtony@elong.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:sagitta@21cn.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sagitta@21cn.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:georgeli@163.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - georgeli@163.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ngrounds@mail.metro.net.ph
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ngrounds@mail.metro.net.ph
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:felix.gonzales@hp.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - felix.gonzales@hp.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ccgorganizer@myjaring.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ccgorganizer@myjaring.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gou_uraki@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gou_uraki@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ianhelio@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ianhelio@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:zikuin@hanmail.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - zikuin@hanmail.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:spitz@unochina.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - spitz@unochina.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gerry24.ca@msa.hinet.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gerry24.ca@msa.hinet.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:arthit16@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - arthit16@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtg_penang@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtg_penang@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 [グランプリ大阪の案内](/en/articles/feature/2004/12-10-grand-prix-osaka)
 
@@ -165,4 +74,4 @@ render_recovery:
 
 ### Asia
 
-<table><tbody><tr><td><b>Country</b></td>&#10;			<td><b>Date</b></td>&#10;			<td><b>City</b></td>&#10;			<td><b>Venue</b></td>&#10;			<td><b>Contact</b></td>&#10;		</tr><tr><td>China</td>&#10;			<td>27-Nov-04</td>&#10;			<td>Beijing</td>&#10;			<td>Beijing Longtan Hotel Chaoyang District Huixin East Road</td>&#10;			<td><a>legendtony@elong.com</a></td>&#10;		</tr><tr><td>China</td>&#10;			<td>27-Nov-04</td>&#10;			<td>Shanghai</td>&#10;			<td>Shanghai Tiyu Mansion Yuexiu District Dezheng North Road</td>&#10;			<td><a>sagitta@21cn.com</a></td>&#10;		</tr><tr><td>China</td>&#10;			<td>28-Nov-04</td>&#10;			<td>Guangzhou</td>&#10;			<td>Guangzhou Chuangmenjie Shop Huangpu District Nanjing West Road</td>&#10;			<td><a>georgeli@163.net</a></td>&#10;		</tr><tr><td>Philippines</td>&#10;			<td>27-Nov-04</td>&#10;			<td>Quezon City</td>&#10;			<td>Eastwood Cybermall Eastwood City, Libis</td>&#10;			<td><a>ngrounds@mail.metro.net.ph</a></td>&#10;		</tr><tr><td>Philippines</td>&#10;			<td>12-Dec-04</td>&#10;			<td>Makati</td>&#10;			<td>Bacolod Chicken Inasal Jupiter St.,</td>&#10;			<td><a>felix.gonzales@hp.com</a></td>&#10;		</tr><tr><td>Malaysia</td>&#10;			<td>28-Nov-04</td>&#10;			<td>Kuala Lumpur</td>&#10;			<td>Petaling Jaya Damansara Jaya</td>&#10;			<td><a>ccgorganizer@myjaring.net</a></td>&#10;		</tr><tr><td>Singapore</td>&#10;			<td>5-Dec-04</td>&#10;			<td>Singapore</td>&#10;			<td>Asia Card Shop Blk 505C #01-426 Bishan St 11</td>&#10;			<td><a>gou_uraki@hotmail.com</a></td>&#10;		</tr><tr><td>Hong Kong</td>&#10;			<td>28-Nov-04</td>&#10;			<td>Hong Kong</td>&#10;			<td>Hong Kong Exhibition Centre Harbour Road Wan Chai</td>&#10;			<td><a>ianhelio@hotmail.com</a></td>&#10;		</tr><tr><td>South Korea</td>&#10;			<td>5-Dec-04</td>&#10;			<td>Seoul</td>&#10;			<td>Dobong Public Hall Chang-Dong Dobong-Gu</td>&#10;			<td><a>zikuin@hanmail.net</a></td>&#10;		</tr><tr><td>Taiwan</td>&#10;			<td>4-Dec-04</td>&#10;			<td>Kaohsiung</td>&#10;			<td>Kaohsiung YWCA No 101 Wufu 3rd Road Lingya Chiu</td>&#10;			<td><a>spitz@unochina.com</a></td>&#10;		</tr><tr><td>Taiwan</td>&#10;			<td>25-Dec-04</td>&#10;			<td>Tainan</td>&#10;			<td>Cartoon Magic Club No 63 Seng Lee Road</td>&#10;			<td><a>gerry24.ca@msa.hinet.net</a></td>&#10;		</tr><tr><td>Thailand</td>&#10;			<td>11-Dec-04</td>&#10;			<td>Bangkok</td>&#10;			<td>Mahboonkrong Centre Phayathai Rd Pathumwan</td>&#10;			<td><a>arthit16@hotmail.com</a></td>&#10;		</tr><tr><td>Malaysia</td>&#10;			<td>5-Dec-04</td>&#10;			<td>Penang</td>&#10;			<td>4th floor One Stop Midland Park</td>&#10;			<td><a>mtg_penang@yahoo.com</a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><b>Country</b></td>&#10;			<td><b>Date</b></td>&#10;			<td><b>City</b></td>&#10;			<td><b>Venue</b></td>&#10;			<td><b>Contact</b></td>&#10;		</tr><tr><td>China</td>&#10;			<td>27-Nov-04</td>&#10;			<td>Beijing</td>&#10;			<td>Beijing Longtan Hotel Chaoyang District Huixin East Road</td>&#10;			<td><a href="mailto:" data-archived-email="legendtony@elong.com">legendtony@elong.com</a></td>&#10;		</tr><tr><td>China</td>&#10;			<td>27-Nov-04</td>&#10;			<td>Shanghai</td>&#10;			<td>Shanghai Tiyu Mansion Yuexiu District Dezheng North Road</td>&#10;			<td><a href="mailto:" data-archived-email="sagitta@21cn.com">sagitta@21cn.com</a></td>&#10;		</tr><tr><td>China</td>&#10;			<td>28-Nov-04</td>&#10;			<td>Guangzhou</td>&#10;			<td>Guangzhou Chuangmenjie Shop Huangpu District Nanjing West Road</td>&#10;			<td><a href="mailto:" data-archived-email="georgeli@163.net">georgeli@163.net</a></td>&#10;		</tr><tr><td>Philippines</td>&#10;			<td>27-Nov-04</td>&#10;			<td>Quezon City</td>&#10;			<td>Eastwood Cybermall Eastwood City, Libis</td>&#10;			<td><a href="mailto:" data-archived-email="ngrounds@mail.metro.net.ph">ngrounds@mail.metro.net.ph</a></td>&#10;		</tr><tr><td>Philippines</td>&#10;			<td>12-Dec-04</td>&#10;			<td>Makati</td>&#10;			<td>Bacolod Chicken Inasal Jupiter St.,</td>&#10;			<td><a href="mailto:" data-archived-email="felix.gonzales@hp.com">felix.gonzales@hp.com</a></td>&#10;		</tr><tr><td>Malaysia</td>&#10;			<td>28-Nov-04</td>&#10;			<td>Kuala Lumpur</td>&#10;			<td>Petaling Jaya Damansara Jaya</td>&#10;			<td><a href="mailto:" data-archived-email="ccgorganizer@myjaring.net">ccgorganizer@myjaring.net</a></td>&#10;		</tr><tr><td>Singapore</td>&#10;			<td>5-Dec-04</td>&#10;			<td>Singapore</td>&#10;			<td>Asia Card Shop Blk 505C #01-426 Bishan St 11</td>&#10;			<td><a href="mailto:" data-archived-email="gou_uraki@hotmail.com">gou_uraki@hotmail.com</a></td>&#10;		</tr><tr><td>Hong Kong</td>&#10;			<td>28-Nov-04</td>&#10;			<td>Hong Kong</td>&#10;			<td>Hong Kong Exhibition Centre Harbour Road Wan Chai</td>&#10;			<td><a href="mailto:" data-archived-email="ianhelio@hotmail.com">ianhelio@hotmail.com</a></td>&#10;		</tr><tr><td>South Korea</td>&#10;			<td>5-Dec-04</td>&#10;			<td>Seoul</td>&#10;			<td>Dobong Public Hall Chang-Dong Dobong-Gu</td>&#10;			<td><a href="mailto:" data-archived-email="zikuin@hanmail.net">zikuin@hanmail.net</a></td>&#10;		</tr><tr><td>Taiwan</td>&#10;			<td>4-Dec-04</td>&#10;			<td>Kaohsiung</td>&#10;			<td>Kaohsiung YWCA No 101 Wufu 3rd Road Lingya Chiu</td>&#10;			<td><a href="mailto:" data-archived-email="spitz@unochina.com">spitz@unochina.com</a></td>&#10;		</tr><tr><td>Taiwan</td>&#10;			<td>25-Dec-04</td>&#10;			<td>Tainan</td>&#10;			<td>Cartoon Magic Club No 63 Seng Lee Road</td>&#10;			<td><a href="mailto:" data-archived-email="gerry24.ca@msa.hinet.net">gerry24.ca@msa.hinet.net</a></td>&#10;		</tr><tr><td>Thailand</td>&#10;			<td>11-Dec-04</td>&#10;			<td>Bangkok</td>&#10;			<td>Mahboonkrong Centre Phayathai Rd Pathumwan</td>&#10;			<td><a href="mailto:" data-archived-email="arthit16@hotmail.com">arthit16@hotmail.com</a></td>&#10;		</tr><tr><td>Malaysia</td>&#10;			<td>5-Dec-04</td>&#10;			<td>Penang</td>&#10;			<td>4th floor One Stop Midland Park</td>&#10;			<td><a href="mailto:" data-archived-email="mtg_penang@yahoo.com">mtg_penang@yahoo.com</a></td>&#10;		</tr></tbody></table>

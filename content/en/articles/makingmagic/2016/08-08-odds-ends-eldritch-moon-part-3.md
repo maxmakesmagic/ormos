@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:57:41+00'
   template: contentful
   sha256: e2950e1494c78c62a21db481e565023f1ab446d78650ceb19122018a075d44cb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 I've spent the last two weeks [answering](/en/articles/makingmagic/2016/07-25-odds-ends-eldritch-moon-part-1) all of your [questions](/en/articles/makingmagic/2016/08-01-odds-ends-eldritch-moon-part-2) about *Eldritch Moon*. I'm not done yet—one more to go.
 
@@ -205,7 +198,7 @@ Ulrich was originally in *Shadows over Innistrad*, but we realized that we had b
 
 # ...And Done
 
-That was a lot of great questions. Thank you to everyone who took the time to write in. As always, I would love to hear your feedback on this column or *Eldritch Moon* through either my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That was a lot of great questions. Thank you to everyone who took the time to write in. As always, I would love to hear your feedback on this column or *Eldritch Moon* through either <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I do a preview for *Conspiracy: Take the Crown*.
 

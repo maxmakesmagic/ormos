@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:34:30+00'
   template: aspx
   sha256: af477af847e921792ace7901a7c48904025518e27437ae9eda12febf18cad784
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:ilian@paladium-games.com "
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ilian@paladium-games.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 17 September 2011  
 **Location**: International Expo & Congress Center, 147, Tzarigradsko Chaussee Blvd.  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Bulgaria Championship is open to all citizens or pe
 
 ### Contact information
 
-**Email**: ilian@paladium-games.com  
+**Email**: <a href="mailto:" data-archived-email="ilian@paladium-games.com">ilian@paladium-games.com</a>\
 **Telephone**: 359 2 9586143  
 **Website**: [www.paladium-games.com](http://www.paladium-games.net/)
 

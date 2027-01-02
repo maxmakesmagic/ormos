@@ -48,14 +48,7 @@ archive_source:
   captured_at: '2015-05-26 03:05:51+00'
   template: drupal
   sha256: ab5261276fc00f0824b69c92ff0805b0018e38865369605b54c47337561f51f7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the *Magic Online* schedule. Scroll down for event details and schedules. Though we will always try to notify players of any significant changes to the events schedule, *Magic Online* reserves the right to adjust the events schedule without advance notice. 
 
@@ -293,7 +286,7 @@ All times are Pacific (for UTC, add 7 hours)
 
 <table><colgroup><col span="3"></colgroup><tbody><tr><td>Place</td>&#10;      <td>Prizes</td>&#10;      <td>QPs</td>&#10;    </tr><tr><td>1st</td>&#10;      <td>&#10;        Invitation to Pro Tour <em>Magic Origins</em>, invitation to associated Pro Tour Challenge, 1 premium <em>Fate Reforged</em> set, 72 <em>Khans of Tarkir</em> booster packs, and 36 <em>Fate Reforged</em> booster packs&#10;      </td>&#10;      <td>15</td>&#10;    </tr><tr><td>2nd</td>&#10;      <td>&#10;        1 premium <em>Fate Reforged</em> set, 72 <em>Khans of Tarkir</em> booster packs, and 36 <em>Fate Reforged</em> booster packs&#10;      </td>&#10;      <td>15</td>&#10;    </tr><tr><td>3rd-4th</td>&#10;      <td>&#10;        1 regular <em>Fate Reforged</em> set, 36 <em>Khans of Tarkir</em> booster packs, and 18 <em>Fate Reforged</em> booster packs&#10;      </td>&#10;      <td>15</td>&#10;    </tr><tr><td>5th-8th</td>&#10;      <td>&#10;        36 <em>Khans of Tarkir</em> booster packs and 18 <em>Fate Reforged</em> booster packs&#10;      </td>&#10;      <td>15</td>&#10;    </tr><tr><td>9th-32nd</td>&#10;      <td>&#10;        16 <em>Khans of Tarkir</em> booster packs and 8 <em>Fate Reforged</em> booster packs&#10;      </td>&#10;      <td>0</td>&#10;    </tr></tbody></table>
 
-If you win a PTQ and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the Pro Tour and verify your personal information. 
+If you win a PTQ and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the Pro Tour and verify your personal information.
 
 [Top](#top) 
 

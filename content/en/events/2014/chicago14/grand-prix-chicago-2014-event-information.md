@@ -50,13 +50,6 @@ render_recovery:
   labels:
   - Grand Melee
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpchicago@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpchicago@pastimes.net
-  occurrences: 1
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gpchi14/gp_chicago_wide.jpg) 
 
@@ -300,7 +293,7 @@ Provide the group name "Pastimes" (Block Code — PFD) to reserve using this spe
 ### Contact Information
 
 Tournament Organizer: [Pastimes](http://www.pastimes.net/)  
- Email: gpchicago@pastimes.net  
+ Email: <a href="mailto:" data-archived-email="gpchicago@pastimes.net">gpchicago@pastimes.net</a>\
  Phone Number: 847-470-9636 
 
 **Tournament Location**  

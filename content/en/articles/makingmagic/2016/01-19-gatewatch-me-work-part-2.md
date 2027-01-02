@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:02:34+00'
   template: contentful
   sha256: 6bc91584921964d24079cc7ac89c42711017409ad25f8c456db22a51d42df3ba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - through my email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I [started telling card-by-card design stories](/en/articles/makingmagic/2016/01-12-gatewatch-me-work-part-1) of *Oath of the Gatewatch*. As I only got to K, this week I continue.
 
@@ -207,7 +200,7 @@ The simple answer is that while Wastes is a basic land, it doesn't have a basic 
 
 # Gatewatch This
 
-And scene. That's all I have for card-by-card stories from *Oath of the Gatewatch*. If you have any comments on the article or the set, please write to me through my email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And scene. That's all I have for card-by-card stories from *Oath of the Gatewatch*. If you have any comments on the article or the set, please write to me <a href="mailto:" data-archived-email="making.magic@hotmail.com">through my email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I talk about a million words of *Magic*.
 

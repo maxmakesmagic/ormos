@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2012-03-23 04:21:43+00'
   template: aspx
   sha256: 4f524ba9c4220eb623f89f34fcae7ff3e03a2c9365a7fda27081398061c38a2f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgnorcal@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Sheila.EHevents@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gphou10/gp_houston_wide.jpg) 
 
@@ -137,7 +130,7 @@ The main tournament at Grand Prix–Houston is open to **Magic** players of all 
 
 **Judges** 
 
-The Head Judge for Grand Prix–Houston is Scott Marshall. If you wish to volunteer as a judge at Grand Prix–Houston, please contact Sheila Weissman at Sheila.EHevents@gmail.com.
+The Head Judge for Grand Prix–Houston is Scott Marshall. If you wish to volunteer as a judge at Grand Prix–Houston, please contact Sheila Weissman at <a href="mailto:" data-archived-email="mtgnorcal@gmail.com">Sheila.EHevents@gmail.com</a>.
 
 **Notes**  
  

@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2014-05-19 03:21:30+00'
   template: aspx
   sha256: 854760d47e6c86ae8cb559807432ea1aa7d39b063431f9b5597f1246f6f34091
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:singles@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - singles@legionevents.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:courtney.maheras@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - courtney.maheras@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3a/47/3a479711bb834d59d196a7b48c981cbaf45449b91622fe54c3534d1e54b48831.jpg)
 
@@ -140,14 +119,14 @@ Here's a rundown of the scheduled spectator events at the Pro Tour:
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](http://www.facebook.com/MagicTheGathering): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Journey into Nyx*. Wizards of the Coast asks that all media requests be submitted according to this schedule: 
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Journey into Nyx*. Wizards of the Coast asks that all media requests be submitted according to this schedule:
 
 *   Video coverage: By April 18 (4 weeks prior to the event)
 *   Non-video coverage: By May 2 (two weeks prior to the event)
 
 Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, May 15 from 4 p.m. - 8 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event. 
+Media check-in will take place Thursday, May 15 from 4 p.m. - 8 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -174,7 +153,7 @@ Thursday: 4 p.m. - 8 p.m.
  Saturday: 8 a.m. - 9 p.m.  
  Sunday: 8 a.m. - 6:30 p.m.
 
-Single-card vendor Legion Games will be at the venue starting Thursday night for player registration. To ensure specific card availability, we encourage players to contact singles@legionevents.com in advance of the Pro Tour. 
+Single-card vendor Legion Games will be at the venue starting Thursday night for player registration. To ensure specific card availability, we encourage players to contact <a href="mailto:" data-archived-email="singles@legionevents.com">singles@legionevents.com</a> in advance of the Pro Tour.
 
 **Format**  
  
@@ -211,7 +190,7 @@ Single-card vendor Legion Games will be at the venue starting Thursday night for
 *   Playoff quarterfinal and semifinal matches will be best 2 of 3. The finals match will be best 3 of 5.
 *   Standings after the Swiss rounds will be used to determine final order in the standings for losing players in the quarterfinal and semifinal playoff rounds.
 
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                 <b>Pro Tour Registration</b></td>&#10;                  <td> </td>&#10;                  <td>&#10;                    <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td colspan="3">&#10;                    <table>&#10;                      <tbody><tr>&#10;                        <td>&#10;                          <p>&#10;                            <b>Time:</b> 4-8 p.m., Thursday, May 15 </p>&#10;                          <p>If you are unable to attend the official player registration Thursday evening, please email <a>courtney.maheras@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.</p>&#10;                          <p>&#10;                            <b>Location:</b> Cobb Galleria Centre - Hall D <br> Two Galleria Parkway <br> Atlanta, Georgia 30339 <br> USA <br> 770-989-5095 </p>&#10;                          <p>Players must have a signed waiver and consent form to compete at Pro Tour <i>Journey into Nyx</i>. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                          <p>&#10;                            <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                          </p>&#10;                          <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                          <p>To register, all participants must present one of the following forms of identification:</p>&#10;                          <ul>&#10;                            <li>a driver’s license, or</li>&#10;                            <li>a passport, or</li>&#10;                            <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                          </ul>&#10;                        </td>&#10;                      </tr>&#10;                    </tbody></table>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
+<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                 <b>Pro Tour Registration</b></td>&#10;                  <td> </td>&#10;                  <td>&#10;                    <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td colspan="3">&#10;                    <table>&#10;                      <tbody><tr>&#10;                        <td>&#10;                          <p>&#10;                            <b>Time:</b> 4-8 p.m., Thursday, May 15 </p>&#10;                          <p>If you are unable to attend the official player registration Thursday evening, please email <a href="mailto:" data-archived-email="courtney.maheras@wizards.com">courtney.maheras@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.</p>&#10;                          <p>&#10;                            <b>Location:</b> Cobb Galleria Centre - Hall D <br> Two Galleria Parkway <br> Atlanta, Georgia 30339 <br> USA <br> 770-989-5095 </p>&#10;                          <p>Players must have a signed waiver and consent form to compete at Pro Tour <i>Journey into Nyx</i>. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                          <p>&#10;                            <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                          </p>&#10;                          <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                          <p>To register, all participants must present one of the following forms of identification:</p>&#10;                          <ul>&#10;                            <li>a driver’s license, or</li>&#10;                            <li>a passport, or</li>&#10;                            <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                          </ul>&#10;                        </td>&#10;                      </tr>&#10;                    </tbody></table>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
 
 *   While there are no time limits in the playoff rounds, players are expected to play at a reasonable pace and finish their matches within 60 minutes (for quarterfinal and semifinal matches) and 90 minutes (for the finals match).
 *   For the first game of each match in the playoff rounds, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each playoff match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game.)

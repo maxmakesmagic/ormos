@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 *John laughed and looked me carefully in the eye before casting his card. Considering our less than solid positions in this game, I couldn't imagine what he was going to play to change things. He tapped his four mana and cast [Fact or Fiction](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction). He chose me as the target opponent. No one was interested in countering his spell, so he started flipping his cards.*
 
@@ -308,7 +301,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

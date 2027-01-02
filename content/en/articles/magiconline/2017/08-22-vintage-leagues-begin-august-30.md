@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-01 04:45:04+00'
   template: drupal
   sha256: 88d1cdac98b8c6e0218ca62dc341167dda5a11c90a34ed4b77c760c92bb0c4b6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 It’s time! With evening Vintage Daily Swiss events firing regularly and the growth with the Vintage Challenge, we wanted to help grow Vintage and open it up to players who may need to spread out their play over time. Say, in a league!
 
@@ -111,7 +104,7 @@ The mid-season banned and restricted announcement is this Monday, August 28. Exi
 
 If there are changes, leagues will be paused on August 30 at 7am Pacific time, and we’ll begin a brief downtime at 8am Pacific time to implement the changes. Leagues for formats without changes will be extended to September 20, while leagues for formats that aren’t changed will be replaced with new leagues with the changes intact. The Vintage league will also be created during this time. There will be no build changes or redemptions run as we’re just going to make the needed changes and get back up as soon as we can.
 
-We hope you enjoy the new Vintage league as well as in-client prize display. If you have feedback, you can reach me on twitter ([@mtg\_lee](https://twitter.com/mtg_lee)) or via email (magiconlinefeedback@wizards.com).
+We hope you enjoy the new Vintage league as well as in-client prize display. If you have feedback, you can reach me on twitter ([@mtg\_lee](https://twitter.com/mtg_lee)) or via email (<a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>).
 
 Lee Sharpe
 

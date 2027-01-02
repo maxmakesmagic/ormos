@@ -475,13 +475,6 @@ render_recovery:
   labels:
   - Vitu-Ghazi
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            olivierscorner@hotmail.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - olivierscorner@hotmail.fr
-  occurrences: 1
 ---
 * * *
 
@@ -548,4 +541,4 @@ For information, Geoffrey went 3-0 with the following:
   
  Is *this* the future of the format? Why was Geoffrey playing Vitu-Ghazi in a 5-color deck with only 2 fixers? How many split cards can you fit in one deck? Unanswered questions from now…
 
-*Send your impressions and thoughts to Olivier Ruel @ olivierscorner@hotmail.fr*
+*Send your impressions and thoughts to Olivier Ruel @ <a href="mailto:" data-archived-email="olivierscorner@hotmail.fr">olivierscorner@hotmail.fr</a>*

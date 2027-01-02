@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2004-12-29 14:55:06+00'
   template: classic_asp
   sha256: 422aea128428892978b9699832ce6a6134f304adec45f4eadc98bde45a051f44
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\ttechsupport@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - techsupport@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Manual Update Available Here
 
@@ -77,4 +70,4 @@ Make sure you check the **Tech Updates** section of the sidebar to see when an u
 
 For the September 3, 2002 update, you can [click here](http://mtgodownloads.wizards.com/mtgo/V968-To-V970-Patch.zip) to download the new update. Once you've downloaded the file, unzip it into your ***Magic** Online* directory and you'll be ready to play.
 
-**Note:** The manual patch currently only updates from version 1.968 to the latest version. If your ***Magic** Online* software isn't updating correctly, and you have a version older than 1.968 (the August update), please send an email to the Technical Support group at techsupport@wizards.com to get help.
+**Note:** The manual patch currently only updates from version 1.968 to the latest version. If your ***Magic** Online* software isn't updating correctly, and you have a version older than 1.968 (the August update), please send an email to the Technical Support group at <a href="mailto:" data-archived-email="techsupport@wizards.com">techsupport@wizards.com</a> to get help.

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:21:48+00'
   template: contentful
   sha256: 4316f7a47cd3e9c0129507dbe649b6dd3452c27d8271a92c6fef709ee0f4ca5a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first [*Fate Reforged* Preview Week](https://web.archive.org/web/20141230000000/https://magic.wizards.com/node/320531). This week, it's time for us to start talking about the second set in the *Khans of Tarkir* block. How did it get designed? What about it makes it the most different second set of all time? How exactly does it tie into what began in *Khans of Tarkir*? I will begin to answer these questions today as well as introduce you to a new card, complete with a new mechanic—one at the heart of the design. Hopefully, all that sounds fun.
 
@@ -209,7 +202,7 @@ The world also needed to have various clans for the warlords to rule over. Being
 
 # "I Love it When a Clan Comes Together"
 
-And that's where today's story ends. Hey it said "Part 1." You were warned. As always, I am eager for any feedback on today's article. You can email me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that's where today's story ends. Hey it said "Part 1." You were warned. As always, I am eager for any feedback on today's article. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when we actually get to the start of design.
 

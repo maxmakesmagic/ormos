@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:51:25+00'
   template: contentful
   sha256: b6dca40f684ed876db0a05afd73a853d14e2f47e0160c8d2d2ba8e5bee4242c9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Planeswalkers are one of the cornerstones of *Magic* in the modern era. One of the biggest changes to the game since its inception and a card type that's nearly ten years old now, they're here to stay.
 
@@ -167,7 +160,7 @@ With all of that said, have a plan. Understand your plan—and what the conseque
 
 Which, really, is good advice for any situation.
 
-Hopefully you found this look at attacking planeswalkers useful and enlightening! If you have any questions or comments, I'd love to hear from you. You can always reach out by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or firing off an e-mail (in English, please) to BeyondBasicsMagic@gmail.com. It's great to hear from you, and I'd love to take a look at whatever you're thinking!
+Hopefully you found this look at attacking planeswalkers useful and enlightening! If you have any questions or comments, I'd love to hear from you. You can always reach out by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or firing off an e-mail (in English, please) to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. It's great to hear from you, and I'd love to take a look at whatever you're thinking!
 
 I'll talk with you again next week. Until then, may all of your opponents' planeswalkers perish!
 

@@ -170,20 +170,6 @@ render_recovery:
   labels:
   - Pyroblast
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tffejontheirc@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ffejontheirc@yahoo.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tdsnaggletooth@onlygot1tooth.de"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dsnaggletooth@onlygot1tooth.de
-  occurrences: 1
 ---
 Welcome to Week in Review.
 
@@ -308,6 +294,6 @@ Kai Budde, I award you Bad Play of the Week!
 *   Aunt Abigale bakes peanut brittle.
 *   ***Magic** Online* Clan Wars: Supernova to be usurped by new titan Tin Can Telephones?
 
-Send news here: ffejontheirc@yahoo.com.
+Send news here: <a href="mailto:" data-archived-email="ffejontheirc@yahoo.com">ffejontheirc@yahoo.com</a>.
 
-You can reach Darryl Snaggletooth at dsnaggletooth@onlygot1tooth.de.
+You can reach Darryl Snaggletooth at <a href="mailto:" data-archived-email="dsnaggletooth@onlygot1tooth.de">dsnaggletooth@onlygot1tooth.de</a>.

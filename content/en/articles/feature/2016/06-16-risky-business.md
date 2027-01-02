@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:13:05+00'
   template: contentful
   sha256: dd25e67338aba7b660ffe5b835c717517e40c107de491910ab18cea99feef639
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *"Only those who will risk going too far can possibly find out how far one can go."*
 
@@ -243,7 +236,7 @@ In time, and with perspective, appropriate risks just become correct plays. You 
 
 There's a lot to think about and discuss here, so if you have any thoughts about this (or anything else, really), I'd love to hear from you. Feel free to contact me on [Twitter](http://www.twitter.com/gavinverhey) or [Tumblr](http://www.gavinverhey.tumblr.com/), where I tend to hang out the most.
 
-If neither of those work for you, you can also reach me through e-mail at BeyondBasicsMagic@gmail.com.
+If neither of those work for you, you can also reach me through e-mail at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have a great time playing *Magic*—and may you take all the right risks. Make it a point to try making some plays you wouldn't normally this week, and see just how far you can go.
 

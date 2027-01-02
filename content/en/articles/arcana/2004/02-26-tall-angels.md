@@ -62,13 +62,6 @@ archive_source:
   template: classic_asp
   sha256: d499e5455ec1abfad4141cf628242063e0c957efbaeb68162fe0220b1dad9b63
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Angel_of_Retribution')
@@ -106,7 +99,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-Angel may be the most popular and most iconic white creature type. We've received more than one request at ask@wizards.com for large art of some of some of the splashy Angels from recent sets, and as we dug around in the database for some Angel art, we discovered something interesting.
+Angel may be the most popular and most iconic white creature type. We've received more than one request at <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a> for large art of some of some of the splashy Angels from recent sets, and as we dug around in the database for some Angel art, we discovered something interesting.
 
 </div>
 

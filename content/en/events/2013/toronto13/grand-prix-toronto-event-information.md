@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-12-06 13:17:13+00'
   template: aspx
   sha256: a4389ba5ed89cd303c25734354173032a28d496b3e01359765531033798cd6bd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gptor13/gp_Toronto_wide.jpg) 
 
@@ -265,7 +258,7 @@ Check [this page](http://www.torontopearson.com/en/toandfrom/ground/#) for detai
 ### Contact Information
 
 Tournament Organizer: [Alberta Premier Events](http://www.westcanevents.com/)  
- Email: snoman321@hotmail.com  
+ Email: <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>\
  Phone: (403)554-4388 
 
 **Venue Address**

@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-09-09 12:11:23+00'
   template: drupal
   sha256: 1dc8e7a7081e6e17354098cdb25af317aac87f1673f0c5df47b09a1434371436
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 Exactly one hundred cards seems like a tall order to fulfill for building a deck. When you start to consider how cards will work together, where they fit into your mana curve, and the lands you need to use them, it's easy to feel overwhelmed. The last thing you want is a deck without good tools to use when things go wrong.
 
@@ -186,7 +179,7 @@ Many of you agreed, too:
 
 And just like you, I'm furiously figuring out which cards need to go to make room for the newest things. This week's question should be an easy one: **What does your favorite Commander deck look like with *Battle for Zendikar* added to it?** 
 
-*   Feedback via email in English.
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English.
 *   300-word limit to share the card(s) and decklist.
 *   Sample decklist (does not count against word limit).
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type. (Submissions that don't follow this rule will be ignored.)

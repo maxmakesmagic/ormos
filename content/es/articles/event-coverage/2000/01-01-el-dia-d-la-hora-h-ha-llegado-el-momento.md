@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-01-25 21:17:45+00'
   template: drupal
   sha256: 9373eb4284859e2d97c5d38ef8f1862d4294415f44da7037614f4bba775aed7b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jftavira@yahoo.es
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jftavira@yahoo.es
-  occurrences: 1
+render_recovery: []
 ---
 Por fin nos encontramos en la parte más importante del meollo final. El día 2 de un Pro-Tour es el que distingue a los jugadores profesionales. Conseguir una invitación a un Pro-Tour es relativamente fácil, pero pasar al día 2 no lo es tanto y llegar a los premios económicos mucho más difícil, por no hablar claro del Top8, prácticamente una utopía.
 
@@ -79,4 +72,4 @@ Por cierto si os preguntáis si llegué a Level 3 la respuesta es NO. Desgraciad
 Un saludínnnn.
 
 Juan F. Tavira  
-jftavira@yahoo.es
+<a href="mailto:" data-archived-email="jftavira@yahoo.es">jftavira@yahoo.es</a>

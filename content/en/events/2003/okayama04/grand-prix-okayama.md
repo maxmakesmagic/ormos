@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2004-02-26 16:59:29+00'
   template: classic_asp
   sha256: 8992f0b8735b0e17e8aaf2541c844f0aa098f1fac842850bd01dcdf804af20da
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tron.foster@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -93,7 +86,7 @@ The format for Grand Prix – Okayama is Extended Constructed. All DCITM Constru
 **Contact for Non-Japanese Players**  
  Ron Foster, Japan Organized Play Manager  
  Phone: +81-3-5326-3102  
- Email: ron.foster@wizards.com
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 ### TOURNAMENT DETAILS
 

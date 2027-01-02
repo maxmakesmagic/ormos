@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-04-05 05:32:05+00'
   template: drupal
   sha256: 8984167f3b3bdb3a74a1aadf3ce312973bbdc811ce228707dfc4790c98b2081a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 As part of the *Magic* Digital Studio here at Wizards of the Coast, *Magic Online* is very excited to welcome a new member to the family, *Magic: The Gathering Arena*. [Jeffrey Steefel's article](/en/articles/feature/2017/09-07-everything-you-need-to-know-about-magic-the-gathering-arena) talks about the vision of *MTG Arena* and how you can get involved. I want to touch on what this announcement means for *Magic Online*, reinforce *Magic Online*'s vision and goals, and provide a peek at what we are working on.
 
@@ -81,7 +74,7 @@ Jeffrey did a great job of outlining the goals we're using to develop *MTG Arena
 
 As we look toward the future, we'll be continuing work behind the scenes to improve performance. We are working on decoupling the redemption process from the *Magic Online* downtime process so we can run it more regularly, with the ultimate goal of running the process nightly. We want to have as few maintenance downtimes possible next year, so we're working to decouple as many systems from this process as possible. We're also going to continue working on refining the user experience for *Magic Online*, with improvements to the Play Lobby and Collection scenes at the top of the list. Our vision/goal is for *Magic Online* to continue to supporting set releases and continue delivering all the awesome *Magic* content we can, all while sprinkling in great Cube, Flashback, and Throwback Constructed experiences.
 
-2017 has been a great year for *Magic Online* so far, and with *Ixalan* (events begin September 25) and *Iconic Masters* (in November) to close out the year, we'll be heading into 2018 full steam ahead. As always, if you have questions or comments, email us at magiconlinefeedback@wizards.com, or hit us up on Twitter [@MagicOnline](https://twitter.com/MagicOnline) or on the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). You can also find me directly at on Twitter [@ckiritz](https://twitter.com/ckiritz).
+2017 has been a great year for *Magic Online* so far, and with *Ixalan* (events begin September 25) and *Iconic Masters* (in November) to close out the year, we'll be heading into 2018 full steam ahead. As always, if you have questions or comments, email us at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>, or hit us up on Twitter [@MagicOnline](https://twitter.com/MagicOnline) or on the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). You can also find me directly at on Twitter [@ckiritz](https://twitter.com/ckiritz).
 
 Have fun and happy gaming,
 

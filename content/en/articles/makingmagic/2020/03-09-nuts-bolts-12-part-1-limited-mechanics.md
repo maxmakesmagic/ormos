@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-01-27 02:19:06+00'
   template: contentful
   sha256: 5abb44f3b7b4694ea2fd1e923fa168aab85d0cfaee99e2b265866d76bf03d63f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 It's a few months into a new year, which means it's time for another installment of "Nuts & Bolts," my annual series dedicated to helping players design their own *Magic* cards and/or sets. This series is intended to provide hands-on technical advice for amateur *Magic* designers but also gives the rest of you a peek behind the curtain to see how we design sets.
 
@@ -225,7 +218,7 @@ I like to say that *Magic* design is part art, part science. The part I'm talkin
 
 # Zen and the Art of Set Maintenance
 
-The stuff I'm talking about today is a lot of work, but it's what makes a design truly shine. I hope you've enjoyed hearing about the nuts and bolts of set design. That's all the time I have for today, but I'll be back next week with the other half of the puzzle—themes. As always, I'm eager to hear what you have to say on today's article. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+The stuff I'm talking about today is a lot of work, but it's what makes a design truly shine. I hope you've enjoyed hearing about the nuts and bolts of set design. That's all the time I have for today, but I'll be back next week with the other half of the puzzle—themes. As always, I'm eager to hear what you have to say on today's article. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 2.
 

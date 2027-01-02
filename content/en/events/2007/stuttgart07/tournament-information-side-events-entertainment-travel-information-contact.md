@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-01 21:43:25+00'
   template: aspx
   sha256: 9e5ba9117e4e5a25cc91a45000c44854fc0dae4d407d63d6180b0435dc631a07
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 15 & 16 December 2007
 
@@ -226,4 +219,4 @@ From the north we advise you to take the Autobahn A5 Frankfurt-Karlsruhe, where 
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

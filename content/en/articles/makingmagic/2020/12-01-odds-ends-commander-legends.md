@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-21 12:37:34+00'
   template: contentful
   sha256: eca45dbb9aa334b18c9047b767ff7588d524f46e61685738706cf411d91155a6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 For each set, I like to do a mailbag column where I try to answer your most pressing questions about it. Here's the tweet I posted for *Commander Legends*:
 
@@ -190,7 +183,7 @@ They just don't make sense at common for two reasons. One, common is the place w
 
 # "Thank You, Very Much"
 
-That's all the time I have to answer questions today. As always, I'm eager to hear any feedback on any of my answers or any of the topics I touched on today. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have to answer questions today. As always, I'm eager to hear any feedback on any of my answers or any of the topics I touched on today. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for another Storm Scale article.
 

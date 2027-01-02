@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:28:42+00'
   template: contentful
   sha256: 0acbbbb9fb97c35af3ec4db40e4579f8498c9340138a5b38c5e5170b0b5921a1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I began *Throne of Eldraine* previews by talking about how the set got its fairy-tale theme. This week, I'm going to focus a little more on the "Camelot" side and talk about how the set was structured and how the mechanics came to be. I also have a few preview cards to show off. Hopefully, that sounds fun.
 
@@ -207,7 +200,7 @@ One of the top-down cards Vision Design had created was called Baked into a Pie.
 
 # **Wrapping Up the Story**
 
-And that, in just over 6,000 words from me across two articles, is how *Throne of Eldraine* got designed. There are a lot of themes to explore as well as a huge amount of modular top-down designs to mix and match. I hope you all have as much fun playing it as we did making it. As always, I'm very eager to hear your thoughts on today's column and *Throne of Eldraine* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+And that, in just over 6,000 words from me across two articles, is how *Throne of Eldraine* got designed. There are a lot of themes to explore as well as a huge amount of modular top-down designs to mix and match. I hope you all have as much fun playing it as we did making it. As always, I'm very eager to hear your thoughts on today's column and *Throne of Eldraine* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I start telling my card-by-card design stories from *Throne of Eldraine*.
 

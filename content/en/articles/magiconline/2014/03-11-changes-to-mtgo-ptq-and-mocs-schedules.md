@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2014-09-01 10:42:56+00'
   template: drupal
   sha256: cad936b7f98a47319e33aa50b069ac397c78cff8b71b54a86a0bdf2dbe64aeba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello everyone,
 
@@ -56,7 +49,7 @@ In February we announced an aggressive plan to restart PTQ's on **Magic Online**
 
 The momentum is positive, driven by Wizards of the Coast's commitment to deliver the best quality play experiences possible for you. The steps that we've taken to increase resources and improve processes within the **Magic Online** group have begun to bear fruit in the form of quicker bug fixes, higher quality cardset releases and faster responses to issues in general. We will continue to work relentlessly on our new event management tools, internal event manager training, game support and ORC training, and event management protocols so we can return these events as soon as possible. Look for some zero-ticket "test" events in the coming months as we put all these things through their paces.
 
-By the end of April we will post an update on our progress on when PTQ's and MOCS prelims and finals might return to **Magic Online**. We remain committed to return these events to you all as soon as possible and appreciate your continued patience. We have created a dedicated email inbox for players to send their feedback on this issue - magiconlinefeedback@wizards.com. Additionally, we have created a thread for the issue [here](https://web.archive.org/web/20140311000000/http://community.wizards.com/forum/magic-online-general/threads/4066256). Specific questions about your MTGO account should be sent to our [Game Support](http://wizards.custhelp.com/) team. We value your input and appreciate your continued patience as we work to get **Magic Online** to deliver quality play experiences.
+By the end of April we will post an update on our progress on when PTQ's and MOCS prelims and finals might return to **Magic Online**. We remain committed to return these events to you all as soon as possible and appreciate your continued patience. We have created a dedicated email inbox for players to send their feedback on this issue - <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. Additionally, we have created a thread for the issue [here](https://web.archive.org/web/20140311000000/http://community.wizards.com/forum/magic-online-general/threads/4066256). Specific questions about your MTGO account should be sent to our [Game Support](http://wizards.custhelp.com/) team. We value your input and appreciate your continued patience as we work to get **Magic Online** to deliver quality play experiences.
 
 The FAQ for this announcement can be found [here](https://web.archive.org/web/20140311000000/http://community.wizards.com/content/blog/4066231).
 

@@ -84,13 +84,6 @@ render_recovery:
   target: https://share.transistor.fm/e/9fd43405/dark
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -197,7 +190,7 @@ And thus, we get to the lesson of this design. I needed glue. If I didn't want t
 
 ## Learning the Hard Way
 
-I hope you've enjoyed these introspective looks at previous designs. It's an important part of my own personal process of improving and something I'm happy to share. As always, I'm curious to hear your thoughts on today's column and/or any of the lessons. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you've enjoyed these introspective looks at previous designs. It's an important part of my own personal process of improving and something I'm happy to share. As always, I'm curious to hear your thoughts on today's column and/or any of the lessons. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of my card design stories from *The Lord of the Rings: Tales of Middle-earth*.
 

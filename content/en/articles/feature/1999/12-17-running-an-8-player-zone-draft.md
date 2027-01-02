@@ -58,20 +58,13 @@ archive_source:
   captured_at: '2022-06-26 08:57:13+00'
   template: drupal
   sha256: 8c9e8f7ad6da08e05a924c36e9b20f905ec7562d7bfa42193519c8875d634be5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ChrisP@spyring.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ChrisP@spyring.com
-  occurrences: 1
+render_recovery: []
 ---
 *Chris Page*
 
 Hello Fellow Judges,
 
-This is an effort to help pass along what I have been able to learn over the 350+ 8 man drafts I have run. If you have any questions or comments please don't hesitate to contact me at ChrisP@spyring.com.
+This is an effort to help pass along what I have been able to learn over the 350+ 8 man drafts I have run. If you have any questions or comments please don't hesitate to contact me at <a href="mailto:" data-archived-email="ChrisP@spyring.com">ChrisP@spyring.com</a>.
 
 The number one problem you will encounter at larger events is players not reporting to the start of the draft. A few simple precautions can help reduce this. As players sign up for the draft:
 

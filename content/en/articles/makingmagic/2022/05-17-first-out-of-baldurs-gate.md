@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: 20e40da2a25f7c64f3a50fbcc79ac57e5c5a8cdefab107c599c95c9da33bbc49
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -236,7 +229,7 @@ For the most part, the setting determined what the cards depicted, from characte
 
 # "Time to End Today's Session"
 
-That's all the time I have for today's article. I hope you enjoyed the story of the design (and the preview card). As always, I'm eager to hear your feedback. Let me know your thoughts on the column, the preview card, or any other aspect of *Commander Legends: Battle for Baldur's Gate*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today's article. I hope you enjoyed the story of the design (and the preview card). As always, I'm eager to hear your feedback. Let me know your thoughts on the column, the preview card, or any other aspect of *Commander Legends: Battle for Baldur's Gate*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for some card-by-card design stories from *Commander Legends: Battle for Baldur's Gate*.
 

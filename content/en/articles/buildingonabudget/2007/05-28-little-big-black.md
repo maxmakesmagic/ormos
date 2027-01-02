@@ -77,13 +77,6 @@ archive_source:
   template: classic_asp
   sha256: 656af0f0a6530a199d8782f989a146a8d39aea5cccbb08ea6aeac41936dd27e2
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            BuildingonaBudget@Wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BuildingonaBudget@Wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Snow-Covered_Swamp')
@@ -716,7 +709,7 @@ If you would like to help me playtest, I am taking volunteers to spend a couple 
 
 *   You must be able to spend 2-4 hours playing that one version of the deck against all ten of the other decks (including mirror match) from the 10 Decks in 10 Weeks experiment. All games will be best one out of one – anything more than that, and there’s no chance that this article would ever get written! Plus, 100 games is a pretty large sample size.
 
-That's it! If you're interested in helping out, please e-mail me at BuildingonaBudget@Wizards.com—include your **Magic Online** screen name, the deck you'd like to play, and the times (day and time, EST) that you'd be available to play within the next couple of weeks. Thank you in advance to anyone who takes the time to volunteer for this grand experiment—let's make the best Battle Royale! that anyone has ever seen!
+That's it! If you're interested in helping out, please e-mail me at <a href="mailto:" data-archived-email="BuildingonaBudget@Wizards.com">BuildingonaBudget@Wizards.com</a>—include your **Magic Online** screen name, the deck you'd like to play, and the times (day and time, EST) that you'd be available to play within the next couple of weeks. Thank you in advance to anyone who takes the time to volunteer for this grand experiment—let's make the best Battle Royale! that anyone has ever seen!
 
 ### Little Big Black
 

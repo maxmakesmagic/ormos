@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-06-30 12:09:11+00'
   template: aspx
   sha256: 20e5d08cd0c51ad64058dcbce88af51a4ab0b90dd4f626701866b148568f83af
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sfgrandprix@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - SFGrandPrix@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **The Magic: The Gathering® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring $30,000 in cash prizes, invitations to the Pro Tour™ for the top 16 finishers, and exclusive foil promo cards for participants.** 
 
@@ -116,7 +109,7 @@ If you are flying in to the Grand Prix, it is recommended that you fly in to San
 
 > The Head Judge for Grand Prix–San Francisco will be John Carter.
 > 
-> If you wish to volunteer as a judge at Grand Prix–San Francisco, please contact Conan Blackwell at SFGrandPrix@gmail.com
+> If you wish to volunteer as a judge at Grand Prix–San Francisco, please contact Conan Blackwell at <a href="mailto:" data-archived-email="sfgrandprix@gmail.com">SFGrandPrix@gmail.com</a>
 
 ### Notes
 

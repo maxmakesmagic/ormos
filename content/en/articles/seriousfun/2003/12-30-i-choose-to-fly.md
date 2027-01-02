@@ -605,13 +605,6 @@ render_recovery:
   labels:
   - Opal Gargoyle
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -699,4 +692,4 @@ For the record, my selections are in my signoff line below – but like I said, 
 
 * * *
 
-*You may reach Anthony at seriousfun@wizards.com. He cannot provide deck help to readers. If you wonder why he would choose B, B, A, B, and A from the columns above, your best bet is to go to the message boards – you’ll get a faster response that way.*
+*You may reach Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. He cannot provide deck help to readers. If you wonder why he would choose B, B, A, B, and A from the columns above, your best bet is to go to the message boards – you’ll get a faster response that way.*

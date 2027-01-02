@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2022-08-20 02:56:46+00'
   template: drupal
   sha256: 5888a0a8317af89d1664b1549a335b0ab171d8c215430561b39c00348fd45708
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:theferrett@theferrett.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - theferrett@theferrett.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -266,7 +259,7 @@ If you think you’ll miss me, well... I appreciate it. I’d say you could catc
 
 But I will be back at StarCityGames.com, and I’ll always be there at my post-apocalyptic rock comic, [My Name Is Might Have Been](http://www.mighthavebeen.net/), which is entering one of its most climactic storylines yet. (I’ll also be premiering another web comic, “Awesome in Theory,” after I get back from Clarion. It, too, looks good.) 
 
-More importantly, I’ll still be here in Rocky River. If you’re around on a Tuesday night after I get back in August, you can always email me at theferrett@theferrett.com and ask to come over and play. We’re a friendly bunch. We like new people. 
+More importantly, I’ll still be here in Rocky River. If you’re around on a Tuesday night after I get back in August, you can always email me at <a href="mailto:" data-archived-email="theferrett@theferrett.com">theferrett@theferrett.com</a> and ask to come over and play. We’re a friendly bunch. We like new people.
 
 We love **Magic**. 
 

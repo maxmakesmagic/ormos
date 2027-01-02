@@ -443,13 +443,6 @@ render_recovery:
   labels:
   - Caustic Wasps
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\talongi@usinternet.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alongi@usinternet.com
-  occurrences: 1
 ---
 ### What has two eyes, or ten, or twelve?
 
@@ -539,4 +532,4 @@ I haven't put much utility in. But trust me on this one: as insects go, Caustic 
 
 * * *
 
-*You may email Anthony at alongi@usinternet.com. Regrettably, he cannot give deck help of any kind, so please don't ask.*
+*You may email Anthony at <a href="mailto:" data-archived-email="alongi@usinternet.com">alongi@usinternet.com</a>. Regrettably, he cannot give deck help of any kind, so please don't ask.*

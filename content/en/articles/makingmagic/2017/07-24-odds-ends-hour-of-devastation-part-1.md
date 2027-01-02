@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:46:27+00'
   template: contentful
   sha256: 856adfb22b931c12df25ce037787c01fb9739ddfe2c638538412f4c3f7ce436b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Every set, I dedicate a column or two to my mailbag to see what questions all of you have about the new set. What exactly do you want to know about *Hour of Devastation*?
 
@@ -188,7 +181,7 @@ I think a lot of people assume filling up your set is the hardest part of design
 
 # Our *Hour* Is Up
 
-That's all the time I have for today, but fear not: you guys sent me so many good questions, I'll answer more next week. As always, I'm eager for feedback on my answers to your questions as well as on *Hour of Devastation* in general. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today, but fear not: you guys sent me so many good questions, I'll answer more next week. As always, I'm eager for feedback on my answers to your questions as well as on *Hour of Devastation* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Odds & Ends: *Hour of Devastation*, Part 2.
 

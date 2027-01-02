@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-10-02 06:22:48+00'
   template: drupal
   sha256: 4fc64ed1293d0ebc53a0eda9d5c55ecba8ce779b7a0f1a83e921b83f66b50f23
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizardscusthelp@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizardscusthelp@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 The team here at Wizards' Digital Games Studio has been hard at work building *Magic: The Gathering Arena* for you—and now it's time to show you more with the start of some weekly playtests and the Closed Beta. Yes, that's right, the Closed Beta that so many of you have signed up for is in sight! Let's talk a bit about what we have coming up and a bit about how we hope things go moving forward.
 
@@ -104,7 +97,7 @@ As we head into Closed Beta, I also want to make sure to answer as many question
 
 We'll send you an email invite letting you know if you're selected. The email will give you all the instructions you need to participate.
 
-The email should be coming from Wizards Customer Support (wizardscusthelp@wizards.com). It's a good idea to make sure you mark our email address as safe so your invite doesn't get stuck in a spam or promotions filter.
+The email should be coming from Wizards Customer Support (<a href="mailto:" data-archived-email="wizardscusthelp@wizards.com">wizardscusthelp@wizards.com</a>). It's a good idea to make sure you mark our email address as safe so your invite doesn't get stuck in a spam or promotions filter.
 
 **How many players do you plan to invite for the stress test and play days?**
 

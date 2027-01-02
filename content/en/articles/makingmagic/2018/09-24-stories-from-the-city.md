@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-06-24 11:33:20+00'
   template: contentful
   sha256: 361a182131b2654996041c7c623f3c8a4cdd08cbe70556af4d0f7baeb378f73f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Whenever a new set comes out, I like to take one or more columns to dive in and talk design on a card-by-card level. That means it's time for me to talk about cards from *Guilds of Ravnica*.
 
@@ -225,7 +218,7 @@ While blue and black do a lot of milling, we actually haven't made a whole lot o
 
 # Leaving the City
 
-And that is all the time I have for today. Obviously, I'm only at *c*, which means I have a couple columns left to write about cards in *City of Guilds*. As always, I'm eager to hear your feedback on today's column or *Guilds of Ravnica*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that is all the time I have for today. Obviously, I'm only at *c*, which means I have a couple columns left to write about cards in *City of Guilds*. As always, I'm eager to hear your feedback on today's column or *Guilds of Ravnica*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I talk about more *Guilds of Ravnica* cards.
 

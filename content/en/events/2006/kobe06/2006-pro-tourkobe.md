@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2012-11-10 20:25:57+00'
   template: aspx
   sha256: bc2caa78eca48e817cc1ccb355bf4352adb1b97bcc6386b4710a9d8c4aeb141d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@kcva.or.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@kcva.or.jp
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2006/pt_kobe_wide.jpg)
 
@@ -86,7 +79,7 @@ The qualifier season for Pro Tour-Kobe has concluded, but you can still make the
  Chuo-ku, Kobe 650-0046  
  078-303-7516  
 [www.kcva.or.jp](https://web.archive.org/web/20121110202557/http://www.wizards.com/Site/LeavingWizards.aspx?url=http://www.kcva.or.jp)  
-info@kcva.or.jp
+<a href="mailto:" data-archived-email="info@kcva.or.jp">info@kcva.or.jp</a>
 
 **TOURNAMENT HALL HOURS:**  
  Thursday, October 19th 13:00-23:00  

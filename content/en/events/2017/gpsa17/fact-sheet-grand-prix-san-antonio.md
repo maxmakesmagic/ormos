@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 16c5d5e3e6b4656a5353b8d9016bf4e407a0116449f3feec5c0da5fa49f1519d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -173,4 +166,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Cascade Games](http://cascadegames.com/)  
-**Email:** questions@cascadegames.com
+**Email:** <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>

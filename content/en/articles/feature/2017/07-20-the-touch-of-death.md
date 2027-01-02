@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:46:26+00'
   template: contentful
   sha256: 52e156ae63c9f5eeab8c10463a26c4c72946452cd133e2a22be9f7017b14a64b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 We've come a long way since [Thicket Basilisk](https://web.archive.org/web/20170720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=159275).
 
@@ -179,7 +172,7 @@ Deathtouch can be a bit more synergistic than something like flying or first str
 
 That wraps up our look at deathtouch! Hopefully you found it helpful as you go out to compete in this swirling *Hour of Devastation*. Whether building new decks or trying to fill out your Draft pool, having a mastery over deathtouch can make a difference.
 
-Have any questions or thoughts? I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey) and [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail (in English, please) at BeyondBasicsMagic@gmail.com. Let me know if you're enjoying this mechanics series, what else you'd like for me to cover, and anything else you are curious about. My inbox is always open.
+Have any questions or thoughts? I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey) and [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. Let me know if you're enjoying this mechanics series, what else you'd like for me to cover, and anything else you are curious about. My inbox is always open.
 
 I'll be back next week with another Beyond the Basics. Talk with you again then!
 

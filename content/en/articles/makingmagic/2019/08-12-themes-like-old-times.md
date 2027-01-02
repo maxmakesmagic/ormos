@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:29:32+00'
   template: contentful
   sha256: c29ce93157f4b99e65a6b3acde28ff7fcf1584617f0fb98dea05e0b1844876fc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Today, I'm going to talk about a hobby that my wife Lora and I enjoy—throwing parties. I'm going to talk about some of the parties we've thrown and give some tricks to how to throw a party well. What exactly does that have to do with *Magic* design? Well, it turns out that the key to throwing a good party is the exact same thing that leads to designing a good *Magic* set—understanding the importance of themes. So, today's column is all about how to get themes to work for you.
 
@@ -172,7 +165,7 @@ The point to this lesson is that the key to getting good at working with themes 
 
 # The Party's Over
 
-That's all the time I have for today (however, you can check out my puzzle below for a little extra content). I hope you enjoyed hearing about my and my wife's passion for party-throwing and how it ties into my passion for *Magic* design. As always, I'm eager to hear your feedback be it through email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today (however, you can check out my puzzle below for a little extra content). I hope you enjoyed hearing about my and my wife's passion for party-throwing and how it ties into my passion for *Magic* design. As always, I'm eager to hear your feedback be it through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for my explanation of why diversity is integral to good game design.
 

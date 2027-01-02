@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 We all have attributes that we are proud of. When we think of ourselves, these attributes help define us. For me, being fast was one of these attributes. All throughout childhood, being the fastest kid around was part of what it meant to be me. Nobody raced up the wing in a hockey game like I did. Blowing past the corner on a post route in football was sheer joy. A quick fake then chasing down a long pass in Ultimate Frisbee was great. I wasn't particularly good at any sport, but if I could use my speed in the game, I was generally good enough.
 
@@ -242,4 +235,4 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/@manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

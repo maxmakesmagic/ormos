@@ -162,13 +162,6 @@ render_recovery:
   labels:
   - Jeska
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -210,4 +203,4 @@ Pero, ¿qué pasa con Phage, os preguntaréis? ¿Puede resistir ante tal poder? 
 
 * * *
 
-*Envía tus preguntas y comentarios a editor@wizards.com.*
+*Envía tus preguntas y comentarios a <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

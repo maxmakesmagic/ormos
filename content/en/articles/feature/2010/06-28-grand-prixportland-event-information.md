@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-23 11:31:44+00'
   template: drupal
   sha256: de5646cfe520fc1eaf4c08174ce46dd1a3bbe1d665b9d2c509d9f047fb6cc688
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:%20questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3c/ff/3cff57acca7840c3c378df6805139341a54222ed51c6723f48d83a42bf63a3d8.jpg)**Information**
 
@@ -330,7 +323,7 @@ Portland is also home to the world's largest bookstore – [Powell's City of Boo
 
 Tournament Organizer: Cascade Games LLC, Tim Shields  
  Web site: [www.cascadegames.com](http://www.cascadegames.com/)  
- Email: questions@cascadegames.com 
+ Email: <a href="mailto:" data-archived-email="%20questions@cascadegames.com">questions@cascadegames.com</a>
 
 **Venue Address**
 

@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-07-02 23:09:30+00'
   template: aspx
   sha256: 10ffd335fbf281e7b2b8c31025a1dee0ef9a33a48174cc85a4720bb23b8600f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:shane.xu@hasbro.com.hk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - shane.xu@hasbro.com.hk
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 2-3, 2011  
 **Event Location**: B1 Floor, Rainbow Hotel, Beijing  
@@ -136,4 +129,4 @@ Players not registered by 9:00 AM on July 2, 2011 may be denied entry to China N
 
 ### Contact information
 
-**Email**: shane.xu@hasbro.com.hk
+**Email**: <a href="mailto:" data-archived-email="shane.xu@hasbro.com.hk">shane.xu@hasbro.com.hk</a>

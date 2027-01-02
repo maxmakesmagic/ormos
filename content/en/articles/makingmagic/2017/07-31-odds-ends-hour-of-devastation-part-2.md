@@ -72,13 +72,6 @@ render_recovery:
   target: https://vine.co/v/MAUOUiBrBMT/embed/simple
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
 ---
 [Last week](/en/articles/makingmagic/2017/07-24-odds-ends-hour-of-devastation-part-1) I started answering your questions about *Hour of Devastation*. You had so many good ones, I had to keep on answering them.
 
@@ -234,7 +227,7 @@ We've messed around with color imbalances before (the sets *Torment* and *Judgme
 
 # The Hour Is Nigh
 
-Sadly, it's time to wrap up for today. I hope you enjoyed all the questions from these past two weeks. As always, I would love to hear your feedback, be it on a particular answer or on a larger issue of the set. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Sadly, it's time to wrap up for today. I hope you enjoyed all the questions from these past two weeks. As always, I would love to hear your feedback, be it on a particular answer or on a larger issue of the set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when the cat will be out of the bag.
 

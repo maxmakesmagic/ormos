@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-04 22:29:22+00'
   template: drupal
   sha256: 84fcc548cb7604da028f6325393b3072838ca800947565a64450239c15999455
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/fc/fd/fcfd48f7d9150657b32cceb2c611df05dc6926f73ed5d038c45d55ad49372cf3.jpg)**Information**
 
@@ -253,7 +246,7 @@ If you want to explore Barcelona, you can take a look at the website [www.bcn.es
 
 **Wizards of the Coast**  
 **Web**: [www.wizards.com](https://web.archive.org/web/20090327000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
 **Phone**: +32.70.233.277
 
 **Venue address**  

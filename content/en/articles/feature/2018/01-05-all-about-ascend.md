@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-19 23:21:45+00'
   template: contentful
   sha256: 2d3b3998c24fbc4b75435cab15691867fb33c567d274a8371f97b75534d4537a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 The next chapter of *Ixalan* is beginning.
 
@@ -167,7 +160,7 @@ Drawing two cards per turn is a way for a control deck to easily close out any g
 
 And while you're playing with *Rivals of Ixalan*, much in the way that you may ask yourself who's the beatdown, always be asking: Who is close to ascending?
 
-Have any questions at all? Want to send over some thoughts? I'd love to hear from you! You can always message me on [Twitter](http://www.twitter.com/gavinverhey), ask me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or email me at BeyondBasicsMagic@Gmail.com.
+Have any questions at all? Want to send over some thoughts? I'd love to hear from you! You can always message me on [Twitter](http://www.twitter.com/gavinverhey), ask me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or email me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 Have fun—and may you hit ten permanents with ease!
 

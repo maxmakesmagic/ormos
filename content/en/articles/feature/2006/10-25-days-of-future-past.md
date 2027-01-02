@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-11 11:53:30+00'
   template: drupal
   sha256: 0d3f17d10120cf13a03523d2ed3ca9657a610fc17a099c622c19a35e8310dcb2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BunnyMAXX@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BunnyMAXX@Hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 If you have read anything I have written about **Magic** before, you know the one thing that is most important to me is the history of Magic. I have been around the game for over 12 years. I have seen a lot of changes in the way people play our game and the way the sets are designed. That is a big reason *Time Spiral* is such a boon to me. I just turned 30, and it has provided a natural chance for me to reflect on things in my own life. **Magic** has been a big part of all of it.
 
@@ -121,4 +114,4 @@ If you happen to be near Columbus, Ohio, then I hope to see you there! I have hi
 
 Last Call
 
-Finally, I thank everyone who took the time to send me an email about one of my previous articles (especially Tim Bentley, who I never even bothered to email back). If anyone would like to write to me about something from your Magic history, please do so. You can send the stories to BunnyMAXX@Hotmail.com. I warn you, however—I may mention your story in a future column, so be careful. And if you do write, put **MAGIC** in all caps as your subject so I don’t clean your message out as spam. Thank you!
+Finally, I thank everyone who took the time to send me an email about one of my previous articles (especially Tim Bentley, who I never even bothered to email back). If anyone would like to write to me about something from your Magic history, please do so. You can send the stories to <a href="mailto:" data-archived-email="BunnyMAXX@Hotmail.com">BunnyMAXX@Hotmail.com</a>. I warn you, however—I may mention your story in a future column, so be careful. And if you do write, put **MAGIC** in all caps as your subject so I don’t clean your message out as spam. Thank you!

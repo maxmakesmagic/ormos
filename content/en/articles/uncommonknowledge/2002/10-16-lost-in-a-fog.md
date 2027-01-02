@@ -130,13 +130,6 @@ render_recovery:
   labels:
   - Winter's Chill
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbleiweiss1@cox.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bleiweiss1@cox.net
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Circle_of_Protection:_Red')
@@ -789,7 +782,7 @@ That’s not entirely being fair to the Fog mechanic. It has been recognized as 
 
 Wait up. No wonder Fog didn’t work out quite so well in the beginning. Was it green? Black? White? Gold? Red? Artifact? Blue? What in good god’s name happened here?
 
-No other mechanic in **Magic** took on such an identity crisis as Fog. Every color dipped pretty heavily into the fog bank (Pun intended. Send hate mail to bleiweiss1@cox.net). Yet if you asked any **Magic** player which color is the "fog" color, the answer would be close to universal.
+No other mechanic in **Magic** took on such an identity crisis as Fog. Every color dipped pretty heavily into the fog bank (Pun intended. Send hate mail to <a href="mailto:" data-archived-email="bleiweiss1@cox.net">bleiweiss1@cox.net</a>). Yet if you asked any **Magic** player which color is the "fog" color, the answer would be close to universal.
 
 Green.
 
@@ -997,4 +990,4 @@ Next week: The top five green sets of all time.
 
 * * *
 
-*Ben may be reached at bleiweiss1@cox.net.*
+*Ben may be reached at <a href="mailto:" data-archived-email="bleiweiss1@cox.net">bleiweiss1@cox.net</a>.*

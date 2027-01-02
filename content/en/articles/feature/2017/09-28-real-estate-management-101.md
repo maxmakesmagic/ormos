@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:49:56+00'
   template: contentful
   sha256: e1c4b2ab7e8c07199feb961b5ead5364cc5222d09ee09b81c570164759f4711b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 How many lands do you think you have played in your time as a *Magic* player?
 
@@ -203,7 +196,7 @@ Lands look so innocuous—but they really are the crucial building blocks of our
 
 And hopefully now, you are better armed to do just that.
 
-Have any questions or additional thoughts at all? I'd love to hear from you! Feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or send me an email (in English, please) at BeyondBasicsMagic@Gmail.com. It's always a delight to hear from readers!
+Have any questions or additional thoughts at all? I'd love to hear from you! Feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or send me an email (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>. It's always a delight to hear from readers!
 
 I'll be back next week with more Beyond the Basics. Talk with you again then!
 

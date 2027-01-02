@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: mailto:brian@fightlikeapes.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 Do you remember when tournament **Magic** was dominated by a multicolor card with a converted mana cost of 3? No, I'm not talking about the Psychatog deck at last week's Friday Night **Magic**! I'm talking about "Fires." You know Fires . . . as in Fires of Yavimaya? A ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) enchantment from*Invasion*? All of your creatures get haste? Sacrifice Fires to give target creature +2/+2?
 
@@ -436,4 +429,4 @@ Like the Chicago Fires decks, there are a lot of other ways you can build this d
 
 * * *
 
-*Brian may be reached at brian@fightlikeapes.com.*
+*Brian may be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.*

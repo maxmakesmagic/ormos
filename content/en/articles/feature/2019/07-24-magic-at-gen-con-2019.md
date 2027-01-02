@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-14 04:08:55+00'
   template: drupal
   sha256: 588ea496607f8ba155e355dceca2327fe4034f526e022baf59ce5343145913ce
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 In 1993, *Magic* showed up at Gen Con. The convention was one of the first places *Magic* debuted—it made a huge impact on the show and began its quick ascent to become a beloved game like no other.
 
@@ -337,7 +330,7 @@ Have any thoughts or questions in advance? Please hit me up! You can always get 
 See you in Indianapolis,
 
 Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](https://twitter.com/gavinverhey)

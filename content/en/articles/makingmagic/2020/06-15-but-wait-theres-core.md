@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:25:02+00'
   template: contentful
   sha256: fbdb5cd5b055ad8d88ea85b3ad10d2f292d2310d8956a61cfc4e1074637bcffd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/06-08-need-i-say-core), I began talking about the design of *Core Set 2021*, but there is more story to tell. I'll talk about the rest of the set today as well as preview a cool cycle of rare cards, something I think will make a subset of players pretty happy.
 
@@ -187,7 +180,7 @@ Sanctum of All encourages you to build a five-color Shrine deck and then gives y
 
 # The *Core*, The Merrier
 
-That's all the time we have for today. I hope between last week and today, you've gotten a good sense of what's in *Core Set 2021*. As always, I'm eager to hear your feedback on the articles or the set itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope between last week and today, you've gotten a good sense of what's in *Core Set 2021*. As always, I'm eager to hear your feedback on the articles or the set itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for card-by-card design stories from *Core Set 2021*.
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2017-08-21 07:32:44+00'
   template: drupal
   sha256: 9ec314fc85feec97b2978233a1a9e16d78609d3cef4fbeb177ebde2cf93a5b81
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic Online* players have been used to having wait ten days, or sometimes as long as two weeks, to play the new set following the paper Prereleases.
 
@@ -249,7 +242,7 @@ There are other changes to the curated list as well. Most notably, other version
     *   4 wins: 180 Play Points + 8 Treasure Chests + 1 Qualifier Point
     *   3 wins: 120 Play Points + 1 Treasure Chest
 
-We are very excited to give you the opportunity to play *Amonkhet* digitally this early and hope you have even more fun playing with the new set the very next day after you've gotten your first taste at your [local game store](https://web.archive.org/web/20170412000000/http://locator.wizards.com/). Until then, have fun with *Legacy Cube*! Also, if you have feedback, you can also reach out to me at [@mtg\_lee](http://www.twitter.com/mtg_lee) on twitter, or through MagicOnlineFeedback@wizards.com.
+We are very excited to give you the opportunity to play *Amonkhet* digitally this early and hope you have even more fun playing with the new set the very next day after you've gotten your first taste at your [local game store](https://web.archive.org/web/20170412000000/http://locator.wizards.com/). Until then, have fun with *Legacy Cube*! Also, if you have feedback, you can also reach out to me at [@mtg\_lee](http://www.twitter.com/mtg_lee) on twitter, or through <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>.
 
 —Lee Sharpe  
  Digital Product Manager, *Magic Online*

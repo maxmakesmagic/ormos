@@ -137,13 +137,6 @@ render_recovery:
   labels:
   - Trained Armodon
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 ### Making a "bigger" army
 
@@ -182,4 +175,4 @@ Hopefully these votes have given you a window into the kinds of decisions that R
 
 * * *
 
-*Comment and questions may be directed to editor@wizards.com.*
+*Comment and questions may be directed to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

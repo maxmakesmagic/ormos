@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-28 17:32:27+00'
   template: aspx
   sha256: cc60647b6387eff533b0da40044d1c7ce3b8cf5b2f201d9e867796e7b9936655
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:henrique@devir.com.br"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - henrique@devir.com.br
-  occurrences: 1
+render_recovery: []
 ---
 **Data**: 17 e 18 de Setembro de 2011  
 **Local**: Devir Livraria  
@@ -123,7 +116,7 @@ All prizes are in USD
 ### Informações de Contato
 
 Telefone: 11 2127-8787  
- Email: henrique@devir.com.br  
+ Email: <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>\
  Website: [www.devir.com.br/magic](http://www.devir.com.br/magic)
 
 **Informações Adicionais**  

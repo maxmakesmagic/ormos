@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-02 21:54:31+00'
   template: drupal
   sha256: 31fb7a3ddd512aca561145f14eee74de574e48cb494b036d0384d8af2eb89cc0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 Your questions, my answers. Commander isn't a puzzle but an experience, and we all have questions about what's happening.
 
@@ -212,7 +205,7 @@ One of the recurring themes between this and the last edition of "[Dear Stybsy](
 
 Context matters for everything, but there's one general approach I consistently come back to: Using great commons for the mundane effects needed in decks—ramping up lands, fixing colors of mana, drawing a few extra cards—is always a good idea in my book, so I want to see what you have to add: **What are the best commons you find yourself using in decks?**
 
-*   Feedback via email in English.
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English.
 *   300-word limit to share the reason and decklist from *Magic Online*.
 *   Sample decklist (does not count against word limit).
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type. (Submissions that don't follow this rule will be ignored.)

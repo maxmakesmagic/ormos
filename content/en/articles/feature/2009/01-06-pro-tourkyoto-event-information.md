@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2019-09-06 20:28:27+00'
   template: drupal
   sha256: 4b2e86dd8fe8aa279096c3a0984aea7cfadd9a4005872f51b9cfded3d25d4966
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:helene.bergeot@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - helene.bergeot@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c7/2b/c72b336cee9a3aeeebb35a02d689e58296df4908d92b43534b1bcc3b0e4e3c06.jpg)
 
@@ -144,7 +130,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 on February 27 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 ### Hotel Information
 
@@ -179,7 +165,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please contact Hélène Bergeot at helene.bergeot@wizards.com if you wish to set up a press credential for Pro Tour–Kyoto. Wizards asks that all media requests be submitted by February 20 (one week prior to the event).
+Please contact Hélène Bergeot at <a href="mailto:" data-archived-email="helene.bergeot@wizards.com">helene.bergeot@wizards.com</a> if you wish to set up a press credential for Pro Tour–Kyoto. Wizards asks that all media requests be submitted by February 20 (one week prior to the event).
 
 ### Site Attractions
 

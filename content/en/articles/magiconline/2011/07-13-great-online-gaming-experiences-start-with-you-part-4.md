@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2021-10-26 00:41:23+00'
   template: drupal
   sha256: 32f850539b54efd198480b955c5bb64c65514221353e1624b090c435adb743fe
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:spoof@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - spoof@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 So far, we’ve covered protecting your personal information (see [Part 1](/en/articles/magiconline/2011/06-22-great-online-gaming-experiences-start-with-you-part-1)), avoiding outside scams (see [Part 2](/en/articles/magiconline/2011/06-29-great-online-gaming-experiences-start-with-you-part-2)), and safe trading (see [Part 3](/en/articles/magiconline/2011/07-06-great-online-gaming-experiences-start-with-you-part-3)). This week, we’re concluding our series with some general tips to help you protect your account. 
 
@@ -81,7 +74,7 @@ So far, we’ve covered protecting your personal information (see [Part 1](/en/a
 
 If you receive an e-mail that looks like it’s from Wizards of the Coast, first take the time to check the address it was sent from. Does it come from a “@wizards.com” address? If not, then it is not an official Wizards e-mail. 
 
-Be suspicious of any e-mail that asks for your password or offers you free cards. You can forward these to spoof@wizards.com or report them via our [Report Suspicious Activity](http://wizards.custhelp.com/app/answers/detail/a_id/1236/kw/suspicious%20behavior) system. Most official communications from Wizards of the Coast can be found in your Customer Services Help Account. If you are unsure whether or not a message is legitimate, check your account first. Once you’ve logged in, your recent messages will be visible on the “My Stuff” tab. 
+Be suspicious of any e-mail that asks for your password or offers you free cards. You can forward these to <a href="mailto:" data-archived-email="spoof@wizards.com">spoof@wizards.com</a> or report them via our [Report Suspicious Activity](http://wizards.custhelp.com/app/answers/detail/a_id/1236/kw/suspicious%20behavior) system. Most official communications from Wizards of the Coast can be found in your Customer Services Help Account. If you are unsure whether or not a message is legitimate, check your account first. Once you’ve logged in, your recent messages will be visible on the “My Stuff” tab.
 
 **Don’t Sell/Share Accounts**
 

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Today is—at least to my memory—the first time I've written an article that's published on my birthday and brings an amazing new card to show off. My birthdays are usually quiet affairs with friends and food. A gift is something extraordinary, and here it is in my hands.
 
@@ -257,7 +250,7 @@ What do we need? It takes more than a handful of games to get a real sense of a 
 
 That's what leads me to this week's question: **How would you handle building a blue-black Commander deck with Willbreaker in it?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain your strategy
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

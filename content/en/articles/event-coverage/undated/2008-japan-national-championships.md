@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-07-07 09:40:46+00'
   template: aspx
   sha256: 04beacc69cc76be33fe6f61367bf182843ec76fce7b93ae5cac4bd04ae49ed1b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:ron.foster@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### September 19-21, 2008
 
@@ -195,4 +188,4 @@ The winner of the Qualifier tournament will receive an invitation and airfare to
 *   [Darrell Riche](https://web.archive.org/web/20090604002108/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/nationals/japanartist)
 
 **FOR MORE INFORMATION**  
- Contact Ron Foster, Japan Organized Play Manager, at ron.foster@wizards.com.
+ Contact Ron Foster, Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>.

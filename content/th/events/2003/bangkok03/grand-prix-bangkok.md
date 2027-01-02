@@ -43,28 +43,7 @@ archive_source:
   captured_at: '2005-04-27 23:32:44+00'
   template: classic_asp
   sha256: 45fa9cd2bf02fdd0786fd6c5d1983a34f1eeeafeaae8b2ca0d7a0f6897f32143
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tgame_edu@prairiem.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - game_edu@prairiem.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbitbyte@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bitbyte@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\treservations@atrium.amari.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reservations@atrium.amari.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Magic: The Gathering® Pro Tour™-New Orleans Qualifier  
 วันที่ 12 - 13 กรกฎาคม นี้ 2546
@@ -95,13 +74,13 @@ render_recovery:
  ภายในประเทศ: กรุณาติดต่อที่  
  บริษัท Prairie Marketing Limited  
  โทร. 02-3794790  
-game\_edu@prairiem.com  
+<a href="mailto:" data-archived-email="game_edu@prairiem.com">game\_edu@prairiem.com</a>\
 [www.mtgthai.com](https://web.archive.org/web/20050427233244/http://www.wizards.com/leaving.asp?url=http://www.mtgthai.com&origin=grandprix_bangkok03_facts)
 
 Foreign Players:  
  Adrian Teh  
  Territory Manager, SE Asia  
-bitbyte@wizards.com
+<a href="mailto:" data-archived-email="bitbyte@wizards.com">bitbyte@wizards.com</a>
 
 **รายละเอียดในการแข่งขัน**
 
@@ -155,7 +134,7 @@ bitbyte@wizards.com
     ค่าลงทะเบียน Constructed 150 บาท, Draft 350 บาท, Sealed 650 บาท
 
 **โรงแรม**  
- Amari Atrium Hotel ([www.amari.com/atrium](https://web.archive.org/web/20050427233244/http://www.wizards.com/leaving.asp?url=http://www.amari.com/atrium&origin=grandprix_bangkok03_facts)) มีบริการห้องพักในราคา US$ 48++ (เตียงคู่) ต่อ 1 คืน โดยท่านที่สนใจสามารถติดต่อได้ที่หมายเลข +66- 2718-2000-1, Fax: +66-2718-2002, or email reservations@atrium.amari.com และ แจ้งชื่อ "**Wizards of the Coast**" เพื่อรับราคาพิเศษตลอดช่วงสัปดาห์นั้น
+ Amari Atrium Hotel ([www.amari.com/atrium](https://web.archive.org/web/20050427233244/http://www.wizards.com/leaving.asp?url=http://www.amari.com/atrium&origin=grandprix_bangkok03_facts)) มีบริการห้องพักในราคา US$ 48++ (เตียงคู่) ต่อ 1 คืน โดยท่านที่สนใจสามารถติดต่อได้ที่หมายเลข +66- 2718-2000-1, Fax: +66-2718-2002, or email <a href="mailto:" data-archived-email="reservations@atrium.amari.com">reservations@atrium.amari.com</a> และ แจ้งชื่อ "**Wizards of the Coast**" เพื่อรับราคาพิเศษตลอดช่วงสัปดาห์นั้น
 
 โรงแรม The Alexander Hotel มีบริการ ห้องพักในราคา ประมาณ 1,000 บาท (เตียงคู่) โดยท่านที่สนใจสามารถติดต่อได้ที่หมายเลข +66-2375-0300-15 or Fax: +66-2732-99464 และ แจ้งชื่อ "**Wizards of the Coast**" เพื่อรับราคาพิเศษตลอดช่วงสัปดาห์นั้น
 

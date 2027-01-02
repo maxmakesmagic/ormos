@@ -386,13 +386,6 @@ render_recovery:
   labels:
   - Kirtar's Wrath
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tqueensknight@attbi.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - queensknight@attbi.com
-  occurrences: 1
 ---
 At recent Pro Tour events and in online discussions, I've been asking a lot of top players the same question, "How often are your *Odyssey* draft decks just two colors?" Quite often the answer I get is, "Usually not."
 
@@ -466,4 +459,4 @@ Practice in the drafts that don't matter. Weighing splash decisions and figuring
 
 And that's perhaps the best lesson of all... 5cG or 4cG or splashing... they aren't strategies you should set out with, but options you want to be able to take with some knowledge and experience. A year ago I wrote an article on drafting 5cG in *Invasion* Block as Barcelona approached. It wasn't my favorite archetype, but I'd spent a lot of time learning how to do it so that I could make the necessary draft picks and deckbuilding decisions correctly if that's what the draft offered. I didn't use that particular weapon until the last table, but when the chance came I was able to make the most of it and 3-0 the table, earning the right to get savagely beaten by Dan Clegg on Day 3. Hopefully some of you can use it to 3-0 a Top-8 draft and earn the right to play on the Pro Tour.
 
-Comments are always welcome via email at queensknight@attbi.com.
+Comments are always welcome via email at <a href="mailto:" data-archived-email="queensknight@attbi.com">queensknight@attbi.com</a>.

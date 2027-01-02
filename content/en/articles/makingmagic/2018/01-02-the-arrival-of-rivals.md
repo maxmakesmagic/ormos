@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:44:01+00'
   template: contentful
   sha256: fdd21e06facf75e066b4a79a48147cb18b37ea30538bb030a4428479326f17da
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Rivals of Ixalan* preview week! This week I'm going to introduce you to the design team, start explaining how the set came together, and show off a cool preview card. Hopefully, that sounds like fun.
 
@@ -194,7 +187,7 @@ Normally, I go a bit more in-depth on these types of mechanics, but Ben is writi
 
 # "Ahoy!"
 
-That's all I have for today. As always, I'm interested to hear your feedback on today's column or *Rivals of Ixalan*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all I have for today. As always, I'm interested to hear your feedback on today's column or *Rivals of Ixalan*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I start some card-by-card stories.
 

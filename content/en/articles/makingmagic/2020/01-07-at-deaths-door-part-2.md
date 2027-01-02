@@ -90,14 +90,7 @@ archive_source:
   captured_at: '2024-05-18 02:26:31+00'
   template: contentful
   sha256: 4beaa3db0b203f9aa0065a24827753098ec201a30da1ec3571e38848463e1158
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to my second *Theros Beyond Death* preview week. [Last week](/en/articles/makingmagic/2020/01-02-at-deaths-door-part-1), I introduced the Vision Design team and walked you all through the creation of the new escape mechanic. This week, I'm going to be exploring all the returning mechanics in the set. Also, before I'm done today, I have a cool preview card to show off. That said, on with the article.
 
@@ -237,7 +230,7 @@ Before I end for today, there are a couple other innovations in the set. Let me 
 
 # Sweet, Sweet Death
 
-I'm very happy with the mix of mechanics we ended up with for *Theros Beyond Death*. I feel as if we have a nice combination of old and new that come together to create a Therosian set that is reminiscent of the last visit while being distinctly its own. As always, I'm eager to hear your thoughts on both today's column and the set itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+I'm very happy with the mix of mechanics we ended up with for *Theros Beyond Death*. I feel as if we have a nice combination of old and new that come together to create a Therosian set that is reminiscent of the last visit while being distinctly its own. As always, I'm eager to hear your thoughts on both today's column and the set itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I start telling card-by-card design stories from *Theros Beyond Death*.
 

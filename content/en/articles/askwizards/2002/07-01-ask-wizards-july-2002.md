@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -144,7 +137,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>July 31</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Have you ever thought of creating a whole new color for <b>Magic: The Gathering</b>, like purple, or even orange?&quot;<br>-- Steve Prez, Secaucus, NJ</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Mark Rosewater</b>, R&amp;D senior designer:<br>&quot;Believe or not, we have. At the beginning of <i>Odyssey </i>design, the team (then Henry Stern, William Jockusch, Richard Garfield, and myself) spent a whole afternoon discussing many of the 'wild' ideas that have been floating around since <b>Magic</b>'s beginning. The sixth color discussion was very interesting and we came up with several different ways to approach the problem. That said, we have no current plans for a sixth color.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

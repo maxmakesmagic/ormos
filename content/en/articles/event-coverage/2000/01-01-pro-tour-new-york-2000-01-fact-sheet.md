@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2021-12-05 10:33:25+00'
   template: drupal
   sha256: e4090a00b7978bfec01b79e2b79c257d9ea241a16f1004a40c10143dd5241e64
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sma@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sma@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c9/6c/c96c69dfac717ce405d52b47b9cb11c56c6027d087fa01cc07a13effa8fd0699.gif)
 
@@ -246,6 +239,6 @@ If you have not received your player packet by September 4, 2000, please call Se
 Sean Anderson  
  If calling in North America: (425) 204-8025  
  If calling from overseas: ++1-425-204-8025  
- Email: sma@wizards.com 
+ Email: <a href="mailto:" data-archived-email="sma@wizards.com">sma@wizards.com</a>
 
 All trademarks are property of Wizards of the Coast, Inc. ©2000 Wizards.

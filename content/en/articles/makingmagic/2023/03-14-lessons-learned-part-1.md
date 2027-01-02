@@ -74,13 +74,6 @@ render_recovery:
   target: https://share.transistor.fm/e/abeb1541/dark
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -169,7 +162,7 @@ That was the big lesson. When designing a mechanic or a card or a theme or a gam
 
 ## More or Lessons
 
-That's all the time I have today. My plan with this series is to do a second one next week and then do future installments when I find spots. As always, I'm curious to hear your thoughts on today's column and any of the lessons. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have today. My plan with this series is to do a second one next week and then do future installments when I find spots. As always, I'm curious to hear your thoughts on today's column and any of the lessons. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two.
 

@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:03:30+00'
   template: contentful
   sha256: f15a6ede7887593fee7d4131dfe120fdf7be8cf2233a76f76a0a5cd70bba868b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Modern Horizons 2* previews. I could not be more excited with the preview cards I get to show off today, but before I get to that, I have a design story to tell and a design team to introduce. Buckle in, and let's get started.
 
@@ -278,7 +271,7 @@ I hope all of you Squirrel fans out there are as excited as I am. I also want to
 
 # Aw, Nuts!
 
-And with that splendiferous Squirrel previewing, we are out of time for today. As always, I'm eager to hear your feedback on today's column, on *Modern Horizons 2*, or on Squirrels. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And with that splendiferous Squirrel previewing, we are out of time for today. As always, I'm eager to hear your feedback on today's column, on *Modern Horizons 2*, or on Squirrels. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I walk through *Modern Horizons* *2*'s set design and show off some non-Squirrel preview cards (using a different theme I'm also quite excited about).
 

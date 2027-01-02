@@ -58,13 +58,6 @@ archive_source:
   template: drupal
   sha256: 38206606292f23d791f59f8a4f4d6f7b005c548d035a36dceae255ca586c892c
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:rich@cfbevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rich@cfbevents.com
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://player.twitch.tv/?autoplay=false&video=v217657969
@@ -106,4 +99,4 @@ We're live from dozens of great cities around the world in 2018, and we can't wa
 
 * * *
 
-Have feedback on Grand Prix coverage? Seen something you want more of? Want to highlight a favorite feature, offer something new, or give some constructive criticism? Reach me at [@MTGRich](http://www.twitter.com/MTGRich) on Twitter or send me an email at rich@cfbevents.com. I can't promise to reply, but I *can* promise to read, digest, and consider!
+Have feedback on Grand Prix coverage? Seen something you want more of? Want to highlight a favorite feature, offer something new, or give some constructive criticism? Reach me at [@MTGRich](http://www.twitter.com/MTGRich) on Twitter or send me an email at <a href="mailto:" data-archived-email="rich@cfbevents.com">rich@cfbevents.com</a>. I can't promise to reply, but I *can* promise to read, digest, and consider!

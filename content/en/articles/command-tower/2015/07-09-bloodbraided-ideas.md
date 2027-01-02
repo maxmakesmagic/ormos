@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 The first Commander deck I ever built was focused around the brand new place called Jund, on Alara. After seeing a world of goblin-eating dragons and playing my first games of the format on borrowed decks (likewise lead by enigmatic Dragons) I came to the only sensible decision: Make them meet on my own terms.
 
@@ -646,7 +639,7 @@ And since I'm doing this on *Magic Online* I can afford to take my time.
 
 Besides, there are more urgent matters at hand. This week's question is already on the tip of everyone's tongue: **What are you putting into your Commander decks from *Magic Origins*, and why?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the card or cards that make the cut
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

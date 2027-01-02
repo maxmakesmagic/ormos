@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-10-15 15:19:28+00'
   template: drupal
   sha256: 245447d2a121d7bab35f84a6272c8cbddf3851155bcaf132a00801b13ae9beab
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 It's not every day we introduce a new *Magic* format.
 
@@ -170,7 +163,7 @@ And that makes your feedback more important than ever.
 
 So please, give the format a try and let me know what you think! There are some really sweet decks out there you can build. How quickly can you cast your [Ghalta, Primal Hunger](https://web.archive.org/web/20180322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghalta%2C+Primal+Hunger)? What crazy things can you do with [Rashmi, Eternities Crafter](https://web.archive.org/web/20180322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter)? How does a control deck with [Nicol Bolas, God-Pharaoh](https://web.archive.org/web/20180322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+God-Pharaoh) at the helm work out? There are plenty of great decks and strategies to try here. Definitely go out, build decks, play, and then report back!
 
-Where should your feedback go? You can always [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or send me an email at BeyondBasicsMagic@gmail.com. I'd love to hear from you!
+Where should your feedback go? You can always [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or send me an email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd love to hear from you!
 
 Get your deck-building engines ready, and prepare for a new way of playing—with Brawl!
 

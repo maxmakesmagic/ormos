@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2014-02-15 04:30:40+00'
   template: aspx
   sha256: 66b716c426ea8f021940070ddf7b69135e826c9f8d7b06fc57206c0cf3fe8837
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:protourtheros@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ProTourTheros@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,4 +65,4 @@ An announcement will be made by Thursday at 11:30 p.m. Dublin time confirming wh
 
 Wizards of the Coast asks for players to come to the Royal Dublin Society site on Friday morning as normal. The schedule will be posted on site and Wizards of the Coast staff will be available to answer questions. Complimentary drafting will be provided to players and their guests if the Pro Tour start time is moved. For players coming directly to the event site from the airport on Friday, luggage storage space will be available to expedite players' in-city transportation needs. 
 
-If you are invited to Pro Tour *Theros* and have not received an email from Wizards of the Coast, contact us at ProTourTheros@wizards.com for the most up-to-date information and to ensure the Pro Tour staff has an accurate email address for future contact.
+If you are invited to Pro Tour *Theros* and have not received an email from Wizards of the Coast, contact us at <a href="mailto:" data-archived-email="protourtheros@wizards.com">ProTourTheros@wizards.com</a> for the most up-to-date information and to ensure the Pro Tour staff has an accurate email address for future contact.

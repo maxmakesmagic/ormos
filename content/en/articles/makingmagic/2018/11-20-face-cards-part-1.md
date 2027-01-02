@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:35:55+00'
   template: contentful
   sha256: 23e84264e8b0da138199cc8d9a26de8235a3dc97acde89c58b0bac4ba9cdb431
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 This article started with me being given a preview card for *Ultimate Masters*. As I began thinking about stories to tell about the design of the card, it made me realize a larger story I could tell. So today, I'm going to talk about how we turn characters into *Magic* cards, and to do so, I'm going back to a time where I was very involved with the story—the *Weatherlight* Saga.
 
@@ -235,7 +228,7 @@ One last thing about [Squee, Goblin Nabob](https://web.archive.org/web/201811200
 
 ![Squee, Goblin Nabob](https://media.wizards.com/2018/uma/en_4EFEdu2c0u.png)
 
-That's all the time I have for today. I still have numerous *Weatherlight* crew members to talk about, so I'll be back in two weeks with part two of this column. As always, I'm eager for your feedback, about this column, the *Weatherlight* Saga, or any related topics. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I still have numerous *Weatherlight* crew members to talk about, so I'll be back in two weeks with part two of this column. As always, I'm eager for your feedback, about this column, the *Weatherlight* Saga, or any related topics. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two of my Rabiah Scale article.
 

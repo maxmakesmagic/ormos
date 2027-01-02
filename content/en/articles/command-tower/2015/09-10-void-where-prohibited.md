@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-25 17:23:23+00'
   template: drupal
   sha256: 51c1385863f7be01ef5e2634a03d4f7bdd690effe08d3887ccfb1a3ef39bcec7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 You cannot hide. You cannot run. They are coming, and you cannot hope to survive.
 
@@ -120,7 +113,7 @@ The Eldrazi are not among them.
 
 That leads me to this week's question, one that should interest all the Eldrazi fans out there: **What is the biggest, most powerful card you play in Commander, and why?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   300 word limit to share the card and decklist
 *   Sample decklist (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type. Submissions that don't follow this rule will be ignored.

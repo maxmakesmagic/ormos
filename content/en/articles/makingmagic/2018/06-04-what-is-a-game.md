@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:38:47+00'
   template: contentful
   sha256: 33ceb9cae7b7f4f950eb768f1d16675742371d339ad4cda964869b5a87c8454e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Today's column started as a "Drive to Work" podcast. (You can listen to it [here](https://media.ormos.uk/8f/2f/8f2f8f088c374bda1f85454d39f901032d671d63b7d1d0f61aa8c633d73f86e3.mp3).) It got a lot of positive feedback, so I thought I'd adapt it to my column as some people prefer reading things to listening to them. There will be a few concepts in this article not on the podcast and vice versa, so if this topic interests you, you might want to check out both of them.
 
@@ -185,7 +178,7 @@ Also, puzzles are often used as components in games, so it's possible that the s
 
 Now that I've spent 3,000 words defining what I think a game is, it's time for all of you to share what you think a game is. Feel free to use any piece of this column as a jumping-off point, or come up with different criteria all your own. The point of the exercise is to examine what a game means to you.
 
-I normally ask for feedback, but as this is a topic near and dear to my heart, I'd like to hear what you think of my definition as well as hear you tell me your own. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I normally ask for feedback, but as this is a topic near and dear to my heart, I'd like to hear what you think of my definition as well as hear you tell me your own. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when it's time for another Storm Scale article.
 

@@ -251,13 +251,6 @@ render_recovery:
   labels:
   - Circular Logic
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpoulidor@wanadoo.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - poulidor@wanadoo.fr
-  occurrences: 1
 ---
 ### Part 1: Building a Better Bomber
 
@@ -366,4 +359,4 @@ Keep in mind that cards from *Invasion* block sets won't be legal in Standard to
 
 Stay tuned for next week's analysis of another theme deck!
 
-(Comments welcome at poulidor@wanadoo.fr)
+(Comments welcome at <a href="mailto:" data-archived-email="poulidor@wanadoo.fr">poulidor@wanadoo.fr</a>)

@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:25:14+00'
   template: contentful
   sha256: d7b8ce52e3f085e06fa5deecaa5add533bb0fc6ebd59d7c68dde6c01beaf37ae
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome everyone to Multiplayer Week. This week, we're going to be talking about the many ways to play *Magic* with more than two players. I thought, as this is a design column, that I'd take a look at some early card designs (many years prior to *Commander* and *Conspiracy*) that were created specifically with multiplayer in mind. For each of them I'm going to talk a little about the impact they had on the design of future multiplayer cards.
 
@@ -239,7 +232,7 @@ I do like the idea that this card is doing something for you and your allies. If
 
 # Go Team!
 
-That's all the time I have for today. Today's article ended up being a history article giving you all a little insight into how we thought about multiplayer cards back in the day. As always, I'm eager to hear your feedback either through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Today's article ended up being a history article giving you all a little insight into how we thought about multiplayer cards back in the day. As always, I'm eager to hear your feedback either through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for…well, telling you would spoil all the fun.
 

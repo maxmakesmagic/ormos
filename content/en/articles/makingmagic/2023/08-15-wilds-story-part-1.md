@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: eec1b9dff0e6c6c888477700cdeea4fdf31fd9ad3f92cf797d284e359f155154
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -256,7 +249,7 @@ This card blends an effect R&D refers to as a lobotomy effect with a constraint 
 
 ## *Wild* Times
 
-Well, that's all the time I have for today. I hope you enjoyed hearing about the vision design of *Wilds of Eldraine*. As always, I'm eager for any feedback on today's column, on any of the mechanics I talked about, or on *Wilds of Eldraine* as a whole. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+Well, that's all the time I have for today. I hope you enjoyed hearing about the vision design of *Wilds of Eldraine*. As always, I'm eager for any feedback on today's column, on any of the mechanics I talked about, or on *Wilds of Eldraine* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next time when I walk through *Wilds of* *Eldraine*'s set design.
 

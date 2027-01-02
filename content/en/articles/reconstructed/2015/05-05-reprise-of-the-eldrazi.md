@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-04 15:10:46+00'
   template: drupal
   sha256: 89143fd4237754860589677ce3c9a7e7ed341f34b6b74c48eba935a19a1f7469
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Modern is one of my favorite formats. The range of decks you can successfully create runs a wide spectrum. Nearly any major strategy from sets since *Mirrodin* can be competitive—and the unique (and often unexpected) interactions between sets generates some truly unique decks.
 
@@ -190,7 +183,7 @@ It's time for this week's deck building challenge!
 
 **Deadline:** Monday, May 11th, at 6 p.m. Pacific Time.
 
-**Submit all decklists by emailing me at** **reconstructeddecks@gmail.com****.**
+**Submit all decklists by emailing me at** **<a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.**
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 

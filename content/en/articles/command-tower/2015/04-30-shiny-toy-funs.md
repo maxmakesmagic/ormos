@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Making new Commander decks can feel like a full-time job. With a dizzying array of options and potential to consider, there's never an end to the opportunities available.
 
@@ -571,7 +564,7 @@ While I have no way to enforce what should or shouldn't be played in Commander, 
 
 Now, with more than 140 characters of space to use, I want to hear even more from you: **Which card would you ban or unban in Commander, and why?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the card and why
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

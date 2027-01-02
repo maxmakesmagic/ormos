@@ -59,14 +59,7 @@ archive_source:
   captured_at: '2005-03-18 21:44:40+00'
   template: classic_asp
   sha256: f3e22b6a44121b79b653627367c8896020474af46020cdbfef99150b14ae52fb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcustserv-fr@hasbro.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv-fr@hasbro.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -104,4 +97,4 @@ Quelle tournure vont prendre les événements ? Kamahl et Ixidor interviendront-
 
 * * *
 
-*Envoyez vos questions et commentaires à custserv-fr@hasbro.co.uk.*
+*Envoyez vos questions et commentaires à <a href="mailto:" data-archived-email="custserv-fr@hasbro.co.uk">custserv-fr@hasbro.co.uk</a>.*

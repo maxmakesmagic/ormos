@@ -49,16 +49,9 @@ archive_source:
   captured_at: '2021-10-21 09:34:42+00'
   template: drupal
   sha256: 31713aa9e06bf870177ea76f36528688615b5df27f385f96248c8d048aca7c36
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:askwizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="askwizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 <table><tbody><tr><td>&#10;			<table><tbody><tr><td> <b>Q: Does Nykthos produce six mana from Nightveil Specter or three? —Jack D. </b></td>&#10;						<td></td>&#10;						<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;					</tr><tr><td colspan="3">&#10;						<table><tbody><tr><td>&#10;									<p><b>A: Mike McArtor, copy editor for DailyMTG: </b></p>&#10;&#10;									<p>Just three. <a href="https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter">Nightveil Specter</a> provides three toward your devotion to blue, so with just it and <a href="https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx">Nykthos, Shrine to Nyx</a> you could produce UUU. It provides three toward your devotion to black, so with just it and Nykthos you could produce BBB.</p>&#10;&#10;									<p>BUT! <a href="https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter">Nightveil Specter</a> <i>also</i> provides three toward your devotion to blue and black, which will be important if you're playing with it and, say, the card that Gavin Verhey previews in <a href="/en/articles/reconstructed/undated/the-order-of-the-phenax">today's ReConstructed</a>.</p>&#10;&#10;									<p><a href="https://web.archive.org/web/20140121000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=kelly%20digges">Kelly Digges</a> helpfully explains hybrid mana symbols and devotion like this: &quot;You're not summing your individual devotions to the two colors—you're counting all the mana symbols that are either or both of the two colors. <a href="https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter">Nightveil Specter</a> has three mana symbols on it, so the most it can add to your devotion to anything is three—but it adds that three if you're counting blue, black, blue and black, or any other combination that includes blue or black.&quot; (Thanks Kelly!)</p>&#10;									</td>&#10;								</tr></tbody></table></td>&#10;					</tr></tbody></table></td>&#10;		</tr></tbody></table>
 

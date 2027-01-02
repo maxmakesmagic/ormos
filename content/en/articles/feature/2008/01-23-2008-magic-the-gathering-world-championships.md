@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-11-01 08:13:41+00'
   template: drupal
   sha256: 621bf5cd1ee25c42dc091e044cc1605daf542ce585a5330a744bfa0be8f1e1a4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:helene.bergeot@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - helene.bergeot@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/17/2b/172b70681388cd39f8670316cff5d2157df70a1a5f812c01e63ea7e8de8aa7c0.jpg)
 
@@ -124,7 +117,7 @@ Round trip = $20
 
 ### Media Requests
 
-Please contact Hélène Bergeot at helene.bergeot@wizards.com if you wish to set up a press credential for the 2008 World Championships. Wizards asks that all media requests be submitted by December 5 (one week prior to the event).
+Please contact Hélène Bergeot at <a href="mailto:" data-archived-email="helene.bergeot@wizards.com">helene.bergeot@wizards.com</a> if you wish to set up a press credential for the 2008 World Championships. Wizards asks that all media requests be submitted by December 5 (one week prior to the event).
 
 ### Hall Attractions
 

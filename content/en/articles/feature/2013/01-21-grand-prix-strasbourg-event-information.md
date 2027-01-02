@@ -58,42 +58,7 @@ archive_source:
   captured_at: '2022-05-20 21:39:47+00'
   template: drupal
   sha256: 81ed22db12cf256237fcab694e285f39190b07adb27c459af0bbfd7f94dbece7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:decklist@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - decklist@tournamentcenter.eu
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.fr
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpwinner@tournamentcenter.eu%20
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpwinner@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/34/fe/34fea17d2d0c5d942b8fda80e15d328d250cbddf159db8136e6af6b780e8047c.jpg)**Information**
 
@@ -181,7 +146,7 @@ Follow live streaming video coverage of Grand Prix Strasbourg at twitch.tv/magic
 *   Skip the player briefing
 *   Late arrival up to the number of byes earned
 
-If you register with sleep-in, you have to send your decklist by e-mail to decklist@tournamentcenter.eu before Wednesday April 10, 20:00. If we don't receive your decklist or if it contains errors, you will be subject to the appropriate penalties (such as a game loss). At the event, you just have to go to the Side Events Stage before the start of your round, to hand in your Media Publicity Form, and to collect your participation foil.  
+If you register with sleep-in, you have to send your decklist by e-mail to <a href="mailto:" data-archived-email="decklist@tournamentcenter.eu">decklist@tournamentcenter.eu</a> before Wednesday April 10, 20:00. If we don't receive your decklist or if it contains errors, you will be subject to the appropriate penalties (such as a game loss). At the event, you just have to go to the Side Events Stage before the start of your round, to hand in your Media Publicity Form, and to collect your participation foil.
 
 The main tournament at Grand Prix Strasbourg is open to **Magic** players of all ages. 
 
@@ -318,7 +283,7 @@ Strasbourg is a hugh European rail hub, with a TGV connection from Paris (2h20mi
 ### Contact Information
 
 Tournament Organizer: Hasbro SA (Wizards of the Coast), represented by Dazzle Events BVBA  
- Email: wizards@hasbro.co.uk | wizards@hasbro.fr / info@tournamentcenter.eu 
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a> | <a href="mailto:" data-archived-email="wizards@hasbro.fr">wizards@hasbro.fr</a> / <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>
 
 **Venue Address**
 
@@ -329,4 +294,4 @@ Tournament Organizer: Hasbro SA (Wizards of the Coast), represented by Dazzle Ev
  France  
 [Click here for map](http://goo.gl/maps/VzxZO) 
 
-Top 64 payout information: gpwinner@tournamentcenter.eu
+Top 64 payout information: <a href="mailto:" data-archived-email="gpwinner@tournamentcenter.eu%20">gpwinner@tournamentcenter.eu</a>

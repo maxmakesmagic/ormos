@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-07-02 11:27:14+00'
   template: aspx
   sha256: fcb883b65a36a733d9e2b1faa1f56b6371a697e877571bf1c660cff04b4b958f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:moa.reservations@microtel.ph
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - moa.reservations@microtel.ph
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:david.ong@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:sinclair.yuen@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sinclair.yuen@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/b7/4f/b74f91b2d05e7aebd1d77d4907c419469e8297845e9bd7a88dde85ad5fae4d08.jpg) 
 
@@ -235,7 +214,7 @@ John Stanko will be in attendance.
  Philippines  
  Phone: +63 2 403 3333  
  Fax: +63 2 659 4226  
- Email: moa.reservations@microtel.ph
+ Email: <a href="mailto:" data-archived-email="moa.reservations@microtel.ph">moa.reservations@microtel.ph</a>
 
   
 
@@ -246,7 +225,7 @@ John Stanko will be in attendance.
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: david.ong@wizards.com | sinclair.yuen@wizards.com  
+ Email: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a> | <a href="mailto:" data-archived-email="sinclair.yuen@wizards.com">sinclair.yuen@wizards.com</a>\
  Phone: :+65-63095279 / +65-8125-5817 
 
 **Venue Address** 

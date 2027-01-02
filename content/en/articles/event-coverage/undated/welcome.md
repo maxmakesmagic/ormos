@@ -34,74 +34,11 @@ archive_source:
   captured_at: '2008-09-13 06:01:45+00'
   template: aspx
   sha256: 2d7255ac4c3d66e3eae2128ebf583678a3d9497b6670a5be4f225078477a4c38
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto://dci@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto://dcijapan@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dcijapan@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto://wizards@hasbro.de
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.de
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto://wpn@hasbro.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wpn@hasbro.fr
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto://wizards@hasbro.it
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.it
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto://dciuk@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dciuk@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto://custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto://apac@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - apac@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dci@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Contact Info</b>&#10;      <br>&#10;      <br> Questions? Contact the appropriate Wizards of the Coast office for your region: <br><br><b>North and South America:</b><br><a>dci@wizards.com</a><br><br><b>Japan:</b><br><a>dcijapan@wizards.com</a><br><br><b>Germany &amp; Austria:</b><br><a>wizards@hasbro.de</a><br><br><b>France:</b><br><a>wpn@hasbro.fr</a><br><br><b>Italy:</b><br><a>wizards@hasbro.it</a><br><br><b>UK &amp; South Africa:</b><br><a>dciuk@hasbro.co.uk</a><br><br><b>Rest of Europe:</b><br><a>custserv@hasbro.be</a><br><br><b>Asia Pacific:</b><br><a>apac@wizards.com</a></td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Contact Info</b>&#10;      <br>&#10;      <br> Questions? Contact the appropriate Wizards of the Coast office for your region: <br><br><b>North and South America:</b><br><a href="mailto:" data-archived-email="//dci@wizards.com">dci@wizards.com</a><br><br><b>Japan:</b><br><a href="mailto:" data-archived-email="//dcijapan@wizards.com">dcijapan@wizards.com</a><br><br><b>Germany &amp; Austria:</b><br><a href="mailto:" data-archived-email="//wizards@hasbro.de">wizards@hasbro.de</a><br><br><b>France:</b><br><a href="mailto:" data-archived-email="//wpn@hasbro.fr">wpn@hasbro.fr</a><br><br><b>Italy:</b><br><a href="mailto:" data-archived-email="//wizards@hasbro.it">wizards@hasbro.it</a><br><br><b>UK &amp; South Africa:</b><br><a href="mailto:" data-archived-email="//dciuk@hasbro.co.uk">dciuk@hasbro.co.uk</a><br><br><b>Rest of Europe:</b><br><a href="mailto:" data-archived-email="//custserv@hasbro.be">custserv@hasbro.be</a><br><br><b>Asia Pacific:</b><br><a href="mailto:" data-archived-email="//apac@wizards.com">apac@wizards.com</a></td>&#10;  </tr>&#10;</tbody></table>
 
 The Wizards Play Network initiative is a renewed dedication towards providing additional support for grass roots play on a global level. We have created this initiative to support a wider variety of play formats and broader reaching local events that go beyond current OP events such as *Friday Night **Magic*** and the *Pro Tour*.
 
@@ -159,7 +96,7 @@ Applying for a prerelease
 1.  All complementary prize/volunteer support boosters must be disseminated as instructed by the end of your Prerelease.
 2.  Please remember that continued participation depends on following DCI policies, reporting your event, and respecting the publicized release dates of Wizards of the Coast’s products.
 
-We hope that you find the new Wizards Play Network offerings exciting opportunities to offer your play groups and bolster your business. If you have questions or comments please email us at dci@wizards.com.
+We hope that you find the new Wizards Play Network offerings exciting opportunities to offer your play groups and bolster your business. If you have questions or comments please email us at <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a>.
 
 Our next announcement will be near October 1st and include information on support kits including prize support for **Magic: The Gathering** and **Dungeons & Dragons**.
 

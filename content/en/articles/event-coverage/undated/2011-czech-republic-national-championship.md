@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:50:51+00'
   template: aspx
   sha256: cd960bbd21e8508883ce8260140373f86635e26311e31626eb47d0ecdef4c992
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:brno@cernyrytir.cz"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brno@cernyrytir.cz
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 23-24, 2011  
 **Event Location**: Hotel Kozák ([http://www.hotelkozak.cz/](http://www.hotelkozak.cz/))  
@@ -109,4 +102,4 @@ The **Magic: the Gathering** Czech Republic National Championship is an invitati
 ### Contact information
 
 **Telephone:** 733517608  
-**Email:** brno@cernyrytir.cz
+**Email:** <a href="mailto:" data-archived-email="brno@cernyrytir.cz">brno@cernyrytir.cz</a>

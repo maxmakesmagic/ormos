@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: b549ef40ce5e46abaee7ef01d71759eff6197ac2f409875ff24c9b6544dd4d44
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@pandaevents.cn
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pandaevents.cn
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -71,7 +64,7 @@ Xing fu Menggongchang (Happiness Factory)
 [CLICK HERE FOR MAP](http://j.map.baidu.com/8hSrI)
 
 **Tournament Organizer:** [Panda Events](http://www.pandaevents.cn/en/)  
-**Email:** info@pandaevents.cn  
+**Email:** <a href="mailto:" data-archived-email="info@pandaevents.cn">info@pandaevents.cn</a>\
 **Phone:** +86-139-5929-8323  
   
 **Main Event Registration Fee:** US$70 (online pre-reg with PayPal) / CN¥550 (on-site)  

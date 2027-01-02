@@ -76,14 +76,7 @@ archive_source:
   captured_at: '2022-02-08 10:55:55+00'
   template: drupal
   sha256: fa2f12411fa988acbbab83e11e9d939d45bd08bc8c6b885f2f5cd0bddd9024e3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 When Vision Design hands off a set to Set Design, we create a document we call the vision design handoff document. In it, the lead vision designer explains their team's vision for the set and walks the Set Design team through all the thought that went into making the vision, including showing off the many mechanics the Vision Design team has created. I started showing these vision design handoff documents in my column, and they've been very popular. Here are the ones I've previously published:
 
@@ -312,7 +305,7 @@ Of all the named mechanics, this is the one that can be put on instants and sorc
 
 * * *
 
-That's all the time we have for today. As always, I'm eager for any feedback—on this document, on my commentary, or on *Kamigawa: Neon Dynasty* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. As always, I'm eager for any feedback—on this document, on my commentary, or on *Kamigawa: Neon Dynasty* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of the vision design handoff document.
 

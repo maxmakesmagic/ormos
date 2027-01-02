@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-08-15 09:42:53+00'
   template: drupal
   sha256: c16e59735529daa3ceedc3f23e1d850a9318cf218b5805e0aca10d677c3960a7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judge@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@pastimes.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:GPAtlanta@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPAtlanta@pastimes.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/8a/87/8a8775dc4948c7d9db9700d70adae6aa7ab43e528c83642bafb48851f7692565.jpg)**Information**
 
@@ -183,7 +169,7 @@ Players must have a signed waiver and consent form to compete at Grand Prix Atla
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- Judges interested in being on staff should apply through [apps.magicjudges.org](http://apps.magicjudges.org/). Others interested in being on staff should email judge@pastimes.net or apply through the [Judge Center](http://apps.magicjudges.org/) if able. 
+ Judges interested in being on staff should apply through [apps.magicjudges.org](http://apps.magicjudges.org/). Others interested in being on staff should email <a href="mailto:" data-archived-email="judge@pastimes.net">judge@pastimes.net</a> or apply through the [Judge Center](http://apps.magicjudges.org/) if able.
 
 **Notes**  
 
@@ -275,7 +261,7 @@ Pastimes has chosen the closest hotel to the Convention Center for the hotel blo
 ### Contact Information
 
 Tournament Organizer: Alan Hochman (Pastimes)  
- Email: GPAtlanta@pastimes.net  
+ Email: <a href="mailto:" data-archived-email="GPAtlanta@pastimes.net">GPAtlanta@pastimes.net</a>\
  Phone Number: 847-470-9636 
 
 **Tournament Location**  

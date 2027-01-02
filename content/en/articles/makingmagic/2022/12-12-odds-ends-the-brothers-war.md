@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 26fcd96c2bd5066d801e1b2cff75e65f8d7c8d023d334777e293bd6a67aff8f7
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/92e6fab1
@@ -212,7 +205,7 @@ I cared most about not having colored mana in the mana costs of artifacts (save 
 
 ## Cease-Fire
 
-That's all the time I have for questions today. I want to thank everyone who took the time to send me a question. I'm sorry I couldn't get to them all. As always, I'm eager for any feedback on today's column, on any of the questions, or on *The Brothers' War* itself. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for questions today. I want to thank everyone who took the time to send me a question. I'm sorry I couldn't get to them all. As always, I'm eager for any feedback on today's column, on any of the questions, or on *The Brothers' War* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for another one of my Storm Scale articles.
 

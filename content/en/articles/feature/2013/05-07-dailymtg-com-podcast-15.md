@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-22 16:02:29+00'
   template: drupal
   sha256: f2e78f8fe05d56e34ee3ad8db7a221f1b6d51a3bcfbffa32f07aacd08137d521
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -75,7 +68,7 @@ This is the biweekly audio podcast for DailyMTG.com.
 
 The Daily MTG Podcast is on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20130507000000/http://www.wizards.com/dailymtgpodcast.xml).
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 **[Episode 15 -*Dragon's Maze*-ing](https://media.ormos.uk/00/c0/00c08aacf251e0ef594f332fa2e54b494cd5db1fac21cb7c0b157f7dd5a6df1e.mp3)** - Trick, Tifa, and Gavin share stories from the *Dragon's Maze* Prerelease and discuss the upcoming Pro Tour! *(24:08)*  
  (8.28 MB)

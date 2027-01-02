@@ -41,21 +41,7 @@ archive_source:
   captured_at: '2022-01-29 03:26:15+00'
   template: drupal
   sha256: 4f9fa20197b79ae9606bf891f33f3ef2644df581e53b9eaf8928d9df457c62d6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:pamelaw@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pamelaw@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:laura@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - laura@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c9/6c/c96c69dfac717ce405d52b47b9cb11c56c6027d087fa01cc07a13effa8fd0699.gif)  
 
@@ -80,7 +66,7 @@ Pro TourTM Show Coordinator
  Pamela Wilson  
  Phone: (425) 204-7628  
  Fax: (425) 687-8259  
- Email: **pamelaw@wizards.com**  
+ Email: **<a href="mailto:" data-archived-email="pamelaw@wizards.com">pamelaw@wizards.com</a>**
 
 **Other Contacts** 
 
@@ -162,7 +148,7 @@ You *must* have the following items to check in:
     *   a passport
 
 **Late Registration Policy**  
- To ensure that the tournament starts promptly, all competitors must register during the scheduled Thursday evening registration. Players must confirm late registration with Pamela Wilson at (425) 204-8025 or **pamelaw@wizards.com**. 
+ To ensure that the tournament starts promptly, all competitors must register during the scheduled Thursday evening registration. Players must confirm late registration with Pamela Wilson at (425) 204-8025 or **<a href="mailto:" data-archived-email="pamelaw@wizards.com">pamelaw@wizards.com</a>**.
 
 Competitors *must* return their registration form and waiver to Wizards of the Coast by Friday, January 26, 2001. 
 
@@ -233,4 +219,4 @@ USD $200,130 Prize Payout
 <table><tbody><tr><td><b>Place</b></td><td><b>Prize</b></td>&#10;</tr><tr><td>1.</td><td>  $30,000</td>&#10;</tr><tr><td>2.</td><td>  $20,000</td>&#10;</tr><tr><td>3.</td><td>  $15,000</td>&#10;</tr><tr><td>4.</td><td>  $13,000</td>&#10;</tr><tr><td>5.</td><td>  $9,000</td>&#10;</tr><tr><td>6.</td><td>  $8,500</td>&#10;</tr><tr><td>7.</td><td>  $8,000</td>&#10;</tr><tr><td>8.</td><td>  $7,500</td>&#10;</tr><tr><td>9.</td><td>  $5,600</td>&#10;</tr><tr><td>10.</td><td>$5,200</td>&#10;</tr><tr><td>11.</td><td>$4,800</td>&#10;</tr><tr><td>12.</td><td>$4,400</td>&#10;</tr><tr><td>13.</td><td>$4,100</td>&#10;</tr><tr><td>14.</td><td>$3,800</td>&#10;</tr><tr><td>15.</td><td>$3,500</td>&#10;</tr><tr><td>16.</td><td>$3,250</td>&#10;</tr><tr><td>17.</td><td>$3,000</td>&#10;</tr><tr><td>18.</td><td>$2,750</td>&#10;</tr><tr><td>19.</td><td>$2,550</td>&#10;</tr><tr><td>20.</td><td>$2,400</td>&#10;</tr><tr><td>21.</td><td>$2,250</td>&#10;</tr><tr><td>22.</td><td>$2,100</td>&#10;</tr><tr><td>23.</td><td>$2,000</td>&#10;</tr><tr><td>24.</td><td>$1,900</td>&#10;</tr><tr><td>25.</td><td>$1,800</td>&#10;</tr><tr><td>26.</td><td>$1,700</td>&#10;</tr><tr><td>27.</td><td>$1,600</td>&#10;</tr><tr><td>28.</td><td>$1,500</td>&#10;</tr><tr><td>29.</td><td>$1,400</td>&#10;</tr><tr><td>30.</td><td>$1,350</td>&#10;</tr><tr><td>31.</td><td>$1,300</td>&#10;</tr><tr><td>32.</td><td>$1,250</td>&#10;</tr><tr><td>33.</td><td>$1,200</td>&#10;</tr><tr><td>34.</td><td>$1,150</td>&#10;</tr><tr><td>35.</td><td>$1,100</td>&#10;</tr><tr><td>36.</td><td>$1,050</td>&#10;</tr><tr><td>37.</td><td>$1,000</td>&#10;</tr><tr><td>38.</td><td>$950</td>&#10;</tr><tr><td>39.</td><td>$900</td>&#10;</tr><tr><td>40.</td><td>$875</td>&#10;</tr><tr><td>41.</td><td>$850</td>&#10;</tr><tr><td>42.</td><td>$825</td>&#10;</tr><tr><td>43.</td><td>$800</td>&#10;</tr><tr><td>44.</td><td>$775</td>&#10;</tr><tr><td>45.</td><td>$750</td>&#10;</tr><tr><td>46.</td><td>$730</td>&#10;</tr><tr><td>47.</td><td>$710</td>&#10;</tr><tr><td>48.</td><td>$690</td>&#10;</tr><tr><td>49.</td><td>$675</td>&#10;</tr><tr><td>50.</td><td>$660</td>&#10;</tr><tr><td>51.</td><td>$645</td>&#10;</tr><tr><td>52.</td><td>$630</td>&#10;</tr><tr><td>53.</td><td>$615</td>&#10;</tr><tr><td>54.</td><td>$600</td>&#10;</tr><tr><td>55.</td><td>$590</td>&#10;</tr><tr><td>56.</td><td>$580</td>&#10;</tr><tr><td>57.</td><td>$570</td>&#10;</tr><tr><td>58.</td><td>$560</td>&#10;</tr><tr><td>59.</td><td>$550</td>&#10;</tr><tr><td>60.</td><td>$540</td>&#10;</tr><tr><td>61.</td><td>$530</td>&#10;</tr><tr><td>62.</td><td>$520</td>&#10;</tr><tr><td>63.</td><td>$510</td>&#10;</tr><tr><td>64.</td><td>$500</td>&#10;</tr></tbody></table>
 
 **Please note:**  
- U.S. citizens must have a W-9 on file to receive payment. If you have any questions or have not received your payment within 30 days, contact Laura Kilgore at (425) 204-7356 or **laura@wizards.com**.
+ U.S. citizens must have a W-9 on file to receive payment. If you have any questions or have not received your payment within 30 days, contact Laura Kilgore at (425) 204-7356 or **<a href="mailto:" data-archived-email="laura@wizards.com">laura@wizards.com</a>**.

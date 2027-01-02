@@ -467,13 +467,6 @@ render_recovery:
   labels:
   - Jackal Pup
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -669,4 +662,4 @@ The most important card I would like to add is Diabolic Edict. It is a viable wa
  4 Diabolic Edict  
  1 Cursed Scroll
 
-Good luck at the remaining Extended PTQs and Happy New Year. Please send comments on this article and suggestions for future articles to me at ashv80@hotmail.com.
+Good luck at the remaining Extended PTQs and Happy New Year. Please send comments on this article and suggestions for future articles to me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

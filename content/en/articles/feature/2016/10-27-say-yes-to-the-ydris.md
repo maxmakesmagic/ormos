@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:56:16+00'
   template: contentful
   sha256: d0c19b4ef9f4883e5ef994508c41b474aef6143a1115eb84aae26233618422f1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 They're finally here: Four. Color. Commanders.
 
@@ -177,7 +170,7 @@ And I can tell you from personal experience with *Commander (2016 Edition),* it 
 
 Oh, and Cube aficionados? While the mana is a bit tricky, I personally can't wait for the first time I connect with this in a Cube draft. Ah, good times.
 
-Curious about anything in this article, or just want to send along your thoughts on Ydris? I'm always happy to hear from you! Feel free to contact me by [sending me a tweet](http://www.twitter.com/GavinVerhey), asking a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or writing an email (in English, please) to BeyondBasicsMagic@Gmail.com.
+Curious about anything in this article, or just want to send along your thoughts on Ydris? I'm always happy to hear from you! Feel free to contact me by [sending me a tweet](http://www.twitter.com/GavinVerhey), asking a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or writing an email (in English, please) to <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 I'll be back next week. Talk with you again then!
 

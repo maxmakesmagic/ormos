@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-05 02:50:00+00'
   template: drupal
   sha256: 833837d3b31af59e7f03fb9ea440017ffe725dcbfb41ba2b3fab3a98b3e9de79
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:hayden-william.courtland@mssm.edu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - hayden-william.courtland@mssm.edu
-  occurrences: 1
+render_recovery: []
 ---
 At Pro Tour Hawaii Paul Morris led an excellent seminar on how to grow and develop the judge community in your local area. This topic is often overlooked in judge discussions, but its overall importance and individual benefits are substantial. This article is a synthesis of ideas from the PT Hawaii seminar, from judges in my local community, and from my own personal experiences.
 
@@ -113,5 +106,5 @@ By now you should better understand the fundamentals of building a local judge c
 
 Hayden-William Courtland, New York, NY  
  Level 2  
-hayden-william.courtland@mssm.edu  
+<a href="mailto:" data-archived-email="hayden-william.courtland@mssm.edu">hayden-william.courtland@mssm.edu</a>\
  HaydenW on EFnet's #mtgjudge

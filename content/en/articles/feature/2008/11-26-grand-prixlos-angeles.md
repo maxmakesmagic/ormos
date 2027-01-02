@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-06-24 05:44:43+00'
   template: drupal
   sha256: 5b6e5906bf855e000f39ec9b5e31287d734ffdab2cb2d7d2e4666ae45e8f8d11
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sunmesaevents@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sunmesaevents@aol.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a3/3b/a33b144186b3debca4723d884c3a0faed7436568b610faee214db972c11d3cbc.jpg)**Information**
 
@@ -135,7 +128,7 @@ The main tournament at Grand Prix–Los Angeles is open to **Magic** players of 
 
 **Judges**
 
-The Head Judge for Grand Prix–Los Angeles is Scott Marshall. If you wish to volunteer as a judge at Grand Prix–Los Angeles, please contact Glenn Godard at sunmesaevents@aol.com.
+The Head Judge for Grand Prix–Los Angeles is Scott Marshall. If you wish to volunteer as a judge at Grand Prix–Los Angeles, please contact Glenn Godard at <a href="mailto:" data-archived-email="sunmesaevents@aol.com">sunmesaevents@aol.com</a>.
 
 **Notes**  
 
@@ -224,7 +217,7 @@ Volkan Baga is one of the next generation of artists crafting amazing images for
 ### Contact Information
 
 **Sunmesa EventsWeb**: [www.sunmesaevents.com](http://www.sunmesaevents.com/)  
-**email**: sunmesaevents@aol.com  
+**email**: <a href="mailto:" data-archived-email="sunmesaevents@aol.com">sunmesaevents@aol.com</a>\
 **Phone**: (505) 720-8249
 
 Radisson Hotel At Los Angeles Airport  

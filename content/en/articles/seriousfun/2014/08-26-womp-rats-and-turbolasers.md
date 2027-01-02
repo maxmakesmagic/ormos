@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 *Luke: "But it's not impossible. I used to bull's-eye womp rats in my T-16 back home, and they're not much bigger than two meters!"*
 
@@ -225,7 +218,7 @@ In the end, we have a deck that plays well and is well positioned to benefit fro
 
 Bruce Richard
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 [@manaburned](https://twitter.com/manaburned)
 

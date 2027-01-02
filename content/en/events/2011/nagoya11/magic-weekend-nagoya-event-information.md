@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-07-01 17:23:48+00'
   template: aspx
   sha256: c03365dc43f7c99402f7a02cdbc53a906f9c5c903656e2c0065f57dc22332502
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/cb/e2/cbe2da12af8334371cd655bd2ce213b62089c4c85aa25b6215de705747b5e017.jpg) 
 
@@ -103,7 +96,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a press credential for **Magic** Weekend Nagoya. Wizards of the Coast asks that all media requests be submitted by May 27 (two weeks prior to the event).
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a press credential for **Magic** Weekend Nagoya. Wizards of the Coast asks that all media requests be submitted by May 27 (two weeks prior to the event).
 
  
 

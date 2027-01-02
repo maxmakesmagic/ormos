@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 00:23:17+00'
   template: contentful
   sha256: 4ade8682894826749952f44f7f91ffc87115b2d45b3c4a7084297c4f373156ef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 Last week I began telling you [the design story of *Kaladesh*](/en/articles/makingmagic/2016/09-05-kaladesh-ingredients-part-1). Next week, I will continue that story, but I'm taking a break this week to talk about another exciting thing *Kaladesh* will be introducing to *Magic*. I'll explain what it is, walk through how and why it came about, and then show off some pretty cool cards. Hopefully, that piques your curiosity.
 
@@ -159,7 +152,7 @@ That said, it's time to finally see some *Kaladesh Inventions* cards.
 ![](http://media.wizards.com/2016/bVvMNuiu2i_KLD/en_D0ddv8jx2q.png)![](http://media.wizards.com/2016/bVvMNuiu2i_KLD/en_FdbIY0dN8x.png)  
 ![](http://media.wizards.com/2016/bVvMNuiu2i_KLD/en_y8smQPJEaH.png)![](http://media.wizards.com/2016/bVvMNuiu2i_KLD/en_oQZ2O7i1IF.png)
 
-And that, my faithful readers, is the *Masterpiece Series* in general and *Kaladesh Inventions* in particular. I hope you all are as excited to see them as we are to make them. I always want feedback, but today even more so as I announced something pretty big. Please feel free to write me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) to let me know what you think of the *Masterpiece Series* and/or *Kaladesh Inventions*.
+And that, my faithful readers, is the *Masterpiece Series* in general and *Kaladesh Inventions* in particular. I hope you all are as excited to see them as we are to make them. I always want feedback, but today even more so as I announced something pretty big. Please feel free to write me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) to let me know what you think of the *Masterpiece Series* and/or *Kaladesh Inventions*.
 
 Join me next week for part 2 of my design story on the making of *Kaladesh*.
 

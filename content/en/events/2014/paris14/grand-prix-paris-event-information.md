@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-03-25 15:53:19+00'
   template: aspx
   sha256: 0f6ad1d20c70394031e0cf6e3acd0d7a4db63ab60162bd4c179535ea13d6951d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:contact@bazaar-of-moxen.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contact@bazaar-of-moxen.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a5/fc/a5fc61d555abebccdb4b8fe8c307adee4c0668891fd91530a9122f22d0246d04.jpg) 
 
@@ -261,7 +254,7 @@ All details on how to reach the venue can be found on [www.bazaar-of-moxen.com](
 ### Contact Information
 
 Tournament Organizer: Kevin Desprez  
- Email: contact@bazaar-of-moxen.com
+ Email: <a href="mailto:" data-archived-email="contact@bazaar-of-moxen.com">contact@bazaar-of-moxen.com</a>
 
 **Venue Address**
 

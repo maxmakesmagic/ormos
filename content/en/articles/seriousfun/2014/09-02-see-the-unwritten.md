@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 [Commune with Nature](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+Nature) is a nice card. For only one green mana, you show the top five cards of your library. You can pick a creature from among those five cards and put it in your hand, then put the rest of the cards on the bottom of your library. Admittedly, you take the chance that you won't find a creature in those five cards, but green decks tend to be creature heavy, so it really isn't much of a threat. There isn't even any fear of getting decked, since the cards you don't pick go to the bottom of your library. I'd prefer the cards go to the graveyard, since there are so many ways to benefit from cards in your graveyard, but if milling is a concern, there you go.
 
@@ -335,6 +328,6 @@ But if See the Unwritten could be twice as good, it probably comes with a pretty
 
 Bruce Richard
 
-mtgseriousfun@gmail.com.
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>.
 
 [@manaburned](https://twitter.com/manaburned)

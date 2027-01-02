@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:30+00'
   template: contentful
   sha256: ca909334f2c5aa8ffd3cd3851de0ccf251603651351ffa80827affab2b147d6a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2017/11-07-the-un-ending-saga-part-1) I started telling *Unstable*'s design story, but I began early because I had a lot of story to tell. Today is the beginning of previews, so today I get to continue the story but also show you preview cards from the set. (And I have a lot of them today.) Today's section of the story is about the largest feature of the set—Contraptions! The story of their design is a long and winding one, and I'm excited that I finally get to tell it.
 
@@ -276,7 +269,7 @@ And that is the story of Contraptions and their journey through the design of *U
 
 Hopefully today's previews have given you a glimpse into the fun that awaits you in *Unstable*.
 
-As I've been working on Contraptions for so many years, I'm extra eager to hear feedback on the mechanic (and today's article about it). You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As I've been working on Contraptions for so many years, I'm extra eager to hear feedback on the mechanic (and today's article about it). You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for the third and final piece of the *Unstable* design story.
 

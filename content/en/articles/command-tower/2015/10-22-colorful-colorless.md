@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Deckliste
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 With plenty of time to play with *Battle for Zendikar*, I can safely say that colorless cards are causing me headaches. Draft woes aside, the utility and power of things like [Scour from Existence](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scour+from+Existence) and [Hedron Archive](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive) have nudged my Commander decks in unexpected ways.
 
@@ -702,7 +695,7 @@ Just don't forget that the Eldrazi are really the enemy here.
 
 This week's question is for the digital dabblers that take up Commander arms online: **If you play Commander on *Magic Online*, what's your favorite commander to play there and why?**
 
-*   Feedback via email in English.
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English.
 *   300-word limit to share the reason and decklist from *Magic Online*.
 *   Sample decklist (does not count against word limit).
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type. (Submissions that don't follow this rule will be ignored.)

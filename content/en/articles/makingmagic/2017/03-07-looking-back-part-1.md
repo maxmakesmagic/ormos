@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:50:28+00'
   template: contentful
   sha256: e3192f30dba3e5667b5f7240bf3049e6c440dfc87e41e7748f80fcc214512dd5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 When Standard-legal sets come out, I always do an article or two where I talk about design stories of different cards. *Modern Masters 2017* *Edition* has cards from *Eighth Edition* through *Magic 2014*, so I thought it might be fun to go back and talk about designs from cards throughout the game's history. I tried whenever possible to either talk about cards whose story I haven't told or tell different stories for cards I have talked about before. That said, let's talk about some old (and new) cards.
 
@@ -209,7 +202,7 @@ Looking back, I have a lot of issue with *Planar Chaos* in that I believe it cau
 
 # More to Come
 
-That's all the time I have for today. I hope you all have enjoyed the peek back at designs from over the years. As always, I'm eager in your feedback—on today's column, or any of the cards I discussed, or *Modern Masters 2017 Edition*. You can email me or write to me through any of my social media account ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+That's all the time I have for today. I hope you all have enjoyed the peek back at designs from over the years. As always, I'm eager in your feedback—on today's column, or any of the cards I discussed, or *Modern Masters 2017 Edition*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or write to me through any of my social media account ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week when I'll tell a bunch more stories about the cards of *Modern Masters 2017 Edition*.
 

@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 At my core, I'm a negative person.
 
@@ -200,4 +193,4 @@ I hope you'll take the caution Mr. Poopypants offers along with the joy and glee
 
 Bruce Richard  
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

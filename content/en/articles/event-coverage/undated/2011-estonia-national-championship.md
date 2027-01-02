@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:47:50+00'
   template: aspx
   sha256: aa3456619bce09ccd3151dc317db5f97886e010072698b0bd4997f15ea438df3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:kaupo@procard.ee"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kaupo@procard.ee
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 6 August 2011  
 **Location**: Shopping Center Solaris, Estonia pst. 9  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Estonia Championship is open to all citizens or per
 
 ### Contact information
 
-**Email**: kaupo@procard.ee  
+**Email**: <a href="mailto:" data-archived-email="kaupo@procard.ee">kaupo@procard.ee</a>\
 **Telephone**: +37256702568  
 **Website**: [www.maagia.net](http://www.maagia.net/)
 

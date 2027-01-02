@@ -69,13 +69,6 @@ archive_source:
   template: contentful
   sha256: 920b9347a76e388b80d6105a7ddeadc799cb5c3949de67c11bce4d3153feceed
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -323,7 +316,7 @@ Of all the sets I've ever designed, *Innistrad* is in contention for my best eve
 
 * * *
 
-I hope you enjoyed looking back at original *Innistrad*. I'd love to hear your feedback on any of the things I talked about today. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed looking back at original *Innistrad*. I'd love to hear your feedback on any of the things I talked about today. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me later in the week next week as *Innistrad: Midnight Hunt* previews begin, and we can see the latest take on *Magic*'s gothic horror world.
 

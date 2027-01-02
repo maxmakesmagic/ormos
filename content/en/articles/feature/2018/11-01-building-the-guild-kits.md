@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2019-06-10 10:54:47+00'
   template: drupal
   sha256: 10d82ecd5901275426852a10cbe1c1ad33ff215edfe1853b25f1e8ae76cdc3fc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Coming back to Ravnica always feels a little like coming home.
 
@@ -197,7 +190,7 @@ The Guild Kits feature four Guildgates and four bounce lands for their guild, as
 
 I'm so thrilled about how the Guild Kits turned out, and I can't wait for them to get into your hands! You're going to be able to go and check them out for yourself in practically no time at all: this Friday, November 2!
 
-Go pick up a copy (or, you know, five), and let us know what you think. Do you like the decks? What about the accessories? The spindown die? The pin? The deck box? Let us know! Feel free to send me what you think on [Twitter](http://www.twitter.com/gavinverhey), by asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or via email at BeyondBasicsMagic@gmail.com. As showcased earlier, your feedback really does determine what we do with Annex in the future.
+Go pick up a copy (or, you know, five), and let us know what you think. Do you like the decks? What about the accessories? The spindown die? The pin? The deck box? Let us know! Feel free to send me what you think on [Twitter](http://www.twitter.com/gavinverhey), by asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or via email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. As showcased earlier, your feedback really does determine what we do with Annex in the future.
 
 Going forward, we've decided to do Annex products when they make sense instead of forcing them for every set. For *Guilds of Ravnica* and *Ravnica Allegiance*, we are putting two out in a short period of time. For "Milk," the spring set after *Ravnica Allegiance*, for example, we're not doing an Annex. So, let me know what formats, decks, or kinds of play you want in an Annex product, and I'll do my best to make it happen.
 

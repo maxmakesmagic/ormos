@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: a9eb55d8d02a4e369f7e0e2bbaa31f775371ee035427c6e59901958c8223d39a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@play-mtg.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@play-mtg.eu
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/wjs7GfCmCGP2)
 
 **Tournament Organizer:** play-mtg.eu  
-**Email:** info@play-mtg.eu  
+**Email:** <a href="mailto:" data-archived-email="info@play-mtg.eu">info@play-mtg.eu</a>\
 **Phone:** +32 53 59 01 02  
   
 **Main Event Registration Fee:** 65€ (Early Bird price of 55€ until Sunday, April 30 at midnight)  

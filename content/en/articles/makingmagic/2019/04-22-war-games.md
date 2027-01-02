@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:40:59+00'
   template: contentful
   sha256: 32e2c3219e803e4c9e1ddb876d55dc20de7cfb129d439beb709f9a0e2ee631e1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/14/14/14146600771cdd2e942734c75f8c68ec3130cbf277e3b2423faf01c3e5586a6d.jpg)![](https://i.ormos.uk/90/1e/901e7132d27b71a483e21edeaeae733ba8024dba13608defc9ed8408ff31fb5d.jpg)![](https://i.ormos.uk/d1/7f/d17f5ef5bad8173055dbc96f02c397218cd783191fe583f1c2af77f7dfe3102c.jpg)](https://web.archive.org/web/20190422000000/https://magic.wizards.com/en/mtgarena?inline)
 
@@ -211,7 +204,7 @@ When proliferate first appeared in *Scars of Mirrodin* block, R&D was hesitant t
 
 # Tug of War
 
-That's all the time I have for today. As always, I'm eager to hear your thoughts on my column, any of the cards I talked about, or *War of the Spark* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. As always, I'm eager to hear your thoughts on my column, any of the cards I talked about, or *War of the Spark* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for more card-by-card design stories from *War of the Spark*.
 

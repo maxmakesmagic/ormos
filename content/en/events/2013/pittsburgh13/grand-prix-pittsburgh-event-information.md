@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-06-30 08:35:10+00'
   template: aspx
   sha256: 91d0a94ca601e2b9549b0846a3e85042f3e4e1b0c8728783fe5ea44fe0105fe6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:alex.bastecki@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alex.bastecki@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/86/5f/865f22675332e3a1c1101775d3cc77a49fed2b67470755aa3abaf1be46c93c4b.jpg) 
 
@@ -148,7 +134,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix Atlantic City is Jeff Morrow. Judge applications are closed. Judge certification will be available on site. Please contact Alex Bastecki at alex.bastecki@gmail.com for details and to arrange your certification. 
+ The Head Judge for Grand Prix Atlantic City is Jeff Morrow. Judge applications are closed. Judge certification will be available on site. Please contact Alex Bastecki at <a href="mailto:" data-archived-email="alex.bastecki@gmail.com">alex.bastecki@gmail.com</a> for details and to arrange your certification.
 
 **Notes**  
  
@@ -311,7 +297,7 @@ Pittsburgh is a well-connected city. Its location in Western Pennsylvania makes 
 ### Contact Information
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 1-877-913-8881 
 
 **Venue Address**

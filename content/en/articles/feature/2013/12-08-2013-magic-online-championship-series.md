@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2022-10-03 04:44:08+00'
   template: drupal
   sha256: 434d247415c7d20dd3c58e5496846cccba6d628e4a7012518a50efad47fd550c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Updated November 18, 2013: There will be two Player of the Year events in 2013. [New information has been posted in the Announcements](https://web.archive.org/web/20131208000000/http://community.wizards.com/content/blog/3954481).
 
@@ -179,7 +172,7 @@ Please Note: Limited format events (booster draft and sealed deck) will use Phan
 
 The winner of each Season Finals will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the 2013 **Magic Online** Championship and verify your personal information.
+If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the 2013 **Magic Online** Championship and verify your personal information.
 
 **MAGIC ONLINE CHAMPIONSHIP SERIES PLAYER OF THE YEAR CHAMPIONSHIP DETAILS**    
 *START TIME:* Saturday, December 14, 2013, at 11:00 AM PST (19:00 UTC).  

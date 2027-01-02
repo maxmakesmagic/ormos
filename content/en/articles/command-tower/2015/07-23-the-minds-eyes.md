@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Predicting opponents in *Magic* is hard, but rewarding. If you can intuit the spells and actions of other players before they're made, using some sort of telepathy, you have a significant advantage over them.
 
@@ -522,7 +515,7 @@ It's fun to win games of Commander, and it's kinda fun to see an unexpected way 
 
 This week's question is a look at how we adapt to those losing situations, learning from past plays to inform future decks: **What's the biggest change you've made to a Commander deck after losing with it?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   300 word limit to explain the deck and why it changed
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type. Submissions that don't follow this rule will be ignored.

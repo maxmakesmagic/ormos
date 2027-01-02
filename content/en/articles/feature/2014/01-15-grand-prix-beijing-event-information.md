@@ -61,13 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:tony.lee@playeventsllp.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tony.lee@playeventsllp.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: httphttp://gym.ustb.edu.cn/index.php
   reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
     kept its text.
@@ -274,7 +267,7 @@ For more information on traveling in Beijing, please visit the following site: [
 ### Contact Information
 
 Tournament Organizer: [Play! Events China](http://www.playeventschina.com/)  
- Email:tony.lee@playeventsllp.com  
+ Email:<a href="mailto:" data-archived-email="tony.lee@playeventsllp.com">tony.lee@playeventsllp.com</a>\
  Phone Number: +86-13801110286 
 
 **Tournament Location**  

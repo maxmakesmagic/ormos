@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2014-05-05 13:03:22+00'
   template: aspx
   sha256: 3ec05fb5847aae2f6bace7b2f6b129ca093c9447780566a682493b0fe4132938
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gpprizes@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpprizes@gordianknotgames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@gordianknotgames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/e3/4f/e34f4cae5167d4fc1d5bf8b4354e982c227d836bbeb8e354ead155c0c1a5c414.jpg) 
 
@@ -115,7 +101,7 @@ Grand Prix Warsaw 2014 promises to be a classic event as it will be the first Eu
 
 ### Tournament Format and Schedule
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Place</b>&#10;    </td>&#10;    <td>&#10;      <b>Prize Money</b>&#10;    </td>&#10;    <td>&#10;      <b>Pro Points</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>$4,000 </td>&#10;    <td>8</td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>$2,700 </td>&#10;    <td>6</td>&#10;  </tr>&#10;  <tr>&#10;    <td>3-4</td>&#10;    <td>$1,500 </td>&#10;    <td>5</td>&#10;  </tr>&#10;  <tr>&#10;    <td>5-8</td>&#10;    <td>$1,000 </td>&#10;    <td>4</td>&#10;  </tr>&#10;  <tr>&#10;    <td>9-12</td>&#10;    <td>$600 </td>&#10;    <td>3</td>&#10;  </tr>&#10;  <tr>&#10;    <td>13-16</td>&#10;    <td>$550 </td>&#10;    <td>3</td>&#10;  </tr>&#10;  <tr>&#10;    <td>17-23</td>&#10;    <td>$500 </td>&#10;    <td>2</td>&#10;  </tr>&#10;  <tr>&#10;    <td>24-32</td>&#10;    <td>$400 </td>&#10;    <td>2</td>&#10;  </tr>&#10;  <tr>&#10;    <td>33-64</td>&#10;    <td>$300 </td>&#10;    <td>1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>65-100</td>&#10;    <td>$250* </td>&#10;    <td>0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>101-150</td>&#10;    <td>$200* </td>&#10;    <td>0</td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="3"> *If Grand Prix attendance is 1,200-2,399 participants, prize money will be paid out to 100th place. If Grand Prix attendance is 2,400 or more participants, prize money will be paid out to 150th place. <br> Top 4 finishers also earn invitations and airfare to Pro Tour <i><b>Magic</b> 2015 </i> in Portland (August 2014). <br> If Grand Prix attendance is 1,200 or more, Top 8 finishers earn invitations and airfare, and all players with 39 or more match points who do not make Top 8 earn invitations. <br> Top 64 payout information at <a>gpprizes@gordianknotgames.co.uk</a><br> All prizes displayed in U.S. dollars. Prizes subject to change. </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Place</b>&#10;    </td>&#10;    <td>&#10;      <b>Prize Money</b>&#10;    </td>&#10;    <td>&#10;      <b>Pro Points</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>$4,000 </td>&#10;    <td>8</td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>$2,700 </td>&#10;    <td>6</td>&#10;  </tr>&#10;  <tr>&#10;    <td>3-4</td>&#10;    <td>$1,500 </td>&#10;    <td>5</td>&#10;  </tr>&#10;  <tr>&#10;    <td>5-8</td>&#10;    <td>$1,000 </td>&#10;    <td>4</td>&#10;  </tr>&#10;  <tr>&#10;    <td>9-12</td>&#10;    <td>$600 </td>&#10;    <td>3</td>&#10;  </tr>&#10;  <tr>&#10;    <td>13-16</td>&#10;    <td>$550 </td>&#10;    <td>3</td>&#10;  </tr>&#10;  <tr>&#10;    <td>17-23</td>&#10;    <td>$500 </td>&#10;    <td>2</td>&#10;  </tr>&#10;  <tr>&#10;    <td>24-32</td>&#10;    <td>$400 </td>&#10;    <td>2</td>&#10;  </tr>&#10;  <tr>&#10;    <td>33-64</td>&#10;    <td>$300 </td>&#10;    <td>1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>65-100</td>&#10;    <td>$250* </td>&#10;    <td>0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>101-150</td>&#10;    <td>$200* </td>&#10;    <td>0</td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="3"> *If Grand Prix attendance is 1,200-2,399 participants, prize money will be paid out to 100th place. If Grand Prix attendance is 2,400 or more participants, prize money will be paid out to 150th place. <br> Top 4 finishers also earn invitations and airfare to Pro Tour <i><b>Magic</b> 2015 </i> in Portland (August 2014). <br> If Grand Prix attendance is 1,200 or more, Top 8 finishers earn invitations and airfare, and all players with 39 or more match points who do not make Top 8 earn invitations. <br> Top 64 payout information at <a href="mailto:" data-archived-email="gpprizes@gordianknotgames.co.uk">gpprizes@gordianknotgames.co.uk</a><br> All prizes displayed in U.S. dollars. Prizes subject to change. </td>&#10;  </tr>&#10;</tbody></table>
 
 **Format**: [*Theros* Block Sealed Deck/Booster Draft](https://web.archive.org/web/20140415053259/http://www.wizards.com/Magic/TCG/Resources.aspx?x=mtg/tcg/resources/formats-sanctioned#limited)  
 **Participation Fee**: €50 
@@ -284,7 +270,7 @@ The train schedule is available at:
 ### Contact Information
 
 Tournament Organizer: [Gordian Knot Games](http://gordianknotgames.co.uk/magicgrandprix.html)  
- Email: info@gordianknotgames.co.uk  
+ Email: <a href="mailto:" data-archived-email="info@gordianknotgames.co.uk">info@gordianknotgames.co.uk</a>\
  Phone Number: +441474 770030 
 
 **Tournament Location**  

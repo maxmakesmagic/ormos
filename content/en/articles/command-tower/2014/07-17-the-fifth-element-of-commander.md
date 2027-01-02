@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-10-04 03:49:04+00'
   template: drupal
   sha256: aa9dad9fe760437a09ea2d97b8582618758ec22c34050bbb2467bd643c5e701a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Commander isn't like other formats, and I don't mean just the nuts and bolts of deck requirements and cards included.
 
@@ -201,7 +194,7 @@ Toby's a great guy I'm proud to know on a first-name basis, and with good timing
 
 While we'll follow up on convoke in Commander next week, I ran into an unexpected question that I'm sure some of you have considered in one way or another: **Is there a commander in Commander to destroy on sight? If so, why?**
 
-*   Feedback via email
+*   Feedback via <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">email</a>
 *   300 word limit to explain which commander you target, and why
 *   **Sample decklist is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type (Submissions that don't follow this rule will be ignored.)

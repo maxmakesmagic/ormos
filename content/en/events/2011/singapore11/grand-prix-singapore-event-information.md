@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2013-07-06 12:07:23+00'
   template: aspx
   sha256: 95c330df23bbafe6bf2a51238e01db4a4c7c725bbfbb75b2f00a9eac4fa39ddb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: 'mailto: sinclair.yuen@wizards.com '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sinclair.yuen@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/26/42/26429551270bd60f0db3ea478ff35035887ad1ba57abf204b205b4e1e49fd584.jpg) 
 
@@ -350,7 +343,7 @@ Subject to a maximum of $13.00 per day.
 ### Contact Information
 
 Wizards of the Coast  
- Email: sinclair.yuen@wizards.com  
+ Email: <a href="mailto:" data-archived-email="sinclair.yuen@wizards.com">sinclair.yuen@wizards.com</a>\
  Phone: +65-63095279
 
 **Venue Information**  

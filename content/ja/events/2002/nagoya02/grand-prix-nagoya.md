@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2002-06-23 13:09:55+00'
   template: classic_asp
   sha256: 788a7a5c7c041cef49898b4355f0044328488d75c965c032bacfb39c20ee1f01
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:cardgame@hobbyjapan.co.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - cardgame@hobbyjapan.co.jp
-  occurrences: 1
+render_recovery: []
 ---
 ### マジック：ザ・ギャザリング プロツアー・ボストン予選  
  2002 年 5 月 11 - 12 日
@@ -149,7 +142,7 @@ render_recovery:
 *   シールドデッキ: ¥ 2,000
 
 **マジック・トレード・コーナー**  
- ãブース出展をご希望の方へ：出展には電子メールによるブースの事前予約が必要です（当日の受付は行いません）。件名を必ず「GP-Fukuoka Card Dealer」として、希望するブース数、代表者氏名、連絡先電話番号をご記入の上、cardgame@hobbyjapan.co.jp までお申し込みください。事前予約締切は 1 月 31 日（木）となります。なお、マジック：ザ・ギャザリングの中古カード（シングルカードと呼ばれるもの）以外の扱いはご遠慮ください。
+ ãブース出展をご希望の方へ：出展には電子メールによるブースの事前予約が必要です（当日の受付は行いません）。件名を必ず「GP-Fukuoka Card Dealer」として、希望するブース数、代表者氏名、連絡先電話番号をご記入の上、<a href="mailto:" data-archived-email="cardgame@hobbyjapan.co.jp">cardgame@hobbyjapan.co.jp</a> までお申し込みください。事前予約締切は 1 月 31 日（木）となります。なお、マジック：ザ・ギャザリングの中古カード（シングルカードと呼ばれるもの）以外の扱いはご遠慮ください。
 
 **アーティスト・サイン会／来日アーティスト**  
  Edward P. Beard, Jr. 氏（代表作：Psychatog／サイカトグ、Birds of Paradise／極楽鳥、他）

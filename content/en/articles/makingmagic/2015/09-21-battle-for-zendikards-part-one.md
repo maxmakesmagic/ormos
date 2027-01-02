@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:05:59+00'
   template: contentful
   sha256: f62e1b28c95e9e4430d366f80296d5dbfe6b387224195ba89ac8b11419081213
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 The preview weeks are over, so it's time for me to start telling some card-by-card and cycle-by-cycle design stories. I have a lot to say, so let's jump right in.
 
@@ -225,7 +218,7 @@ It took many years, but I finally got my X for an X/X. The key apparently was to
 
 # From A to E
 
-Well, I've run out of time for today, but I've only made it to E. That means I'll be back for at least one more installment. As always though, I'm interested in hearing feedback from you, about this column or *Battle for Zendikar* in general*.* You can contact me through my email or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Well, I've run out of time for today, but I've only made it to E. That means I'll be back for at least one more installment. As always though, I'm interested in hearing feedback from you, about this column or *Battle for Zendikar* in general*.* You can contact me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for more card-by-card design stories.
 

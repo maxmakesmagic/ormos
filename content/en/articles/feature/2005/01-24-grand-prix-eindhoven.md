@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-09-26 19:32:09+00'
   template: drupal
   sha256: 22a524f7fb5b55f67ae53eefd84ed05fb2d8c114e866a8d624ba211b6aa8f521
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:reservations.eindhoven@ichotelsgroup.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reservations.eindhoven@ichotelsgroup.com
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events. 
 
@@ -156,7 +149,7 @@ HOTEL
 
 *   Direct number: +31-40-235 82 48.
 *   Direct fax: +31-40-235 82 72.
-*   Direct e-mail: reservations.eindhoven@ichotelsgroup.com.  
+*   Direct e-mail: <a href="mailto:" data-archived-email="reservations.eindhoven@ichotelsgroup.com">reservations.eindhoven@ichotelsgroup.com</a>.
   
 [www.eindhoven.holiday-inn.com](http://www.eindhoven.holiday-inn.com/)  
  Holiday Inn Eindhoven is ideally situated in the centre of Eindhoven, opposite the Central Station and the “beursgebouw Eindhoven”. The distancy to the airport Eindhoven is only eight kilometres (five miles). The World Trade Centre is only 200 metres from the hotel and luxury shopping centres are in the immediate vicinity.  

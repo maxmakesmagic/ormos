@@ -571,13 +571,6 @@ render_recovery:
   labels:
   - Oversold Cemetery
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpbs@andrew.cmu.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pbs@andrew.cmu.edu
-  occurrences: 1
 ---
 ### White-Blue And White-Black
 
@@ -656,5 +649,5 @@ The weekend of PT Boston I participated in my first *Onslaught* team booster dra
 
 In the next installment of this series I'll talk about the dreaded green-white and the versatile red-white combinations, as well as highlight some of the white cards that I feel are undervalued. Feel free to email me with questions, comments, and whatever else.
 
-Paul Sottosanti (pbs@andrew.cmu.edu)  
+Paul Sottosanti (<a href="mailto:" data-archived-email="pbs@andrew.cmu.edu">pbs@andrew.cmu.edu</a>)\
  Yegg on ***Magic** Online*

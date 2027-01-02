@@ -69,13 +69,6 @@ render_recovery:
   target: https://share.transistor.fm/e/011b497a/dark
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -156,7 +149,7 @@ Unlike the last playtest, this one went fantastically well. Getting rewarded for
 
 ## Live and Learn
 
-I've hit my 3,000 words for today. Part three will be coming, but not right away. I'll continue this series when I find opportunities to do so. As always, I'm curious to hear your thoughts on today's column and any of the lessons. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I've hit my 3,000 words for today. Part three will be coming, but not right away. I'll continue this series when I find opportunities to do so. As always, I'm curious to hear your thoughts on today's column and any of the lessons. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the start of *March of the Machine* previews.
 

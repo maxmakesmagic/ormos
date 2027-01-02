@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:24:12+00'
   template: contentful
   sha256: 16cbaefcfe6fe67164645da2cebb6d518e6e708c3788174a88aa43140edd6ff9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Hello, everyone, and welcome to my first *Ikoria: Lair of the Behemoths* preview article. This set has a cool design story that I've been dying to tell you all, so I'm happy it's finally time to do so. I'm going to introduce you to the *Ikoria* Vision Design team, explain how we made our main mechanic (mutate), and show off a cool preview card. I hope that encourages you to keep reading.
 
@@ -222,7 +215,7 @@ For the full explanation of how exactly mutate works, you can check out the *Iko
 
 # Mutate Is Enough
 
-Mutate went through a long and winding design path, but we ended up with something that is novel, flavorful, and very fun. I can't wait to see what you all think of it once you get to play it. As always, I'm eager to hear your thoughts on today's column, mutate, or anything else about *Ikoria: Lair of Behemoths*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumble](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+Mutate went through a long and winding design path, but we ended up with something that is novel, flavorful, and very fun. I can't wait to see what you all think of it once you get to play it. As always, I'm eager to hear your thoughts on today's column, mutate, or anything else about *Ikoria: Lair of Behemoths*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumble](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I explore more of *Ikoria*'s design, including a mechanic that's just as weird as mutate.
 

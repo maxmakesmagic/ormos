@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: d5b8b1efe150939ef58684d6aaf46431d07da473d8851fd69ba0ca116d7ea743
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/2982b52b
@@ -278,7 +271,7 @@ Here's the art description:
 
 ## Urza's Saga
 
-I hope you enjoyed today's story of how melded Urza came to be. As always, I'm eager to hear your feedback on today's column, on Urza, or on *The Brothers' War*. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed today's story of how melded Urza came to be. As always, I'm eager to hear your feedback on today's column, on Urza, or on *The Brothers' War*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I preview *Dominaria Remastered*.
 

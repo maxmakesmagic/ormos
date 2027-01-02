@@ -70,13 +70,6 @@ render_recovery:
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 ---
 There may be five colors in *Magic*, but only one can truly light the competition on fire: red. Tapping Mountains all the way to victory has a storied history in the game, and in today's Standard field, it's still finding success the same way it did 20 years ago.
 
@@ -505,6 +498,6 @@ Looking for a Standard Showdown tournament near you? Use this locator to find yo
 
  
 
-Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at standardshowdown@wizards.com or by filling out the form below.
+Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a> or by filling out the form below.
 
 [Content loading...](http://www.snapapp.com/)

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:35:44+00'
   template: contentful
   sha256: 70a4f3a947e4a7bf04906e97e3356911c60aa79c0a699aad8d21b6865c8483b1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Two weeks ago](/en/articles/makingmagic/2018/11-13-the-rabiah-scale-part-1), I introduced you all to the Rabiah Scale, a scale I use on [my blog](http://www.markrosewater.tumblr.com/) to talk about how likely we are to visit a particular plane in a Standard-legal set. There were so many planes to talk about, I didn't get to them all, so today is the second half of that article. The first article explains the scale and the criteria, so please go back and read that first if you haven't yet.
 
@@ -501,7 +494,7 @@ The one issue on a return is steering closer to original *Zendikar* than *Battle
 
 # As the Worlds Turn
 
-And that wraps up the Rabiah Scale. I hope this two-parter gave you an insight into how likely we are to return to each of our major planes. As always, I'm eager for your feedback. It could be about today's column or about any of the planes I talked about and whether you'd like to see us visit there in a Standard-legal set. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+And that wraps up the Rabiah Scale. I hope this two-parter gave you an insight into how likely we are to return to each of our major planes. As always, I'm eager for your feedback. It could be about today's column or about any of the planes I talked about and whether you'd like to see us visit there in a Standard-legal set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me next week for part two of my look into the card designs of the *Weatherlight* crew.
 

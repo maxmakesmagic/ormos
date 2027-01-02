@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2016-08-24 11:31:23+00'
   template: drupal
   sha256: cd851c20f9063fd2209f4766e93dc900f85b6e074079323719c6e8ae874ff008
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic Online* has festivals to celebrate a format and its players, as well as to encourage others to join in on the fun. Interested in playing Legacy but haven't given it a try? Already play and want to get your friends to join you? This festival is the time!
 
@@ -114,7 +107,7 @@ What prizes are available in the Legacy Festival Championship? See the full priz
 
 # Discover. Assemble. Conquer.
 
-Join us for an amazing six weeks of Legacy and *Eternal Masters*! Have feedback on the Legacy Festival? You can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), or the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at MagicOnlineFeedback@wizards.com.
+Join us for an amazing six weeks of Legacy and *Eternal Masters*! Have feedback on the Legacy Festival? You can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), or the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>.
 
 Below are the event details for each of the events above.
 

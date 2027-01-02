@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:28+00'
   template: contentful
   sha256: 64b7b099a29d96e68762cec55f62ae09df7166d1a1646cd0720f0e01604243eb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first *Eldritch Moon* Preview Week. Today, I'm going to introduce you to the set's design team, talk about one of the mechanics from the set and its long history to print, and then show off a couple new cards. Hopefully that sounds like fun. Let's get to it.
 
@@ -225,7 +218,7 @@ The design team was instantly enamored with the meld cards, but it took some tim
 
 # *Moon*set
 
-Our time's up for today and I only got to one mechanic. Fear not, for in Part 2 I will introduce you to the other two mechanics in the set as well as the other themes. As always, I'm eager to hear your feedback through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Our time's up for today and I only got to one mechanic. Fear not, for in Part 2 I will introduce you to the other two mechanics in the set as well as the other themes. As always, I'm eager to hear your feedback through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 2.
 

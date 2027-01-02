@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-21 08:33:40+00'
   template: drupal
   sha256: 9de62e1e50d05099099e9dbb3e3ce7a9b15ea7b2416b9c559964898a8f73a525
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/ce/c3/cec3f8f382fd3d1146edf3edbdc63a7408175422a5f58031933ac0d159f2f430.jpg)**Information**
 
@@ -284,7 +270,7 @@ At the age of 28, Johann Bodin became a professional illustrator in 2005. He wor
 ### Contact Information
 
 Tournament Organizer: Hasbro SA (Wizards of the Coast), represented by [Dazzle Events](http://tournamentcenter.eu/)  
- Email: wizards@hasbro.co.uk | info@tournamentcenter.eu 
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a> | <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>
 
 **Venue Address**
 

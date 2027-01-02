@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:21:49+00'
   template: contentful
   sha256: 8cfb53b8b56b02c2bfde9e40fb11c41e9caaf203953c205b929e1f984e7f2dee
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 During the last two weeks, I talked about how *Ikoria: Lair of Behemoths* got created ([Part 1](/en/articles/makingmagic/2020/04-06-more-than-meets-the-ikoria) and [Part 2](https://web.archive.org/web/20211206183550/https://magic.wizards.com/en/articles/archive/making-magic/twinkle-someones-ikoria-2020-04-20)). Today and next week, I'm going to dive into some stories about how individual cards, cycles, or themes got designed.
 
@@ -195,7 +188,7 @@ Kaheera, I believe, is the only card that remains that mechanically cares about 
 
 # Seeing Eye to *Ikoria*
 
-That's all the time I have for today. As always, I'm interested to hear your feedback on today's column, any of the cards I talked about, or *Ikoria* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm interested to hear your feedback on today's column, any of the cards I talked about, or *Ikoria* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of my card-by-card design stories from *Ikoria*.
 

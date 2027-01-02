@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2002-08-22 11:30:01+00'
   template: classic_asp
   sha256: 364041287cbe930ac5c6911ae0a3f274434308fbb8bff8708c0ab275a02085f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:reid@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reid@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-Sao Paulo, go to the appropri
 
 <table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-3">A-B</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-june-september-2004-season-3">C-D</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-april-2003-season">E-G</a></td>&#10;<td><a href="https://web.archive.org/web/20020826120312/http://www.wizards.com/default.asp?x=grandprix/byes/apla4">H-J</a></td>&#10;<td><a href="https://web.archive.org/web/20020830140317/http://www.wizards.com/default.asp?x=grandprix/byes/apla5">K-L</a></td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20021021122040/http://www.wizards.com/default.asp?x=grandprix/byes/apla6">M-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-6">O-R</a></td>&#10;<td><a href="https://web.archive.org/web/20021218065646/http://www.wizards.com/default.asp?x=grandprix/byes/apla8">S</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season">T-V</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-october-november-2003-season-2">W-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email Reid Schmadeka at reid@wizards.com
+For questions about this page, please email Reid Schmadeka at <a href="mailto:" data-archived-email="reid@wizards.com">reid@wizards.com</a>

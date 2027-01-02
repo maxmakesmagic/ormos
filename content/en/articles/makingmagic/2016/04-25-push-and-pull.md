@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:01:40+00'
   template: contentful
   sha256: 0ca083f0b0dea40b921b016dc0578ca1e67f890aabed2496f80014c7d30fc234
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 # The Unstoppable Force Meets the Immovable Object
 
@@ -197,7 +190,7 @@ Combining the new mechanic with the needed effect allows us to essentially have 
 
 All in all, I've come to see this tension as a valuable tool to make the game. The existence of each force helps keep me and my designers on our toes so that we never forget to have a proper balance. Hopefully, my peek into this basic element of the game has shed some light onto yet another facet of *Magic* that design (and development) must always keep in mind.
 
-As always, I'm interested in hearing your feedback. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm interested in hearing your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when I apply the Storm Scale to some older mechanics.
 

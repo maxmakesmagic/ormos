@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:06:25+00'
   template: contentful
   sha256: 38895be148a63bf16f002f016832172d8feda1f4d3b0cc0ad32df98785b2bfb3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 It's Vorthos Week! Time to talk about the flavor fans of *Magic*. Back in 2007, I wrote an article all about Vorthos and his companion, Melvin (or Mel for short—more on the name in a second), in an article entitled "[Melvin and Vorthos](/en/articles/makingmagic/2007/05-07-melvin-and-vorthos)." Today's article is an update of that article, because in the last eight years I've had a lot of time to think about Vorthos and Mel, and I've come to realize that I was off about a thing or two. So I wanted to update you all on my thoughts.
 
@@ -195,7 +188,7 @@ Note that both of these things are true for the psychographic profiles as well. 
 
 * * *
 
-And that is what I have to say on the topic. As always, I am eager to hear what you have to say on what I've had to say. How do all of you see Vorthos and Mel? Are there aspects I didn't touch upon? Are there other ways we can use the label? I'm interested to hear your thoughts. You can write to me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that is what I have to say on the topic. As always, I am eager to hear what you have to say on what I've had to say. How do all of you see Vorthos and Mel? Are there aspects I didn't touch upon? Are there other ways we can use the label? I'm interested to hear your thoughts. You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when we begin previews for *Battle for Zendikar*.
 

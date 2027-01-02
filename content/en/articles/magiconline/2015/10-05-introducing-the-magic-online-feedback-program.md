@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2016-05-03 20:03:24+00'
   template: drupal
   sha256: 776a4f382de92e2da0f289916a868f63d64cd1ca72b94673808a0b5f3e04e45a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - you
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 Hello! Brandon here, new Assistant Digital Product Manager for the *Magic Online* team. I joined the team in April after having spent most of my career as a lawyer and project manager in the entertainment industry. I started playing *Magic* back in 1994 with *Revised Edition* (White Weenie all the way!), and have been a *Magic Online* aficionado since getting hooked on *Rise of the Eldrazi* drafts in 2009. I'm proud to say that I've done an all-*Homelands* draft, and I firmly believe that Mono-Black Control is the greatest deck of all time.
 
@@ -88,7 +74,7 @@ How are we going to do this? With a series of surveys. Stop yawning! These aren'
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=391798)](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391798)
 
-Why is this so important? Well, there are a [lot](https://twitter.com/MagicOnline) of [ways](http://wizards.custhelp.com/app/answers/detail/a_id/668/~/magic-online%3A-reimbursement-requests-and-bug-reporting) that you can [pass](https://web.archive.org/web/20151005000000/https://company.wizards.com/contact-us) along [feedback](https://www.reddit.com/r/mtgo) to the *Magic Online* team. But the nature of these various forums makes it difficult to collect your input in a quantitative way. Communication with our players is a cornerstone of *Magic Online*, but we often find ourselves limited to listening to your input only after we've implemented a change.
+Why is this so important? Well, there are a [lot](https://twitter.com/MagicOnline) of [ways](http://wizards.custhelp.com/app/answers/detail/a_id/668/~/magic-online%3A-reimbursement-requests-and-bug-reporting) that <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">you</a> can [pass](https://web.archive.org/web/20151005000000/https://company.wizards.com/contact-us) along [feedback](https://www.reddit.com/r/mtgo) to the *Magic Online* team. But the nature of these various forums makes it difficult to collect your input in a quantitative way. Communication with our players is a cornerstone of *Magic Online*, but we often find ourselves limited to listening to your input only after we've implemented a change.
 
 In the past, we've run other survey programs that sometimes asked broad questions, and therefore gave us a fantastic rubric by which to base large decisions. These surveys also yielded great information on requests for bigger changes to some of the core functions of *Magic Online*. But the nature of the business often prevents these changes from being implemented in the timeframe that you might want—or the timeframe that we might want. (We want to implement these changes too! Every single person who works here loves *Magic* and is passionate about making *Magic Online* the best it can be. When we ask you questions, we want to be able to use your answers!) So with that in mind, we're going to double down on focused, actionable areas in which we hope to be able to use your responses to drive real changes and results.
 
@@ -117,7 +103,7 @@ So how will this program work? Here's a few logistical details:
 
 Our first survey goes live next week and will ask you about this [weekend's *Battle for Zendikar*](/en/articles/magiconline/2015/09-28-magic-online-battle-for-zendikar-prerelease-and-release-events) Prerelease and how *Magic Online* performed. I look forward to hearing about how it went for you!
 
-As a reminder, if you are having any issues with *Magic Online* that you need help with or want to discuss, the best thing to do is to [contact game support](https://web.archive.org/web/20151005000000/https://company.wizards.com/contact-us). If you'd like to give feedback outside of these surveys you can email us here. And if you've experienced a bug or have another issue to report please do so [here](http://wizards.custhelp.com/app/answers/detail/a_id/668/~/magic-online%3A-reimbursement-requests-and-bug-reporting).
+As a reminder, if you are having any issues with *Magic Online* that you need help with or want to discuss, the best thing to do is to [contact game support](https://web.archive.org/web/20151005000000/https://company.wizards.com/contact-us). If you'd like to give feedback outside of these surveys you can email us <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">here</a>. And if you've experienced a bug or have another issue to report please do so [here](http://wizards.custhelp.com/app/answers/detail/a_id/668/~/magic-online%3A-reimbursement-requests-and-bug-reporting).
 
 Brandon Kreines  
  Assistant Digital Product Manager—**Magic Online**

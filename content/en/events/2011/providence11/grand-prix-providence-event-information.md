@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-06 08:56:47+00'
   template: aspx
   sha256: 3f0b0aa9bb46cba3111cc942848f36afd079a0083e8bf23980fecc1ca6d3d975
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:shawn.patrick.doherty@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - shawn.patrick.doherty@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:tjcollect@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tjcollect@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/1a/d5/1ad50fbb8b40d8229c088b4e0cb0b410c4008a03f7ccc01083fd10f52bebef5a.jpg) 
 
@@ -145,7 +131,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 
 **Staff** 
 
-If you wish to volunteer as a judge or supporting staff member for Grand Prix Providence, please contact Shawn Doherty at shawn.patrick.doherty@gmail.com.
+If you wish to volunteer as a judge or supporting staff member for Grand Prix Providence, please contact Shawn Doherty at <a href="mailto:" data-archived-email="shawn.patrick.doherty@gmail.com">shawn.patrick.doherty@gmail.com</a>.
 
 **Notes**  
  
@@ -303,7 +289,7 @@ These are all recommended for excellent places to get some delicious food and ch
 
 Tournament Organizer: TJ Collectibles  
  Web site: [www.tjcollect.com](http://www.tjcollect.com/)  
- Email: tjcollect@aol.com  
+ Email: <a href="mailto:" data-archived-email="tjcollect@aol.com">tjcollect@aol.com</a>\
  Phone: 508-473-5874
 
 **Venue Address** 

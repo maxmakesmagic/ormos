@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com?subject=Command Tower
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 *Modern Masters 2015 Edition* is coming soFon and it’s absolutely time to be excited. For starters, we have twelve legendary creatures making a return to us.
 
@@ -546,7 +539,7 @@ However you choose to explore the legendary creatures (And all the other assorte
 
 This week’s question is a light-hearted one: **What’s is the most fun you’ve had while losing a game of Commander?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com?subject=Command Tower">Feedback via email</a> in English
 *   300 word limit to explain the reprinted card
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain" – just a space (no “x” or “-”) between the number and the card name, *without* subtotals by card type (Submissions that don’t follow this rule will be ignored.)

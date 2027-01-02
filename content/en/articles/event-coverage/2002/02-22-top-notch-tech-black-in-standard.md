@@ -314,13 +314,6 @@ render_recovery:
   labels:
   - Upheaval
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 The Pro Tour-Osaka qualifier season is over. Extended, for a time, is behind us. Qualifiers for Nice have begun, and *Odyssey* Block Limited is all the rage. Sealed deck and draft strategy articles are popping up all over the internet, and everyone wants to tell you just how good Faceless Butcher is or why you should think twice about splashing a Cabal Patriarch. Hardly the time to be the go-to guy for Constructed advice, by any means, particularly with a Block Constructed Pro Tour on the horizon, meaning that for me to say anything about that format would be pretty much equivalent to asking Ben Rubin, among others, to beat me into a bloody pulp. So what is there for me to do?
 
@@ -411,4 +404,4 @@ As for the other beatdown decks in the format, the most prominent of these if r-
 
 This covers the major archetypes in the format, but is, of course, by no means a full survey of the breadth of the Standard environment. I have seen everything from u-g Upheaval to monoblack Arena-Corrupt based control in the style of the old Necrodecks, and this deck has held its own against them all. Consistent, powerful aggression backed up by a healthy quantity of disruption has been a powerful strategy for black since **Magic's** earliest days, and *Torment* has done a great job of revitalizing it. R&D experiment looks to have been a success - it's sure to be an interesting Standard season. 
 
-Keep your eyes on *Sideboard.com* for the rest of my series on the Standard format, as I examine the major decks and possible rogue strategies for Regionals. As always, questions and comments are welcome at majesk@aol.com.
+Keep your eyes on *Sideboard.com* for the rest of my series on the Standard format, as I examine the major decks and possible rogue strategies for Regionals. As always, questions and comments are welcome at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>.

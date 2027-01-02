@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-01 23:36:30+00'
   template: drupal
   sha256: bd45702efe2f9bf44d63d80686e3dbb50b16c95b4e61680821e58d7111bb1532
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MadMage682@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MadMage682@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 ### DCI Tools (v2.7)
 
@@ -117,6 +110,6 @@ There are times that some players in the tournament have the same name (either j
 
 In this example player Robert Dougherty has already been entered. After searching for player Alen Dougherty in the Search Player window his information appears in the player entry window. Looking at the Name-Related Players field on the right side of the screen it shows Robert Dougherty as a name-related player. If two players have the same first and last name call them both up, notify them of the situation and put their middle initial in the first name field to avoid mixing up the pairings.
 
-Questions or suggestions for further columns on DCI Reporter should be sent to me at MadMage682@aol.com.
+Questions or suggestions for further columns on DCI Reporter should be sent to me at <a href="mailto:" data-archived-email="MadMage682@aol.com">MadMage682@aol.com</a>.
 
 -Matt

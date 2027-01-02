@@ -242,13 +242,6 @@ render_recovery:
   labels:
   - Thawing Glaciers
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
 ---
 <table><tbody><tr><td><b>Library of Alexandria</b></td>&#10;<td>4748</td>&#10;<td>52%</td>&#10;</tr>&#10;<tr><td><b>City of Brass</b></td>&#10;<td>2594</td>&#10;<td>29%</td>&#10;</tr>&#10;<tr><td><b>Juzam Djinn</b></td>&#10;<td>1748</td>&#10;<td>19%</td>&#10;</tr>&#10;<tr><td colspan="3"><hr>&#10;</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td>9090</td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
 
@@ -300,6 +293,6 @@ Library of Alexandria, along with several other powerful nonbasic lands, has sho
 
 Which card do you think should be the next All-Time MVP? Please vote for which card you would like to be the next All-Time MVP. There are many cards that deserve to be included, but only three slots on the poll. Don’t worry; we’ll get to the rest of them soon! 
 
-The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at AllTimeMVPs@Hotmail.com and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column. 
+The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a> and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column.
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>Which card should be the next All-Time MVP?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Masticore<br><figure class="card-frame"><a><img alt="Masticore" src="https://i.ormos.uk/7f/77/7f77abf05ce387be61540f1b13eb3afaaf4a9bff1d6b5bf2ae1dcef10e30f805.jpg"></a></figure><br>Morphling<br><figure class="card-frame"><a><img alt="Morphling" src="https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg"></a></figure><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

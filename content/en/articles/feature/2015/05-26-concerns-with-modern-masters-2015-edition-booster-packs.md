@@ -58,77 +58,7 @@ archive_source:
   captured_at: '2016-05-07 10:49:40+00'
   template: drupal
   sha256: c556e73d0a66889ce787985031bac6f929b3116df1e0ac0bf2306ada3f844919
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:JP-support@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - JP-support@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:LA-support@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - LA-support@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:APAC-support@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - APAC-support@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wpn@hasbro.it
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wpn@hasbro.it
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wpn@hasbro.es
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wpn@hasbro.es
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wpn@hasbro.de
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wpn@hasbro.de
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wpn@hasbro.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wpn@hasbro.fr
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wpn_pl@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wpn_pl@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wpn_ru@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wpn_ru@hasbro.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 We are aware of a small number of printing and collation issues concerning some *Modern Masters 2015 Edition* booster packs. We take pride in the quality of our gameplay and products, and our customer service team is on hand to assist you should you have any questions or concerns. Be sure to save the packaging of your booster pack and share it with customer service, as that helps us identify when and where the booster pack was produced. 
 
@@ -150,7 +80,7 @@ Phone Support
 Japanese Game Support provides phone and e-mail assistance in Japanese.
 
 E-mail:  
-JP-support@wizards.com
+<a href="mailto:" data-archived-email="JP-support@wizards.com">JP-support@wizards.com</a>
 
 Phone:  
  Monday – Friday  
@@ -163,7 +93,7 @@ Phone:
 Latin American Game Support provides phone and e-mail assistance in Spanish, Portuguese, and English.
 
 E-mail:  
-LA-support@wizards.com
+<a href="mailto:" data-archived-email="LA-support@wizards.com">LA-support@wizards.com</a>
 
 Phone:  
  Monday – Friday  
@@ -183,7 +113,7 @@ Phone:
 Asia Pacific Game Support provides phone and e-mail assistance in Chinese (Traditional and Simplified) and English.
 
 E-mail:  
-APAC-support@wizards.com
+<a href="mailto:" data-archived-email="APAC-support@wizards.com">APAC-support@wizards.com</a>
 
 Phone:  
  Monday – Friday  
@@ -206,10 +136,10 @@ Phone:
 In order to best serve our customers, Game Support for these regions is done by language. Representatives are standing by to provide support and assistance in the following languages:
 
 E-mail:  
- English: wizards@hasbro.co.uk  
- Italian: wpn@hasbro.it  
- Spanish: wpn@hasbro.es  
- German: wpn@hasbro.de  
- French: wpn@hasbro.fr  
- Polish: wpn\_pl@hasbro.co.uk  
- Russian: wpn\_ru@hasbro.co.uk
+ English: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a>\
+ Italian: <a href="mailto:" data-archived-email="wpn@hasbro.it">wpn@hasbro.it</a>\
+ Spanish: <a href="mailto:" data-archived-email="wpn@hasbro.es">wpn@hasbro.es</a>\
+ German: <a href="mailto:" data-archived-email="wpn@hasbro.de">wpn@hasbro.de</a>\
+ French: <a href="mailto:" data-archived-email="wpn@hasbro.fr">wpn@hasbro.fr</a>\
+ Polish: <a href="mailto:" data-archived-email="wpn_pl@hasbro.co.uk">wpn\_pl@hasbro.co.uk</a>\
+ Russian: <a href="mailto:" data-archived-email="wpn_ru@hasbro.co.uk">wpn\_ru@hasbro.co.uk</a>

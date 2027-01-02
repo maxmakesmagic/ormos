@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2021-10-25 19:36:32+00'
   template: drupal
   sha256: 617d99edea9cb33d6f87a169b962853be46cfbc3c20203edf9f3e133329538e3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mikemacphee@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mikemacphee@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gem@torontocongresscentre.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gem@torontocongresscentre.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/bb/8e/bb8e720db6f84b49f748c92019aa98e5c85c649ad62ed70717a7e63df0f23b3e.jpg)**Information**
 
@@ -220,10 +199,10 @@ Detailed travel information to the venue can be found [here](http://www.torontoc
 
 Grand Prix Toronto is brought to you by the dynamic duo of Mike & Jason of Mike & Jason Events. For additional information, please contact (you guessed it) Mike or Jason:
 
-Mike: mikemacphee@gmail.com 
+Mike: <a href="mailto:" data-archived-email="mikemacphee@gmail.com">mikemacphee@gmail.com</a>
 
-Jason: snoman321@hotmail.com 
+Jason: <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>
 
 403.554.4388
 
-For information about the venue, contact the Toronto Congress Center at 1.416.245.5000 or gem@torontocongresscentre.com.
+For information about the venue, contact the Toronto Congress Center at 1.416.245.5000 or <a href="mailto:" data-archived-email="gem@torontocongresscentre.com">gem@torontocongresscentre.com</a>.

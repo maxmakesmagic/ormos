@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-03-27 02:20:31+00'
   template: aspx
   sha256: 7f9bbcb73507eaccb6311d69e9894eeb00899e536525cc3c7bfe3f3f493fa8dd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gpcin14/gp_cincinnati_wide.jpg) 
 
@@ -298,7 +291,7 @@ Professional Event Services is pleased to announce that Steve Prescott and Chris
 ### Contact Information
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/Magic/)  
-Email: questions@professional-events.com  
+Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone Number: 1-877-913-8881 
 
 **Tournament Location**  

@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2022-09-01 23:45:29+00'
   template: drupal
   sha256: 61daed205e16d08258b4c2dda4c20df9f1d0cdc144d4f3de28974554ee0c276f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:custerv@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Customer Service
-  occurrences: 1
+render_recovery: []
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg)
 
@@ -197,7 +190,7 @@ render_recovery:
  --Alfons Couscheir, Nijmegen Netherlands
 
 **A:** From **Randy Buehler**, Director of **Magic** R&D:  
- "We messed up. The deck was supposed to include a [Taunting Elf](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), but the film sheet that we sent to the printer had a [Snarling Undorak](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snarling+Undorak) in its place, accidentally. The reason this error happened is kind of interesting -- the guy who put that deck together looked up [Taunting Elf](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf) in our database and then wrote down the code number for it without realizing that he was looking at the *Urza's Destiny* version of it. He wrote down "green common #3" because that's what [Taunting Elf](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf) was back in *Destiny*, but green common #3 from *Onslaught* was [Snarling Undorak](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snarling+Undorak). Oops. Since that event happened we have changed our internal processes to include a built-in double-check and we don't think we'll make this kind of mistake again in the future. Meanwhile, if you bought the deck and you really need a [Taunting Elf](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), you can contact Customer Service. Finally, if you buy the deck in ***Magic** Online*, you will get the correct deck (with the Elf and not the Undorak)."
+ "We messed up. The deck was supposed to include a [Taunting Elf](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), but the film sheet that we sent to the printer had a [Snarling Undorak](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snarling+Undorak) in its place, accidentally. The reason this error happened is kind of interesting -- the guy who put that deck together looked up [Taunting Elf](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf) in our database and then wrote down the code number for it without realizing that he was looking at the *Urza's Destiny* version of it. He wrote down "green common #3" because that's what [Taunting Elf](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf) was back in *Destiny*, but green common #3 from *Onslaught* was [Snarling Undorak](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snarling+Undorak). Oops. Since that event happened we have changed our internal processes to include a built-in double-check and we don't think we'll make this kind of mistake again in the future. Meanwhile, if you bought the deck and you really need a [Taunting Elf](https://web.archive.org/web/20030203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf), you can contact <a href="mailto:" data-archived-email="custerv@wizards.com">Customer Service</a>. Finally, if you buy the deck in ***Magic** Online*, you will get the correct deck (with the Elf and not the Undorak)."
 
   
 

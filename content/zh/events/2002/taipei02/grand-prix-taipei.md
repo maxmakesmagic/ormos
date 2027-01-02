@@ -43,28 +43,7 @@ archive_source:
   captured_at: '2004-11-05 09:18:25+00'
   template: classic_asp
   sha256: ba148052495d6ac643b9c04aacc53ff6b7106f5655cf8aed69d2c71c9b1ea9f9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmerfolk@wizards.com."
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - merfolk@wizards.com.
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tryan@agoragdn.com.tw"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ryan@agoragdn.com.tw
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tconcierge@hyatt.com.tw"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - concierge@hyatt.com.tw
-  occurrences: 1
+render_recovery: []
 ---
 **魔法風雲會®休士頓專業賽資格賽**  
 *2001年7月13-14日*
@@ -152,7 +131,7 @@ render_recovery:
 
 <table><tbody><tr><td><b>時間</b></td>&#10;<td><b>比賽編號</b></td>&#10;<td><b>報名費</b></td>&#10;<td><b>比賽名稱</b></td>&#10;</tr>&#10;<tr><td>上午9:00</td>&#10;<td>301</td>&#10;<td>新台幣1000元</td>&#10;<td><b>波士頓專業賽資格賽</b><br>第一名隊伍獲得美金$750元，以及波士頓專業賽參賽資格。賽制為三人團隊現開賽，決賽為團隊羅徹斯特輪抽。早上9:00截止報名，並於早上9:30開賽。</td>&#10;</tr>&#10;<tr><td>下午2:00</td>&#10;<td>302</td>&#10;<td>新台幣350元</td>&#10;<td><b>奧德賽環境補充包輪抽</b></td>&#10;</tr>&#10;<tr><td>下午3:00</td>&#10;<td>303</td>&#10;<td>新台幣300元</td>&#10;<td><b>札幌大獎賽預選賽</b><br>第一名玩家獲得札幌大獎賽前三局自動晉級，以及神譴補充包一盒。賽制為奧德賽環境構組賽，賽程為瑞士式配對。</td>&#10;</tr>&#10;<tr><td>下午4:00</td>&#10;<td>304</td>&#10;<td>新台幣350元</td>&#10;<td><b>奧德賽環境補充包輪抽</b></td>&#10;</tr>&#10;<tr><td>下午5:00</td>&#10;<td>305</td>&#10;<td>新台幣400元</td>&#10;<td><b>鐵人大賽</b></td>&#10;</tr>&#10;<tr><td>下午6:00</td>&#10;<td>306</td>&#10;<td>新台幣350元</td>&#10;<td><b>奧德賽環境補充包輪抽</b></td>&#10;</tr>&#10;</tbody></table>
 
-**專業卡片交易區** 會場將為專業卡商設立卡片交易區，數量有限。若您有意承租攤位，請向王進慶先生洽詢細節：merfolk@wizards.com.
+**專業卡片交易區** 會場將為專業卡商設立卡片交易區，數量有限。若您有意承租攤位，請向王進慶先生洽詢細節：<a href="mailto:" data-archived-email="merfolk@wizards.com.">merfolk@wizards.com.</a>
 
 ### 大會推薦旅館
 
@@ -161,14 +140,14 @@ render_recovery:
  電話：8780-1999 ext. 8614 or 8203  
  傳真：8780-5600  
 [www.agoragdn.com.tw](https://web.archive.org/web/20041105091825/http://www.wizards.com/leaving.asp?url=http://www.agoragdn.com.tw&origin=grandprix_taipei02_facts)  
- 電郵信箱： ryan@agoragdn.com.tw  
+ 電郵信箱： <a href="mailto:" data-archived-email="ryan@agoragdn.com.tw">ryan@agoragdn.com.tw</a>\
  價格指標：$$$
 
 台北凱悅飯店  
  臺北市松壽路2號  
  電話：(02)2720-1234  
  傳真：(02)2720-1111  
- 電郵信箱： concierge@hyatt.com.tw  
+ 電郵信箱： <a href="mailto:" data-archived-email="concierge@hyatt.com.tw">concierge@hyatt.com.tw</a>\
  價格指標：$$$$
 
 國聯大飯店(步行至會場約三十分鐘)  

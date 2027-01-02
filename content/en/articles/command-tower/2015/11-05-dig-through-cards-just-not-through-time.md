@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-09-22 07:29:09+00'
   template: drupal
   sha256: c4dc1ebc662e1604652bdda36f70bd4289de991f6be5c77047324941192c3e7a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 Commander, as a format, means many things. It means individualism, and the ability to craft a deck uniquely your own with 100 pieces to work with. It means splashy spells, where the biggest and most interesting effects can find room to breathe. It means depth, providing ample room to include the widest variety of *Magic* cards.
 
@@ -146,7 +139,7 @@ Arjun, the Shifting Flame and Thought Vessel are only two of the newest cards co
 
 This week's question is one for the Commander aficionados following this week's previews: **What has you the most excited from *Commander (2015 Edition)*?**
 
-*   Feedback via email in English.
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English.
 *   300-word limit to share the card(s) and decklist.
 *   Sample decklist (does not count against word limit).
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type. (Submissions that don't follow this rule will be ignored.)

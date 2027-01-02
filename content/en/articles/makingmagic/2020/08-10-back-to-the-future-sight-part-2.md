@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:18:40+00'
   template: contentful
   sha256: 39bb47f6f745b37407f85f15bea7901e783971e8b9b2331ee2b01e90508a6c6e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/08-03-back-to-the-future-sight), I began examining all the futureshifted cards from *Future Sight* to talk about how they came about and predict their chances of seeing a "preprint" in the future. There was a lot of cards, so I have some more to talk about.
 
@@ -293,7 +286,7 @@ One of the ways you can tell the futureshifted designs were hard to do is that w
 
 # The Foreseeable *Future*
 
-I've run out of time yet again. I hope my stories have been enjoyable. I find the futureshifted sheet such a fun moment in *Magic* history. As always, I want to hear what you think about today's column and any of the cards I've talked about. You can write to me through my email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I've run out of time yet again. I hope my stories have been enjoyable. I find the futureshifted sheet such a fun moment in *Magic* history. As always, I want to hear what you think about today's column and any of the cards I've talked about. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next time for my annual State of Design address before we return for more *Future Sight* designs.
 

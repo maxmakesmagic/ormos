@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:44+00'
   template: contentful
   sha256: bdd930d93916b8107dbbdd5630c7033850e590baf811a4f5264d4c03532f8d6c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email me
-  occurrences: 1
+render_recovery: []
 ---
 You know how I have the occasional article chockful of new information about *Magic* that everyone's going to be talking about? Well, today's article is one of those. I'm going to be covering a lot of information, so I'd like to start by walking you through what this article is going to contain.
 
@@ -387,7 +380,7 @@ One final thing before we wrap this up. Here's what we're planning to do with Bo
 
 I hope today's column has demonstrated that we've taken our goal of making opening booster packs more fun quite seriously. Not only is *Throne of Eldraine* an awesome set (I can't wait until you see what we do with "Camelot meets *Grimms' Fairy Tales*"), but it's going to allow you to interact with it in a number of new ways, from opening exciting variant cards in packs to having more options to choose from when purchasing it.
 
-I'm normally interested in your feedback, but today more so than usual. What do you think about all the information I've revealed today? Email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)), and let me hear your thoughts. I hope you all are as excited about Project Booster Fun as we are.
+I'm normally interested in your feedback, but today more so than usual. What do you think about all the information I've revealed today? <a href="mailto:" data-archived-email="making.magic@hotmail.com">Email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)), and let me hear your thoughts. I hope you all are as excited about Project Booster Fun as we are.
 
 Join me next week when I return with more colorful replies.
 

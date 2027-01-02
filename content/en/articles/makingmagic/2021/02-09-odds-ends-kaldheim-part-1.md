@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:09:39+00'
   template: contentful
   sha256: e15ea0108acdab87569c2701cc1d6204e642d1febda68755fb933cb99c4a70d2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Every set, I like to have a mailbag column or two where I answer your questions about the set. Today, it's time to answer your questions about *Kaldheim*. Here's the tweet I posted:
 
@@ -174,7 +167,7 @@ So, will we see the Rune tech again? I think we might, but the more players like
 
 # I've Been Through the Desert on a *Norse* with No Name
 
-That's all the time I have for today. Thanks to everyone who sent in questions. As always, I'm eager to hear your feedback. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) to share your opinions on any of my answers or on *Kaldheim*.
+That's all the time I have for today. Thanks to everyone who sent in questions. As always, I'm eager to hear your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) to share your opinions on any of my answers or on *Kaldheim*.
 
 Join me next week when I answer more questions from all of you.
 

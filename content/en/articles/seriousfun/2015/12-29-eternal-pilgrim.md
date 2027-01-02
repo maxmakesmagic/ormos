@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 When religious belief turns into religious fervor, things get problematic—particularly on Zendikar. When the Eldrazi were originally imprisoned, stories were told to ensure no one would try to release them. The Zendikari knew the awesome power of the Eldrazi, but as generations passed, the stories shifted, and the Eldrazi became gods similar to the Greek or Norse gods we know. [Zendikari people saw them as powerful entities with feelings and attitudes similar to their own](/en/articles/savortheflavor/2010/03-17-gods-and-monsters). The gods fought with each other, played tricks, occasionally helped when asked, and often acted with complete disregard for the mortals who lived out their lives on Zendikar.
 
@@ -262,4 +255,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 Ladies and gentlemen and neither, boys and girls and Eldrazi Scions—come one, come all, and welcome to the Standard planar bout of the millennia!
 
@@ -401,7 +394,7 @@ Let's see what you can come up with! Send in your best budget Standard decks. He
 
 **Deadline:** Monday, October 19, at 6 p.m. Pacific Time.
 
-**Submit all decklists by emailing me at** **reconstructeddecks@gmail.com****.**
+**Submit all decklists by emailing me at** **<a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.**
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 

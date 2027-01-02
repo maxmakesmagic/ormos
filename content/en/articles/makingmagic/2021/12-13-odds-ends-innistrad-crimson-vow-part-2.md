@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:50:43+00'
   template: contentful
   sha256: 64ea094d1c21db54e7521da756feb477ad7f7800d0677bfa90e879714f2f7945
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I started answering your questions about *Innistrad: Crimson Vow*. You had so many that I'm answering more today.
 
@@ -209,7 +202,7 @@ I think it's more a part of an ongoing shift than a theme for just this set. At 
 
 # It's the Midnight Hour
 
-That's all the time I have today. Again, thanks to everyone who sent in a question, and I apologize if I didn't get to yours. As always, I'm eager for feedback on either my answers or on the set itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback. If you enjoy asking me questions, remember that I answer questions on my blog ([Blogatog](https://markrosewater.tumblr.com/)) every day.
+That's all the time I have today. Again, thanks to everyone who sent in a question, and I apologize if I didn't get to yours. As always, I'm eager for feedback on either my answers or on the set itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback. If you enjoy asking me questions, remember that I answer questions on my blog ([Blogatog](https://markrosewater.tumblr.com/)) every day.
 
 I will be on break for the next two weeks, but when I return in January, I'll be sharing some more R&D lingo.
 

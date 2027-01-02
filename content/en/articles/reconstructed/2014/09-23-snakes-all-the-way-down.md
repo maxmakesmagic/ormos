@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 16
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 In the history of *Magic*, some of the most powerful decks of all time have been ones that took advantage of the graveyard.
 
@@ -1073,7 +1066,7 @@ I want to take this chance to look at Standard with an extra-competitive eye. Se
 **Format:** *Khans of Tarkir* Standard  
 **Restrictions:** Your deck should feel like it could be a Pro Tour-level Standard deck with some tweaks  
 **Deadline:** September 29, at 6 p.m. Pacific Time  
- Submit all decklists by emailing me at reconstructeddecks@gmail.com.
+ Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 
@@ -1085,7 +1078,7 @@ YOURNAME'S DECKLIST
 
 ...and so on. Please don't use anything but a space to separate the card numbers and names—don't write "4x [Lightning Bolt](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)," for example. Well-formatted decklists have a much better chance of being read and making it into the column. Poorly formatted decklists are more likely to be ignored. (If I can't read your decklist, I certainly can't talk about it!)
 
-Also, take note that, for this week, please send your decks to reconstructeddecks@gmail.com. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+Also, take note that, for this week, please send your decks to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 If you have any thoughts on this article, I'd love to hear them. Never hesitate to send me a [tweet](https://twitter.com/@GavinVerhey) or ask me a question on my [Tumblr](http://gavinverhey.tumblr.com/)—I'm guaranteed to see it!
 

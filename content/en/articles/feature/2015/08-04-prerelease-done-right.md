@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-04 10:41:37+00'
   template: drupal
   sha256: d8ca6510b8ea1cdce90d5bb82c89d80e27ca61ee16c53a237c055d510ad12a56
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:WPNStories@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - WPNStories@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Just a few weeks back, stores all around the world ran Prerelease events to the delight of thousands of players. Many of these stores make these events so special, and we wish we could highlight all of the wonderful stores that took it to the max for their players—but instead we'll have to settle for talking about one store that definitely did the Prerelease experience right.
 
@@ -125,4 +118,4 @@ Challenge your local game store to take it up a notch for Chandra Week and Game 
 
 **Does your store create amazing experiences like Vortex Game Center?** 
 
-Tell your store to take photos of their next incredible event and send them to WPNStories@wizards.com with a brief description.
+Tell your store to take photos of their next incredible event and send them to <a href="mailto:" data-archived-email="WPNStories@wizards.com">WPNStories@wizards.com</a> with a brief description.

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-19 11:35:33+00'
   template: drupal
   sha256: cd94bcf206190668ed70996b8a6d73189063d72f44c80dba2b112438011afb26
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gianni@ksnr.sk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gianni@ksnr.sk
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 09/03/2005 – 09/04/2005  
 **Address**: SD UKF (former hotel “Nitra”)  
@@ -74,7 +67,7 @@ render_recovery:
 **City**: Nitra  
 **Country**: Slovakia
 
-**Contact info**: gianni@ksnr.sk
+**Contact info**: <a href="mailto:" data-archived-email="gianni@ksnr.sk">gianni@ksnr.sk</a>
 
 **Format**: 2 day Nationals, "Split Format/ Balanced Time"  
 **Entry fee**: 900 SKK  

@@ -42,84 +42,7 @@ archive_source:
   captured_at: '2009-06-04 07:18:38+00'
   template: aspx
   sha256: 39fb82cc3a9c6479ee34cf8c96a1c9bb5c73b7e9bee8596a4c037512e3440459
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:kuin@magikuin.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@icacup.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:meg-h@beige.plala.or.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtg.japan@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:miyaken@lom.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:ume-nao@myad.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:jylnet@beige.ocn.ne.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dianna@mvb.biglobe.ne.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:pao@f-o-rainbow.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@nekoyan.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/grandprix/images/GPtrials.jpg) 
 
@@ -172,6 +95,6 @@ render_recovery:
 
 **最終更新日：2009-05-28** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>開催日</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>開催地</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>会場</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>受付時間</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>主催者</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>連絡先</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-17</td>&#10;    <td>北海道室蘭市</td>&#10;    <td>本輪西会館</td>&#10;    <td>10:00-10:30</td>&#10;    <td>三和裕介</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-31</td>&#10;    <td>北海道札幌市</td>&#10;    <td>東区民センター</td>&#10;    <td>9:30-10:00</td>&#10;    <td>牧野光典</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-06-27</td>&#10;    <td>宮城県仙台市</td>&#10;    <td>榴ヶ岡市民センター</td>&#10;    <td>9:30-10:00</td>&#10;    <td>清野敏之</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-05</td>&#10;    <td>栃木県宇都宮市</td>&#10;    <td>宇都宮市中央生涯学習センター</td>&#10;    <td> </td>&#10;    <td>中嶋智哉</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-26</td>&#10;    <td>千葉県千葉市</td>&#10;    <td>千葉市民会館</td>&#10;    <td> </td>&#10;    <td>宮坂　健</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-08-16</td>&#10;    <td>千葉県千葉市</td>&#10;    <td>千葉市民会館</td>&#10;    <td> </td>&#10;    <td>宮坂　健</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-04</td>&#10;    <td>東京都板橋区</td>&#10;    <td>板橋グリーンホール</td>&#10;    <td>9:30-10:00</td>&#10;    <td>梅咲直瑛</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-08-16</td>&#10;    <td>東京都板橋区</td>&#10;    <td>板橋グリーンホール</td>&#10;    <td>9:30-10:00</td>&#10;    <td>梅咲直瑛</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-19</td>&#10;    <td>神奈川県横浜市</td>&#10;    <td>神奈川公会堂</td>&#10;    <td>9:30-10:00</td>&#10;    <td>中嶋智哉</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-08-01</td>&#10;    <td>神奈川県横浜市</td>&#10;    <td>神奈川公会堂</td>&#10;    <td>9:30-10:00</td>&#10;    <td>中嶋智哉</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-06-28</td>&#10;    <td>長野県長野市</td>&#10;    <td>もんぜんぷら座</td>&#10;    <td> </td>&#10;    <td>柳沢　順</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-31</td>&#10;    <td>愛知県名古屋市</td>&#10;    <td>名古屋港湾会館</td>&#10;    <td>9:30-10:30</td>&#10;    <td>金澤　遊</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-25</td>&#10;    <td>愛知県名古屋市</td>&#10;    <td>名古屋港湾会館</td>&#10;    <td>9:30-10:30</td>&#10;    <td>金澤　遊</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-17</td>&#10;    <td>石川県金沢市</td>&#10;    <td>IT ビジネスプラザ武蔵</td>&#10;    <td>10:30-11:00</td>&#10;    <td>米村　薫</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-28</td>&#10;    <td>大阪府大阪市</td>&#10;    <td>浪速区民センター</td>&#10;    <td>10:00-10:30</td>&#10;    <td>宮本聡志</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-17</td>&#10;    <td>大阪府大阪市</td>&#10;    <td>浪速区民センター</td>&#10;    <td>10:00-10:30</td>&#10;    <td>宮本聡志</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-06-20</td>&#10;    <td>大阪府大阪市</td>&#10;    <td>港区民センター</td>&#10;    <td>10:00-10:30</td>&#10;    <td>宮本聡志</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-18</td>&#10;    <td>広島県福山市*</td>&#10;    <td>広島県立ふくやま産業交流会館</td>&#10;    <td>TBA</td>&#10;    <td>The DCI</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>開催日</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>開催地</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>会場</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>受付時間</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>主催者</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/ja/events/2009/niigata09/4x2jd6bb">&#10;        <b>連絡先</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-17</td>&#10;    <td>北海道室蘭市</td>&#10;    <td>本輪西会館</td>&#10;    <td>10:00-10:30</td>&#10;    <td>三和裕介</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="kuin@magikuin.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-31</td>&#10;    <td>北海道札幌市</td>&#10;    <td>東区民センター</td>&#10;    <td>9:30-10:00</td>&#10;    <td>牧野光典</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@icacup.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-06-27</td>&#10;    <td>宮城県仙台市</td>&#10;    <td>榴ヶ岡市民センター</td>&#10;    <td>9:30-10:00</td>&#10;    <td>清野敏之</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="meg-h@beige.plala.or.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-05</td>&#10;    <td>栃木県宇都宮市</td>&#10;    <td>宇都宮市中央生涯学習センター</td>&#10;    <td> </td>&#10;    <td>中嶋智哉</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="mtg.japan@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-26</td>&#10;    <td>千葉県千葉市</td>&#10;    <td>千葉市民会館</td>&#10;    <td> </td>&#10;    <td>宮坂　健</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="miyaken@lom.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-08-16</td>&#10;    <td>千葉県千葉市</td>&#10;    <td>千葉市民会館</td>&#10;    <td> </td>&#10;    <td>宮坂　健</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="miyaken@lom.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-04</td>&#10;    <td>東京都板橋区</td>&#10;    <td>板橋グリーンホール</td>&#10;    <td>9:30-10:00</td>&#10;    <td>梅咲直瑛</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ume-nao@myad.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-08-16</td>&#10;    <td>東京都板橋区</td>&#10;    <td>板橋グリーンホール</td>&#10;    <td>9:30-10:00</td>&#10;    <td>梅咲直瑛</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ume-nao@myad.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-19</td>&#10;    <td>神奈川県横浜市</td>&#10;    <td>神奈川公会堂</td>&#10;    <td>9:30-10:00</td>&#10;    <td>中嶋智哉</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="mtg.japan@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-08-01</td>&#10;    <td>神奈川県横浜市</td>&#10;    <td>神奈川公会堂</td>&#10;    <td>9:30-10:00</td>&#10;    <td>中嶋智哉</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="mtg.japan@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-06-28</td>&#10;    <td>長野県長野市</td>&#10;    <td>もんぜんぷら座</td>&#10;    <td> </td>&#10;    <td>柳沢　順</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jylnet@beige.ocn.ne.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-31</td>&#10;    <td>愛知県名古屋市</td>&#10;    <td>名古屋港湾会館</td>&#10;    <td>9:30-10:30</td>&#10;    <td>金澤　遊</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="dianna@mvb.biglobe.ne.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-25</td>&#10;    <td>愛知県名古屋市</td>&#10;    <td>名古屋港湾会館</td>&#10;    <td>9:30-10:30</td>&#10;    <td>金澤　遊</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="dianna@mvb.biglobe.ne.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-17</td>&#10;    <td>石川県金沢市</td>&#10;    <td>IT ビジネスプラザ武蔵</td>&#10;    <td>10:30-11:00</td>&#10;    <td>米村　薫</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="pao@f-o-rainbow.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-28</td>&#10;    <td>大阪府大阪市</td>&#10;    <td>浪速区民センター</td>&#10;    <td>10:00-10:30</td>&#10;    <td>宮本聡志</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@nekoyan.net">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-05-17</td>&#10;    <td>大阪府大阪市</td>&#10;    <td>浪速区民センター</td>&#10;    <td>10:00-10:30</td>&#10;    <td>宮本聡志</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@nekoyan.net">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-06-20</td>&#10;    <td>大阪府大阪市</td>&#10;    <td>港区民センター</td>&#10;    <td>10:00-10:30</td>&#10;    <td>宮本聡志</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@nekoyan.net">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-07-18</td>&#10;    <td>広島県福山市*</td>&#10;    <td>広島県立ふくやま産業交流会館</td>&#10;    <td>TBA</td>&#10;    <td>The DCI</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ron.foster@wizards.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 \* 日本選手権併催のトライアルは、スーパートライアルとして行われます。詳細については、日本選手権の案内ページをご参照ください。

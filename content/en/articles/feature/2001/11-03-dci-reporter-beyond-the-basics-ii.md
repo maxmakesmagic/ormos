@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-28 21:18:03+00'
   template: drupal
   sha256: 614df5a12a0d40d433061ae622560ae1c760cc1382c559ca89fee9b46e90f8ff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MadMage682@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MadMage682@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 *Matt Villamaino*
 
@@ -202,4 +195,4 @@ In this example Mike Feuell (6pts) and Jeff Donais (6pts) were both accidentally
 
 Remember that most of these problems are avoidable by making sure that you enter the match slip correctly. If a slip has been filled out incorrectly, it is up to the head judge to decide to let the result stand or correct it.
 
-Questions? If you have a question about DCI Reporter use, please send it to MadMage682@aol.com
+Questions? If you have a question about DCI Reporter use, please send it to <a href="mailto:" data-archived-email="MadMage682@aol.com">MadMage682@aol.com</a>

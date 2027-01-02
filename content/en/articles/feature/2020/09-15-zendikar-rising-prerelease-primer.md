@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:17:46+00'
   template: contentful
   sha256: d787be06e81c6bf4a2f1705716b2cb5c75e80a99c8f15b596ae5e93106bd827a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 It's time for an adventure!
 
@@ -287,12 +280,12 @@ This is our third visit to Zendikar—and I'm so excited to be back to tradition
 
 I truly hope you enjoy this one. It's going to be incredible!
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or you can even send me an email at BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or you can even send me an email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 I hope you've enjoyed *Zendikar Rising* previews, and whenever you play with the set, have fun!
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:30:19+00'
   template: contentful
   sha256: 608ceeb851da34c3d41b0391d2b819cc6eb7cf41436582a05c0ebc42eea47b31
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/06-17-core-to-the-point), I began *Core Set 2020* previews. While I talked about a number of key features of the set, there's still more to discuss. And I'm going to do so by talking about all the cycles in the set, one of which is my preview cards for today (yes, five preview cards). Do note that some of the cards in these cycles haven't been previewed yet, so there are a few gaps here and there.
 
@@ -227,7 +220,7 @@ As I explained last week, after *Core Set 2019* went with the Elder Dragons whic
 
 # *Core* to Come
 
-That's all the cycles in *Core Set 2020*. Hopefully, between this week and last week, you have a good sense of what's in the set. As always, I'm interested in your feedback, both on today's column and on anything about *Core Set 2020*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the cycles in *Core Set 2020*. Hopefully, between this week and last week, you have a good sense of what's in the set. As always, I'm interested in your feedback, both on today's column and on anything about *Core Set 2020*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I start sharing some card-by-card stories about *Core Set 2020.*
 

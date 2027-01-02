@@ -34,18 +34,11 @@ archive_source:
   captured_at: '2009-06-02 08:57:45+00'
   template: aspx
   sha256: b7b547fa5ab43829055bc5105aab089d75e21a15e04493165e3e4a0f85e359a5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dlow@actewagl.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dlow@actewagl.net.au
-  occurrences: 1
+render_recovery: []
 ---
  ***On each of the three days of Nationals, one lucky player playing in a public event will win a From the Vault Dragons Set*** 
 
-This flyer lists the public-entry events that will be on offer as Ancillary Events at the 2009 Australian National Championships for *Magic: the Gathering*. The event program features a wide and varied selection of activities, including formal Qualifiers (for both the National Championships themselves, and a Standard Constructed Qualifier for Pro Tour Austin), organised tournaments, and on-demand events. There are many different formats to choose from, all with generous prizes, making for a fun-filled long weekend of gaming! The venue will be open from 8:45am until 11:00pm each day. Further details can be obtained from the David Low, the Ancillary Events Organiser, via E-Mail to dlow@actewagl.net.au or telephone 0413-556-683. See document updates and extra information at [http://dlow.actewagl.net.au/ausnats09-side.htm](https://web.archive.org/web/20090602085745/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://dlow.actewagl.net.au/ausnats09-side.htm&origin=).
+This flyer lists the public-entry events that will be on offer as Ancillary Events at the 2009 Australian National Championships for *Magic: the Gathering*. The event program features a wide and varied selection of activities, including formal Qualifiers (for both the National Championships themselves, and a Standard Constructed Qualifier for Pro Tour Austin), organised tournaments, and on-demand events. There are many different formats to choose from, all with generous prizes, making for a fun-filled long weekend of gaming! The venue will be open from 8:45am until 11:00pm each day. Further details can be obtained from the David Low, the Ancillary Events Organiser, via E-Mail to <a href="mailto:" data-archived-email="dlow@actewagl.net.au">dlow@actewagl.net.au</a> or telephone 0413-556-683. See document updates and extra information at [http://dlow.actewagl.net.au/ausnats09-side.htm](https://web.archive.org/web/20090602085745/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://dlow.actewagl.net.au/ausnats09-side.htm&origin=).
 
 ### Programmed Events
 

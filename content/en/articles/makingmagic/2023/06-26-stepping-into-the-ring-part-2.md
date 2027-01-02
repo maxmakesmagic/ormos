@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 60c21a6aaffd1441fbadd8effc0bbe536ebad622f245c16a626efe00fb262465
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -254,7 +247,7 @@ And that is how Frodo went from telling stories to winning the game.
 
 ## It Has a Nice *Ring*
 
-That wraps up part two of my stories. As always, I'm eager to hear your feedback on today's column, any of the cards I've talked about, or *The Lord of the Rings: Tales of Middle-earth*. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That wraps up part two of my stories. As always, I'm eager to hear your feedback on today's column, any of the cards I've talked about, or *The Lord of the Rings: Tales of Middle-earth*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part three.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2016-05-05 09:52:32+00'
   template: drupal
   sha256: 1ef442a526f4542d9d2ef312d7eb5dacecd801314444efe43d504933250a7576
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 When the recent [Grand Prix Boston](https://web.archive.org/web/20140805000000/http://magic.wizards.com/events/coverage/gpbos14) was announced, I knew I wanted to go. I live in a Boston suburb and the event itself was less than an hour from my house. Assuming I would be in Boston when the GP was on (I missed [the last one](/en/events/2012/gpbos12/demars-claims-victory-at-boston-worcester) as I was scheduled to be in the land of Cleve), I would attend.
 
@@ -169,4 +162,4 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned) 
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

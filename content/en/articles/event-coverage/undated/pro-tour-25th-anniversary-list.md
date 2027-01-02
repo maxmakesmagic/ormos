@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: e3061482874a5a3ce2b3f536970af78e1d5ac2f464de9fcd8fe9fddf2af567cb
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@wizards.com
-  occurrences: 2
 - code: broad_content_selector
 ---
 ## Individual Invitations
@@ -58,9 +51,9 @@ Individual invitations to Pro Tour 25th Anniversary are awarded in the following
 
 Note: The Pro Tour invitation criteria listed above do not generate a pass down of invitations to other players.
 
-All individual invitations for Pro Tour 25th Anniversary do *not*guarantee the ability for a player to compete at Pro Tour 25th Anniversary. Players that qualify as individuals must form teams of three with other players on the Individual Invitations list and submit to premierplay@wizards.com their team of three players that they will be forming a team with no later than **July 5, 2018** (no exceptions). Players on a submitted team must be included on the email and must confirm via email that they agree to play with as a team with the players on the submitted roster.
+All individual invitations for Pro Tour 25th Anniversary do *not*guarantee the ability for a player to compete at Pro Tour 25th Anniversary. Players that qualify as individuals must form teams of three with other players on the Individual Invitations list and submit to <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a> their team of three players that they will be forming a team with no later than **July 5, 2018** (no exceptions). Players on a submitted team must be included on the email and must confirm via email that they agree to play with as a team with the players on the submitted roster.
 
-If you believe that your current listed standing in the Pro Club is in error, please contact premierplay@wizards.com as soon as possible.
+If you believe that your current listed standing in the Pro Club is in error, please contact <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a> as soon as possible.
 
 The full list of individual invitations for Pro Tour 25th Anniversary will be posted on June 4, 2018 and will be updated every Monday until July 30, 2018.
 

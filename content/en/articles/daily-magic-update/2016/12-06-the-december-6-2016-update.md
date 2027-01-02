@@ -58,13 +58,6 @@ archive_source:
   template: drupal
   sha256: b3268f749db9956c463bc35685c4a9cc0a88e098887f7de4a126cd0804657c61
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -81,7 +74,7 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on D
 
 So many reasons I put this here. One, I love power rankings. I don't follow basketball, but I follow basketball power rankings. I'll read power rankings for anything. Heck, I'll read power rankings for Power Rangers (Tommy as the White Ranger, obviously).
 
-Two, we've just had a ton of Standard results that altered the metagame once more. Third, with Standard Showdowns in full swing (I keep getting great decklists—keep them coming at standardshowdown@wizards.com), this is a useful tool for surveying the landscape.
+Two, we've just had a ton of Standard results that altered the metagame once more. Third, with Standard Showdowns in full swing (I keep getting great decklists—keep them coming at <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a>), this is a useful tool for surveying the landscape.
 
 But the real reason? ChannelFireball pandered *hard* to me and put [Panharmonicon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panharmonicon) at No. 1. Well played, ChannelFireball. Well played.
 

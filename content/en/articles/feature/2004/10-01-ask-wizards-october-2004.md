@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2022-01-26 18:24:01+00'
   template: drupal
   sha256: 4e4dc0974ee89fc8d33f0050c379dc3d33e832599991a3ba56ea84e0d1b0a573
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:java@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - java@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg)
 
@@ -234,7 +227,7 @@ render_recovery:
 4.  Henry Stern
 5.  Mons Johnson
 
-"Richard is included at the top of this list not just for the name dropping factor, but because I'm told he likes caffeine more than all of R&D put together. When asked about the creator of **Magic**, Mark Rosewater paused, then answered, "Well, I've known Richard about nine or ten years, and...well, how about this. His email used to be java@wizards.com. How's that?" Randy surely needs his caffeine more than ever after the birth of his daughter. John Carter, when asked how much he'd had today, replied that he was working on his third soda and his fourth cup of hot chocolate. Henry Stern, longtime **Magic** developer, and Mons Johnson, leader of a little known group of goblin raiders, also qualified due to almost daily coffee consumption.
+"Richard is included at the top of this list not just for the name dropping factor, but because I'm told he likes caffeine more than all of R&D put together. When asked about the creator of **Magic**, Mark Rosewater paused, then answered, "Well, I've known Richard about nine or ten years, and...well, how about this. His email used to be <a href="mailto:" data-archived-email="java@wizards.com">java@wizards.com</a>. How's that?" Randy surely needs his caffeine more than ever after the birth of his daughter. John Carter, when asked how much he'd had today, replied that he was working on his third soda and his fourth cup of hot chocolate. Henry Stern, longtime **Magic** developer, and Mons Johnson, leader of a little known group of goblin raiders, also qualified due to almost daily coffee consumption.
 
 "As a bonus, we also compiled the opposite list:
 

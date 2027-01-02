@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:14:47+00'
   template: aspx
   sha256: 2cfcee2af82067bd863e7b6e93058e31226898510af4e3be4e91f1d1de8e154f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:gamewizardpr@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gamewizardpr@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 17 de julio de 2011  
 **Ubicación**:Game Wizard, 359 San Claudio Cupey Professional Mall  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Puerto Rico de **Magic: The Gathering** está abierto 
 
 ### Información de Contacto
 
-**Email**: gamewizardpr@aol.com  
+**Email**: <a href="mailto:" data-archived-email="gamewizardpr@aol.com">gamewizardpr@aol.com</a>\
 **Telefono**: 787-449-8269 
 
 ### Formato

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:55:33+00'
   template: contentful
   sha256: 0dd0eb6788a23f1cdcedec3c3814f1eae5edd1e8863de4659f9bbb67b51885b1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Two words. Two powerful, little words.
 
@@ -257,7 +250,7 @@ Sometimes your reasons could be as silly—yet important—as, "If I concede thi
 
 But whatever your reason, if a legal concession increases your chance of winning the tournament, then you should take that option under consideration. There's plenty to think about here.
 
-Curious to ask questions, find out more, or just want to relay your thoughts across? I'd love to hear from you! To reach me, feel free to [send me a tweet](http://www.twitter.com/GavinVerhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me in English at Beyondbasicsmagic@gmail.com.
+Curious to ask questions, find out more, or just want to relay your thoughts across? I'd love to hear from you! To reach me, feel free to [send me a tweet](http://www.twitter.com/GavinVerhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me in English at <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">Beyondbasicsmagic@gmail.com</a>.
 
 I'll talk with you again next week! Until then, may all of your concessions—in life and *Magic*—be for the right reasons.
 

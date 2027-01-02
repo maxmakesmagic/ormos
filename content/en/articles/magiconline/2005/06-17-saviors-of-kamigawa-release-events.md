@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2006-01-03 20:28:57+00'
   template: classic_asp
   sha256: 6bbb7b60a756d3693bd7fc8f7176308abd7559455ffcdbb4bf13e3eae4fb0c23
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmolworldsqt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -150,7 +143,7 @@ PRIZE SUPPORT: 6x, Manual pay to Top 32:
 
 The winner of the Championship will also receive the framed, original artwork\* for the *Saviors of Kamigawa* card Sakashima, the Impostor by artist rk post.
 
-In order to remain eligible for Prizes, all qualified players must email molworldsqt@wizards.com by Wednesday, July 13, 2005 at 12:00 PM PDT with the following information: Full Legal Name, Full Address, and Telephone number. Player must put their MTG:O Username as the subject of the email. (Account passwords will not be requested--never give your password to anyone.) *Please do not email unless you have already qualified for the Championship.* In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their name and/or contact information. Do not give out your information to anyone who is not a Wizards of the Coast Staff (marked with the Wizards logo beside their online name).
+In order to remain eligible for Prizes, all qualified players must email <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a> by Wednesday, July 13, 2005 at 12:00 PM PDT with the following information: Full Legal Name, Full Address, and Telephone number. Player must put their MTG:O Username as the subject of the email. (Account passwords will not be requested--never give your password to anyone.) *Please do not email unless you have already qualified for the Championship.* In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their name and/or contact information. Do not give out your information to anyone who is not a Wizards of the Coast Staff (marked with the Wizards logo beside their online name).
 
 Failure to provide accurate information may result in significant penalties, including suspension from online **Magic**tournaments.
 

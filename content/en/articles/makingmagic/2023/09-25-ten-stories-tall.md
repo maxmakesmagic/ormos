@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 458571bd63f2e116153be681aea70c339370362016b9facbab24dc6fd755cd07
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -487,7 +480,7 @@ At midnight, Ash must leave but accidentally forgets her helmet, which clatters 
 
 ## Happily Ever After
 
-And that is the ten fairy-tale stories as told through the set. I hope you enjoyed seeing a peek at all the various cards for the different stories. As always, I'm eager to hear your thoughts on today's article, any of the cards or stories I talked about, or about *Wilds of Eldraine* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And that is the ten fairy-tale stories as told through the set. I hope you enjoyed seeing a peek at all the various cards for the different stories. As always, I'm eager to hear your thoughts on today's article, any of the cards or stories I talked about, or about *Wilds of Eldraine* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when previews for *Magic: The Gathering® – Doctor Who™* begin.
 

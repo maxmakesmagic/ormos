@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 35292f192dc81f6f10ad81fbbc7c8187d8f3390e020c85db53ec60082edb9e99
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:contact@bazaar-of-moxen.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contact@bazaar-of-moxen.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## GENERAL INFORMATION
@@ -219,4 +212,4 @@ Tomasz Jedruszek, also known by his nickname 'Morano', is a freelance illustrato
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Bazaar of Moxen](http://www.bazaar-of-moxen.com/)  
-**Email:** contact@bazaar-of-moxen.com
+**Email:** <a href="mailto:" data-archived-email="contact@bazaar-of-moxen.com">contact@bazaar-of-moxen.com</a>

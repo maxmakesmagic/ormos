@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-03-12 02:28:36+00'
   template: classic_asp
   sha256: a22940df929b00623cf0c46a1ad8abf0eef719dbdaa05acabf156e32a6b9ce3d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\thenrique@devir.com.br"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - henrique@devir.com.br
-  occurrences: 1
+render_recovery: []
 ---
 ### Magic: The Gathering® Pro TourTM–Nagoya Qualifier  
 November 20-21, 2004
@@ -92,7 +85,7 @@ Room Bock rate:
 **EVENT COST**  
  R$60
 
-Attendance at Grand Prix - Porto Alegre is limited to the first 500 players, so please be sure to pre-register by contacting Henrique Santa Rosa at henrique@devir.com.br.
+Attendance at Grand Prix - Porto Alegre is limited to the first 500 players, so please be sure to pre-register by contacting Henrique Santa Rosa at <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>.
 
 **TOURNAMENT**  
  The main tournament at Grand Prix–Porto Alegre is open to **Magic** players of all ages.

@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-06-30 11:26:47+00'
   template: aspx
   sha256: 28379bc031d040ddb4c7f6e43e8de05f2e9d7f1fa23f67ffb68bd95d8cef7cbb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:GPPrizes@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/8f/ab/8fab751743463c19f2c4208402c9d7fd746685874fd5b289d6284d49a5bfbee1.jpg) 
 
@@ -291,7 +270,7 @@ All car parks are served by parking ticket automats. Payment (in advance) is in 
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Glen White (Gordian Knot Games)  
- Email: wizards@hasbro.be | Glen@GordianKnotGames.co.uk
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a> | <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>
 
 **Venue Address** 
 
@@ -300,4 +279,4 @@ MALMÖ ARENA
  Malmö  
  Sweden 
 
-**Top 64 payout information**: GPPrizes@GordianKnotGames.co.uk
+**Top 64 payout information**: <a href="mailto:" data-archived-email="GPPrizes@GordianKnotGames.co.uk">GPPrizes@GordianKnotGames.co.uk</a>

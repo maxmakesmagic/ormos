@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2021-10-20 08:01:29+00'
   template: drupal
   sha256: 794935e913acb48a98f4db38bc9a7ed22982a6fb02ee61c04724424b09050f28
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:seriousfun@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -155,4 +148,4 @@ Longer-term – when you have time to build your decks around a group that you *
 
 Blue mages are an important part of any play group – they provide brakes to stop runaway decks, and tend to push players to consider all the possible outcomes of each action. I still love the color. But that doesn't mean I need to see it win every game. In your own group, no matter what color or role you play, pray for the overall health of the game as Wizards adjusts the color wheel – and build the decks you need to keep every color competitive.
 
-*You may reach Anthony at seriousfun@wizards.com. Unfortunately, he cannot help readers with their decks.*
+*You may reach Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Unfortunately, he cannot help readers with their decks.*

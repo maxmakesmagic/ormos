@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Did you miss [Part 1](/en/articles/seriousfun/2014/11-11-commander-2014-edition-multiplayer-edition-part-1)? I'm looking at the cards in *Commander* (2014 Edition) that love extra opponents. I covered white, blue, and artifacts in part 1, and I'm finishing things off here. Let's get started!
 
@@ -210,6 +203,6 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 [\[1\]](http://wotc-mx1.bkom.com/en/articles/archive/serious-fun/commander-2014-edition-multiplayer-edition-part-2-2014-12-02#_ftnref1 "") I love the name!  Nothing natural about this selection.

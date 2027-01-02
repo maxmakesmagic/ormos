@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:25:31+00'
   template: contentful
   sha256: 7ce0bd707e154fa472826cd8d4f4a58479600c3087d478adc0af670ddeca6235
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Two years ago](/en/articles/makingmagic/2018/10-22-how-trivial), I did a trivia column for *Magic*'s 25th anniversary. The column was very popular, so I've decided to do another one. Last time I did a trivia question per year of *Magic*, plus five bonus questions, for a total of 30 questions. I'm going to again ask 30 questions, but this time, ones about 30 different projects that I led or co-led.
 
@@ -522,7 +515,7 @@ Now it's time to add up your correct answers and see how you did:
 
 # Very Quizzical
 
-That's all the time I have today. I hope you enjoyed all the trivia. As always, I'm eager to hear your thoughts on today's column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have today. I hope you enjoyed all the trivia. As always, I'm eager to hear your thoughts on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for a trip through the history of Humans.
 

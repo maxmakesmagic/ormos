@@ -75,13 +75,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
 ---
 It's time to Brawl!
 
@@ -662,7 +655,7 @@ Given how fresh and new of an approach this is, I would love to hear any thought
 Have fun with your Courtside Brawls—and I'll see you on there!
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  Tumblr: [GavInsight](http://www.gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

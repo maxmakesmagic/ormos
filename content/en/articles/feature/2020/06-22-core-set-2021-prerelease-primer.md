@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:20:05+00'
   template: contentful
   sha256: 0c3aa7e7351df9c97e784481c49d61b3fa8a8c4f934aa3b1a58833b392b3b288
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasics Magic @gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 It's *Magic* time!
 
@@ -239,12 +232,12 @@ This will give you a fun little taste of *Jumpstart*. (For more information on w
 
 This is a wild core set—and I can't wait for you to give it a try, in whatever way you can. (And is safe!) Whether you're playing in a store or just busting packs at home, you'll definitely get excited while opening this set.
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, Tiktok, or even by sending an email to BeyondBasics*Magic*@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, Tiktok, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasics*Magic*@gmail.com</a>. I'd be happy to hear from you!
 
 I hope you've enjoyed *Core Set 2021* previews, and whenever you play with the set, have fun!
 
 —Gavin  
-Email: BeyondBasics*Magic*@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasics*Magic*@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-25 09:13:49+00'
   template: drupal
   sha256: e1b2ef28b5dad6cdf62e9613edca2e4e23247d3561f1499e9fa64cf208e38c68
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c3/57/c3579235449be7b22e109586ae3e76229981a5452fe0c6f5c4db31c733de6a9c.jpg)**Information**
 
@@ -237,7 +230,7 @@ Travel information can easily be found at the venue website [www.incheba.cz](htt
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: custserv@hasbro.be  
+ Email: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
  Phone: +32.70.233.277
 
 **Venue Address**

@@ -438,13 +438,6 @@ render_recovery:
   labels:
   - Oath of Ghouls
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tsinglecardstrategy@email.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - singlecardstrategy@email.com
-  occurrences: 1
 ---
 ### The debut of "Single Card Strategy"...
 
@@ -496,4 +489,4 @@ Here's a sample deck built to have loads of fun with Forcemage Advocate.
 
 * * *
 
-*Bennie may be reached at singlecardstrategy@email.com.*
+*Bennie may be reached at <a href="mailto:" data-archived-email="singlecardstrategy@email.com">singlecardstrategy@email.com</a>.*

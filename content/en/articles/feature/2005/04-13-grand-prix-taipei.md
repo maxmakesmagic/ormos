@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-07 21:54:18+00'
   template: drupal
   sha256: 4cc7c68ae116e1b94e0506cd775678319831378df6b88b520a7560fd47cbc75b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:caroline_tseng@caesarpark.com.tw
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - caroline_tseng@caesarpark.com.tw
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 
@@ -145,7 +138,7 @@ NOTE: The following hotels are not endorsed by or affiliated with Wizards of the
  Taipei, 100, Taiwan, R.O.C.  
  Tel：886-2-23115151　  
  Fax：886-2-23319944  
- E-mail：caroline\_tseng@caesarpark.com.tw  
+ E-mail：<a href="mailto:" data-archived-email="caroline_tseng@caesarpark.com.tw">caroline\_tseng@caesarpark.com.tw</a>\
  Website: [www.caesarpark.com.tw/en/taipei.php](http://www.caesarpark.com.tw/en/taipei.php)  
  Please mention “Magic: The Gathering Grand Prix—Taipei” to get a preferred rate.  
  Cost: $$$$$  

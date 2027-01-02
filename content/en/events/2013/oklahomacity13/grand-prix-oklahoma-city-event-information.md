@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-11-11 06:56:23+00'
   template: aspx
   sha256: f4d6755a7a85faf7d362ae38f74d4177b544aabf92b1c952dee012572c1ca2b7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a9/63/a963f639c43bd8bfc010a793eb09f1367d0d1ea973698ecbec1d42b5617a413c.jpg) 
 
@@ -253,7 +246,7 @@ Check back for hotel block and travel information.
 ### Contact Information
 
 Tournament Organizer: [Legion Events](http://legionevents.com/)  
- Email: steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
  Phone: (612) 567-0698 
 
 **Venue Address**

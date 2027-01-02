@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:21:53+00'
   template: contentful
   sha256: 3bc121c7afef6282d1eca9659eb51b42d2c880d03ae0529035aae8ed16ebcf98
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 With the release of *Ikoria*, I've gotten a lot of questions (a number of which I answered over the last two weeks—[Part 1](/en/articles/makingmagic/2020/05-11-odds-ends-ikoria) and [Part 2](/en/articles/makingmagic/2020/05-18-more-odds-ends-ikoria)), but I saved the most common question I've received for today as it has an interesting, but somewhat lengthy, answer—what's going on with the complexity of *Ikoria*? I've spent numerous columns talking about things like [New World Order](/en/articles/makingmagic/2011/12-01-new-world-order) and the importance of simplicity. How exactly did this set ever get made at its current complexity level? It's a good question, one which I'm dedicating today's column to answering.
 
@@ -175,7 +168,7 @@ And that is why *Ikoria* is as complex as it is. We're experimenting. I'll let y
 
 # Testing. . .One, Two, Three
 
-I hope you all enjoyed today's column. As always, I'm eager to hear your feedback. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you all enjoyed today's column. As always, I'm eager to hear your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about what I enjoy about *Magic*.
 

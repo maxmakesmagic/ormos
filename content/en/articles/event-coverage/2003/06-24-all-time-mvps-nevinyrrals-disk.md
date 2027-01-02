@@ -427,13 +427,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Duress','/global/images/magic/general/Duress.jpg')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -553,6 +546,6 @@ Nevinyrral's Disk is not a great candidate for reprinting in the current field. 
 
 Which card do you think should be the next All-Time MVP? Please vote for which card you would like to be the next All-Time MVP. There are many cards that deserve to be included, but only three slots on the poll. Don't worry; we'll get to the rest of them soon! 
 
-The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at AllTimeMVPs@Hotmail.com and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column. 
+The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a> and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column.
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>Which card should be the next All-Time MVP?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/50/6a/506a81655d6f8e73a751a1459805e125bbc0f9a665920c3a74b8f7a7a16a7928.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Duress<br><figure class="card-frame" data-border="white"><a><img alt="Duress" src="https://i.ormos.uk/3a/12/3a12c80ee6f3d6a8124dbef0789a1e918377f5dc221c39224bdddc479ab8ec2a.jpg"></a></figure><br>Hymn to Tourach<br><figure class="card-frame"><a><img alt="Hymn to Tourach" src="https://i.ormos.uk/98/15/981550afb15b8fe3af4121676c4ed91026374e3503c4e5c742600ada6df88dc1.jpg"></a></figure><br>Hypnotic Specter<br><figure class="card-frame"><a><img alt="Hypnotic Specter" src="https://i.ormos.uk/1d/f5/1df5b1c6712207f8798364f46227520b2f17429445ba1797c95ffc8d641a4c2b.jpg"></a></figure><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

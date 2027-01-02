@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:26:16+00'
   template: aspx
   sha256: 208f23f1c4837497a1138b6b78cccac9c4ef4d833832fb6388cc13eb18295d5f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:nigel@twiddleskeep.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nigel@twiddleskeep.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 30 July 2011  
 **Location**: Restaurant-Brasserie des Arts, 100 r. de Gasperich  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Luxembourg Championship is open to all citizens or 
 
 ### Contact information
 
-**Email**: nigel@twiddleskeep.com  
+**Email**: <a href="mailto:" data-archived-email="nigel@twiddleskeep.com">nigel@twiddleskeep.com</a>\
 **Telephone**: +352 691 254 103  
 **Website**: [www.twiddleskeep.com](http://www.twiddleskeep.com/)
 

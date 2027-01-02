@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-05 07:06:48+00'
   template: drupal
   sha256: f6a7df317264e10f164f19566d961755548f3b8f99e979bb5cd84863fbc0ce1b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **[White](/en/articles/uncategorised/2014/10-13-white-baby-white) | [Blue](/en/articles/uncategorised/2014/10-14-azure-az-i-am-the-blue-multiplayer-hall-of-fame) | [Black](/en/articles/uncategorised/2014/10-15-serious-blackthe-necromantic-hall-of-fame) | [Red](/en/articles/command-tower/2014/10-16-seeing-red-again) | [Green](/en/articles/uncategorised/2014/10-17-multiplayer-hall-of-fame-green)  
 [Multicolored](/en/articles/uncategorised/2014/10-14-a-golden-glow) | [Colorless and Lands](/en/articles/uncategorised/2014/10-16-a-wing-without-color) | [Multiplayer Hall of Fame Home](https://web.archive.org/web/20141013000000/http://magic.wizards.com/en/multiplayer-hall-of-fame)** 
@@ -139,7 +132,7 @@ We all hope you enjoy the articles and wandering through the Multiplayer Hall of
 
 Bruce Richard  
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

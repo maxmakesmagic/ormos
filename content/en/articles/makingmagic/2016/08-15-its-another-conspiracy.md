@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-20 06:56:42+00'
   template: contentful
   sha256: b0cd3e66e02a9d6bf558246256084243a3b57df9dfa79aa8109060718c3c0f0a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 It's *Conspiracy: Take the Crown* Preview Week. I'm going to introduce you to the design team, and talk about how the design—including all the mechanics—came to be. Then I'll show you a very cool preview card of a beloved character that fans of the original *Conspiracy* were hoping to see return. I hope that sounds like fun, because I'm starting right now.
 
@@ -211,7 +204,7 @@ As you can see, there's a lot of cool stuff going on, all of it hitting similar 
 
 # The Secrets Are Out
 
-That's all the time I have for today. Hopefully I've managed to excite you for the upcoming set. Shawn and his design team did amazing work, and I can't wait for you all to try it out for yourselves. As always, I'm eager to hear your feedback on both today's column and *Conspiracy: Take the Crown*. You can contact me through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Hopefully I've managed to excite you for the upcoming set. Shawn and his design team did amazing work, and I can't wait for you all to try it out for yourselves. As always, I'm eager to hear your feedback on both today's column and *Conspiracy: Take the Crown*. You can contact me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I introduce you to a brand-new team.
 

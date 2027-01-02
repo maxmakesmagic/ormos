@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-06-29 01:59:25+00'
   template: aspx
   sha256: 13c137d641fa37d099517ad2443736ecb7b4308c4aa6e5391346741f35e70eec
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *   [Trial Schedule](/en/events/2009/kobe08-trials/grand-prixkobe-trial-list)
 
@@ -89,7 +82,7 @@ The format for Grand Prix—Kobe is *Lorwyn-Shadowmoor* Block Constructed*.* All
 **Contact for Non-Japanese Players**  
  Ron Foster, Japan Organized Play Manager  
  Fax: +1-425-687-8287  
- Email: ron.foster@wizards.com
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 ### TOURNAMENT
 

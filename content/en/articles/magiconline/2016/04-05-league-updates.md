@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2016-09-12 11:37:41+00'
   template: drupal
   sha256: a30d7f8c3e0c5b7faf16e24572e3fd080d588c02a3d7a5656bcdc83c26ad6b38
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Leagues are one of, if not the, most popular ways to experience *Magic* online, at your pace, during your time, wherever you're comfortable. They've really changed how people play *Magic* *Online*.
 
@@ -229,7 +222,7 @@ Wednesday, April 20, at 10 a.m. PT
 
 *   Prerelease Sealed League ends
 
-Whew! That was a lot to get through. But, we are happy to bring you these new offerings and hope they improve your *Magic Online* experience! Have feedback? You can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), or the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at MagicOnlineFeedback@wizards.com.
+Whew! That was a lot to get through. But, we are happy to bring you these new offerings and hope they improve your *Magic Online* experience! Have feedback? You can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), or the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>.
 
 Lee Sharpe
 

@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2022-10-02 03:04:03+00'
   template: drupal
   sha256: 1468c7a7b99d3d0cd18b5ca11cf00e416400b833a4d979c12d9ae2319234dabc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com?subject=Magic%20Online%20RPTQ
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 At the last Pro Tour, we announced some changes to the Pro Tour Qualifier system, specifically with regard to Regional Pro Tour Qualifiers. Today, we'd like to follow up on those changes, along with some modifications to the Pro Tour Players Club and an update to the 2016 Grand Prix schedule.
 
@@ -108,7 +101,7 @@ Every Regional Pro Tour Qualifier may host a Last Chance Qualifier on the day be
 
 The round of Regional Pro Tour Qualifiers taking place between February 20 and 27, 2016, will have two *Magic Online* Regional Pro Tour Qualifiers in which qualified players may participate. The first will take place on February 20 at 3 p.m. PT, and the second one will take place February 27 at 5 a.m. PT.
 
-To register for a *Magic Online* Regional Pro Tour Qualifier, a player who is qualified to compete in that round of Regional Pro Tour Qualifiers must send an email to premierplay@wizards.com with the following elements:
+To register for a *Magic Online* Regional Pro Tour Qualifier, a player who is qualified to compete in that round of Regional Pro Tour Qualifiers must send an email to <a href="mailto:" data-archived-email="premierplay@wizards.com?subject=Magic%20Online%20RPTQ">premierplay@wizards.com</a> with the following elements:
 
 *   The title of the email should be "Magic Online RPTQ."
 *   The email should include your DCI number, *Magic Online* username, and the date of the *Magic Online* Regional Pro Tour Qualifier that you wish to participate in.

@@ -66,28 +66,7 @@ archive_source:
   captured_at: '2022-01-24 02:44:27+00'
   template: drupal
   sha256: dd133595cda7bf1988bc6d1248bfbc5cb227babea0c8b596d83c50f04f477187
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:JP-support@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - JP-support@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:LA-support@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - LA-support@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:APAC-support@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - APAC-support@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -120,7 +99,7 @@ You can view all of our customer service contact information [here](https://web.
 Japanese Game Support provides phone and email assistance in **Japanese** and **English**.
 
 > **Email Support**  
-> JP-support@wizards.com
+> <a href="mailto:" data-archived-email="JP-support@wizards.com">JP-support@wizards.com</a>
 > 
 > **Phone Support**  
 >  Monday–Friday  
@@ -133,7 +112,7 @@ Japanese Game Support provides phone and email assistance in **Japanese** and **
 Latin American Game Support provides phone and email assistance in **Spanish** and **English**.
 
 > **Email Support**  
-> LA-support@wizards.com
+> <a href="mailto:" data-archived-email="LA-support@wizards.com">LA-support@wizards.com</a>
 > 
 > **Phone Support**  
 >  Monday–Friday  
@@ -150,7 +129,7 @@ Latin American Game Support provides phone and email assistance in **Spanish** a
 Asia Pacific Game Support provides phone and email assistance in **English**.
 
 > **Email Support**  
-> APAC-support@wizards.com
+> <a href="mailto:" data-archived-email="APAC-support@wizards.com">APAC-support@wizards.com</a>
 > 
 > **Phone Support**  
 >  Seven Days a Week  

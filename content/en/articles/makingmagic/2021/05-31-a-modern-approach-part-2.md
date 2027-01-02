@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:03:34+00'
   template: contentful
   sha256: 86f461f7a27b735d796be0d5f2eba6de406117669bf03aab357dc7cc70fad299
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to our second week of *Modern Horizons 2* previews. [Last week](/en/articles/makingmagic/2021/05-24-a-modern-approach-part-1), I told you the story of the vision design of the set. Today, I will introduce you to the Set Design team, walk you through what they did, and show off two cool new preview cards. (They have a theme that I like as much as Squirrels—and that's saying something). I hope you are all as excited as I am!
 
@@ -292,7 +285,7 @@ Next is Ethersworn Sphinx:
 
 ![Ethersworn Sphinx](https://media.wizards.com/2021/mh2/en_p4FQSaTsNf.png)![Ethersworn Sphinx](https://media.wizards.com/2021/mh2/en_334U71DBMp.png)
 
-And with that and my previews out of the way, I finish my *Modern Horizons* *2* design story. As always, I'm eager to hear your feedback on my article or *Modern Horizons 2*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And with that and my previews out of the way, I finish my *Modern Horizons* *2* design story. As always, I'm eager to hear your feedback on my article or *Modern Horizons 2*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I start sharing some *Modern Horizons 2* card-by-card design stories.
 

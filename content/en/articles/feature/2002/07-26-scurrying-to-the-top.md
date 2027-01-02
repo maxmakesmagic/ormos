@@ -1558,20 +1558,6 @@ render_recovery:
   labels:
   - Unnatural Selection
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmadmanpoet@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - madmanpoet@yahoo.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -2356,5 +2342,5 @@ Which brings us to today. In the current *Odyssey* Block Constructed metagame, S
 
 * * *
 
-*Mike may be reached at madmanpoet@yahoo.com.  
-Did you like this article? Send comments to editor@wizards.com.*
+*Mike may be reached at <a href="mailto:" data-archived-email="madmanpoet@yahoo.com">madmanpoet@yahoo.com</a>.\
+Did you like this article? Send comments to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

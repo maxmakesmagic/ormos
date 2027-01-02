@@ -69,13 +69,6 @@ archive_source:
   template: contentful
   sha256: e5c2de6a00ea81b12245a42ea057f17f6e7a4fde7db926edd6f01287a5b067ae
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -246,7 +239,7 @@ These cards are important because they both create identity for the colors, allo
 
 # Until Next Time
 
-That's all the time I have for today. Next week, I'll get into the mana and flavor component parts of the document. As always, I'm eager to hear your feedback through email, or you can contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. Next week, I'll get into the mana and flavor component parts of the document. As always, I'm eager to hear your feedback through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a>, or you can contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for Part 2.
 

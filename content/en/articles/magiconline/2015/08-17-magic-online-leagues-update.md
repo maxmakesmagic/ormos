@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-22 00:06:25+00'
   template: drupal
   sha256: 2d163a1783f4a4a73c739e292951c0756317c175ecba09e1cf648fe9e4240f42
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings *Magic Online* players,
 
@@ -123,7 +116,7 @@ We're currently all hands on deck prepping for launch. Our final Closed Beta is 
 
 Hot on the heels of the Constructed Leagues release, *Battle for Zendikar* Prerelease Events start on October 9. Stay tuned to [MTGO.com](https://web.archive.org/web/20150817000000/http://magic.wizards.com/en/game-info/products/magic-online) for news about the upcoming Prerelease and release events. We're also planning for some cool events around the holidays (did someone say Cube?), but more on that as we get closer.
 
-Thanks for all your patience. It's been a long road, but Leagues are almost here and I can't wait to battle some of you in the Leagues queue. If you want to share your thoughts or feedback, feel free to email us at MagicOnlineFeedback@wizards.com or ping me directly on Twitter at [@ckiritz](https://twitter.com/CKiritz).
+Thanks for all your patience. It's been a long road, but Leagues are almost here and I can't wait to battle some of you in the Leagues queue. If you want to share your thoughts or feedback, feel free to email us at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a> or ping me directly on Twitter at [@ckiritz](https://twitter.com/CKiritz).
 
 Have fun and good gaming,
 

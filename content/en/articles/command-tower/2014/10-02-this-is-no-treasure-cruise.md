@@ -48,14 +48,7 @@ archive_source:
   captured_at: '2014-10-08 06:53:16+00'
   template: drupal
   sha256: f6f49ee27d256ec6bf4a263c310d440c4e075b87ae52057ab139cd6588b8afbd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 deck_sources:
 - capture_id: 270861
   url: http://magic.wizards.com/en/articles/archive/ct/no-treasure-cruise
@@ -709,7 +702,7 @@ If you're playing Islands you have a trove of ways to refill your hand. For ever
 
 While next week I will share some of the stars you've come to love, I'm looking further ahead than that. Here's a question I'd like to you have fun with and go off the deep end: **What are your favorite ways to make one card become another?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain which card and why
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

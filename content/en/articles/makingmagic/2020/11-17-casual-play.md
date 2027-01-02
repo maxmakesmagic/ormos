@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:12:24+00'
   template: contentful
   sha256: 9efc19b46a336fb4f5cee65e1c2f05d2f83e356b65217606256522719f48e7c2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Today, I'm going to talk about how R&D designs for casual play. This is a topic I've been meaning to touch on. Back in September, I did a podcast called "Casual *Magic* with Shivam Bhatt" (it was released in October—you can listen to it [here](https://casualmagic.libsyn.com/website/casual-magic-episode-37-mark-rosewater)) where we talked a lot about casual play, and it inspired me to write this column. As you will see, the topic is a bit more complex than you might think at first blush.
 
@@ -235,7 +228,7 @@ The key to making this last group happy is providing them ways to experience the
 
 # Casual Fun for All
 
-I hope you enjoyed my digging into the topic of designing for casual players. It's something we have to think about a lot, so it was fun talking about it with all of you. As always, I'm eager to hear your feedback. Are there things you'd like to see design do to make the game more fun for you? Or do you have feedback on today's article or on any of my thoughts about what casual means? You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed my digging into the topic of designing for casual players. It's something we have to think about a lot, so it was fun talking about it with all of you. As always, I'm eager to hear your feedback. Are there things you'd like to see design do to make the game more fun for you? Or do you have feedback on today's article or on any of my thoughts about what casual means? You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for a trivia column all about legendary creatures.
 

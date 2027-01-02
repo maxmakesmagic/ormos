@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2021-12-04 21:01:19+00'
   template: drupal
   sha256: aad06c06f33fff33e19908e47548c8b6bafc56d821b24db624323075384cc256
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:monty@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - monty@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 It's time for the Fantasy Pro Tour for Pro Tour-New York 2000-2001!
 
@@ -64,6 +57,6 @@ Owner's Full Name
  Owner's e-mail address  
  Eight players, ranked one through eight.
 
-Entries should be sent to monty@wizards.com
+Entries should be sent to <a href="mailto:" data-archived-email="monty@wizards.com">monty@wizards.com</a>
 
 The current Invitation List is available [here](https://web.archive.org/web/20000101000000/http://archive.wizards.com/eventarticle.asp?event=PTNY0001&name=998invites).

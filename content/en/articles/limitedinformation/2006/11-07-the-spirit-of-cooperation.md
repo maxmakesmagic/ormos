@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 94d7157f17fafaa4bf68450fdb987f3ede15dd85a3d6eb0c38349ee7ec2e7550
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:blah@blah.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Blah@Blah.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Castle_Raptors')
@@ -1502,7 +1495,7 @@ render_recovery:
 ---
 * * *
 
-Blah@Blah.com
+<a href="mailto:" data-archived-email="blah@blah.com">Blah@Blah.com</a>
 
 <div class="drop-cap">
 

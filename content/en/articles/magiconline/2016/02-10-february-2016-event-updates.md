@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-08-31 00:52:34+00'
   template: drupal
   sha256: ec5c54d892bcea413c98c361b912623907a6c50d83057329e99b2674bd98a134
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Today I'm announcing exciting stuff for Legacy players and championships for *Oath of the Gatewatch*. Let's get started!
 
@@ -109,7 +102,7 @@ I hope you enjoy these events! You can see the full details of these events [her
 
 * * *
 
-If you have feedback on these events or other *Magic Online* items, you can give it to us through the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or magiconlinefeedback@wizards.com.
+If you have feedback on these events or other *Magic Online* items, you can give it to us through the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 * * *
 

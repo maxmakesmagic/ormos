@@ -243,13 +243,6 @@ render_recovery:
   labels:
   - Phyrexian Infiltrator
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ask@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Lightning_Bolt')
@@ -538,13 +531,6 @@ render_recovery:
   labels:
   - Portcullis
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:seriousfun@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -578,7 +564,7 @@ Let's go right to the videotape, Jim:
 
   
 
-<table><tbody><tr><td><p>Rules Corner: Exchanges</p>&#10;<p>Exchanging creatures can be tricky, at times. Even pros may want to refamiliarize themselves with a few basic rules:</p>&#10;<ul><li><b>If there is not a legal target for exchange when your permanent comes into play, ignore the ability.</b> This is like when <a>Nekrataal</a> comes into play and every other creature is black. You just move on.</li>&#10;<li><b>For an exchange to take place, you have to be able to target the permanent you're getting.</b> With Confusion in the Ranks, you can <i>give up</i> a creature with protection from red – but you can't <i>get</i> one.</li>&#10;<li><b>For an exchange to take place, both permanents have to be in play when the exchange ability resolves.</b> So you can't put an exchange of artifacts on the stack, sacrifice your artifact, and then &quot;finish&quot; the exchange. In that sense, an opponent can mess up your exchange by sacrificing what you target. Choose your targets carefully!</li>&#10;<li><b>You can still use the rules to be mean.</b> Think <a>Aether Flash</a> on the board, with Confusion in the Ranks. You play a <a>Grizzly Bears</a>. But Flash on the stack, then Confusion. Confusion resolves first: switch the Bear with your opponent's <a>Kamahl, Fist of Krosa</a>. Both are alive when the exchange takes place. Then go to the next part of the stack: <a>Aether Flash</a>. Bears die. You laugh – politely, of course. We're not savages.)</li>&#10;<li><b>For the advanced players out there – if two or more exchanges get on the stack somehow, be careful.</b> Some veterans may remember an ownership trick with <a>Phyrexian Infiltrator</a> a couple years back – with two activations, one involving a (really poor) creature you control, you could stack them so that you ended up with both your opponent's creature and the Infiltrator again, leaving him with the misfit. With Confusion in the Ranks, that sort of thing won't work. The key phrase here is &quot;target permanent <i>another player</i> controls&quot;. This will check both when you announce the target and when the ability resolves. If you don't control it at both times, you can't do it.</li>&#10;</ul>&#10;<p>For questions on interactions with specific cards, don't hesitate to call upon the services of our resident level 4 judge, Rune Horvik, at <a>ask@wizards.com</a>. (He's a superior choice to me, since I'm only Level 1.)</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><p>Rules Corner: Exchanges</p>&#10;<p>Exchanging creatures can be tricky, at times. Even pros may want to refamiliarize themselves with a few basic rules:</p>&#10;<ul><li><b>If there is not a legal target for exchange when your permanent comes into play, ignore the ability.</b> This is like when <a>Nekrataal</a> comes into play and every other creature is black. You just move on.</li>&#10;<li><b>For an exchange to take place, you have to be able to target the permanent you're getting.</b> With Confusion in the Ranks, you can <i>give up</i> a creature with protection from red – but you can't <i>get</i> one.</li>&#10;<li><b>For an exchange to take place, both permanents have to be in play when the exchange ability resolves.</b> So you can't put an exchange of artifacts on the stack, sacrifice your artifact, and then &quot;finish&quot; the exchange. In that sense, an opponent can mess up your exchange by sacrificing what you target. Choose your targets carefully!</li>&#10;<li><b>You can still use the rules to be mean.</b> Think <a>Aether Flash</a> on the board, with Confusion in the Ranks. You play a <a>Grizzly Bears</a>. But Flash on the stack, then Confusion. Confusion resolves first: switch the Bear with your opponent's <a>Kamahl, Fist of Krosa</a>. Both are alive when the exchange takes place. Then go to the next part of the stack: <a>Aether Flash</a>. Bears die. You laugh – politely, of course. We're not savages.)</li>&#10;<li><b>For the advanced players out there – if two or more exchanges get on the stack somehow, be careful.</b> Some veterans may remember an ownership trick with <a>Phyrexian Infiltrator</a> a couple years back – with two activations, one involving a (really poor) creature you control, you could stack them so that you ended up with both your opponent's creature and the Infiltrator again, leaving him with the misfit. With Confusion in the Ranks, that sort of thing won't work. The key phrase here is &quot;target permanent <i>another player</i> controls&quot;. This will check both when you announce the target and when the ability resolves. If you don't control it at both times, you can't do it.</li>&#10;</ul>&#10;<p>For questions on interactions with specific cards, don't hesitate to call upon the services of our resident level 4 judge, Rune Horvik, at <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. (He's a superior choice to me, since I'm only Level 1.)</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 The deck starts off as a perfectly capable red-white rhythm deck. The curve is fairly smooth, with plenty of inexpensive creatures to fend off early attacks. Lightning Bolt and Swords to Plowshares would fit nicely into a deck like this, though I don't use them here in favor of more creative choices.
 
@@ -632,10 +618,10 @@ After all, with a name like Confusion in the Ranks, why do we have to be orderly
 *   **Grip of Chaos** – One freakish red enchantment deserves another. Note you only choose at random from among other players' creatures, not your own.
 *   **Karona, False God**. I know, I know, I'm mentioning her too much lately – but honestly, it's appropriate to list her here! There might be benefit to playing her in a Confusion deck, since you're likely to equip yourself to get her back at key moments. But it's also disconcerting to think of how many other players may be able to seize her before their time.
 *   **Lifeline** – As much as I hate Lifeline (what it does, how it was written, what effect it has on games…you name it, I don't like it), I have to admit the prospects here are hilarious. The creatures should be so busy coming back into play and exchanging for each other, no one should be able to get a darn thing done. Make a deck once, demonstrate the idea, and then never play it again.
-*   **Portcullis** – Set aside any issues of whether or not there are already two or more creatures in play. The rules implications alone are terrifying. Go to your nearest rules site, and make sure you understand fully what Portcullis does with comes-into-play effects. If you're still confused, Rune is available at ask@wizards.com. (I just don't think he's working hard enough, folks, so I'm throwing business his way.)
+*   **Portcullis** – Set aside any issues of whether or not there are already two or more creatures in play. The rules implications alone are terrifying. Go to your nearest rules site, and make sure you understand fully what Portcullis does with comes-into-play effects. If you're still confused, Rune is available at <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. (I just don't think he's working hard enough, folks, so I'm throwing business his way.)
 
 If any pros are still with us by now (and I tease them as a group, but I also happen to know a few enlightened ones who drop into the column now and again!), I hope I've given them a greater appreciation of how nuanced the multiplayer game can get. The number one thing cards like Confusion in the Ranks teach us is that **Magic** comes in a million different flavors. Miss the diversity, and you're missing a huge part of the game. Multiplayer **Magic** is calling you. Pick up that third player! And welcome to our confusing world.
 
 * * *
 
-*You may email Anthony at seriousfun@wizards.com. He cannot give deck help to readers…not even to Kai Budde.*
+*You may email Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. He cannot give deck help to readers…not even to Kai Budde.*

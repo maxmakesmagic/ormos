@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 92ea1d68afc1ede89a69ac0bd31a4015f14de3babe8993b008aa58dca4124924
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -168,5 +161,5 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Professional Event Services](http://www.professional-events.com/)  
-**Email:** questions@professional-events.com  
+**Email:** <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
 **Phone:** 1-877-913-8881

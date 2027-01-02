@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2017-08-16 20:26:57+00'
   template: drupal
   sha256: 2717a1914fd12afb11a4e5b1f5f4871d4e3f9af4060e840ef1a50d61030e062a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Many *Magic* players dream of reaching the Pro Tour. *Magic Online* players can achieve this dream through our Pro Tour Qualifier events.
 
@@ -107,7 +100,7 @@ We have endeavored to accommodate a variety of schedules in choosing times for t
 
 The new Preliminary schedule begins Thursday, March 2. You can see the full schedule of PTQ Finals for Pro Tour *Hour of Devastation*, which lasts from March 5 through May 29 on *Magic Online* at the Magic Online PTQ page [here](https://web.archive.org/web/20170214000000/http://magic.wizards.com/en/content/magic-online-pro-tour-qualifiers).
 
-Hopefully you enjoy this new schedule for PTQ Preliminaries. You can leave your feedback with me on twitter at [@mtg\_lee](http://www.twitter.com/mtg_lee), or contact us through email at magiconlinefeedback@wizards.com.
+Hopefully you enjoy this new schedule for PTQ Preliminaries. You can leave your feedback with me on twitter at [@mtg\_lee](http://www.twitter.com/mtg_lee), or contact us through email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Good luck qualifying for the Pro Tour!
 

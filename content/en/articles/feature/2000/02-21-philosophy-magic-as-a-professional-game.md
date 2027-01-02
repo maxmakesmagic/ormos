@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-25 22:31:23+00'
   template: drupal
   sha256: 408aff1991a4b82eb72f6272dc26f35f11854cb4c27b178aab9a936ee6dea4f3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jftavira@tcpsi.es
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jftavira@tcpsi.es
-  occurrences: 1
+render_recovery: []
 ---
 *Juan Tavira*
 
@@ -91,5 +84,5 @@ At least, if you have read this document, you can have your own opinion in favou
 
 Thank you very much for your attention.
 
-Juan F. Tavira jftavira@tcpsi.es  
+Juan F. Tavira <a href="mailto:" data-archived-email="jftavira@tcpsi.es">jftavira@tcpsi.es</a>\
  aka Hankcold

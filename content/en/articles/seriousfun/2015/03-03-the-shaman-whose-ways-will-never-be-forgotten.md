@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Anyone who's been playing *Magic* for more than a couple years knows the power of [Birds of Paradise](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). A single green mana gets you a creature that can tap for a mana of any color. It can even act as a flying chump blocker in a pinch, but realistically, it was a go-to card because it allowed you easy access to every color of mana. Four Birds and a few lands, and you had the start of a great multicolored deck.
 
@@ -320,7 +313,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

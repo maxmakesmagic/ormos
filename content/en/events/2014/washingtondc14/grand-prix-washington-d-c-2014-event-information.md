@@ -50,20 +50,6 @@ render_recovery:
   labels:
   - Magister of Worth
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jason.riendeau@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jason.riendeau@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:tom@tjcollect.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Tom@tjcollect.com
-  occurrences: 1
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gpdc14/gp_washingtondc_wide.jpg) 
 
@@ -174,7 +160,7 @@ Players must have a signed waiver and consent form to compete at Grand Prix Wash
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The head judges for Grand Prix DC are Kevin Desprez (Level 5) and Jared Sylva (Level 4). Judges interested in applying should do so through the [Judge Center](http://apps.magicjudges.org/). Additional questions may be addressed to jason.riendeau@gmail.com. 
+ The head judges for Grand Prix DC are Kevin Desprez (Level 5) and Jared Sylva (Level 4). Judges interested in applying should do so through the [Judge Center](http://apps.magicjudges.org/). Additional questions may be addressed to <a href="mailto:" data-archived-email="jason.riendeau@gmail.com">jason.riendeau@gmail.com</a>.
 
 **Notes**  
  
@@ -302,7 +288,7 @@ Miles to Venue from Surrounding Cities:
 ### Contact Information
 
 Tournament Organizer: [TJ Collectibles](http://tjcollect.com/)  
- Email: Tom@tjcollect.com  
+ Email: <a href="mailto:" data-archived-email="tom@tjcollect.com">Tom@tjcollect.com</a>\
  Phone Number: 508-404-8245 
 
 **Tournament Location**  

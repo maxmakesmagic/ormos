@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-09-23 04:55:18+00'
   template: drupal
   sha256: e7bcf89940c3247d7d2c1deced967eb40b45fe4d5ae3db9e2d406960ac207d5d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Modern Horizons* is a lot of things.
 
@@ -259,7 +252,7 @@ Have thoughts about the set, the preview cards, or anything else? Please reach o
 I hope you have fun reading through the last handful of previews, go enjoy the [visual card gallery](https://web.archive.org/web/20190528000000/https://magic.wizards.com/en/articles/archive/card-image-gallery/modern-horizons), and have a great time with the set and the prerelease. Talk with you again soon!
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://instagram.com/gavinverhey)  
  Tumblr: [GavInsight](http://gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

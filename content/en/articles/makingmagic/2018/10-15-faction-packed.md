@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:36:03+00'
   template: contentful
   sha256: b5c1f38a4e1d1012b7d564b1f97d0aa51aa54cb5d0d2db97d266568f1e82b281
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Looking back at original *Ravnica*, the biggest innovation of the set was a reworking of the concept of factions. Today, I thought I'd look into what exactly it means to be a faction set and the requirements to successfully designing factions. I will then look back at every faction set/block we've done and talk about how well they executed on factions.
 
@@ -650,7 +643,7 @@ The factions are all very flavorful. All five factions have access to all the me
 
 # Where the Faction Is
 
-That's all the time I have for today. I hope you enjoyed taking a peek at how we make factions. Hopefully, this is something you can think about as you play *Guilds of Ravnica*. As always, I'm eager to hear about your thoughts on today's column, as well as what you like and don't like about how we've done factions. If you have any ideas about how we could do them differently, I'd love to hear. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you enjoyed taking a peek at how we make factions. Hopefully, this is something you can think about as you play *Guilds of Ravnica*. As always, I'm eager to hear about your thoughts on today's column, as well as what you like and don't like about how we've done factions. If you have any ideas about how we could do them differently, I'd love to hear. You can <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for trivia time.
 

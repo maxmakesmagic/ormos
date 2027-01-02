@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-07-17 01:02:38+00'
   template: contentful
   sha256: 4487f848b9469afc1197e02ea6f220384870e90a95d5751430ab87a962261a65
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Every set, I like to go through some of the cards and share stories about their design. *Modern Horizons* is a set filled with awesome design stories. I only have one column to fit it all in (next week starts *Core Set 2020* previews), so I'm going to try and fit a lot of stories in a single column. Strap in!
 
@@ -344,7 +337,7 @@ Hopefully, all of those asking for a black-bordered Urza card can finally enjoy 
 
 # All in the *Modern* Family
 
-That's all the time I have for today. I hope you all enjoyed my stories. As always, if you have any feedback on today's column, any of the cards I talked about, or the set *Modern Horizons* itself, you can write to me through email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know what you think.
+That's all the time I have for today. I hope you all enjoyed my stories. As always, if you have any feedback on today's column, any of the cards I talked about, or the set *Modern Horizons* itself, you can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know what you think.
 
 Join me next week when *Core Set 2020* previews begin.
 

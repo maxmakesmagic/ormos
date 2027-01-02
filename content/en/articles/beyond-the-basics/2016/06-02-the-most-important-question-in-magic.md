@@ -81,13 +81,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 2
 ---
 Let's say you're in between where you were and where you want to be. You know the basics: You can start to build your own deck. You can navigate a game just fine. You win some and you lose some.
 
@@ -331,7 +324,7 @@ Hopefully you found this useful to kick things off! There is a lot more I'll be 
 
 And speaking of that, I'd love to know what you want to see covered! Please get in contact me and let me know what topics you'd like to see covered or are curious about. Do you have an interesting play to talk about? A kind of deck you can never seem to build quite right? A constant problem with finding your colors in Draft? I want to know what you think I should cover next!
 
-The best places to reach me? As a lover of social media, anywhere you follow me is a great place to do it—perhaps best of all is [Twitter](https://twitter.com/gavinverhey) and [Tumblr](http://gavinverhey.tumblr.com/). I read through everything I'm sent on there. And while I prefer social media, if you're not on quite up for that, you can also email me at beyondbasicsmagic@gmail.com in a pinch and I'll be sure to check it out.
+The best places to reach me? As a lover of social media, anywhere you follow me is a great place to do it—perhaps best of all is [Twitter](https://twitter.com/gavinverhey) and [Tumblr](http://gavinverhey.tumblr.com/). I read through everything I'm sent on there. And while I prefer social media, if you're not on quite up for that, you can also email me at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a> in a pinch and I'll be sure to check it out.
 
 May you go beyond the basics in the next week, and always ask the question "why?"
 
@@ -343,4 +336,4 @@ Gavin
 
 [GavInsight](http://gavinverhey.tumblr.com/)
 
-beyondbasicsmagic@gmail.com
+<a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>

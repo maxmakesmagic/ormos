@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-07-12 15:02:23+00'
   template: drupal
   sha256: cc2a997c9820a5d83b47be5ee4f4025df79eeb7296d73a5eccd101bd4c5b8e6d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Double Masters 2022* previews. This week, I'm going to tell you the story of the set's design and show off two preview cards.
 
@@ -203,7 +196,7 @@ These reprints should demonstrate that the reprint choices were made with differ
 
 # Double Time
 
-I hope you all enjoyed today's story and previews. As always, I'm eager for any feedback, be it on today's article or on *Double Masters 2022* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you all enjoyed today's story and previews. As always, I'm eager for any feedback, be it on today's article or on *Double Masters 2022* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I reminisce about how some of the cards in *Double Masters 2022* came to be.
 

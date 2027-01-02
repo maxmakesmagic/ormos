@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 07:24:31+00'
   template: contentful
   sha256: eebbe323d4d4b62ab51031a43b36f5b7b3dce3c917f6ba016551c6b9707c9d1a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 For each set, I do a column called "Odds & Ends" where I answer questions from all of you about the latest set. *Aether Revolt* came out not so long ago, which means it's time to start answering some questions.
 
@@ -248,7 +241,7 @@ I guess the bigger question is "How do we figure out how much design space any m
 
 # Not the Ends of the Odds
 
-We've run out of time for today but have definitely not run out of questions. As always, I'm eager to hear your feedback on any of today's answers, especially the few where I specifically ask questions. Please email me or respond to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)) so I can hear what you think.
+We've run out of time for today but have definitely not run out of questions. As always, I'm eager to hear your feedback on any of today's answers, especially the few where I specifically ask questions. Please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or respond to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)) so I can hear what you think.
 
 Join me next week as I answer more of your questions.
 

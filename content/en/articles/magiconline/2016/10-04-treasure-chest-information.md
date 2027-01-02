@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-09-24 23:33:37+00'
   template: drupal
   sha256: 23844e68395b02c64b27099f3011848b235f6c5ce21bb86f32aca471bf4e9439
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 We have been reading a lot of feedback posted by members of the *Magic Online* community regarding *Magic Online* Treasure Chests that are being added to Constructed events starting Wednesday, October 5. We remain very excited for their release but wanted to address some player concerns.
 
@@ -95,7 +88,7 @@ We are also looking at possible changes to the design of the content with tradin
 
 Don’t forget, Preleases for *Kaladesh* begin earlier this year, this **Wednesday**, October 5. There’s both a draft league for 12 event tickets and a Sealed League for 24 event tickets. Hope to see you there, and good luck shooting for undefeated trophies!
 
-If you have any further feedback on Treasure Chests or other items related to *Magic Online*, you can tweet at [@MagicOnline](https://twitter.com/MagicOnline) or [@mtg\_lee](https://twitter.com/mtg_lee), or send an email to magiconlinefeedback@wizards.com.
+If you have any further feedback on Treasure Chests or other items related to *Magic Online*, you can tweet at [@MagicOnline](https://twitter.com/MagicOnline) or [@mtg\_lee](https://twitter.com/mtg_lee), or send an email to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Lee Sharpe  
  Digital Product Manager—*Magic Online*

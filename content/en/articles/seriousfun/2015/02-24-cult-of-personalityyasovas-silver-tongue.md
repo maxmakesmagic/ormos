@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 As someone born and raised in Northern Canada, I can respect the Temur. The constant cold, wind, and snow can make a harsh life where only the strong and resilient thrive. Whether you are a seasoned Temur warrior tracking down prey in a blustery windstorm, or a ten-year old Canadian walking through meter-deep snow drifts to the bus stop in -40 degree weather, the harsh conditions demanded the best. It is comparable to living in Boston right now.
 
@@ -206,4 +199,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

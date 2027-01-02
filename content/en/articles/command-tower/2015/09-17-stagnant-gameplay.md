@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-08-14 05:50:47+00'
   template: drupal
   sha256: 2eac459cd1447b8ae8484c42dcb7e9da474bc8e885353d9c0400f7a9cd28d04e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 Commander is a format where you can play nearly every card in *Magic*. With so much diversity, it's a wonder so many decks end up sharing plenty of cards in common with each other. It's almost as though in the face of dizzying choices, we grab onto our favorites.
 
@@ -124,7 +117,7 @@ Trying to come from behind and sitting underneath a Sire of Stagnation will feel
 
 This week's question is just for those bleak situations under pressure: **What do you have in your Commander decks to catch up when you're behind?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   300 word limit to share the card(s) and decklist
 *   Sample decklist (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type. Submissions that don't follow this rule will be ignored.

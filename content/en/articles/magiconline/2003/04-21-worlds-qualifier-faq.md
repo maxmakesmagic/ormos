@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-04-04 04:16:22+00'
   template: classic_asp
   sha256: 66b6f2c8b70f903b35db456d4b2231d497aa6ef5930e4f5cf3168fb0bf993539
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmolworldsqt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Updated Wednesday, April 23
 
@@ -176,7 +169,7 @@ The booster pack prizes will not pass down.
 
 ### Is it legal to give a false name during the tournament?
 
-When asked, you must give your correct legal name. In order to remain eligible for the invitation, all qualified players must email molworldsqt@wizards.com before the start of the final tournament with the following information: Full Legal Name, Address, Phone, and DCI number, with their player name as the subject. (Account passwords will not be requested--never give your password to anyone.) In addtion, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their names.
+When asked, you must give your correct legal name. In order to remain eligible for the invitation, all qualified players must email <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a> before the start of the final tournament with the following information: Full Legal Name, Address, Phone, and DCI number, with their player name as the subject. (Account passwords will not be requested--never give your password to anyone.) In addtion, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their names.
 
 If you give a false name, you risk being caught and receiving significant penalties, including suspension from physical **Magic** tournaments. There is no way to ensure compliance in this area, but we'll take steps to minimize the risk of the winning player giving false information.
 

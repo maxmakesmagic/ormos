@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: c672d7d921fa4916c36856d49a17dc9bdce9bd2c5c19b0fd958b26468175e2d2
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jianhong.sun@pandaevents.cn
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jianhong.sun@pandaevents.cn
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -169,4 +162,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Panda Events](http://www.pandaevents.cn/en/gp-guangzhou-2016/)  
-**Email:** jianhong.sun@pandaevents.cn
+**Email:** <a href="mailto:" data-archived-email="jianhong.sun@pandaevents.cn">jianhong.sun@pandaevents.cn</a>

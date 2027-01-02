@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 03:22:46+00'
   template: contentful
   sha256: 2e8c955ed4e6bda8b176e0746539145557da67cc4b8605b80f3fe6dd660163b5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* is, at its core, a game about change. I believe the reason that *Magic*is as healthy as it is (and has lasted as long as it has) stems from the fact that R&D accepts that *Magic* is an ever-evolving system. We don't fight change but rather allow it to be a tool that lets the game constantly reinvent itself. We use this as an opportunity to keep making *Magic* better and better.
 
@@ -235,7 +228,7 @@ Finally, I want to stress what I'm most excited about the change. One of the thi
 
 Whew! That was a lot of information in not a lot of space. I hope I did a good job breaking it all down.
 
-I always end every article saying that I'm interested in feedback, and while that's always true, I'm very, very interested today. What do all of you think of the Two-Block Paradigm? Please feel free to email me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)) and share your thoughts or ask any questions.
+I always end every article saying that I'm interested in feedback, and while that's always true, I'm very, very interested today. What do all of you think of the Two-Block Paradigm? Please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)) and share your thoughts or ask any questions.
 
 Join me next week when *Khans of Tarkir* previews begin!
 

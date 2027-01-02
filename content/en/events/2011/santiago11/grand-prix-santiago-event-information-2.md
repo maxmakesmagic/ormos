@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-02 17:05:06+00'
   template: aspx
   sha256: ee3eafc266e8a3bf8f129768229fd2081f686e51a9b56ea189e0f394c0f5bf68
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gaston.zuniga@devir.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gaston.zuniga@devir.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:matias.arjona@devir.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - matias.arjona@devir.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/17/d0/17d07263f53db8bffac084c5fc9a6314c4a8edc3c54da886312ad06c13e8b00d.jpg) 
 
@@ -233,7 +219,7 @@ As this is the start of the spring season in Chile, temperatures vary between 18
 ### Contact Information
 
 Tournament Organizer: [Devir Chile](http://www.devir.cl/)  
- Email: gaston.zuniga@devir.com | matias.arjona@devir.com 
+ Email: <a href="mailto:" data-archived-email="gaston.zuniga@devir.com">gaston.zuniga@devir.com</a> | <a href="mailto:" data-archived-email="matias.arjona@devir.com">matias.arjona@devir.com</a>
 
 **Venue Address** 
 

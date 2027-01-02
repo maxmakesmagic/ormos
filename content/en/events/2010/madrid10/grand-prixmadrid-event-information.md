@@ -90,13 +90,6 @@ render_recovery:
   - Admonition Angel
   - Everfowing Chalice
   occurrences: 27
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/ed/e5/ede5c31f3fe74308dc2c0181eab92a5cc1ef2b720c8e9c0bfe98c9889520c765.jpg) 
 
@@ -321,7 +314,7 @@ For *Worldwake* , Steve produced Admonition Angel and Everfowing Chalice. Steveâ
 ### Contact Information
 
 Wizards of the Coast  
- Email: custserv@hasbro.be  
+ Email: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
  Telephone: +32.70.233.277
 
 **Venue Address** 

@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:37:45+00'
   template: contentful
   sha256: 61bed0c90dbb66fa0cb4fb26a5c78a51d0c066af39dfe6a023a929a9b13ccf00
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2022/08-18-dominaria-united-we-stand-part-1), I introduced the Vision Design team, told (most of) their story of making [*Dominaria United*](https://web.archive.org/web/20220822000000/https://magic.wizards.com/products/dominaria-united), and showed off some cool preview cards. Today, I'm doing the same thing but with stories from set design.
 
@@ -199,7 +192,7 @@ The result of all this work is a set that feels like a healthy cross between old
 
 # Invasion, Part 2
 
-I hope you enjoyed my peek at *Dominaria United* set design. As always, I'm eager for any feedback on today's article or on *Dominaria United*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed my peek at *Dominaria United* set design. As always, I'm eager for any feedback on today's article or on *Dominaria United*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I start telling card-by-card stories from *Dominaria United*.
 

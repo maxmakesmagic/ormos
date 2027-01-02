@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-28 22:11:49+00'
   template: drupal
   sha256: 583057c3c83e957aa287d41251472cd3469c339cd59df8b2ad05a5bf7fa00288
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings!
 
@@ -130,7 +123,7 @@ The second change is that we think Legacy can support another event-per-day comp
 
 The last of these three conflicted with a New to *Magic Online* Standard event, so that event is being moved to 1:30 p.m. Pacific on Friday, Saturday, and Sunday. Additionally, this new Legacy time ran too close to another Legacy time, so that time is being pushed back an hour to: 2:00 p.m. Pacific on Mondays and Tuesdays; 3:00 p.m. Pacific on Wednesdays and Thursdays; and 4:00 p.m. Pacific on Fridays, Saturdays, and Sundays.
 
-You can see the adjusted schedule below. Remember that all times shown are U.S. Pacific Time. If you have any feedback on these changes or other issues related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](https://twitter.com/MagicOnline) or, [@mtg\_lee](https://twitter.com/mtg_lee) on Twitter, or to magiconlinefeedback@wizards.com. Thanks!
+You can see the adjusted schedule below. Remember that all times shown are U.S. Pacific Time. If you have any feedback on these changes or other issues related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](https://twitter.com/MagicOnline) or, [@mtg\_lee](https://twitter.com/mtg_lee) on Twitter, or to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. Thanks!
 
 Lee Sharpe  
  Digital Product Manager, Magic Online Events

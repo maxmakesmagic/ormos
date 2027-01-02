@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:03:55+00'
   template: aspx
   sha256: 71c926b7e23bfa8a3732e8fc6f55621d4160e97d7af06a1b09af30129b3ef879
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:dellowperry@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dellowperry@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 23-24, 2011  
 **Event Location**: Marine Court Hotel  
@@ -131,4 +124,4 @@ Prizes will also be allocated on Swiss standings at the head judge discretions (
 ### Contact information
 
 **Emma Dellow-Perry**  
- **Email:** dellowperry@gmail.com
+ **Email:** <a href="mailto:" data-archived-email="dellowperry@gmail.com">dellowperry@gmail.com</a>

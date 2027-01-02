@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2008-09-23 12:37:39+00'
   template: aspx
   sha256: 8e5ea5c45290204f48b65ccc8edfe599495905ba693a6ecc48627016490e628b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Gateway@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Gateway@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/25/75/2575a87c24c78b89727bbe01fe7c2f9dfe8a999d4831b735ef79fd3403d5d8fe.jpg) 
 
@@ -110,4 +103,4 @@ Gateway is the ideal way to meet new friends and improve your game in a friendly
  The Gateway league and tournaments have no restricted formats which makes them easy to organize.  
   
 **Online league reporting:**  
- New: Report your leagues online. Please find the online form [here](https://media.ormos.uk/c9/d8/c9d863508d266017f16d505852e7e0393a957ba63cd6d8e8934a5679c4b0fab8.pdf). Fill out this document once your season is completed and email it to Gateway@hasbro.be
+ New: Report your leagues online. Please find the online form [here](https://media.ormos.uk/c9/d8/c9d863508d266017f16d505852e7e0393a957ba63cd6d8e8934a5679c4b0fab8.pdf). Fill out this document once your season is completed and email it to <a href="mailto:" data-archived-email="Gateway@hasbro.be">Gateway@hasbro.be</a>

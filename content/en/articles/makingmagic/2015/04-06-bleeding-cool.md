@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:16:55+00'
   template: contentful
   sha256: 98822109bd26551a220ce2d517883c4f949316265d42fce157914d82fcc9f370
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Dragon Week! This week we're going to be talking about [the most popular creature type](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&subtype=+%5B%22Dragon%22%5D) in *Magic* and the focus of *Dragons of Tarkir*. As I've already talked about Dragons last time we had a Dragon theme week ([way back in 2003](/en/articles/makingmagic/2003/04-28-dragon-racing)), I thought this time I'd go in a slightly different direction and talk about a common topic that the Dragons of *Dragons of Tarkir* (and *Fate Reforged*) have brought up.
 
@@ -217,7 +210,7 @@ You should bleed because you need to not because you want to. Doing something yo
 
 The big takeaway here is that color bleeding has a place in *Magic* design but it something that should be used very carefully and deliberately.
 
-As always, I'm interested in hearing your feedback on this topic. You can write to me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm interested in hearing your feedback on this topic. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I'll double down.
 

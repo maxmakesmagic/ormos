@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-04 23:25:06+00'
   template: drupal
   sha256: 29ee45272976e81e4a79bae60bf9041848587a67210d804d97a3137170eb79d5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/tournamentcenter/2006/pt_kobe_wide.jpg)
 
@@ -143,7 +136,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on October 20 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 **SIDE EVENTS:**  
  Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe06/sideevents) to view the Pro Tour-Kobe Side Events Schedule.

@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-01-18 19:19:55+00'
   template: drupal
   sha256: 1bfefc6ae63b5adc0f63c556c2c17106fef1473d91f48d1fec00dd0dfedb8d64
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:josemiguel.palma@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - José Miguel Palma
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpsantiagoproduccion@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpsantiagoproduccion@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a0/70/a070466f53c97aa147c9ce32bf7348d3bef172b8b08c14b87e7f8d733ebb36d6.jpg)**Information**
 
@@ -158,7 +144,7 @@ Players must have a signed publicity and consent form to be included in Wizards 
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix Santiago will be Damián Hiller from Argentina. Volunteers willing to help with the Grand Prix Santiago event or interested in gaining experience as a judge and organizer can contact Judge Manager José Miguel Palma. Judges can also attend the Judge Conference to be held the day after the main event ends. More info at the Magic Judge Apps [website](http://apps.magicjudges.org/events/514/). 
+ The Head Judge for Grand Prix Santiago will be Damián Hiller from Argentina. Volunteers willing to help with the Grand Prix Santiago event or interested in gaining experience as a judge and organizer can contact Judge Manager <a href="mailto:" data-archived-email="josemiguel.palma@gmail.com">José Miguel Palma</a>. Judges can also attend the Judge Conference to be held the day after the main event ends. More info at the Magic Judge Apps [website](http://apps.magicjudges.org/events/514/).
 
 **Notes**  
 
@@ -236,7 +222,7 @@ You can find all the travel information you'll need at [www.grandprixchile.com](
 ### Contact Information
 
 Tournament Organizer: Jorge Peñailillo  
- Email: gpsantiagoproduccion@gmail.com 
+ Email: <a href="mailto:" data-archived-email="gpsantiagoproduccion@gmail.com">gpsantiagoproduccion@gmail.com</a>
 
 **Venue Address**
 

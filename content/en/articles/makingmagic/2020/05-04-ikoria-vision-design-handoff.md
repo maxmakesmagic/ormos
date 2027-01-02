@@ -68,14 +68,7 @@ archive_source:
   captured_at: '2021-09-25 03:42:26+00'
   template: drupal
   sha256: d1b5220c398f2e9ed555f97c7d9bebfbbd3d51b2f9fe29a1e01047ea61719226
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 At the end of all vision designs, the lead vision designer creates a vision design handoff document for the Set Design team. The document lays out the vision that the Vision Design team created for the set and spells out all the mechanics and themes that they've created thus far. I showed the *Throne of Eldraine* vision design document last fall ([Part 1](/en/articles/makingmagic/2019/11-12-throne-of-eldraine-vision-design-handoff-part-1) and [Part 2](/en/articles/makingmagic/2019/11-18-throne-of-eldraine-vision-design-handoff-part-2)), and it was received well, so I thought I'd do the same with the *Ikoria* (called throughout the document by its codename "Cricket").
 
@@ -320,7 +313,7 @@ Thanks,
 
 Mark Rosewater
 
-That's *Ikoria*'s vision design handoff document. I hope you found it interesting. I'm planning to continue posting these in the future as long as people keep communicating that they want to see them. As always, I'm eager to hear your feedback on today's column, the vision design handoff documents, or *Ikoria*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's *Ikoria*'s vision design handoff document. I hope you found it interesting. I'm planning to continue posting these in the future as long as people keep communicating that they want to see them. As always, I'm eager to hear your feedback on today's column, the vision design handoff documents, or *Ikoria*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I answer your questions about *Ikoria: Lair of the Behemoths*.
 

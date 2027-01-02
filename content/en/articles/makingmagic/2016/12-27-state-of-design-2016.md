@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:52:30+00'
   template: contentful
   sha256: a4f7799dddb9968936917642c5d46ac86da193fea241ea3489c892bd88d6f18e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - send me an email
-  occurrences: 1
+render_recovery: []
 ---
 Every year, I write a column examining the previous year's worth of designs. I call the column "State of Design," as it's modeled after the annual speech given by the US president about their take on the state of the nation. This is my twelfth "State of Design" column. You can see the first eleven below:
 
@@ -245,7 +238,7 @@ To sum up this year, I believe we made a change that was bigger than we realized
 
 As I look forward, I believe the upgrade in design execution from *Shadows over Innistrad* block to *Kaladesh* block is as big as, if not bigger than, the change from *Battle for Zendikar* block to *Shadows over Innistrad* block. I'm quite excited to be here a year from now reviewing how you all received *Kaladesh*.
 
-As always with my State of Design columns, I am now eager to hear what you all thought of the last year of design (and of my take on it). Please send me an email telling me your thoughts or drop me a note in any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always with my State of Design columns, I am now eager to hear what you all thought of the last year of design (and of my take on it). Please <a href="mailto:" data-archived-email="making.magic@hotmail.com">send me an email</a> telling me your thoughts or drop me a note in any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I finally (*finally!*) get to start talking about *Kaladesh*.
 

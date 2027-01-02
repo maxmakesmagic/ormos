@@ -70,27 +70,6 @@ render_recovery:
   - Jace Beleren
   - Chandra Nalaar
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: mailto:info@hotel-lorensberg.se
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@hotel-lorensberg.se
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto: custserv@hasbro.be '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dieter.schoeters@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dieter.schoeters@hasbro.be
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/19/fa/19fa1c1d24e1f35e8593658bab4f4126797b6b0fe76ff215a30f9c5b4c1e0199.jpg) 
 
@@ -349,7 +328,7 @@ Get a sneak peek at the new downloadable content for [Duels of the Planeswalkers
 
 ### Travel Information
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Hotel Information</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> NOTE: The following hotel offers an interesting rate for <b>Magic</b> players. This hotel is however not endorsed by or affiliated with Wizards of the Coast. Hotels will accept reservations subject to availability of rooms and rates.</p>&#10;                  <p>Hotel Lorensberg <br> Berzeliigatan 15 <br> 412 53 GÖTEBORG</p>&#10;                  <p>Tel: +46 (0)31 - 81 06 00 <br> Fax: +46 (0)31 - 20 50 73 <br><a href="http://www.hotel-lorensberg.se/">Web site</a></p>&#10;                  <p>If you book 2 nights directly with the hotel, they can offer the price 650 SEK/room and night (1300 SEK in total) for a single standard room. The price includes taxes and breakfast buffet. Hotel Lorensberg is located within 5 minutes walk from the convention centre.</p>&#10;                  <p>Please use the following e-mail address to book your stay: <a>info@hotel-lorensberg.se</a>. Promotion code: M2011BAFTW</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Hotel Information</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> NOTE: The following hotel offers an interesting rate for <b>Magic</b> players. This hotel is however not endorsed by or affiliated with Wizards of the Coast. Hotels will accept reservations subject to availability of rooms and rates.</p>&#10;                  <p>Hotel Lorensberg <br> Berzeliigatan 15 <br> 412 53 GÖTEBORG</p>&#10;                  <p>Tel: +46 (0)31 - 81 06 00 <br> Fax: +46 (0)31 - 20 50 73 <br><a href="http://www.hotel-lorensberg.se/">Web site</a></p>&#10;                  <p>If you book 2 nights directly with the hotel, they can offer the price 650 SEK/room and night (1300 SEK in total) for a single standard room. The price includes taxes and breakfast buffet. Hotel Lorensberg is located within 5 minutes walk from the convention centre.</p>&#10;                  <p>Please use the following e-mail address to book your stay: <a href="mailto:" data-archived-email="info@hotel-lorensberg.se">info@hotel-lorensberg.se</a>. Promotion code: M2011BAFTW</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The Goteborg Convention Centre is located in the same complex as Hotel Gothia Towers, the tallest building in Gothenburg. The popular Liseberg Amusement Park is right across the street.
 
@@ -363,7 +342,7 @@ You can find a map and directions to the Goteborg Convention Centre [here](http:
 
 Tournament Organizer: Wizards of the Coast  
  Phone: +32.70.233.277  
- Email: custserv@hasbro.be 
+ Email: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>
 
 **Venue Address** 
 
@@ -372,4 +351,4 @@ Göteborg Convention Centre
  SE-402 26  
  Gothenburg 
 
-Prize payout information for top 64 finishing players: Contact Dieter Schoeters at dieter.schoeters@hasbro.be.
+Prize payout information for top 64 finishing players: Contact Dieter Schoeters at <a href="mailto:" data-archived-email="dieter.schoeters@hasbro.be">dieter.schoeters@hasbro.be</a>.

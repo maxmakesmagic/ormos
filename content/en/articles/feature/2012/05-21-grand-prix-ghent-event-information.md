@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2022-09-30 23:40:45+00'
   template: drupal
   sha256: 90b82708a170ed39303f4f3c1b7dae28369dbb444eab3a85cae9e0ac285c0d01
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:tournamentcenter@dazzle-events.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tournamentcenter@dazzle-events.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpwinner@dazzle-events.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpwinner@dazzle-events.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c0/4b/c04b84d766bda21540a517728dccca8ae383a2a9eb587336ae73bd4d13bf52d0.jpg)**Information**
 
@@ -255,7 +234,7 @@ Also from the Airports of Lille, Paris, and Amsterdam, you have direct trains to
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and and Dazzle Events (Wouter Maenhaut)  
- Email: wizards@hasbro.be | tournamentcenter@dazzle-events.be 
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a> | <a href="mailto:" data-archived-email="tournamentcenter@dazzle-events.be">tournamentcenter@dazzle-events.be</a>
 
 **Venue Address**
 
@@ -265,4 +244,4 @@ Flanders Expo
  B-9051 Gent  
  Belgium 
 
-**Top 64 payout information**: gpwinner@dazzle-events.be
+**Top 64 payout information**: <a href="mailto:" data-archived-email="gpwinner@dazzle-events.be">gpwinner@dazzle-events.be</a>

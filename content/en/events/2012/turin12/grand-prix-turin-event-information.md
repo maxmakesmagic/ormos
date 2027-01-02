@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-07-04 03:36:10+00'
   template: aspx
   sha256: 19e613457b498933d98e908a5959011c5fa82c7dc38c4e6766533ec7c687b258
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.it
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.it
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:wouter@dazzle-events.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wouter@dazzle-events.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/16/cc/16cc36fb91da0690592ef8d946ef613366515a1da18af1cc927fca0028c5b5df.jpg) 
 
@@ -240,7 +226,7 @@ Information coming soon.
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Dazzle Events / Wouter Maenhaut  
- Email: wizards@hasbro.it | wouter@dazzle-events.be  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.it">wizards@hasbro.it</a> | <a href="mailto:" data-archived-email="wouter@dazzle-events.be">wouter@dazzle-events.be</a>\
  Phone: +32 473289469
 
 **Venue Address** 
@@ -252,4 +238,4 @@ Tournament Organizer: Wizards of the Coast and Dazzle Events / Wouter Maenhaut
  Italia  
  +39 011 66 44 111 
 
-**Top 64 payout information**: wizards@hasbro.it
+**Top 64 payout information**: <a href="mailto:" data-archived-email="wizards@hasbro.it">wizards@hasbro.it</a>

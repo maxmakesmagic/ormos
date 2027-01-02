@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 8cd111c2bc1a222748b094476e018c8c3ab9355caff200382479676c594e504c
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:support@legacygroup.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - support@legacygroup.eu​
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -168,4 +161,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## Contact Information
 
 **Tournament Organizer:** Legacy Premier Events  
-**Email:** support@legacygroup.eu​
+**Email:** <a href="mailto:" data-archived-email="support@legacygroup.eu">support@legacygroup.eu</a>​

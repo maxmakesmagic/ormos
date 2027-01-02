@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:32:57+00'
   template: contentful
   sha256: 102389be4b044ce2833d83cf9f8c9d070e689f0cd68a9649c836b345cb54b093
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second week of [*Unfinity*](https://web.archive.org/web/20220926000000/https://magic.wizards.com/en/products/unfinity) previews. [Last week](/en/articles/makingmagic/2022/09-20-making-space-part-1), I talked about the creation of the set's main two mechanics. This week, I'm going to talk about everything else, all the other larger mechanical themes in the set. Also, I have a few preview cards to show off. So, buckle in; it's time to talk more *Unfinity* design.
 
@@ -327,7 +320,7 @@ For those who want to get into the spirit, these cards might influence what you 
 
 # "*Un-* Believable!"
 
-That's a rundown of all the other larger themes in *Unfinity* (there are a lot of individual designs playing in spaces I didn't talk about). I hope you're as excited for the set as I am. If you have any feedback on today's column, on any of the aspects I talked about, or on *Unfinity* itself, you can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
+That's a rundown of all the other larger themes in *Unfinity* (there are a lot of individual designs playing in spaces I didn't talk about). I hope you're as excited for the set as I am. If you have any feedback on today's column, on any of the aspects I talked about, or on *Unfinity* itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
 
 Join me next week when I share some card-by-card design stories from *Unfinity*.
 

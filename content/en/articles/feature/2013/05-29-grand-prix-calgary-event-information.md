@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 19:39:27+00'
   template: drupal
   sha256: 63dc792bec623c3a046211e7c810dfdcc428167d286bd1c4333626e9e87b616e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpcal13/gp_Calgary_wide.jpg)**Information**
 
@@ -237,7 +230,7 @@ For travel information, please visit the [West Can Events home page](http://www.
 ### Contact Information
 
 **Tournament Organizer:** [Alberta Premier Events](http://www.westcanevents.com/)  
-**Email:** snoman321@hotmail.com  
+**Email:** <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>\
 **Phone:** 403.554.4388 
 
 **Venue Address**

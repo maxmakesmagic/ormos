@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2013-07-07 01:14:58+00'
   template: aspx
   sha256: c432fb34775d70745337cfdd9e86c31f77062913b0a912535741000d6e49948a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/7f/ca/7fcac330aa10a4d27d859b090ee6e6fdedde2bc5dabfb2febf7d6dd1a220b261.jpg) 
 
@@ -242,7 +235,7 @@ The [San Diego Trolley](http://www.sdmts.com/Trolley/Trolley.asp) has two stops 
 ### Contact Information
 
 Tournament Organizer: [Cascade Games](http://www.cascadegames.com/)  
- Email: questions@cascadegames.com 
+ Email: <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>
 
 **Venue Address** 
 

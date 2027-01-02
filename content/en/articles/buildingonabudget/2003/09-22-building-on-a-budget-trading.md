@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - buy for 1 and sell for 2
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### How To Get The Cards You Need
 
@@ -123,5 +116,5 @@ Until next time, buy for 1 and sell for 2.
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
 **NateHeiss** on ***Magic** Online*

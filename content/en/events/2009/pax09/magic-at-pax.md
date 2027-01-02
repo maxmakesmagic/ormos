@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2010-01-21 08:51:18+00'
   template: aspx
   sha256: da5df3517f2946b5f4941fc9e5dca19687322a71e1c9ed50c53f33d9bb8cedad
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:zendikarparty@starfish-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - zendikarparty@starfish-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/pax.jpg)
 
@@ -64,7 +57,7 @@ render_recovery:
 
 This year **Magic** will be hosting a party that is sure to be the highlight of the weekend. On Saturday, September 5 from 7-9 p.m., hundreds of lucky players will behold "The Sights of *Zendikar*" at Trinity Nightclub in downtown Seattle. We'll be showing a ton of exclusive spoiler cards and new art from the upcoming set, as well as previewing the new *Duels of the Planeswalkers* downloadable content. We'll also have an interactive puzzle to test your wits, with the savvy winner taking home a big prize (along with smaller door prizes for everyone). Free food and drinks will be served while guests mingle with artists Jeremy Jarvis, Richard Whitters, Mark Tedin and Todd Lockwood, along with R&D designers and developers who make the game what it is. 
 
-To get invited to the party, you'll need to overcome the challenges of five distinct planes located throughout the Washington State Convention & Trade Center. Successfully solve the puzzles at each of the five stations and earn the right to attend this way-out sneak preview of **Magic** goodness.\* For more information, email zendikarparty@starfish-events.com or visit the Wizards booth onsite.
+To get invited to the party, you'll need to overcome the challenges of five distinct planes located throughout the Washington State Convention & Trade Center. Successfully solve the puzzles at each of the five stations and earn the right to attend this way-out sneak preview of **Magic** goodness.\* For more information, email <a href="mailto:" data-archived-email="zendikarparty@starfish-events.com">zendikarparty@starfish-events.com</a> or visit the Wizards booth onsite.
 
 Featuring cool foil promo cards, a video contest, a *Duels of the Planeswalkers* live "Game with Fame" event, **Magic** tournaments, a **Magic** party, an "Art of Wizards of the Coast" panel, introduction to *Planechase* sessions, and many other activities, **Magic** fans are sure to walk away from PAX with great memories.
 

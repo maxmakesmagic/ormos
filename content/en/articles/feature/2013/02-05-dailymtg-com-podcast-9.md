@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-20 10:18:20+00'
   template: drupal
   sha256: 037ccb993facd0490cef78ab8fb1f96171d2aeb5f5f0dad802dc9f77102f5de9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -75,7 +68,7 @@ This is the biweekly audio podcast for DailyMTG.com. Intro music by Bern Menth.
 
 The Daily MTG Podcast is now on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20130205000000/http://www.wizards.com/dailymtgpodcast.xml).
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 [**Episode 9 - *Gatecrash* Antics**](https://media.ormos.uk/38/c9/38c90e23ca67b04cb07f2b203a83c9a83e57af5a18558119cfae90c18179dc63.mp3) : Trick, Tifa and Mike sit down and discuss their activities for the *Gatecrash* Prerelease, answer a listener email, and talk about a question that Mike asked, to which Tifa said yes. *(28:55)*  
  (11 MB)

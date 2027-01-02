@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:02:06+00'
   template: contentful
   sha256: 2a92457799069382ee5309f63042de978f2915bb2d2c0aab9cfc5b39ffc149f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Today is my first of two columns telling card-by-card design stories from *Modern Horizons 2*. *Modern Horizons* sets have a greater density of nostalgia baked into them than most sets, so there's lots to talk about. Let's get to it.
 
@@ -259,7 +252,7 @@ Jade Avenger is righting that wrong. [Chub Toad](https://web.archive.org/web/202
 
 # Our Story Comes to an End
 
-That's all the time I have for today. I hope you've enjoyed the stories and am eager for any feedback you might have, be it on this article, any of the cards I talked about, or on *Modern Horizons 2* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you've enjoyed the stories and am eager for any feedback you might have, be it on this article, any of the cards I talked about, or on *Modern Horizons 2* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for more card-by-card design stories from *Modern Horizons 2*.
 

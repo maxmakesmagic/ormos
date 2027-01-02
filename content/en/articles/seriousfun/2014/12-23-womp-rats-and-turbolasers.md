@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 *DailyMTG is catching you up on some of the best articles from the past year while our whole crew enjoys the holidays. We’re replaying some of our authors' most popular works and some of your favorites December 15–26, but don’t be surprised if we have a special present or two for you somewhere during the holidays…*
 
@@ -231,7 +224,7 @@ In the end, we have a deck that plays well and is well positioned to benefit fro
 
 Bruce Richard
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 [@manaburned](https://twitter.com/manaburned)
 

@@ -133,13 +133,6 @@ render_recovery:
   labels:
   - Gush
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -241,4 +234,4 @@ In the third game Bryce's g-u-b deck and Roger's u-w deck reached a creature sta
 
 Noah Weil shared a play with me that he witnessed at a local tournament over a year ago. It was so horrendous, I did not really want to believe it actually happened - but he insists that it had. Apparently, a blue mage started his second turn with an island in play. He played a second island, tapped both and proceeded to cast Gush. After Gush resolved, the blue mage pondered his hand and attempted to play another land. When his opponent pointed out that he already played a land this turn, he frowned, burned for two, and discarded two cards!
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

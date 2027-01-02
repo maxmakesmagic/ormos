@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-14 10:10:15+00'
   template: drupal
   sha256: a8a25dd8302d53a937b1eb2332123ff6e40b69af91cca50c53df03692650f951
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scorekeeper@southeastmagic.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scorekeeper@southeastmagic.com
-  occurrences: 1
+render_recovery: []
 ---
 *Deke Young*
 
@@ -131,4 +124,4 @@ Deke Young, Level 2
  Head Scorekeeper, Atlanta Premier Events  
  southeastmagic.com
 
-E-mail: scorekeeper@southeastmagic.com
+E-mail: <a href="mailto:" data-archived-email="scorekeeper@southeastmagic.com">scorekeeper@southeastmagic.com</a>

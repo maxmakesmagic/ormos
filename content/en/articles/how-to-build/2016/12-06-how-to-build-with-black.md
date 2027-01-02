@@ -78,13 +78,6 @@ render_recovery:
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 ---
 Continuing the series begun last week, today we're covering one of the two colors left over from the series. If you haven't already, or if black mana isn't your thing, check out the articles on building with [white](/en/articles/how-to-build/2016/12-06-how-to-build-with-white), [blue](/en/articles/how-to-build/2016/11-28-how-to-build-with-blue), [red](/en/articles/how-to-build/2016/11-29-how-to-build-with-red), and [green](/en/articles/feature/2016/11-29-how-to-build-with-green)!
 
@@ -342,6 +335,6 @@ Looking for a Standard Showdown tournament near you? Use this locator to find yo
 
  
 
-Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at standardshowdown@wizards.com or by filling out the form below.
+Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a> or by filling out the form below.
 
 [Content loading...](http://www.snapapp.com/)

@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 62316d8fcb65f0efacd0da56fc8e9bf173710822dbdb56acf942617e2bfb1523
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gp-info@googlegroups.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gp-info@googlegroups.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -172,4 +165,4 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Hobby Station](http://www.hbst.net/)  
-**Email:** gp-info@googlegroups.com
+**Email:** <a href="mailto:" data-archived-email="gp-info@googlegroups.com">gp-info@googlegroups.com</a>

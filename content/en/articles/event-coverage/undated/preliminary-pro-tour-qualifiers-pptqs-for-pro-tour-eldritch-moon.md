@@ -35,20 +35,6 @@ archive_source:
   template: drupal
   sha256: e345fd0cd0bcacd35217e57d0d645781b250783532f7d7bd71293d10f8debbcd
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:PremierPlay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - PremierPlay@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ptqfeedback@wizards.com?subject=PPTQ%20Feedback
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - click here
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -71,7 +57,7 @@ All players are eligible to play in a Preliminary Pro Tour Qualifier for this se
 *   Players that are members of the Pro Tour Hall of Fame.
 *   Players who are otherwise already qualified for [Regional Pro Tour Qualifiers tied to Pro Tour *Eldritch Moon*](/en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-eldritch-moon).
 
-If you have any questions as to you eligibility to play in a particular Preliminary Pro Tour Qualifier, please email your inquiry to PremierPlay@wizards.com.
+If you have any questions as to you eligibility to play in a particular Preliminary Pro Tour Qualifier, please email your inquiry to <a href="mailto:" data-archived-email="PremierPlay@wizards.com">PremierPlay@wizards.com</a>.
 
 Complete information on invitations to Pro Tours can be found in the [*Magic: The Gathering* Invitation Policy](https://web.archive.org/web/20161105141111/http://wpn.wizards.com/en/document/magic-premier-event-invitation-policy).
 
@@ -120,6 +106,6 @@ Other prizes are determined by the organizer of each event. Contact the organize
 
 ## TELL US ABOUT YOUR PRELIMINARY PTQ!
 
-Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please click here and provide us with the date and location of the event(s) you participated in and a brief description of your experience.
+Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please <a href="mailto:" data-archived-email="ptqfeedback@wizards.com?subject=PPTQ%20Feedback">click here</a> and provide us with the date and location of the event(s) you participated in and a brief description of your experience.
 
 Your feedback is very valuable. Thank you in advance for your time!

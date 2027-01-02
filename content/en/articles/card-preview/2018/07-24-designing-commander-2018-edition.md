@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2021-12-09 11:00:43+00'
   template: drupal
   sha256: 34d22fdf8698bd32fe62c422169094a378cebc13b19a56117e9d15d7b0f1b961
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 For months, players have been sending me questions about *Commander (2018 Edition)*. Each time I've had to pump the brakes, promising we'd say more in July. I've typed out tweets and Reddit posts I wish I could send, then deleted them accordingly. Just a little bit longer . . .
 
@@ -324,7 +317,7 @@ I absolutely love these sets because we get to make cards we really can't make a
 
 On behalf of the entire team: I sincerely hope you enjoy it!
 
-Have any thoughts or comments? I would love to hear from you! Please send them my way. You can always send me a message on [Twitter](https://twitter.com/gavinverhey), ask me a question on my [Tumblr](http://gavinverhey.tumblr.com/), or send me an email to BeyondBasicsMagic@gmail.com.
+Have any thoughts or comments? I would love to hear from you! Please send them my way. You can always send me a message on [Twitter](https://twitter.com/gavinverhey), ask me a question on my [Tumblr](http://gavinverhey.tumblr.com/), or send me an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have an amazing time checking out the rest of the cards in preview season, enjoy the decks, and please let me know what you think.
 

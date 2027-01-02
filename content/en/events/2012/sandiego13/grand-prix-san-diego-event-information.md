@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-06-28 21:11:09+00'
   template: aspx
   sha256: a81d00ceb0cfcd3a9fee513cf0d236437add93ed01d73af5ca7454f008d964cd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/84/7e/847ee2aacb6976a3f80353badd94a72298ba06ea9e37df774d10d7484e8d01b8.jpg) 
 
@@ -140,7 +133,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix San Diego is R. Jared Sylva from Roanoke, Virginia. Judges may apply for this event via Judge Apps at [apps.magicjudges.org/](http://apps.magicjudges.org/). Level 1 judge certification testing will be available all weekend. Level 2 judge certification testing will be available by appointment. Contact questions@cascadegames.com for more information. 
+ The Head Judge for Grand Prix San Diego is R. Jared Sylva from Roanoke, Virginia. Judges may apply for this event via Judge Apps at [apps.magicjudges.org/](http://apps.magicjudges.org/). Level 1 judge certification testing will be available all weekend. Level 2 judge certification testing will be available by appointment. Contact <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a> for more information.
 
 **Notes**  
  
@@ -252,7 +245,7 @@ Grand Prix San Diego will be held at the San Diego Convention Center. The Conven
 ### Contact Information
 
 Tournament Organizer: [Cascade Games, LLC](http://www.cascadegames.com/)  
- Email: questions@cascadegames.com
+ Email: <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>
 
 **Venue Address**
 

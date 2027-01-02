@@ -74,21 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:14:38+00'
   template: contentful
   sha256: d9e38f714c68a18b1fbffb0ff511bfb2901ccb3e4088e96b40900ab2e3ef81fe
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *(Editor's Note: Information on foil borderless planeswalker cards found in Collector Boosters has been updated on 11/5.)*
 
@@ -199,14 +185,14 @@ We've gone over a lot in this article, so I want to take a moment to recap where
 
 *Commander Legends* is chock-full of great new cards and plenty of treatments that make them look better than ever. And I would absolutely love to know what you think about all these treatments!
 
-Please feel free to send me your feedback on Twitter, YouTube, or even good ol' fashioned email at beyondbasicsmagic@gmail.com, and I'll be sure to take a look. I always love hearing from you, and it will help us determine future treatments like these!
+Please feel free to send me your feedback on Twitter, YouTube, or even good ol' fashioned email at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>, and I'll be sure to take a look. I always love hearing from you, and it will help us determine future treatments like these!
 
 And finally, so many people have put time and energy into this set. And especially when it comes to the creation of the visuals and styles behind these incredible-looking cards, I want to deeply thank our Art, Editing, Imaging, Operations, and Production teams for making this happen. Without heroes like Alicia Mickes, David Stevens, Del Laugel, Jessica Lanzillo, Sandra Everingham, Tom Wanerstrand, and their teams (truly, just to name a few of the many, many, *many* people who touched the cards you see here) pushing for greatness, we would not be able to have these gorgeous cards to show you today.
 
 I'll talk with you soon (on Good Morning *Magic*, no doubt!)—and I hope you enjoy the truly legendary set that is *Commander Legends*!
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-07-03 13:28:15+00'
   template: aspx
   sha256: 9d872083f75aa16abedc8f25e86a8f9febe259c3ff2fc1ea3489730d5075cb45
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:h2086-re02@accor.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - h2086-re02@accor.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:robert.teirney@ap.hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.teirney@ap.hasbro.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Ralphey@MtGMelb.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Ralphey@MtGMelb.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/12/da/12da5bc7f457dc22bb5b94dfd61f839da5dcd0b446641436723d7ab18cc28ca9.jpg) 
 
@@ -222,7 +201,7 @@ We are delighted to announce that Daarken will be attending Grand Prix Melbourne
 
 ### Travel Information
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <table>&#10;          <tbody><tr>&#10;            <td>&#10;                 <b>Hotel Information</b></td>&#10;            <td> </td>&#10;            <td>&#10;              <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;            </td>&#10;          </tr>&#10;          <tr>&#10;            <td colspan="3">&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Melbourne Olympic Park Convention Centre is located a 15-minute walk from the heart of Melbourne so the accommodation options in all price ranges are plentiful. A special rate for players has been negotiated at a city hotel, <a href="http://www.mercuremelbourne.com.au/">Mercure Melbourne Treasury Gardens</a>. To make the reservation either email <a>h2086-re02@accor.com</a> or telephone 03 9205 9999 and quote HASBRO to receive this preferred rate. </p>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <table>&#10;          <tbody><tr>&#10;            <td>&#10;                 <b>Hotel Information</b></td>&#10;            <td> </td>&#10;            <td>&#10;              <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;            </td>&#10;          </tr>&#10;          <tr>&#10;            <td colspan="3">&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Melbourne Olympic Park Convention Centre is located a 15-minute walk from the heart of Melbourne so the accommodation options in all price ranges are plentiful. A special rate for players has been negotiated at a city hotel, <a href="http://www.mercuremelbourne.com.au/">Mercure Melbourne Treasury Gardens</a>. To make the reservation either email <a href="mailto:" data-archived-email="h2086-re02@accor.com">h2086-re02@accor.com</a> or telephone 03 9205 9999 and quote HASBRO to receive this preferred rate. </p>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Getting to Melbourne**  
  Flying is the most convenient mode of transportation for most visitors traveling to Melbourne but this majestic city is accessible by train bus or ferry from most anywhere. Internationally, more than 20 international airlines serve Melbourne’s International Airport which is conveniently situated about 30 minutes from the heart of Melbourne.
@@ -239,9 +218,9 @@ We are delighted to announce that Daarken will be attending Grand Prix Melbourne
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: robert.teirney@ap.hasbro.com  
+ Email: <a href="mailto:" data-archived-email="robert.teirney@ap.hasbro.com">robert.teirney@ap.hasbro.com</a>\
  Phone: +612 9804 4122  
- Public events manager: Russell Alphey | Ralphey@MtGMelb.com  
+ Public events manager: Russell Alphey | <a href="mailto:" data-archived-email="Ralphey@MtGMelb.com">Ralphey@MtGMelb.com</a>\
  For up to the minute information on this event, ‘friend’ us on our [local Facebook page](http://www.facebook.com/pages/Wizards-Organised-Play-Australia-and-New-Zealand/141524005926167). 
 
 **Venue Address** 

@@ -812,13 +812,6 @@ render_recovery:
   labels:
   - Duress
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\thouseofcardsmail@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - houseofcardsmail@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -889,4 +882,4 @@ Well, this week's House of Cards is drawing to a close (ha!), so I'll end here. 
 
 * * *
 
-*Mark, who loves Aether Burst almost as much as Jay did, may be reached at houseofcardsmail@yahoo.com.*
+*Mark, who loves Aether Burst almost as much as Jay did, may be reached at <a href="mailto:" data-archived-email="houseofcardsmail@yahoo.com">houseofcardsmail@yahoo.com</a>.*

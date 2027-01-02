@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-06-29 04:45:20+00'
   template: aspx
   sha256: a6fd0ecd69f53301d29aba5a10757a251e9eb7105c7334cfbeb8f4acab6996ff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:unityerik@earthlink.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - UnityErik@earthlink.net
-  occurrences: 1
+render_recovery: []
 ---
 **The Magic: The Gathering® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring $30,000 in cash prizes, invitations to the Pro Tour™ for the top 16 finishers, and exclusive foil promo cards for participants.** 
 
@@ -139,7 +132,7 @@ For any of these room rates, you must specify that you are with the Magic the Ga
 
 > The Head Judge for Grand Prix–Daytona Beach will be David Vogin.
 > 
-> If you wish to volunteer as a judge at Grand Prix– Daytona Beach, please contact Erik Mock at UnityErik@earthlink.net with the subject line Grand Prix – Daytona Beach Judge Volunteer.
+> If you wish to volunteer as a judge at Grand Prix– Daytona Beach, please contact Erik Mock at <a href="mailto:" data-archived-email="unityerik@earthlink.net">UnityErik@earthlink.net</a> with the subject line Grand Prix – Daytona Beach Judge Volunteer.
 
 ### Notes
 

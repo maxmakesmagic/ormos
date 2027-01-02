@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:57:56+00'
   template: contentful
   sha256: 1c9319d0db613f95a29bd61d7d66b73cf9867601e2255efa40fe4f223fb9a40c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasics Magic @gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You sit down for a *Kaladesh* draft, admiring the wonderful booster packs. You crack one open. Ah—time for your first choice!
 
@@ -205,7 +198,7 @@ There's a lot to keep in mind, and a lot to practice as you begin to draft *Kala
 
 Drafting in a world of artifacts is something we haven't done for a while, so don't be afraid to take flexible artifacts early: they're always good.
 
-If you have any thoughts on this article, or just *Kaladesh* in general, I'd love to hear from you! You can always reach me by sending a [tweet my way](https://twitter.com/GavinVerhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or by emailing me at BeyondBasics*Magic*@gmail.com. I'll be back again next week.
+If you have any thoughts on this article, or just *Kaladesh* in general, I'd love to hear from you! You can always reach me by sending a [tweet my way](https://twitter.com/GavinVerhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or by emailing me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasics*Magic*@gmail.com</a>. I'll be back again next week.
 
 May your first picks always end up in your final deck!
 

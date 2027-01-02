@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 20:44:27+00'
   template: drupal
   sha256: b2f4e55d180f8878cb82ca901680b457b9aeeac1287b9de7a76cab4fa8d6c5c7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/49/a7/49a709340915b982be49cf136a58ffab587dcd219a45a0636cc18d05017f8600.jpg)**Information**
 
@@ -207,7 +200,7 @@ A room block has been reserved at the Hampton Inn next to the Convention Center 
 ### Contact Information
 
 Tournament Organizer: [Legion Events](http://legionevents.com/magic/grand-prix-austin-tx)  
- Email: steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
  Phone: (608) 616-0841 
 
 **Venue Address**

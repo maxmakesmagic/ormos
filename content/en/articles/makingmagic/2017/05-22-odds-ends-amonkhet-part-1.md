@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:47:56+00'
   template: contentful
   sha256: f1477c8f07787dc75592eadd7d2c9cbff794e9ab40e2025db45cdf290f0b87a6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 For every main expansion, I do a mailbag column called "Odds & Ends" where I answer questions from all of you about the latest set. No reason to stop the tradition now, as there's plenty players want to know about *Amonkhet*.
 
@@ -264,7 +257,7 @@ There are two basic problems. One, there's only so much space for evergreen stat
 
 # *Amonkhet* Me Some Answers
 
-We've run out of time for today. I want to thank everyone who wrote in with questions. I got so many good ones that this is going to be a two-parter. As always, I'm eager to hear your feedback on my answers. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+We've run out of time for today. I want to thank everyone who wrote in with questions. I got so many good ones that this is going to be a two-parter. As always, I'm eager to hear your feedback on my answers. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for more questions about *Amonkhet*.
 

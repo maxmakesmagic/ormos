@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2004-10-29 06:38:40+00'
   template: classic_asp
   sha256: 1404e00e7ff6a36dc6eaacdc67048fe6cb192113d55505c0f5a6dafc26d5f4f3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\t custserv@hasbro.co.uk "
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ### Magic: The Gathering Pro Tour-Columbus Qualifier  
 May 29-30, 2004
@@ -64,7 +57,7 @@ The **Magic: The Gathering**® Grand Prix tournament series is an international 
 
 **For more information contact**  
 **Tel: +32 70/233.277**  
-**e-mail: custserv@hasbro.co.uk** 
+**e-mail: <a href="mailto:" data-archived-email="custserv@hasbro.co.uk">custserv@hasbro.co.uk</a>**
 
 **TOURNAMENT FORMAT AND SCHEDULE**  
  The format for Grand Prix–Brussels is Standard. All DCITM Constructed-format rules, **Magic** Floor Rules, and all subsequent updates will be enforced.

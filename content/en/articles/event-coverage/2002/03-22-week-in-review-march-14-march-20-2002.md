@@ -146,13 +146,6 @@ render_recovery:
   labels:
   - Circular Logic
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### Pro Tour-Osaka
 
@@ -270,4 +263,4 @@ Courtesy of Greedo1210:
 
 "I was at 15 life, and my opponent had 6 cards in his hand, a load of cards in his graveyard and a Psychatog in play. He had cast Peek several turns earlier, and he knew I was holding on to a Treva's Charm. He attacked with his Psychatog, discarded all but one of the cards in his and removed all the cards in his graveyard from the game to pump the Psychatog to 19/20. Knowing he's probably holding a counter in his hand, I cast Treva's Charm, targeting the Psychatog. He smiled and cast Circular Logic with madness cost. I reminded him that he had just removed his entire graveyard from the game, and paid 0 for the Logic. He looked around the board, and scooped. "
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

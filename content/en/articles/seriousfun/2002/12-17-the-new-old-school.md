@@ -323,13 +323,6 @@ render_recovery:
   labels:
   - Nomad Mythmaker
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:seriousfun@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -395,4 +388,4 @@ So whoever you are, embrace the New Old School! Whether yours is Alpha, *Urza's 
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

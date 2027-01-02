@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:47:45+00'
   template: contentful
   sha256: fe9cb091ad7c9871634451726d323ed1024d898d8aaafc1511e45f7b969561f1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 This is the third and final of my *Amonkhet* card-by-card design stories. As I have a lot of stories to tell, so let's not waste words on my introduction.
 
@@ -200,7 +193,7 @@ I remember when I saw this card pop up in the R&D slide show, I said to myself, 
 
 # *Amonkhet* Out of Here
 
-That's all the stories I have for today. As always with my card-by-card stories, I would love to hear feedback about individual stories, the article as a whole, or the design of set I was talking about (*Amonkhet* in this case). You can email me or reach me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the stories I have for today. As always with my card-by-card stories, I would love to hear feedback about individual stories, the article as a whole, or the design of set I was talking about (*Amonkhet* in this case). You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or reach me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for "Eight Hundred and Counting."
 

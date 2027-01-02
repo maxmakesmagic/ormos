@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 You never know where your inspiration is going to come from. This week, I was looking through the cards being reprinted in *From the Vault: Annihilation* when one in particular stood out to me. [Smokestack](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack) has been around for a long time, and has frequently made appearances in tournament decks. However, the card has mostly been used on its own, depriving both players of resources. I decided to try to skew things in my favor a little.
 
@@ -297,4 +290,4 @@ Despite a variety of colors in the morph creatures, the deck only really needs b
 
 At the End of the Beginning
 
-When I started writing this article I had no idea where inspiration would take me. What started with a particular card in *From the Vault: Annihilation* led to the exploration of a single step in the turn. But the upkeep is only the beginning. If you'd like to see me take a look at some of the other steps and phases in *Magic*, or if you think it's a terrible idea, let me know through my Twitter account ([@MTGCannon](https://twitter.com/@MTGCannon)) or by sending an email to MTGCannon@gmail.com. Either way, join me next week when we'll look to the past to learn more about the future. See ya!
+When I started writing this article I had no idea where inspiration would take me. What started with a particular card in *From the Vault: Annihilation* led to the exploration of a single step in the turn. But the upkeep is only the beginning. If you'd like to see me take a look at some of the other steps and phases in *Magic*, or if you think it's a terrible idea, let me know through my Twitter account ([@MTGCannon](https://twitter.com/@MTGCannon)) or by sending an email to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. Either way, join me next week when we'll look to the past to learn more about the future. See ya!

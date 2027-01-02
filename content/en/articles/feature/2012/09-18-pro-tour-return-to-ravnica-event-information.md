@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-28 14:41:15+00'
   template: drupal
   sha256: 40135baa1c354253757e83bfeacfa0cc7c4d0e0cf75985faf0883a48ea866749
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/ed/3f/ed3ff2f4c4db6e29ad145f747de69b64a912b3db93a52d9ad52ead9e8f876591.jpg)
 
@@ -105,9 +98,9 @@ The official Twitter hashtag for Pro Tour *Return to Ravnica* is [#ptrtr](http:/
 Pro Tour *Return to Ravnica* also features the [**Fantasy Pro Tour on Facebook**](https://apps.facebook.com/magicfantasyprotour/). Pick your roster of cards by type and earn points based on how many times those cards show up in decks that record at least 18 points in the 10 Constructed rounds of Swiss play. Compete against your friends to see who can best predict the Block Constructed metagame! Season 3 of the Fantasy Pro Tour launches the week of October 1.
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Return to Ravnica*. Wizards of the Coast asks that all media requests be submitted by October 5 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Return to Ravnica*. Wizards of the Coast asks that all media requests be submitted by October 5 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, October 18 from 3 p.m. - 8 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, October 18 from 3 p.m. - 8 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 

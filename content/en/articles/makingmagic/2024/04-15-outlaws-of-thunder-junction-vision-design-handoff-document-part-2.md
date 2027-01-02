@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 462a205f1ca6934d5e89187ab4e9ff6dab77c9dded38cab4251d08915012923d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -287,7 +280,7 @@ Some sets change a lot from the handoff, and some change only a little. *Outlaws
 
 ## "Git a Long, Little Doggie"
 
-That finishes our look at the document. I hope you enjoyed this behind-the-scenes look at the middle part of the design process. As always, I'm eager for any feedback, either on the article, handoff doc, or *Outlaws of Thunder Junction* itself. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That finishes our look at the document. I hope you enjoyed this behind-the-scenes look at the middle part of the design process. As always, I'm eager for any feedback, either on the article, handoff doc, or *Outlaws of Thunder Junction* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for *Outlaws of Thunder Junction* card-by-card design stories.
 

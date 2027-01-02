@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2021-05-03 04:13:42+00'
   template: drupal
   sha256: 71693c5f30ee8020f764f0dc7eb989e892305fc3aadfb2e8a3f63cb1544b0af5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:GPPrizes@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/95/95/95953bbad9cd30cd4d1352144c011eda0d0b04c35920ecb9b3b55d97f10ca298.jpg)**Information**
 
@@ -294,7 +273,7 @@ ExCeL London offers on-site car parking for 3,700 cars. Please bear in mind howe
 ### Contact Information
 
 Tournament Organizer: Hasbro SA, represented by Glen White (Gordian Knot Games)  
- Email: wizards@hasbro.co.uk | Glen@GordianKnotGames.co.uk  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a> | <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>\
  Phone: +44207 193 6603 
 
 **Venue Address**
@@ -306,4 +285,4 @@ Tournament Organizer: Hasbro SA, represented by Glen White (Gordian Knot Games)
  United Kingdom  
 [Click here for map](http://maps.google.com/maps?q=ExCel+London+Newham,+London+E16+1XL&hl=en&safe=active&hq=ExCel+London+Newham,+London+E16+1XL&t=m&z=15&iwloc=A) 
 
-Top 64 payout information: GPPrizes@GordianKnotGames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="GPPrizes@GordianKnotGames.co.uk">GPPrizes@GordianKnotGames.co.uk</a>

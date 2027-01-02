@@ -52,20 +52,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:13501308120@139.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - 13501308120@139.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:tony.lee@playeventsllp.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tony.lee@playeventsllp.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: httphttp://gym.ustb.edu.cn/index.php
   reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
     kept its text.
@@ -286,7 +272,7 @@ Close to North 4th Ring Road and located inside the USTB campus, this newly deco
 Click [here](http://ditu.google.cn/maps?q=%E5%8C%97%E4%BA%AC%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6%E4%BC%9A%E8%AE%AE%E4%B8%AD%E5%BF%83amp;hl=zh-CNamp;ie=UTF8amp;ll=39.990175,116.363261amp;spn=0.008483,0.01929amp;sll=39.967625,116.356718amp;sspn=0.135773,0.308647amp;brcurrent=3,0x35f054a0b012ef0d:0xb7b80930ef328efd,0,0x35f1abee23736947:0xd7bb8b3026d0813a%3B5,0,0amp;hq=%E5%8C%97%E4%BA%AC%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6%E4%BC%9A%E8%AE%AE%E4%B8%AD%E5%BF%83amp;t=mamp;z=16) for a map.  
  Telephone: +86-10-62334022  
  Fax:+86-10-62334027  
- E-mail: 13501308120@139.com
+ E-mail: <a href="mailto:" data-archived-email="13501308120@139.com">13501308120@139.com</a>
 
 Bookings can be made through e-mail, mentioning “万智牌大奖赛” (Magic: The Gathering Grand Prix) in your e-mail for discounted rates. 
 
@@ -335,7 +321,7 @@ For more information on traveling in Beijing, please visit the following site: [
 Contact Information
 
 Tournament Organizer: [Play! Events China](http://www.playeventschina.com/)  
- Email:tony.lee@playeventsllp.com  
+ Email:<a href="mailto:" data-archived-email="tony.lee@playeventsllp.com">tony.lee@playeventsllp.com</a>\
  Phone Number: +86-13801110286 
 
 **Tournament Location**  

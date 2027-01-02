@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-09-03 15:01:01+00'
   template: drupal
   sha256: 1e28c8abcb34a66ed2eb5d3174a4b13ffeb6aa9cfc0a48f8402d5095f39381d0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 If you missed it in the digital wave that overtook us last week, *Commander (2015 Edition)* found its way to your local game store's shelves. While [I enjoyed sharing a Tricky deck](/en/articles/command-tower/2015/11-12-a-tricky-online-deck), the anticipation to get my hands on the newest *Commander* toys was tough to bear.
 
@@ -196,7 +189,7 @@ Grouping cards like this helps me work through the thousands of possibilities ea
 
 This week's question is quickly becoming my favorite to ask, as it's your questions that are super interesting to answer: **What is a tough, tricky, or tall question about Commander you'd like answered?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   100-word limit to explain the question
 *   Name and email required (non-personal information to be used in column)
 

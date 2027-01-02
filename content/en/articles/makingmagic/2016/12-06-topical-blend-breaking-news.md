@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:53:30+00'
   template: contentful
   sha256: 4248d68b98bd642918b02251e81592d19828a585c95da47401dc572bbca770c1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 As I mentioned [last week](/en/articles/makingmagic/2016/11-29-the-pit-and-the-pendulum), I used to do improvisational comedy in college. That's where you ask an audience for suggestions and create spontaneous skits incorporating those suggestions. One day back in January 2006, I decided it might be interesting to bring some improvisational fun to my column, so I created something I dubbed "Topical Blend."
 
@@ -253,7 +246,7 @@ When working on a product that has a long history, you have to be willing to rec
 
 It's interesting that I have both a fondness for Marvel's comics and its movies even though the two have very different needs. I'm actually fascinated when I see a new movie (or television show—I didn't talk about them much today but Marvel is also doing great work there as well) to see what decisions they make when adapting the comics. It inspires me to take the same attitude when I'm making a new set, to think about how I'm adapting what's come before as I pave *Magic*'s future. I never want to break rules just to break them, but I also want to feel free to break them when doing so is in the best interest of the product.
 
-That wraps up this Topical Blend. This one was a little different from my previous ones, so I'm interested in hearing your feedback on it. You can drop me an email or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+That wraps up this Topical Blend. This one was a little different from my previous ones, so I'm interested in hearing your feedback on it. You can drop me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week when I take a look at evergreen mechanics in a different light.
 

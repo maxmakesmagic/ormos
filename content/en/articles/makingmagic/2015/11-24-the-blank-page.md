@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:11:51+00'
   template: contentful
   sha256: 49f6f4871ac9283fb9e9eac181aadffd70abe1aaea0c1a3b3a91c946825502fb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 In today's column, I'm going to talk about one of the great human fears. I'm not talking about heights or public speaking, but rather something that intimidates people that is talked about much less frequently—the blank page. The art of creation is to take something that doesn't exist and make it exist. The idea of starting with nothing is scary to many people, though, so I set out a few months ago to make a "Drive to Work" podcast (Creative Process, [Part 1](https://media.ormos.uk/ac/99/ac996624d7318bdb413b2ef9b797f67ab329a2939ba319ad42cac4fd853768b1.mp3) and [Part 2](https://media.ormos.uk/96/18/96186ac2e0a3359b6b3cfe6a3fe5178527f35ad87e898a9e34e9c895463463b6.mp3)) talking about the basic outline of the creative process. I've done many podcasts based on Making *Magic* articles, so it felt only right to finally do an article based on one of my podcasts.
 
@@ -211,7 +204,7 @@ The three phases (I'll use the R&D design names) are vision, integration, and re
 
 # The Filled Page
 
-And that is my take on a way to think about the creative process from blank page to completed project. As always, I'm very eager for feedback on today's column. You can write to me through email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that is my take on a way to think about the creative process from blank page to completed project. As always, I'm very eager for feedback on today's column. You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I talk about being a team player.
 

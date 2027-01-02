@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:48:51+00'
   template: contentful
   sha256: e3754a4866dc78a5d80ba73253828a68514269566bfc7792e7e2ebc2508b2283
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2017/07-03-devastation-information-part-1), I started my card-by-card design stories of *Hour of Devastation*. I have a lot more stories to get to, so let's get started.
 
@@ -239,7 +232,7 @@ For the first time, black gets a 2/2 with an ability that isn't a complete drawb
 
 # The Twilight *Hour*
 
-That's all the time we have for today. I hope you're enjoying all the stories. As always, I'm curious on any feedback on either today's column or *Hour of Devastation* itself. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. I hope you're enjoying all the stories. As always, I'm curious on any feedback on either today's column or *Hour of Devastation* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 3**.**
 

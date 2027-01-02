@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 When you click on the link to read a Serious Fun article, you expect to see something written by me. Perhaps you picture a solitary figure in a dark room, illuminated only by the glow of a monitor, pecking out articles about ancient cards, bizarre plays, or descriptions of kitchen-table glory. The lot of the writer appears to be a rather solitary one. Take an idea, flesh it out, and put it into words to share with all of you.
 
@@ -522,4 +515,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

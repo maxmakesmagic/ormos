@@ -242,13 +242,6 @@ render_recovery:
   labels:
   - Careful Study
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
 ---
 Welcome to the newest feature of Sideboard.com – All-Time MVPs. As Gary Wise is fond of pointing out, **Magic** is almost a decade old and carries with it a rich and interesting history – a history worth exploring and documenting. Most of the people playing nowadays were not playing in the “good old days”, when the game wasn’t quite as well organized or understood by its players. In those days – just as today – the game was defined by the cards. That’s what we’ll be looking at here.
 
@@ -292,4 +285,4 @@ Ancestral Recall is the basis of blue: fast card-drawing, the ability to dig dee
 
 ### What Do You Think?
 
-Which card do you think should be the next All-Time MVP? It should be a card that has helped to define tournament **Magic**, either Constructed or Limited. Tell me why you think the card is great – tell me a story about a time that it won you a tournament, or even just a match. Give me a good story – and you may just see it featured right here in this column. Send your suggestions and stories to AllTimeMVPs@Hotmail.com.
+Which card do you think should be the next All-Time MVP? It should be a card that has helped to define tournament **Magic**, either Constructed or Limited. Tell me why you think the card is great – tell me a story about a time that it won you a tournament, or even just a match. Give me a good story – and you may just see it featured right here in this column. Send your suggestions and stories to <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a>.

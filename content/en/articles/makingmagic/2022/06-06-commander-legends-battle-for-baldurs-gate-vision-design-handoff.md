@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: 185e389005971ad6e5b6a4aa6bf903406e3026a805c86cc1d8ac74eba50635fd
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -491,7 +484,7 @@ This last section does a great job of showing how different designers work. Glen
 
 * * *
 
-Finally, we come to the end. I hope you enjoyed having a chance to see a different take on a vision design handoff document. A big thanks to Glenn for letting me show this off. As always, I'm eager for any feedback on this column or this document. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+Finally, we come to the end. I hope you enjoyed having a chance to see a different take on a vision design handoff document. A big thanks to Glenn for letting me show this off. As always, I'm eager for any feedback on this column or this document. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the beginning of *Double Masters 2022* previews.
 

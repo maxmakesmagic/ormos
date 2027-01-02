@@ -1294,13 +1294,6 @@ render_recovery:
   labels:
   - namesake of vanilla 1/1's
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tlatestdevelopments@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - latestdevelopments@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -1600,4 +1593,4 @@ This week's poll:
 
 * * *
 
-*Aaron may be reached at latestdevelopments@wizards.com.*
+*Aaron may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*

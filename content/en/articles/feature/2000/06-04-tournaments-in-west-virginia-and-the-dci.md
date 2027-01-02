@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-07-02 01:28:28+00'
   template: drupal
   sha256: ed53dd8fb6a17340a3abeb16843013486e5cdebdbf90e1d9d936fcd09b4068f6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:TheArcaneEvents@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - TheArcaneEvents@Hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:BunnyMAXX@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BunnyMAXX@Hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Brian Rogers*
 
@@ -100,7 +86,7 @@ The certified judge system is a great asset to the DCI. This system allows playe
 
 The store owners and I have also been working together to create "Learn to play Magic and Pokemon" days. These are days when potential new players can come in and it will be arranged that myself or one of the more experienced players will be there to teach these games. I have been using the Guru program to increase interest in these events along with special benefits offered at the store.
 
-I maintain a small mailing list for all of my regular player. I send out two announcements for every tournament and I also answer questions via email at TheArcaneEvents@Hotmail.com. Also, on a periodic basis, I compile questions, deck, and rants that have been sent in and distribute them as T.A.E. Not-So-Weekly Issues. I have combined my forces with that of other email mailing lists in order to reach a larger player base. This helps to bring new players to TheArcane Events every weekend.
+I maintain a small mailing list for all of my regular player. I send out two announcements for every tournament and I also answer questions via email at <a href="mailto:" data-archived-email="TheArcaneEvents@Hotmail.com">TheArcaneEvents@Hotmail.com</a>. Also, on a periodic basis, I compile questions, deck, and rants that have been sent in and distribute them as T.A.E. Not-So-Weekly Issues. I have combined my forces with that of other email mailing lists in order to reach a larger player base. This helps to bring new players to TheArcane Events every weekend.
 
 Another important step was just archived over the last week. The store where I run most of my tournaments now, just became a premiere store. Now, the store owner can act a coordinator, so I don't have to. We will, hopefully, be starting Friday Night Magic in two weeks! This is a great chance to get some special cards out to all of our players, and it give the player who can't normally play for prizes something they can win as well. It also support sporting play, something I hold at the forefront of each of my events. I, also, am encouraged by the way it promotes good players as well as players by giving the winner a specific prize but also giving one luck person who just wanted to play, a door prize. Previously, I have no experience with these events, but I am looking forward to meeting the challenges that they present. I do not feel that I will experience the types of thing that many judges have mentioned on the judges list, but I can see avenues for new situations to arise.
 
@@ -117,4 +103,4 @@ I hope that every judge takes time to help foster new players into the game. I f
 BunnyMAXX  
  Brian D. Rogers  
  Level 1 DCI Judge  
-BunnyMAXX@Hotmail.com (Comments/Suggestion Welcome)
+<a href="mailto:" data-archived-email="BunnyMAXX@Hotmail.com">BunnyMAXX@Hotmail.com</a> (Comments/Suggestion Welcome)

@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 388542d8005e4379009d5193673356f1817f4373ee2c3c4723975ba9f50fcf96
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -234,7 +227,7 @@ Phyrexia has nine lands representing the nine Spheres of the plane. We then had 
 
 ## Compleat Success
 
-That's all the time I have today. I hope you enjoyed my stories. As always, I'm eager for any feedback. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have today. I hope you enjoyed my stories. As always, I'm eager for any feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the *Phyrexia: All Will Be One* vision design handoff document.
 

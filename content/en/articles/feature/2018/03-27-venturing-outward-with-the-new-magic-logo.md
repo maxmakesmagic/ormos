@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:43+00'
   template: contentful
   sha256: 54f2ce628bd29cf2c9c35f69b8207f1967bc8857d731c79232ce9e3f9c2319a4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCreativeWorks@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCreativeWorks@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 It's poetic that our 25th anniversary year is when you'll start to see some of the vision for *Magic*'s future becoming a reality in the present. A large part of that vision involves seeing the *Magic: The Gathering* characters, worlds, and spirit applied in the wild and exciting territory beyond our signature card game, on new games, products, and entertainment.
 
@@ -119,7 +112,7 @@ Teferi, Timebender | Art by [Zack Stella](https://web.archive.org/web/2018032700
 
 Speaking of venturing into new territory, we have an opportunity for you to do just that. There's a newly formed Franchise Creative team at Wizards that develops and shares out *Magic* brand and IP creative material, working with partners inside and outside of Wizards to make powerful, authentic expressions of *Magic*. The team has immediate need for in-house graphic designers on long-term contract, adventurous souls with a knack for some (or all) of these skill sets: brand identity design, ad/campaign visual design, typography and icon design, presentation design, and the ability to generate copious, compelling, creative concepts in each of these design areas. If this sounds like you or someone you know, here's how to let us know:
 
-Email us at MTGCreativeWorks@wizards.com with the following:
+Email us at <a href="mailto:" data-archived-email="MTGCreativeWorks@wizards.com">MTGCreativeWorks@wizards.com</a> with the following:
 
 *   Subject line: Franchise Team Designer – \[your name\]
 *   Your current résumé attached.

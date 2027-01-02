@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-06-29 01:55:50+00'
   template: aspx
   sha256: d989abc96f55a5056badfb7dd9305f7058938b23c37172d56035a8ba6a2ec859
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *   [Trial Schedule](/en/events/2008/shizuoka08-trials/grand-prixshizuoka-trial-list)
 
@@ -91,7 +84,7 @@ The format for Grand Prix—Shizuoka is Standard*.* All DCITM Constructed rules 
 **Contact for Non-Japanese Players**  
  Ron Foster, Japan Organized Play Manager  
  Fax: +1-425-687-8287  
- Email: ron.foster@wizards.com  
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 ### TOURNAMENT
 

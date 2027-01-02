@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:39:11+00'
   template: aspx
   sha256: dafcb262eee2f2dd523416b6c8f4c56dc592ee2b482f270b23583c8493dc7026
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:info@tmgames.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tmgames.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 20 de agosto de 2011  
 **Ubicación**: TM Games Obrajes / Av. H. Ormachea 5236  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Bolivia de **Magic: The Gathering** está abierto a to
 
 ### Información de Contacto
 
-**Email**: info@tmgames.com  
+**Email**: <a href="mailto:" data-archived-email="info@tmgames.com">info@tmgames.com</a>\
 **Telefono**: 2-2788360  
 **Website**: [www.tmgames.com](http://www.tmgames.com/)
 

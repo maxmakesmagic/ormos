@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2016-05-23 08:12:38+00'
   template: drupal
   sha256: f23a89e5bdcd1df632cb77adb208a004e66b063c8dc5a01cc1e4104f0a8830fc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -185,7 +178,7 @@ The real lesson of today's story hits another common theme of this column: the h
 
 ![](https://i.ormos.uk/41/db/41dbefd82992dabb9939f4d8d72019b882e9e61b399a8f5f5770246afe317e10.jpg)
 
-I encourage feedback on today's article. Write me an email, send me a tweet (@[maro254](http://twitter.com/maro254)). Write to me on [Tumblr](http://markrosewater.tumblr.com/) or [Google+](https://plus.google.com/107824009487778543249/posts). Respond in the thread to this column. I'm curious to see what you think about the current state of *Magic* .
+I encourage feedback on today's article. Write me an <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a>, send me a tweet (@[maro254](http://twitter.com/maro254)). Write to me on [Tumblr](http://markrosewater.tumblr.com/) or [Google+](https://plus.google.com/107824009487778543249/posts). Respond in the thread to this column. I'm curious to see what you think about the current state of *Magic* .
 
 Join me next week when I finally get to talk about flashback.
 

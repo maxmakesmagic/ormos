@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2024-05-18 04:20:41+00'
   template: contentful
   sha256: 4d647991958c811a5bcb017a47af4b2f9c05dbfe7e762ed07d6c7c408df9601e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *This week, for that holiday nostalgia fix, please enjoy this transcription of the original rulebook (Alpha edition, with some Beta updates intermixed) that came with **Magic: the Gathering**. I hope you have as much fun reading this as I did – we've come a long way!*
 
@@ -525,7 +518,7 @@ A: Yes, these effects are magical, after all.
 **Timing of Special Abilities**: Tapping a creature to use a special ability is an instant; it may be done during your opponent's turn.  
 *Example: Your opponent is attacking you with* Merfolk of the Pearl Trident, *a 1/1 creature. You block it with your* Mons's Goblin Raiders, *also a 1/1 creature. However, you also have a* Samite Healer *in play. This creature has the ability to prevent 1 damage to any target. So you can tap your* Healer *to prevent the* Merfolk *from damaging the* Goblin. *Your* Goblin *still does 1 point of damage to the* Merfolk, *killing it. If you had only the* Healer *in play, you could still block with the* Healer, *and then tap it to prevent the damage to itself. However, a creature that is tapped after it is announced as a blocker—the* Healer, *in this case—does not deal damage, so neither creature would take damage this turn.*
 
-**Other Questions**: Send a letter and a SASE to the address on page 40. Those with electronic mail can write to *questions@wizards.com*. E-mailers can also ask about the Garfield Games electronic mailing list.
+**Other Questions**: Send a letter and a SASE to the address on page 40. Those with electronic mail can write to *<a href="mailto:" data-archived-email="questions@wizards.com">questions@wizards.com</a>*. E-mailers can also ask about the Garfield Games electronic mailing list.
 
 -38-
 

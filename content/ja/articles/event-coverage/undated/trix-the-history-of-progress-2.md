@@ -238,13 +238,6 @@ render_recovery:
   labels:
   - Winter Orb
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tk2_miruru@mail.goo.ne.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - k2_miruru@mail.goo.ne.jp
-  occurrences: 1
 ---
 ### ![](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)進化する Trix
 
@@ -721,4 +714,4 @@ render_recovery:
 
 （文中敬称略）
 
-この記事に関する質問、意見等ありましたら k2\_miruru@mail.goo.ne.jp まで。
+この記事に関する質問、意見等ありましたら <a href="mailto:" data-archived-email="k2_miruru@mail.goo.ne.jp">k2\_miruru@mail.goo.ne.jp</a> まで。

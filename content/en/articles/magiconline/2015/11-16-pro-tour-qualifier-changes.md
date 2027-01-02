@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2021-11-28 17:37:14+00'
   template: drupal
   sha256: 43bd916332affb73c33b682411d8a785a84b8017db9256d7da35393fd796e8d2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello, I'm Lee Sharpe, the Digital Product Manager for *Magic Online* events! Today I want to talk to you about changes to our Pro Tour Qualifier (PTQ) events and reveal the upcoming schedule of qualifiers for Pro Tour *Shadows over Innistrad*.
 
@@ -125,7 +118,7 @@ Yes! Our [Digital Event Coordinators](/en/articles/magiconline/2014/06-04-digita
 
 **Where can I leave feedback on this new system?**
 
-As always, you can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at magiconlinefeedback@wizards.com.
+As always, you can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Refer to [this page](https://web.archive.org/web/20151116000000/http://magic.wizards.com/en/content/magic-online-pro-tour-qualifiers-pro-tour-shadows-over-innistrad) to see the schedule for PTQ Finals for the Pro Tour *Shadows over Innistrad* season, as well as the full rules for all Pro Tour Qualifier events on *Magic Online*.
 

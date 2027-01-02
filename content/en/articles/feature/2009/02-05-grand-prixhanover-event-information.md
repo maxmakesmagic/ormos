@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-09-27 06:15:01+00'
   template: drupal
   sha256: b6f70dd4fbc2597aa3a21bd14225f81b1fccb210044137b59f0a73937a8f7b65
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/0e/75/0e7599ddba8d5107c90ce7d58556b55a8cdd5271600547345e1de7b3a306c1dd.jpg)**Information**
 
@@ -241,7 +234,7 @@ If you want to explore Hanover, you can take a look at the website [www.hannover
 
 **Wizards of the Coast**  
 **Web**: [www.wizards.com](https://web.archive.org/web/20090205000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
 **Phone**: +32.70.233.277
 
 **Venue address**  

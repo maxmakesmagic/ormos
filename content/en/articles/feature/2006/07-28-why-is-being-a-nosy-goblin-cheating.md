@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-28 08:43:16+00'
   template: drupal
   sha256: e6f379e6e243568ab62eaaa57a3f055c4c9730a17dc3cdef5d59cd4e686dfe4f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judgeking@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judgeking@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *I wish I knew what the player to my right is drafting!* 
 
@@ -113,6 +106,6 @@ A couple of simple rules make it easy to avoid problems:
 It is easy to avoid being penalized by playing by the rules. Keep your eyes focused on the cards in front of you and you will avoid becoming another Nosy Goblin.
 
 Mike King, Colorado, L3  
-judgeking@gmail.com
+<a href="mailto:" data-archived-email="judgeking@gmail.com">judgeking@gmail.com</a>
 
 *Thanks to Yawgatog for the Nosy Goblin image.*

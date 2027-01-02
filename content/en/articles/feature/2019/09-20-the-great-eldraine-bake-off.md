@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-09-28 01:05:14+00'
   template: drupal
   sha256: 26849919396b86dbe90ff88a78b0afbdd1a294370062f17fe762e567e966642d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicCommunityTeam@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicCommunityTeam@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://magic.wizards.com/sites/mtg/files/01_S0a6jroSnY.jpg)
 
@@ -73,7 +66,7 @@ From deliciously dubious pies to lavish roasts and everything in-between, the wo
 
 But it’s missing one special dish – yours!
 
-We’re looking for your best Eldraine-inspired recipes – pies, puddings, loaves, roasts, soups, desserts, anything you can think of – in the very first Great Eldraine Bake-Off (#EldraineBakeOff). Entering is simple: Send us your complete recipe and a picture of your dish to MagicCommunityTeam@wizards.com, along with your email, postal address, and phone contact. The more scrumptious your dish looks, the better! Our team of food enthusiasts (there are many of those here at Wizards) and Eldraine experts want to be able to smell your dish through our screens. All entries must be received no later than 11:59 p.t. on October 4. After that, our inbox turns back into a pumpkin and we can’t accept any more recipes.
+We’re looking for your best Eldraine-inspired recipes – pies, puddings, loaves, roasts, soups, desserts, anything you can think of – in the very first Great Eldraine Bake-Off (#EldraineBakeOff). Entering is simple: Send us your complete recipe and a picture of your dish to <a href="mailto:" data-archived-email="MagicCommunityTeam@wizards.com">MagicCommunityTeam@wizards.com</a>, along with your email, postal address, and phone contact. The more scrumptious your dish looks, the better! Our team of food enthusiasts (there are many of those here at Wizards) and Eldraine experts want to be able to smell your dish through our screens. All entries must be received no later than 11:59 p.t. on October 4. After that, our inbox turns back into a pumpkin and we can’t accept any more recipes.
 
 Our ten favorite creators will be awarded special prizes to commend your culinary abilities! Let’s take a look at what you could win:
 
@@ -93,7 +86,7 @@ By entering the Wizards of the Coast LLC (“Wizards”) *Throne of Eldraine* *C
 
 **1\. No purchase necessary; eligibility requirements.** The Contest is open to fans aged thirteen (13) and over. Employees of Wizards, its affiliates, subsidiaries, franchisees, agents, retailers, advertising and promotion agencies, and fulfillment companies, and their immediate families (parents, children, siblings, spouse) and members of their same households (related or not) are not eligible to participate in the Contest. Void where prohibited by law. The Contest begins at 10:00 a.m. PDT on September 20th, 2019 and ends at 11:59 p.m. PDT on October 4th, 2019. This Contest is sponsored by Wizards. YOU ARE NOT REQUIRED TO MAKE A PURCHASE OR PROVIDE OTHER CONSIDERATION TO ENTER OR WIN.
 
-**2.** **How to enter:** To enter this Contest, send your photograph and recipe to Wizards via email to MagicCommunityTeam@wizards.com. Entries must also include your name, e-mail address, postal address, and daytime and evening telephone numbers. You may submit only one entry per person. If Wizards receives more than one entry from you, the entry received first is the only entry that will be eligible for consideration.
+**2.** **How to enter:** To enter this Contest, send your photograph and recipe to Wizards via email to <a href="mailto:" data-archived-email="MagicCommunityTeam@wizards.com">MagicCommunityTeam@wizards.com</a>. Entries must also include your name, e-mail address, postal address, and daytime and evening telephone numbers. You may submit only one entry per person. If Wizards receives more than one entry from you, the entry received first is the only entry that will be eligible for consideration.
 
 All entries must be received by Wizards no later than 11:59 p.m. PDT October 4th, 2019. Entries are the property of Wizards and will not be acknowledged or returned.
 

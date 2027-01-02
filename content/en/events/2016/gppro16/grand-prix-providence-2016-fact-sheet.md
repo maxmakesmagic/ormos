@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: dd53a366993d8ca9e7d45159c2b383deb80a38b3ea66e01bd1f80b027b2f010d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@tjcollect.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@tjcollect.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -178,5 +171,5 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [TJ Collectibles​](http://tjcollect.com/)  
-**Email:** events@tjcollect.com  
+**Email:** <a href="mailto:" data-archived-email="events@tjcollect.com">events@tjcollect.com</a>\
 **Telephone:** 508-404-8245

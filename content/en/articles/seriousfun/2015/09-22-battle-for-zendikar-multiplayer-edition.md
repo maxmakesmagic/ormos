@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 With each new set, I like to take a look at the cards to see how they function in multiplayer games. I'm looking for that card that gets an extra benefit in games with multiple players. Ob Nixilis Reignited is a great card, but it doesn't get better with extra opponents. I want the card that goes from good to great, or great to awesome, simply because there are more opponents.
 
@@ -206,4 +199,4 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/@manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

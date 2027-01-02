@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 1ad8bc579e155239d1f4693880cb038e4bd5daf8733447270a7245802a0e9aba
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sac@nerdz.etc.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sac@nerdz.etc.br
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## GENERAL INFORMATION
@@ -223,5 +216,5 @@ Raf Sarmento is a new face to the *Magic* art scene, having recently made his de
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** Nerdz and Jambô Editora  
-**Email:** sac@nerdz.etc.br  
+**Email:** <a href="mailto:" data-archived-email="sac@nerdz.etc.br">sac@nerdz.etc.br</a>\
 **Phone:** (51) 3028-1426

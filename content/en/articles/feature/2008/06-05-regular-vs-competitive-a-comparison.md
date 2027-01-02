@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-05 08:59:49+00'
   template: drupal
   sha256: 0e620958fd9ee61a3d29a5d429155fca884c5d3c40901be1870b623d8a428070
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judgeingrid@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judgeingrid@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 In the past couple years, the Penalty Guidelines have changed from a document seemingly almost set in stone – seldom revised and then only to a limited extent – to a dynamic document which has been opened to revision and fine tuning when necessary. We have seen significant changes in the recent past, worked with them and lived through them. As a result, we now have Penalty Guidelines that are clearer and easier to apply in a consistent manner.
 
@@ -148,4 +141,4 @@ If you have any questions or comments, feel free to e-mail me. I would love to h
 (And thanks to Toby Elliott for his helpful suggestions.)
 
 Ingrid Lind-Jahn  
-judgeingrid@legionevents.com
+<a href="mailto:" data-archived-email="judgeingrid@legionevents.com">judgeingrid@legionevents.com</a>

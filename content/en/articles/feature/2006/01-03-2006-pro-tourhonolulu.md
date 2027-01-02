@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2017-08-11 12:29:33+00'
   template: drupal
   sha256: 17b078e3d6e9ccfc77db8f600204692667855462c2fe59013d39b55bc573b488
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:andy.heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - andy.heckt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/53/5a/535a3bed3f9303e534bb00492fa757e56ca77edea25ea8a90db812405eb7149c.jpg)
 
@@ -134,7 +127,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on March 3 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Andy Heckt at (425) 254-2941 or andy.heckt@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Andy Heckt at (425) 254-2941 or <a href="mailto:" data-archived-email="andy.heckt@wizards.com">andy.heckt@wizards.com</a>.
 
 Main switchboard: (808) 943-3500  
  Toll-Free: (800) 295-6603  

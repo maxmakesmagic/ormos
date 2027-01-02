@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:12:41+00'
   template: contentful
   sha256: f637e8e78153d91e5d9325681437d1117792c02e3f46114910cbe2c4a3976589
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 It's time for a set like none other—and a new way of playing one of the most popular formats in *Magic*.
 
@@ -228,12 +221,12 @@ This set has been a long time in the making, and I really can't wait for you all
 
 And above all else: have fun. Commander is a format all about being social and having big, awesome plays. May you get to make plenty of them! Many thanks to the Commander Rules Committee, not only for their help on this set, but also for developing the great format of Commander for us in the first place.
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 I hope you've enjoyed *Commander Legends* previews, and whenever you play with the set: have fun!
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

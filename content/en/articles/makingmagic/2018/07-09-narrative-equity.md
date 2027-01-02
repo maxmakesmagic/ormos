@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:39:51+00'
   template: contentful
   sha256: 5545d79468027bb5b4a0505c736fe5aaf8473f3e211f467493c8bba22f67dd44
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's not often I have a big breakthrough in game design in the middle of a video arcade, but I guess there's a first for everything. Interestingly, I wasn't even playing a video game when it happened. I was watching my eldest daughter, Rachel, being paid off in licorice. Let me rewind a little bit.
 
@@ -215,7 +208,7 @@ By allowing them ultimate freedom in picking the word, I increased the possibili
 
 Narrative equity isn't a lens you have to view every game component through, but it is something you should view some of them through. When putting your game together, be aware that you have a lot of control over what the end experience will be. By making certain choices, you can maximize those choices that lead to your players forming stories, which in turn will change how your players emotionally bind with your game.
 
-I don't get to do these types of articles often, so I'm always extra interested in the feedback when I do. You can email me or send me your thoughts through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I don't get to do these types of articles often, so I'm always extra interested in the feedback when I do. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or send me your thoughts through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I let you question someone you've never questioned before.
 

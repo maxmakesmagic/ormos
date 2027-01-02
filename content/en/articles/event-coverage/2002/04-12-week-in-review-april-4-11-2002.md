@@ -90,13 +90,6 @@ render_recovery:
   labels:
   - Beloved Chaplain
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### Grand Prix-Naples
 
@@ -182,4 +175,4 @@ Ed Fear might be good enough to win Ben Stein's money, but his ability to win Gr
 
 Although Fear did, indeed, have threshold, Chaplain's "protection from creatures" ability negated Seton's Desire's "Lure" ability, so that his opponent was able to block at leisure. Needless to say, Fear lost that game. He won the next match, placing in the Top 32 but chose to donate the $250 prize money he won to charity. "I don't deserve it for making that mistake," he said. "I never play this badly!"
 
-Got an interesting news story, comment, quote, play of the week, or Magic trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or Magic trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

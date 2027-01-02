@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 22:08:45+00'
   template: contentful
   sha256: c7a3e530530966993a0620cd88ca2ce20c4b7e040a37fca17684eaf3b6e985a7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 From time to time I do mailbag columns in Making *Magic*. On occasion, I've done ones where I allow people to ask questions, mostly design questions as that's what I do, about the latest set. This allows me to answer the questions that you all are most interested in hearing about and lets me explain things—especially smaller issues—that I might not have been able to in previous columns.
 
@@ -241,7 +234,7 @@ And that is why *Oath of the Gatewatch* has a bigger shift than most previous se
 
 # Mailbag of Tricks
 
-That's all the time I have for today. Luckily, I got so many good questions that I'll have a second part next week where I'll answer even more of your questions about *Oath of the Gatewatch*. Thanks to everyone who sent in questions. I'm eager to hear your feedback on, well, your feedback. Did you enjoy today's column? When I do this for the next set, is there anything you'd like me to do differently? Send me an email or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
+That's all the time I have for today. Luckily, I got so many good questions that I'll have a second part next week where I'll answer even more of your questions about *Oath of the Gatewatch*. Thanks to everyone who sent in questions. I'm eager to hear your feedback on, well, your feedback. Did you enjoy today's column? When I do this for the next set, is there anything you'd like me to do differently? Send me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
 
 Join me next week for part two.
 

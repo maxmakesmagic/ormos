@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:00+00'
   template: contentful
   sha256: 32d46f19e4f9a726c6a4e2476579c8b00af1ce6cb55509c5eec7b5d7ff3d852c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 By now, you've had a chance to take Kaladesh out for a spin. You're probably accumulated a mass of energy counters, made a few tough [fabricate](/en/articles/feature/2016/09-22-how-to-fabricate) decisions, and perhaps even summoned some wondrous artifacts and inventions.
 
@@ -179,7 +172,7 @@ Now that you have your driver's license—or at the very least, your learner's p
 
 This is just the beginning of the complex Vehicle interactions you'll find, and some of the tiny nuances you'll encounter in playing. However, this should give you a great base to work with. I look forward to hearing about how it goes!
 
-If you have any thoughts or comments, you can always find me by sending a [tweet](https://twitter.com/gavinverhey) or asking a question on my [Tumblr](http://gavinverhey.tumblr.com/). Alternatively, feel free to email me at BeyondBasicsMagic@gmail.com.
+If you have any thoughts or comments, you can always find me by sending a [tweet](https://twitter.com/gavinverhey) or asking a question on my [Tumblr](http://gavinverhey.tumblr.com/). Alternatively, feel free to email me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 May all of your Vehicles in the next week have crews!
 

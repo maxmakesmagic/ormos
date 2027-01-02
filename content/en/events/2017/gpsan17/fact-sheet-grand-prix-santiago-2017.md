@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 8663a02e5d22196d43a54221fc242f927deec76839687dcf59b0632bbb9da0a5
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gpsantiagoproduccion@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpsantiagoproduccion@gmail.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -73,7 +66,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/CNGbuqUQYZR2)
 
 **Tournament Organizer:** [La Forja de Stone](https://www.facebook.com/torneosdcichile/)  
-**Email:** gpsantiagoproduccion@gmail.com  
+**Email:** <a href="mailto:" data-archived-email="gpsantiagoproduccion@gmail.com">gpsantiagoproduccion@gmail.com</a>\
 **Phone:** +56-9-8889-0413
 
 **Main Event Registration Fee:** CLP$30,000  

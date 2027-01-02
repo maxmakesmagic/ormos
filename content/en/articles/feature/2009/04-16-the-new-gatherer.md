@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:gatherermail@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - send us an email
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -89,7 +82,7 @@ You may notice, at some point today, that card links in articles and decklists a
 
 </div>
 
-We're always looking for input from the community about how to improve the features we provide inside Gatherer. If you have suggestions, feel free to [post about them in the forums](http://forums.gleemax.com/showthread.php?t=1177094), send us an email, or for technical issues, you can use the built-in [Feedback](https://web.archive.org/web/20090416000000/http://beta.gatherer.wizards.com/pages/feedback.aspx) tool as well.
+We're always looking for input from the community about how to improve the features we provide inside Gatherer. If you have suggestions, feel free to [post about them in the forums](http://forums.gleemax.com/showthread.php?t=1177094), <a href="mailto:" data-archived-email="gatherermail@wizards.com">send us an email</a>, or for technical issues, you can use the built-in [Feedback](https://web.archive.org/web/20090416000000/http://beta.gatherer.wizards.com/pages/feedback.aspx) tool as well.
 
 Before we get into the details of the switch, there’s one other thing we’re announcing today. The new Gatherer will not have third-party advertising. We’ll maintain one banner slot at the top to help get the word out for upcoming **Magic** products and events, but we’ve discontinued selling those ad spaces. We are also in the process of removing third-party advertising from the rest of the **magicthegathering.com** web site. That will take a bit longer, but should be completed in the next few weeks.
 

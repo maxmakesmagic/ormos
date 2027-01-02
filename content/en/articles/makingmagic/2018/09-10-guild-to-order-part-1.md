@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-06-24 12:06:45+00'
   template: contentful
   sha256: 2e59f6a3d9e50168c1334c7d259c95a6b6dd08426a4af356dfac52ec542676ea
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first *Guilds of Ravnica* Preview Week. Today, I'm going to start telling you about the design of *Guilds of Ravnica*. I'm also going to introduce you to the Vision Design team and show off a cool new preview. I hope that sounds like fun! Let's get to it.
 
@@ -179,7 +172,7 @@ It's about time for me to wrap up, but before I do, I have a preview card to sho
 
 # Guilding a Better Mousetrap
 
-That's all the time I have for today. One guild down, four to go! As always, I'm eager to hear your thoughts on this column or *Guilds of Ravnica* or any of the guilds in the set. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. One guild down, four to go! As always, I'm eager to hear your thoughts on this column or *Guilds of Ravnica* or any of the guilds in the set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two.
 

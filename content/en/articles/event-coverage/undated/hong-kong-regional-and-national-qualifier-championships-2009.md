@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2010-01-06 18:29:33+00'
   template: aspx
   sha256: 5187fa2fb0feacb8b2e830d77e52fcd33ea499ce8d6def7f372a2b4db6120fa3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ianhelio@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
+render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document* 
 
@@ -81,4 +74,4 @@ render_recovery:
  Players are responsible for knowing all DCI rules  
  Players must bring pen, paper, card sleeves and appropriate counters 
 
-<table>&#10;  <tbody><tr>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hong Kong</td>&#10;    <td>Helio Ian</td>&#10;    <td>June 7</td>&#10;    <td>Loftstage</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hong Kong</td>&#10;    <td>Helio Ian</td>&#10;    <td>July 5</td>&#10;    <td>Loftstage</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hong Kong</td>&#10;    <td>Helio Ian</td>&#10;    <td>June 7</td>&#10;    <td>Loftstage</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ianhelio@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Hong Kong</td>&#10;    <td>Helio Ian</td>&#10;    <td>July 5</td>&#10;    <td>Loftstage</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ianhelio@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

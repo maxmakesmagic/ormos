@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 015b5e5d9063be924bc8fc3af02aaa92ad7c58c1c83db3755c0b6c11024643cf
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -224,7 +217,7 @@ Finally, before I wrap up for today, I have a card preview to show. Above, I tal
 
 ## Game Over
 
-That's all the time I have for today. I hope this article gave you a better insight into the many challenges of making a video game into a *Universes Beyond* product. As always, I'm eager for your feedback, be it through email or any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)). Let me know your thoughts on today's article or on the *Magic: The Gathering® – Fallout®* Commander decks.
+That's all the time I have for today. I hope this article gave you a better insight into the many challenges of making a video game into a *Universes Beyond* product. As always, I'm eager for your feedback, be it through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)). Let me know your thoughts on today's article or on the *Magic: The Gathering® – Fallout®* Commander decks.
 
 Join me next week for part two of my look back at the history of hybrid mana.
 

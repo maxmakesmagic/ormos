@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:01:20+00'
   template: aspx
   sha256: b5647e2a9fb84b24ae90f90dbeeb910f92f67dba50e08c7ba3e9623238b80539
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:magic@irts.si"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magic@irts.si
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 2 July 2011  
 **Location**: Mladinski center Kranj, Tomsiceva 21  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Slovenia Championship is open to all citizens or pe
 
 ### Contact information
 
-**Email**: magic@irts.si  
+**Email**: <a href="mailto:" data-archived-email="magic@irts.si">magic@irts.si</a>\
 **Telephone**: 041891509  
 **Website**: [www.irts.si](http://www.irts.si/)
 

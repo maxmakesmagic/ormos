@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:52:54+00'
   template: contentful
   sha256: eb0df4cfc5777220b540dc84d04e445b02b4edfe0fd3d8dfa86505d61efbf987
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me with feedback
-  occurrences: 1
+render_recovery: []
 ---
 Today's column is going to introduce something that my Tumblr followers are well aware of, a tool known as the Storm Scale. It measures how likely it is for a mechanic to return in a Standard-legal set. I am going to explain exactly how it works and then use it to talk about all the mechanics in *Khans of Tarkir* block. Hopefully, that sounds fun.
 
@@ -609,7 +602,7 @@ I expect formidable to go to the place where unloved mechanics go to spend the r
 
 # Riders of the Storm Scale
 
-That's all the time we have for today. I'm curious to learn if you're interested in the Storm Scale and whether or not you want me to talk about it again in future Making *Magic* columns. You can email me with feedback or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. I'm curious to learn if you're interested in the Storm Scale and whether or not you want me to talk about it again in future Making *Magic* columns. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me with feedback</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I tell you all what you all tell me.
 

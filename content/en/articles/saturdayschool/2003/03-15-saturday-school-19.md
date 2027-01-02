@@ -67,13 +67,6 @@ archive_source:
   template: classic_asp
   sha256: e5ab39c1bd47a3aa30b2725b86880a8ad5ab2ccdb070b79ec837e457bfc73c94
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\task@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Humble')
@@ -607,7 +600,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-Send your rules questions to level 4 judge Rune Horvik at ask@wizards.com. He answers approximately 30 questions every week.
+Send your rules questions to level 4 judge Rune Horvik at <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. He answers approximately 30 questions every week.
 
 </div>
 

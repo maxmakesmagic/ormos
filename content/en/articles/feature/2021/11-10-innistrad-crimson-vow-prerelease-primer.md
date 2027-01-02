@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:06:49+00'
   template: contentful
   sha256: bbffc8622b43e83abfa30f574d9aeaff25291dd9594d047f7a1735c833bde94e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 There's a wedding. . .and you're on the invite list!
 
@@ -277,14 +270,14 @@ Blood? Cleave? Training? All are keywords that show up here, so come learn how t
 
 The newest entry in Innistrad has what you love about Innistrad. . .with a wedding twist. It was such a fun process for all of us working on *Magic* to help bring this set to life (in the case of some cards, un-life) and I really hope you have a great time playing it.
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or you can even send me an email at BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or you can even send me an email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 Whenever and however you play with the set, have a ball! Enjoy the wedding. . .I'm sure it will go perfectly fine, without any problems whatsoever.
 
 Talk with you again soon!
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

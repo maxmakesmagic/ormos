@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2003-04-22 09:28:44+00'
   template: classic_asp
   sha256: 5f70d5f54f4de95774bbeaf1756335f5fa27d8b73b12261d71a8b7677b59e88e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjgrant@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of ratings byes your team has for Grand Prix-Pittsburgh, go t
 
 <table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-may-june-2003-season">A-O</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2004-january-2005-season">P-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

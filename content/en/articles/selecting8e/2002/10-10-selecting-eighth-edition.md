@@ -86,13 +86,6 @@ render_recovery:
   labels:
   - Persecute
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 ### Flavor text voting - batch 1
 
@@ -122,4 +115,4 @@ After you vote in each poll, use your Back button to return to this page and vot
 
 * * *
 
-*Send questions and comments to editor@wizards.com.*
+*Send questions and comments to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

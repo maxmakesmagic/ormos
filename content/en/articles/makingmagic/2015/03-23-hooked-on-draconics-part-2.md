@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:15:46+00'
   template: contentful
   sha256: 5bf5f1a5e3c3f3aab8b1b9e4161890a6dbaf02c04a8cf6bc69ebd47d0054917a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I started my card-by-card design stories of *Dragons of Tarkir*. I didn't make it all the way through, so that means today you all get a Part 2. If you haven't read [Part 1](/en/articles/makingmagic/2015/03-16-hooked-on-draconics-part-1), I suggest giving it a read because I may reference it. That said, on with the stories.
 
@@ -269,7 +262,7 @@ I believe it was Tom LaPille who came up with the idea of making him a very effi
 
 # "Time's Up!"
 
-Whew, made it all the way to Z. I hope you enjoyed the card-by-card design stories of this week and last. As always, I would love to hear your comments on the two-parter (or *Dragons of Tarkir*) in my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Whew, made it all the way to Z. I hope you enjoyed the card-by-card design stories of this week and last. As always, I would love to hear your comments on the two-parter (or *Dragons of Tarkir*) in my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when it's time for some nuts and bolts.
 

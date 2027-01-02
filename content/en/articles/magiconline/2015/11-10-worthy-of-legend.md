@@ -59,14 +59,7 @@ archive_source:
   captured_at: '2016-08-29 12:20:30+00'
   template: drupal
   sha256: 143ae2525daa416b27d46ed61f67fa2fe1c871b8965b0fcdf94e8176af9a4984
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MTGOEditor@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGOEditor@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20151110000000/http://magic.wizards.com/node/823031)
 
@@ -196,7 +189,7 @@ Let us know what you think of this kind of interface! While designing this, a qu
 
 The annual *Commander* release is a particular favorite for a lot of people. As a former *Magic* judge, I of course love Commander, but I want to give particular recognition to one of the only people who enjoys Commander more than I do, the man who probably enjoyed working on this card set release more than any other, my teammate and coworker Rob Schuster. He's the game designer behind the official *Magic Online* Tumblr, which can be [found here](http://wizardsmtgo.tumblr.com/) if you want to keep up with what we're up to more frequently.
 
-We—the Digital Design team—are also on Twitter: Design Manager Ryan Spain is [@RyanSpain](http://www.twitter.com/RyanSpain), Rob is [@RobertJSchuster](http://www.twitter.com/RobertJSchuster), and I'm [@trulyaliem](http://www.twitter.com/trulyaliem). We keep up with [Reddit](http://www.reddit.com/r/mtgo) as well, and feedback is always welcome [at the Tumblr](http://wizardsmtgo.tumblr.com/). Or if you want to send long-form feedback to me and the design team, you can email MTGOEditor@gmail.com. We can't respond to everything, of course, but we do read it all, and we do want to hear your thoughts and opinions on how we bring *Magic* to the digital realm.
+We—the Digital Design team—are also on Twitter: Design Manager Ryan Spain is [@RyanSpain](http://www.twitter.com/RyanSpain), Rob is [@RobertJSchuster](http://www.twitter.com/RobertJSchuster), and I'm [@trulyaliem](http://www.twitter.com/trulyaliem). We keep up with [Reddit](http://www.reddit.com/r/mtgo) as well, and feedback is always welcome [at the Tumblr](http://wizardsmtgo.tumblr.com/). Or if you want to send long-form feedback to me and the design team, you can email <a href="mailto:" data-archived-email="MTGOEditor@gmail.com">MTGOEditor@gmail.com</a>. We can't respond to everything, of course, but we do read it all, and we do want to hear your thoughts and opinions on how we bring *Magic* to the digital realm.
 
 Until next time, may your Moths always be proud Samurai.
 

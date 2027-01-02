@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 03:21:33+00'
   template: contentful
   sha256: fcf61626d2aee37c60803a92d3922358cd88f545c04aa3a55e71296e2f8da675
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I started telling [card-by-card design stories](https://web.archive.org/web/20140923000000/https://magic.wizards.com/node/266156). I didn't finish, so today is the second and final installment.
 
@@ -265,7 +258,7 @@ So Zurgo does two red things, a white thing, and a black thing. Sounds very Mard
 
 # Kick the *Khan*
 
-Looks we're out of time to today. Good thing I made it all the way to Z. As always, I'm eager for any feedback on this and last week's column. You can email me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
+Looks we're out of time to today. Good thing I made it all the way to Z. As always, I'm eager for any feedback on this and last week's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
 
 Join me next week when the colors talk to me. (Well, three of them.)
 

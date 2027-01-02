@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 84fa17fef7ad04657d7bf28e35a4c052de2b88d24ca41c1276e6b159036a614a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -245,7 +238,7 @@ Tekuthal is part of the mythic rare Domini cycle that makes use of the Phyrexian
 
 ## ONE for the Road
 
-That's all the time I have for today. I hoped you enjoyed the story of *Phyrexia: All Will Be* *One*'s design. As always, I'm interested in your feedback, either on this column, the mechanics I talked about, or *Phyrexia: All Will Be One* as a whole. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hoped you enjoyed the story of *Phyrexia: All Will Be* *One*'s design. As always, I'm interested in your feedback, either on this column, the mechanics I talked about, or *Phyrexia: All Will Be One* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I start telling card-by-card stories from the set.
 

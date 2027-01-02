@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-10-08 05:07:11+00'
   template: aspx
   sha256: d09452876426419de0d6828c28ae5682887800fda9bd7be58894e5471a9a92cb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/61/c3/61c32d218eee3d6a776fc900d2dfc7baf7a19db238959ade8b770c95e4114cb0.jpg) 
 
@@ -313,7 +306,7 @@ The Massachusetts Bay Transit Authority (MBTA) runs low cost commuter trains to 
 ### Contact Information
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/Magic/GrandPrix/Providence2013/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 1-877-913-8881 
 
 **Venue Address**

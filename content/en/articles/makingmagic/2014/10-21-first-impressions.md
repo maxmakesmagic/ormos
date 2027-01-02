@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-09-26 02:51:51+00'
   template: drupal
   sha256: e7a72c59e186ec0ab48610ddaa59a8098a772b4c392543b210f831cae98b0c6a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Things Are Not What They Seem Week. This week is all about taking a look at things that don't always match first impressions. I thought, for my article, I'd go back to an aspect that is one of the very first things players see when they approach a new card set and something that is often misunderstood early: the collector number. How exactly do we chose what order these numbers appear in? Why was a backslash chosen to separate the two numbers? Why did we chose to start at 1 rather than 0? All this and more will be covered in today's deep dive into the world of collector numbers.
 
@@ -247,7 +240,7 @@ I knew when I listed examples that many of them would generate this response: "W
 
 # Last Impressions
 
-Okay, I hope today's column was more fun than collector numbers. As always, I enjoy having you see a different vantage point of design and today's is definitely something we have to work through all the time. I'm eager to hear your feedback on the article. You can email me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Okay, I hope today's column was more fun than collector numbers. As always, I enjoy having you see a different vantage point of design and today's is definitely something we have to work through all the time. I'm eager to hear your feedback on the article. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when we take a sneak peek at *Commander* (2014 Edition).
 

@@ -74,21 +74,7 @@ archive_source:
   captured_at: '2022-05-23 05:15:47+00'
   template: drupal
   sha256: 71dcd790d06d5bba4b35bbfd3d688aafbe613b390c74bd981177c43d644b1131
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:StandingWithAGun@MyHouse.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - StandingWithAGun@MyHouse.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ConcreteShoes@SixFeetUnder.Wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ConcreteShoes@SixFeetUnder.Wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 In keeping with the *Onslaught* theme of creature tribes, we at MagicTheGathering.com have taken a week to examine everyone’s favorite groups of weenies, the Saprolings. These intelligent fungi…
 
@@ -121,7 +107,7 @@ Don’t believe me? Lemmings have NOTHING on Goblins:
 
 This just in! I received the following email that I’d love to share with you.
 
-> From: Vinnie “The Pimp” Cicilone (StandingWithAGun@MyHouse.com)  
+> From: Vinnie “The Pimp” Cicilone (<a href="mailto:" data-archived-email="StandingWithAGun@MyHouse.com">StandingWithAGun@MyHouse.com</a>)\
 >  Subject: What’s up with that, Punk?
 > 
 > I wuz lookin’ through my **Magic** cards the other day, and I noticed that [Keeper of Kookus](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeper+of+Kookus) was too proud to call himself a goblin. Yet, my opponent insisted that he could kill a Keeper with [Tividar's Crusade](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tividar%27s+Crusade), even though he wasn’t called Goblins of Kookus or Mogg Kookus or Kookus Skirkinator. Was I perhaps too hasty in calling my fair adversary a dirty skunk liar and filling him with lead? Could the little guy actually be a goblin who tames the powers of an enormously powerful Djinn?
@@ -135,7 +121,7 @@ Well Vinnie, who am I to argue with you? As of now, [Keeper of Kookus](https://w
 
 Aaron! Are you trying to get me killed here?
 
-(Editors note: If you’d like to apply for the soon to be vacant position of writer for the Uncommon Knowledge column here at MTG.com, please send an email to ConcreteShoes@SixFeetUnder.Wizards.com.)
+(Editors note: If you’d like to apply for the soon to be vacant position of writer for the Uncommon Knowledge column here at MTG.com, please send an email to <a href="mailto:" data-archived-email="ConcreteShoes@SixFeetUnder.Wizards.com">ConcreteShoes@SixFeetUnder.Wizards.com</a>.)
 
 Some Goblins, much like most household pets, many household members, and my senile uncle Louie, have the uncanny ability to find their way back home from the strangest of places. You could drop [Goblins of the Flarg](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblins+of+the+Flarg) or [Goblin Mountaineer](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Mountaineer) in a distant [Plateau](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plateau) or a sweltering [Taiga](https://web.archive.org/web/20021009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taiga), and they’d always find their way back to the mountains.
 

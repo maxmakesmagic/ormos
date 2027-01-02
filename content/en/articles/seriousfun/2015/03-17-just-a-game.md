@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-03 23:59:42+00'
   template: drupal
   sha256: 2ba26498917188d7e70c652c3e053676f72bec0f7f3b8dcaa4a1f523a0d80a1e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 On March 6–8, I attended PAX East. It is a gaming convention that has reached behemoth proportions. Sneak peeks at all sorts of electronic games, devices related to gaming, and pretty much anything else that could be considered gaming. As someone who just doesn't play a lot of video games, PAX East still appeals to me; there are board games all over the place to try out and buy, along with plenty of *Magic*. Actually, there is so much *Magic* you could play in one event after another all the way through PAX and still not play in every event. Every year there is a *Magic* panel, where the good folks at Wizards of the Coast share a few of their closely guarded secrets with the rest of us.
 
@@ -163,7 +156,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

@@ -195,13 +195,6 @@ render_recovery:
   labels:
   - City in a Bottle
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            editor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -281,6 +274,6 @@ La nécessité d’un format de ce type est apparue nettement après la sortie d
 
 * * *
 
-*Envoyez vos questions et vos commentaires à l’adresse editor@wizards.com.*
+*Envoyez vos questions et vos commentaires à l’adresse <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*
 
 *Traduction P.O. Barome*

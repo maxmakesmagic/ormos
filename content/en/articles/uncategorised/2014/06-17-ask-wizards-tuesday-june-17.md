@@ -57,20 +57,13 @@ archive_source:
   captured_at: '2016-05-03 05:22:36+00'
   template: drupal
   sha256: b7aa828d0339b177dc2013005dbbd8feae45a46b47e7adf8aee20ad6555cc688
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello! You probably have noticed that something has changed here at DailyMTG! For a rundown of what's changed, check out [Trick Jarrett's feature](https://web.archive.org/web/20140617000000/http://magic.wizards.com/node/212036).
 
 Moving forward, our plan is to make Ask Wizards a *monthly* feature. It will continue to be your chance to ask us questions and have them answered, though.
 
-If you'd like to submit your question, please email it to AskWizards@wizards.com. We aren't able to answer every question we receive (see below), but if we can, it might show up in the coming months!
+If you'd like to submit your question, please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive (see below), but if we can, it might show up in the coming months!
 
 * * *
 

@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:makeWinXY('/magic/orbofhints.asp', 415, 405)
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -157,7 +150,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Febuary 27, 2004</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;I am looking for a spoiler list for Portal. It is not part of the list for Second Age.&quot; -- Carley Barta</p>&#10;                  <b>A:</b> from <b>Scott Johns</b>, <b>magicthegathering.com</b> content editor:<br> &quot;Normally you can find any spoiler lists you’re looking for at our page of <a href="https://web.archive.org/web/20140311093015/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/products/cardlists"><b>Magic</b> Cardlists</a>. (If you’re ever unsure how to get here, the easy-to-remember way is by using the 'Products' section from the <a href="https://web.archive.org/web/20080725102347/http://wizards.com/magic">front page</a> of <b>magicthegathering.com</b>.) The spoiler for the first Portal set was a little trickier though, as it seems you ran into, because on that page it’s mixed in with the list for Second Age. However, I was able to follow the Portal links to the real spoiler you were looking for, which can be found <a href="https://media.ormos.uk/ec/3b/ec3bca9adb96f7baae39c9c98d5e093baeff8b97dbb8946eb57168a11d4c93f0.txt">here</a>.&quot; </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

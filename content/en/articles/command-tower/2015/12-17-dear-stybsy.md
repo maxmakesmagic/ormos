@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-07 06:40:32+00'
   template: drupal
   sha256: e16d2525c5debb359f32e77928bae5e96b586b8f68b1e7c982dde1e3e36b4dcc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 *With the end of the year nearly upon us, we're taking two weeks to revisit the best articles from DailyMTG in 2015. If you didn't catch some of these the first time around, do yourself a favor and read on. Then, join us back on December 28 as* Oath of the Gatewatch *previews get underway in earnest!*
 
@@ -229,7 +222,7 @@ I hope you had as much fun seeing these answer as I had creating them. Give me a
 
 This week's question is one for those who enjoy what opponents have to offer: **What was your favorite commander to play against, and why?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   300 word limit to share the commander and decklist
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type. Submissions that don't follow this rule will be ignored.

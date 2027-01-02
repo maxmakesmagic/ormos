@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-09-15 05:39:25+00'
   template: drupal
   sha256: 8828e6952a3427249f29606fddab3310c2e288cdf48f250fee68c88171b01a29
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ptqfeedback@wizards.com?subject=Regional%20Pro%20Tour%20Qualifier%20(Magic%20Origins)%20Feedback
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ptqfeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Last Saturday, our inaugural round of [Regional Pro Tour Qualifiers (RPTQs)](https://web.archive.org/web/20150428000000/http://magic.wizards.com/en/protour/rptqvan15) took place worldwide. Over 1,800 players competed in last weekend's RPTQs for a chance to earn a [travel award](https://web.archive.org/web/20150428000000/http://magic.wizards.com/en/content/travel-award-faq) and an invitation to Pro Tour *Magic Origins,* which takes place in Vancouver, British Columbia July 31-August 2.
 
@@ -81,4 +74,4 @@ The Top 8 decklists for the majority of these Regional Pro Tour Qualifiers will 
 
 The next round of Regional Pro Tour Qualifiers will take place June 27, 2015 in North America, Europe, and japan, and July 4, 2015 in Asia Pacific and Latin America. Remember, you may only play in one Regional Pro Tour Qualifier event each round. The [Preliminary Pro Tour Qualifier (PPTQ) round](https://web.archive.org/web/20150428000000/http://magic.wizards.com/en/protour/pptqmil15) that qualifies players for this next round of RPTQs is going on now, so find a local PPTQ near you, and maybe we'll see you at a Regional Pro Tour Qualifier in June and July.
 
-We've already received some great feedback on this first round of Regional Pro Tour Qualifiers, but we're always interested in more.  Please let us know what you thought of your RPTQ by emailing ptqfeedback@wizards.com.
+We've already received some great feedback on this first round of Regional Pro Tour Qualifiers, but we're always interested in more.  Please let us know what you thought of your RPTQ by emailing <a href="mailto:" data-archived-email="ptqfeedback@wizards.com?subject=Regional%20Pro%20Tour%20Qualifier%20(Magic%20Origins)%20Feedback">ptqfeedback@wizards.com</a>.

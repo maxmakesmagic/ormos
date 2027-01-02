@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Whether you rocked it at a Prerelease last weekend or you're looking forward to finally getting your hands on it, *Khans of Tarkir* is upon us in all its glory. 
 
@@ -583,7 +576,7 @@ I hope you find your favorite new toys soon.
 
 This week's question shifts the dial in a different direction: **What is the one all-star card you'll never cut from a Commander deck (besides the commander)?** 
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain which card and why
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

@@ -60,13 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:judge@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@legionevents.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -80,13 +73,6 @@ render_recovery:
   - Mox Pearl
   - Mox Emerald
   occurrences: 9
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/18/ff/18ff03bf872483a8de9e45da774c3b9bbc3d27319ce36e28eb18d0e47219edaf.jpg) 
 
@@ -165,7 +151,7 @@ The main tournament at Grand Prix–Minneapolis is open to **Magic** players of 
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- Would you like to volunteer as a judge at Grand Prix–Minneapolis? Please contact Chris Richter at judge@legionevents.com
+ Would you like to volunteer as a judge at Grand Prix–Minneapolis? Please contact Chris Richter at <a href="mailto:" data-archived-email="judge@legionevents.com">judge@legionevents.com</a>
 
 **Notes**  
  
@@ -299,7 +285,7 @@ Hilton Garden Inn
 ### Contact Information
 
 Steve Port  
- Email: steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
  Telephone: 952-895-1989 
 
 **Venue Address** 

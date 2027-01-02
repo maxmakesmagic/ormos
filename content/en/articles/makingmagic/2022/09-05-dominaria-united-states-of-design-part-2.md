@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:34:10+00'
   template: contentful
   sha256: b80fd6e53ca08717396ef5832f1b21b96df95802dffddc2f2431fba070588424
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2022/08-29-dominaria-united-states-of-design-part-1), I started telling card-by-card design stories from *Dominaria United*. Today (and next week), I'm going to tell more.
 
@@ -374,7 +367,7 @@ Here's Jaya's art description:
 
 # "Storytime's Over"
 
-That's all the time I have for today. I hope you enjoyed the stories. As always, I'd love to hear any feedback on today's column, any of the cards I talked about, or on *Dominaria United* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed the stories. As always, I'd love to hear any feedback on today's column, any of the cards I talked about, or on *Dominaria United* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me later this week on Friday when I finish up my *Dominaria United* card-by-card design stories.
 

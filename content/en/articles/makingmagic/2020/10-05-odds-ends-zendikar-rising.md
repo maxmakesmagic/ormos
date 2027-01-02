@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:16:01+00'
   template: contentful
   sha256: a86f99c4cac649043cf288933a9b2256b5fd6c11f32fdf5e0b363d86bc54e815
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 With every set release, I usually have a mailbag column to answer all your questions about the set. Today, it's *Zendikar Rising*'s turn. Here's the tweet I posted:
 
@@ -180,7 +173,7 @@ It basically boils down to this—there's a very narrow band of sets that can pr
 
 # "I Said Good Day"
 
-That's all the time I have to answer questions today. I want to thank everyone who took time to send in a question. As always, I'm eager to hear your feedback on today's column or on any of my answers. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have to answer questions today. I want to thank everyone who took time to send in a question. As always, I'm eager to hear your feedback on today's column or on any of my answers. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I take a look at original *Zendikar*.
 

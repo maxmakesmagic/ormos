@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:21:07+00'
   template: aspx
   sha256: 8219360a03d4f5145fa565be836ea388b2e8c2ab632d6be6c024aacbaaf5f5a5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:david.ong@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: August 6-7, 2011  
 **Event Location**: DMS Building, 12F Multi-use Hall  
@@ -134,4 +127,4 @@ Players not registered by 9:00 AM on August 6, 2011 may be denied entry to South
 
 ### Contact information
 
-**Email**: david.ong@wizards.com
+**Email**: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>

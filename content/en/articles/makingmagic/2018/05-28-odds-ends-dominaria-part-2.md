@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:40:53+00'
   template: contentful
   sha256: badd3e31f5a825bb1064d9b589d8295b8c7dfb9ada48115a6541747f2a963ac4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [A few weeks ago](/en/articles/makingmagic/2018/05-14-odds-ends-dominaria-part-1), I started answering your questions about *Dominaria*, but you had so many I couldn't fit them into one column, so I'm back answering more of your questions.
 
@@ -206,7 +199,7 @@ The popularity of Commander has changed the value of the "legendary matters" the
 
 # Wrapping Up
 
-That's all the time I have for today. I want to thank everyone who took time to send in a question. As always, I'm eager to hear your feedback both on today's column and answers and about *Dominaria* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I want to thank everyone who took time to send in a question. As always, I'm eager to hear your feedback both on today's column and answers and about *Dominaria* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I examine what exactly a game is.
 

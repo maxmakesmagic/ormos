@@ -42,29 +42,8 @@ archive_source:
   captured_at: '2005-04-04 21:23:45+00'
   template: classic_asp
   sha256: 1bef9f1dfc65e12aa7cca72a1e9bb9743558bed5874e1ffff679bae55c417d33
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tplay@thegamesclub.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - play@thegamesclub.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tkevins@uk-gamers.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kevins@uk-gamers.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tstevie@satanspice.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - stevie@satanspice.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ### United Kingdom
 
-<table><tbody><tr><td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Date</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Event Name</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">City</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Organiser</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Contact Tel</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Contact Email</a></td>&#10;</tr>&#10;<tr><td>01/05/2004</td>&#10;<td>Pro Tour Seattle Qualifier (Team Sealed)</td>&#10;<td>London</td>&#10;<td>The Games Club</td>&#10;<td>(+44) 7958 224 084 </td>&#10;<td><a>play@thegamesclub.co.uk</a></td>&#10;</tr>&#10;<tr><td>09/05/2004</td>&#10;<td>Pro Tour Seattle Qualifier (Team Sealed)</td>&#10;<td>Doncaster</td>&#10;<td>Space Myth and Magic</td>&#10;<td>0845 644 1113</td>&#10;<td><a>kevins@uk-gamers.net</a></td>&#10;</tr>&#10;<tr><td>16/05/2004</td>&#10;<td>Pro Tour Seattle Qualifier (Team Sealed)</td>&#10;<td>Edinburgh</td>&#10;<td>Stevie Galbraith</td>&#10;<td> </td>&#10;<td><a>stevie@satanspice.co.uk</a></td>&#10;</tr>&#10;<tr><td> </td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Date</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Event Name</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">City</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Organiser</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Contact Tel</a></td>&#10;<td><a href="/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6">Contact Email</a></td>&#10;</tr>&#10;<tr><td>01/05/2004</td>&#10;<td>Pro Tour Seattle Qualifier (Team Sealed)</td>&#10;<td>London</td>&#10;<td>The Games Club</td>&#10;<td>(+44) 7958 224 084 </td>&#10;<td><a href="mailto:" data-archived-email="play@thegamesclub.co.uk">play@thegamesclub.co.uk</a></td>&#10;</tr>&#10;<tr><td>09/05/2004</td>&#10;<td>Pro Tour Seattle Qualifier (Team Sealed)</td>&#10;<td>Doncaster</td>&#10;<td>Space Myth and Magic</td>&#10;<td>0845 644 1113</td>&#10;<td><a href="mailto:" data-archived-email="kevins@uk-gamers.net">kevins@uk-gamers.net</a></td>&#10;</tr>&#10;<tr><td>16/05/2004</td>&#10;<td>Pro Tour Seattle Qualifier (Team Sealed)</td>&#10;<td>Edinburgh</td>&#10;<td>Stevie Galbraith</td>&#10;<td> </td>&#10;<td><a href="mailto:" data-archived-email="stevie@satanspice.co.uk">stevie@satanspice.co.uk</a></td>&#10;</tr>&#10;<tr><td> </td>&#10;</tr>&#10;</tbody></table>

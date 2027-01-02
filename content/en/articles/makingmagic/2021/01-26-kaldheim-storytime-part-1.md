@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:10:47+00'
   template: contentful
   sha256: a814d1d57e3c04fe971e95fed56cb511723f4969989ebc395754a4154f163da5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 The last two weeks, I told the story of *Kaldheim*'s design ([part 1](/en/articles/makingmagic/2021/01-12-norsing-around-part-1) and [part 2](/en/articles/makingmagic/2021/01-19-norsing-around-part-2)). Today, I'm going to be telling some card-by-card design stories.
 
@@ -229,7 +222,7 @@ When poison was first introduced to the game (in *Legends*) it just appeared on 
 
 # You Can Lead a Norse to Water
 
-That's all the time we have for today. I hope you enjoyed the stories. As always, I'm eager to hear your thoughts on today's article, any of the cards I talked about, or *Kaldheim* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope you enjoyed the stories. As always, I'm eager to hear your thoughts on today's article, any of the cards I talked about, or *Kaldheim* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for more card-by-card design stories.
 

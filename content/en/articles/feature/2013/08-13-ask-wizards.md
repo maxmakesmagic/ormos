@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2022-01-25 17:47:31+00'
   template: drupal
   sha256: 9e66f289e6010450bf6dd0288b61f7295f138db88196b221f6a13744d6af72c7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 Mark Rosewater's [article from yesterday](/en/articles/makingmagic/2013/08-12-un-seen) sure seems to have gone over well! It's generated a lot of questions on his [Tumblr](http://markrosewater.tumblr.com/), so let's grab some and share them here!
 

@@ -42,38 +42,10 @@ archive_source:
   captured_at: '2004-11-16 02:19:32+00'
   template: classic_asp
   sha256: c535ab8dde63706d5e70ac8e821eab34df897cf481ee6733a103055c8835009a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tfatboyfat@madasafish.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - fatboyfat@madasafish.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmagic@thomasralph.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magic@thomasralph.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tkevins@uk-gamers.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kevins@uk-gamers.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tplay@thegamesclub.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - play@thegamesclub.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ### UK & Ireland
 
-<table><tbody><tr><td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Date</b></a></td>&#10;<td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Event Name</b></a></td>&#10;<td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Location</b></a></td>&#10;<td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Organiser</b></a></td>&#10;<td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Contact Details</b></a></td>&#10;</tr>&#10;<tr><td>05/05/2003</td>&#10;<td>SCOQT - Team Pro Tour Boston Qualifier</td>&#10;<td>Livingston</td>&#10;<td>Matt Hay</td>&#10;<td><a>fatboyfat@madasafish.com</a></td>&#10;</tr>&#10;<tr><td>06/07/2003</td>&#10;<td>IEQT - Team Pro Tour Boston Qualifier*</td>&#10;<td>Cork*</td>&#10;<td>UberCon/ Thomas Ralph*</td>&#10;<td><a>magic@thomasralph.com</a></td>&#10;</tr>&#10;<tr><td>06/15/2003</td>&#10;<td>ENGQT - Team Pro Tour Boston Qualifier</td>&#10;<td>Doncaster</td>&#10;<td>Space Myth and Magic</td>&#10;<td><a>kevins@uk-gamers.net</a></td>&#10;</tr>&#10;<tr><td>06/28/2003</td>&#10;<td>ENGQT - Team Pro Tour Boston Qualifier</td>&#10;<td>London</td>&#10;<td>The Games Club</td>&#10;<td><a>play@thegamesclub.co.uk</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Date</b></a></td>&#10;<td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Event Name</b></a></td>&#10;<td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Location</b></a></td>&#10;<td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Organiser</b></a></td>&#10;<td><a href="/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4"><b>Contact Details</b></a></td>&#10;</tr>&#10;<tr><td>05/05/2003</td>&#10;<td>SCOQT - Team Pro Tour Boston Qualifier</td>&#10;<td>Livingston</td>&#10;<td>Matt Hay</td>&#10;<td><a href="mailto:" data-archived-email="fatboyfat@madasafish.com">fatboyfat@madasafish.com</a></td>&#10;</tr>&#10;<tr><td>06/07/2003</td>&#10;<td>IEQT - Team Pro Tour Boston Qualifier*</td>&#10;<td>Cork*</td>&#10;<td>UberCon/ Thomas Ralph*</td>&#10;<td><a href="mailto:" data-archived-email="magic@thomasralph.com">magic@thomasralph.com</a></td>&#10;</tr>&#10;<tr><td>06/15/2003</td>&#10;<td>ENGQT - Team Pro Tour Boston Qualifier</td>&#10;<td>Doncaster</td>&#10;<td>Space Myth and Magic</td>&#10;<td><a href="mailto:" data-archived-email="kevins@uk-gamers.net">kevins@uk-gamers.net</a></td>&#10;</tr>&#10;<tr><td>06/28/2003</td>&#10;<td>ENGQT - Team Pro Tour Boston Qualifier</td>&#10;<td>London</td>&#10;<td>The Games Club</td>&#10;<td><a href="mailto:" data-archived-email="play@thegamesclub.co.uk">play@thegamesclub.co.uk</a></td>&#10;</tr>&#10;</tbody></table>
 
 *\* Please Note that the qualifier at UberCon will have a travel award supplied by UberCon and Not Wizards of the Coast*

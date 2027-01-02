@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-15 21:12:17+00'
   template: drupal
   sha256: 0a3d463c90b3858b0dc0e2ecdee0c61552ae9242fd9f9003057ea47712feaba1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/cf/36/cf367edf2aa63724a66d5e227271ff95d21aebf41992bdfc203afb838e47858d.jpg)**Information**
 
@@ -230,7 +216,7 @@ Artists will be confirmed at a later date.
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Glen White (Gordian Knot Games)  
- Email: wizards@hasbro.co.uk | Glen@GordianKnotGames.co.uk  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a> | <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>\
  Phone: +44207 193 6603 
 
 **Venue Address**

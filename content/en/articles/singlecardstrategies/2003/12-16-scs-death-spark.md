@@ -445,13 +445,6 @@ render_recovery:
   labels:
   - Birds of Paradise
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tsinglecardstrategy@email.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - singlecardstrategy@email.com
-  occurrences: 1
 ---
 ### The beauty of payback
 
@@ -506,4 +499,4 @@ So why not give Death Spark a shot? One point of damage isn't completely irrelev
 
 * * *
 
-*Bennie may be reached at singlecardstrategy@email.com.*
+*Bennie may be reached at <a href="mailto:" data-archived-email="singlecardstrategy@email.com">singlecardstrategy@email.com</a>.*

@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2019-03-12 16:28:59+00'
   template: drupal
   sha256: a4903461a7554957f58250741c695197d0e56a2cff2dda285397f81f658dcc55
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 There are a few primary different ways you can build *Magic* decks.
 
@@ -186,7 +179,7 @@ The core set is back, and looking better than ever. There's plenty there to buil
 
 If you're brand new, there's no better place to start—and if you're a veteran, there's plenty here for you, too. I hope you enjoy it!
 
-Have any thoughts or feedback? I'd love to hear from you! Please feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or email me at BeyondBasicsMagic@gmail.com.
+Have any thoughts or feedback? I'd love to hear from you! Please feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or email me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Enjoy the rest of *Core Set 2019* previews, and I'll talk with you soon!
 

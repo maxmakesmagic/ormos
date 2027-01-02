@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:10:58+00'
   template: contentful
   sha256: b9e075728cfa82d621e3945113450199b95e4ca2480841e8d101a85662158208
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's *Magic* Origins Story Week where all of us on the website are sharing our *Magic* origin stories with all of you. One small problem for me personally was I've already written my *Magic* origins story during our last Origins Story Week. That week was about *Magic*'s origin but as I wrote the feature story about the game's origin, I wrote my column about my *Magic* origin. It was called "[Once Upon a Time](/en/articles/makingmagic/2009/05-28-once-upon-a-time)." For today, I decided to tell my *Magic* origin story again but this time talk about it in a slightly different way than I did last time. I'll hit a few points from "Once Upon a Time" but I'm deviating from it, so for the fuller picture I'd also read it as well.
 
@@ -197,7 +190,7 @@ And that is the long strange trip from an Air Force base in Mississippi to the j
 
 # Origin *Magic*
 
-I hope you enjoyed learning a bit more about me and my road to my job as *Magic* head designer. Note there are a lot of links in today's column and, if you'd like to know more about any of the aspects I talked about, check out some of the other articles I've written. As this is a personal column, I'm extra interested in your feedback. You can write to me via email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you enjoyed learning a bit more about me and my road to my job as *Magic* head designer. Note there are a lot of links in today's column and, if you'd like to know more about any of the aspects I talked about, check out some of the other articles I've written. As this is a personal column, I'm extra interested in your feedback. You can write to me via <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when everything is happily ever after...I mean happily evergreen.
 

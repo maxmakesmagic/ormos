@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-22 01:36:37+00'
   template: drupal
   sha256: 87fc97aaf9de4e263fc64545b5fc35f838532028f5049100719d96f0949f64b0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - heckt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 This information will help you to prepare now to attend July 9th – July 11th , 2004.
 
@@ -255,4 +248,4 @@ During a tournament that grants invitations to a team-format Pro Tour event, tea
 
 A team is considered to already possess an invitation if the players on the team participating at a team-format Grand Prix or Qualifier event have a total of 50 or more pro points toward the pro standing immediately preceding the Pro Tour event that the Grand Prix or Qualifier tournament feeds. Teams may have also earned invitations through previous Grand Prix or Qualifier tournaments.
 
-This list reflects reported match results. Results from rescinsions may not always be received at the same time as match results, and thus this list may change. If you believe this list is in error please contact Andy Heckt (heckt@wizards.com)
+This list reflects reported match results. Results from rescinsions may not always be received at the same time as match results, and thus this list may change. If you believe this list is in error please contact Andy Heckt (<a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>)

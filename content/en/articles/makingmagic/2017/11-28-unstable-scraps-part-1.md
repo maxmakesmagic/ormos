@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:37+00'
   template: contentful
   sha256: ac125973326fbe2309cd3e14f487c0d8d91355a9b93eb3f67c4bce24b554c4e0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 The *Unstable* previews are done, which means it's time for some card-by-card design stories. As the cards in this set are extra unusual, that means some of the stories are, too. Sit back and enjoy the tales of some truly *Unstable* cards.
 
@@ -240,7 +233,7 @@ In *Unstable*, we could be more aggressive and deliver the card in the form play
 
 # *Unstable* Setting
 
-That's all the time we have for today. I hope you've enjoyed all the stories. As always, I'm eager to hear your feedback both on *Unstable* and on today's column. You can write me an email or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. I hope you've enjoyed all the stories. As always, I'm eager to hear your feedback both on *Unstable* and on today's column. You can write me an <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I continue to tell *Unstable* card-by-card stories.
 

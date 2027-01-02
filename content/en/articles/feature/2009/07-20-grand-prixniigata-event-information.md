@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-11-30 18:27:44+00'
   template: drupal
   sha256: 2bd4d7cc4df12e7c12b5985e9da23e4ac5968e0d1e427584323a9f538a0f2324
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/59/e0/59e0a72e0973fd6ee11c7c806688d68d260313a359209e3c70431be2a18dd7b2.jpg)**Information**
 
@@ -131,7 +124,7 @@ The main tournament at Grand Prix–Niigata is open to **Magic** players of all 
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The head judge for Grand Prix–Niigata will be David Vogin. If you are interested in volunteering for Grand Prix–Niigata as a judge, please contact Ron Foster (ron.foster@wizards.com) by July 31, 2009.
+ The head judge for Grand Prix–Niigata will be David Vogin. If you are interested in volunteering for Grand Prix–Niigata as a judge, please contact Ron Foster (<a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>) by July 31, 2009.
 
 **Notes**  
 
@@ -230,7 +223,7 @@ Niigata is located northwest of Tokyo, and is reachable by train from Tokyo or b
 
 ### Contact Information
 
-For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at ron.foster@wizards.com
+For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **Venue address**  
  Toki Messe  

@@ -204,13 +204,6 @@ render_recovery:
   - Bonfire
   - Blistercoil Weird
   occurrences: 340
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -1144,7 +1137,7 @@ And speaking of new decks, in two weeks we're going to be doing Boros Week! And 
 **Format:** Future Standard (*Gatecrash* is legal!)  
  **Restrictions:** Your deck must be red and white and no other colors. (Overlapping hybrid cards, such as Blistercoil Weird and Dryad Militant, are okay.)  
 **Deadline:** Sunday, January 27, at 6 p.m. Pacific Time  
- **Submit all decklists to reconstructeddecks@gmail.com. Please submit decklists in a format that looks like the following, except with your name and deck instead of mine.** 
+ **Submit all decklists to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. Please submit decklists in a format that looks like the following, except with your name and deck instead of mine.**
 
 > **Gavin Verhey's Awesome Deck for Awesome People**  
 >  Standard
@@ -1152,7 +1145,7 @@ And speaking of new decks, in two weeks we're going to be doing Boros Week! And 
 > 59 Island  
 >  1 Forest
 
-I look forward to seeing what Boros brews you come up with! **Please keep in mind that for this week you should send all decklists to reconstructeddecks@gmail.com.** There's a technical issue that is keeping me from receiving your decklists as normal, so you'll need to send them there for now. 
+I look forward to seeing what Boros brews you come up with! **Please keep in mind that for this week you should send all decklists to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.** There's a technical issue that is keeping me from receiving your decklists as normal, so you'll need to send them there for now.
 
 I'll be back next week with a fresh take on post-*Gatecrash* Standard! In the meantime, feel free to let me know any comments you have on this article by sending me a tweet or posting in the forums and I'll be sure to check out what you have to say. 
 

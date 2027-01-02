@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-12-01 08:32:27+00'
   template: classic_asp
   sha256: 7b3d21dc5d483c89cee219d91f7f89cfcca7d66502464b0ff89d67b70abb739f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tron.foster@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 [日本語の案内](/ja/events/2003/sd04/2004-pro-toursan-diego-qualifiers-japan)
 
@@ -78,6 +71,6 @@ Players already holding an invitation to Pro Tour—San Diego are prohibited fro
 
 ### Registration Information
 
-Preregistration is required for all Pro Tour—San Diego Qualifier tournaments. Players must register no later than 10 days before the event they wish to participate in. Players may register by contacting Ron Foster, Wizards of the Coast Japan Organized Play Manager, at ron.foster@wizards.com
+Preregistration is required for all Pro Tour—San Diego Qualifier tournaments. Players must register no later than 10 days before the event they wish to participate in. Players may register by contacting Ron Foster, Wizards of the Coast Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 <table><tbody><tr><td><a href="/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-japan"><b>Event</b></a></td>&#10;<td><a href="/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-japan"><b>Date</b></a></td>&#10;<td><a href="/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-japan"><b>Location</b></a></td>&#10;<td><a href="/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-japan"><b>Address</b></a></td>&#10;<td><a href="/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-japan"><b>Invites</b></a></td>&#10;</tr>&#10;<tr><td>Tokyo</td>&#10;<td>2004/02/07</td>&#10;<td>Zenriren Building</td>&#10;<td>1-36-4 Yoyogi, Shibuya-ku, Tokyo-to</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Kyoto</td>&#10;<td>2004/02/07</td>&#10;<td>Kyoto Asny Yamashina Hall</td>&#10;<td>9-2 Juraku-mawari Matsushita-chou, Nakagyou-ku, Kyoto-shi, Kyoto-fu</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Yokohama</td>&#10;<td>2004/02/14</td>&#10;<td>Kanagawa Public Hall</td>&#10;<td>1-3 Tomiya-chou, Kanagawa-ku, Yokohama-shi, Kanagawa-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Chiba</td>&#10;<td>2004/02/21</td>&#10;<td>Chiba Municipal Workers' Center</td>&#10;<td>4-4 Chiba-maki, Chuuou-ku, Chiba-shi, Chiba-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Hiroshima</td>&#10;<td>2004/02/21</td>&#10;<td>Green Arena</td>&#10;<td>4-1 Motomachi, Naka-ku, Hiroshima-shi, Hiroshima-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Shikoku</td>&#10;<td>2004/02/21</td>&#10;<td>Kochi Educational Center</td>&#10;<td>4-1-49 Hon-chou, Kochi-shi, Kochi-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Nagoya</td>&#10;<td>2004/02/22</td>&#10;<td>Nagoya International Congress Hall</td>&#10;<td>1-1 Atsuta-nishimachi, Atsuta-ku, Nagoya-shi, Aichi-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Kobe 1</td>&#10;<td>2004/02/28</td>&#10;<td>PT Kobe Side Event</td>&#10;<td>6-11-1 Minato-jima Naka-machi, Chuuou-ku, Kobe-shi, Hyogo-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Kobe 2</td>&#10;<td>2004/02/29</td>&#10;<td>PT Kobe Side Event</td>&#10;<td>6-11-1 Minato-jima Naka-machi, Chuuou-ku, Kobe-shi, Hyogo-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Saitama</td>&#10;<td>2004/03/06</td>&#10;<td>Kawagoe Welfare Center</td>&#10;<td>1-17-7 Arajuku-machi, Kawagoe-shi, Saitama-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Fukuoka</td>&#10;<td>2004/03/06</td>&#10;<td>Nishi Municipal Center</td>&#10;<td>957-1 Meinohama-machi, Nishi-ku, Fukuoka-shi, Fukuoka-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Sapporo</td>&#10;<td>2004/03/07</td>&#10;<td>Kaderu 2.7</td>&#10;<td>Kita 2-jou Nishi 7, Chuuou-ku, Sapporo-shi, Hokkaido</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Sendai</td>&#10;<td>2004/03/13</td>&#10;<td>Hearnel Sendai</td>&#10;<td>2-12-7 Hon-chou, Aoba-ku, Sendai-shi, Miyagi-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Osaka</td>&#10;<td>2004/03/13</td>&#10;<td>Minato-ku Municipal Center</td>&#10;<td>2-1-5 Benten, Minato-ku, Osaka-shi, Osaka-fu</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Sendai 2</td>&#10;<td>2004/03/21</td>&#10;<td>GP Sendai Side Event</td>&#10;<td>18 Sugi-no-shita, Nakata-chou, Aoba-ku, Sendai-shi, Miyagi-ken</td>&#10;<td>1</td>&#10;</tr>&#10;</tbody></table>

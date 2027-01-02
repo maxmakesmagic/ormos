@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-04-04 08:29:38+00'
   template: classic_asp
   sha256: dfa72f94614d19405eb1db786221cf4e130455eedfe86b036ee77efcc0632c5c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmtgonlineeditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgonlineeditor@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Did You Make Top 8? Send In Your Deck!
 
@@ -92,4 +85,4 @@ So, if you made Top 8 in one of the Constructed tournaments this past weekend, s
 *   The tournament number you played the deck in.
 *   What your record was with the deck.
 
-Send all that to mtgonlineeditor@wizards.com and I'll list your deck among the best decks in the ***Magic** Online* world.
+Send all that to <a href="mailto:" data-archived-email="mtgonlineeditor@wizards.com">mtgonlineeditor@wizards.com</a> and I'll list your deck among the best decks in the ***Magic** Online* world.

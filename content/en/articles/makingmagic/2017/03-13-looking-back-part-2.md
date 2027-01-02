@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:56:29+00'
   template: contentful
   sha256: 5cda787a28d89a1547fc4656fc0e0c698bc048482f39f54c8fda5b1fac1cdbcf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 To celebrate the release of *Modern Masters 2017 Edition*, [last week](/en/articles/makingmagic/2017/03-07-looking-back-part-1) I started telling some design stories about some of the cards in the set. I didn't finish, so this week is Part 2 of that column. That said, on with the stories.
 
@@ -215,7 +208,7 @@ And that is how Zur came to be.
 
 # A to Z
 
-That's all the time we have for today. As always, I'm eager to hear your feedback on any of the cards, *Modern Masters 2017 Edition*, or this column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. As always, I'm eager to hear your feedback on any of the cards, *Modern Masters 2017 Edition*, or this column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I explore why the ally colors get along.
 

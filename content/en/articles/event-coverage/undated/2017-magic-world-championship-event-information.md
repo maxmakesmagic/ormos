@@ -40,13 +40,6 @@ render_recovery:
   target: javascript:void(0)
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 24
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## General Information
@@ -359,7 +352,7 @@ See the 2017 *Magic: The Gathering* World Championship as it unfolds on the *Mag
 
 ## Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a media credential for the 2017 *Magic: The Gathering* World Championship. Wizards of the Coast asks that all media requests be submitted according to this schedule:
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for the 2017 *Magic: The Gathering* World Championship. Wizards of the Coast asks that all media requests be submitted according to this schedule:
 
 Video coverage: By September 8 (4 weeks prior to the event)
 

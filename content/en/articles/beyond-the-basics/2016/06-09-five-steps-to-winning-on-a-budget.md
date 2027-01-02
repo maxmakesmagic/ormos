@@ -81,13 +81,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 2
 ---
 All right. So you're feeling ready to play competitively. You've spotted a deck you like. There's just one issue: you don't quite have all of the cards you need yet.
 
@@ -330,7 +323,7 @@ Feel free to take this deck and go out to do battle. Or, better yet, follow the 
 
 If you have any questions at all about this, or really just want to talk about anything at all, the best place to find me is on social media! I'm very active on [Twitter](http://www.twitter.com/gavinverhey) and [Tumblr](http://www.gavinverhey.tumblr.com/). I'd love to know what topics you'd like to see covered, or any specific idea you might have for a future column.
 
-Not on social media? You can always e-mail me in a pinch at beyondbasicsmagic@gmail.com.
+Not on social media? You can always e-mail me in a pinch at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 Have a great week, and may your budget decks smash the competition!
 
@@ -342,4 +335,4 @@ Gavin
 
 [GavInsight](http://www.gavinverhey.tumblr.com/)
 
-beyondbasicsmagic@gmail.com
+<a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>

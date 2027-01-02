@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:30:39+00'
   template: contentful
   sha256: d43c7f3838b5b9576216f1019fb76d1647a9c314699211d71988c3f62dd843cc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 When I hit my hundredth week of writing "Making *Magic*," I wrote a column recapping all hundred weeks, grading each one on a scale of one to five stars. This has become a tradition that I do every hundred weeks. Six weeks ago was my nine-hundredth week, so it's that time again. (I delayed a bunch of weeks to finish writing my W*ar of the Spark* preview and card-by-card columns.) The reason I do this recap column is twofold. First, it serves to keep a record of all my articles for people who want to go back and find a particular one. Second, it acts as a resource for newer readers who want some idea where to start when diving into the ever-growing pool of Making *Magic* articles.
 
@@ -918,7 +911,7 @@ This is my first *War of the Spark* preview column. In it, I go in depth about h
 
 That's another hundred weeks of Making *Magic*. Whew! I always enjoy taking a look back, so I hope you all do as well. As always, Making *Magic* is not a solo undertaking. I want to give a big thank you to my editors and the many other people making my column look so good week after week.
 
-I'll leave today as I always do, asking you all what you thought of today's article? Are there columns you'd like to see me do more of? Are there ones you never want to see again? Let me know what you do and don't enjoy about Making *Magic* to help me continue to produce the best columns I can. You can email me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+I'll leave today as I always do, asking you all what you thought of today's article? Are there columns you'd like to see me do more of? Are there ones you never want to see again? Let me know what you do and don't enjoy about Making *Magic* to help me continue to produce the best columns I can. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for my card-by-card stories of *Modern Horizons*.
 

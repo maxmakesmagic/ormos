@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2021-10-18 12:00:12+00'
   template: drupal
   sha256: 6f5ee151fc184f68eaf6f4f0b7eceb1ae0fa567cb621aade7f6a020786287245
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 [Get details on the **Magic Online Championship**  
  March 28 - 30, 2014, in San Francisco.](https://magic.wizards.com/en/articles/archive/making-magic/2013-magic-online-championship-2013-12-20)
@@ -272,7 +265,7 @@ Each Season Finals event features its own format and follows the schedule below.
 
 The winner of each Season Finals will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the 2014 **Magic Online** Championship and verify your personal information.
+If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the 2014 **Magic Online** Championship and verify your personal information.
 
 ## 2014 Magic Online Championship Series Player of the Year Championship
 

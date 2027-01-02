@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:01:29+00'
   template: contentful
   sha256: eca2adca991c39a378ee8fc0eca436341cbc2d9a902d8570835918847a2a5695
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Back in February, I wrote an article about something called the [Storm Scale](/en/articles/makingmagic/2016/12-20-storm-scale-khans-of-tarkir-block), a tool I use to explain how likely I think a mechanic is to return. In that article I examined the mechanics of *Khans of Tarkir* block. Today, I'm going to be looking at the two blocks that took place on the world of Ravnica.
 
@@ -759,7 +752,7 @@ Evolve was well-liked and easy to design and develop. The only thing holding it 
 
 # Finding a Good Mechanic
 
-That's all the time I have for today. I hope you enjoyed the look back at the guild mechanics through the lens of which ones I think you're most likely to see return. I'm interested in feedback on today's column, through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Also, let me know what other sets you'd like me to go back and apply the Storm Scale to.
+That's all the time I have for today. I hope you enjoyed the look back at the guild mechanics through the lens of which ones I think you're most likely to see return. I'm interested in feedback on today's column, through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Also, let me know what other sets you'd like me to go back and apply the Storm Scale to.
 
 Join me next week when I examine some of my biggest mistakes.
 

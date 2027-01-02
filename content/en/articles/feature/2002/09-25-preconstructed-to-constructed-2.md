@@ -531,13 +531,6 @@ render_recovery:
   labels:
   - Grizzly Fate
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpoulidor@wanadoo.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - poulidor@wanadoo.fr
-  occurrences: 1
 ---
 ### Part 2: A Wilder Way
 
@@ -727,4 +720,4 @@ Variants on green are infinite: blue-green decks featuring Wonder, Quiet Specula
 
 See you next week where I look at how to improve your Armada deck. In the meantime, be creative!
 
-(Comments welcome at poulidor@wanadoo.fr.)
+(Comments welcome at <a href="mailto:" data-archived-email="poulidor@wanadoo.fr">poulidor@wanadoo.fr</a>.)

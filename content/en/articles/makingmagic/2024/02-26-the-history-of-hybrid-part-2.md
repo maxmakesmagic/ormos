@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: f63efc25bbb1319a20fb790078cac4fcb0f319b9e702b2de636df110e89029eb
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -282,7 +275,7 @@ The last card was another flavorful use of hybrid. Trostani is three dryads inte
 
 ## In Hybrid Spirits
 
-That ends our tale of the history of hybrid mana. I hope you enjoyed seeing how the mechanic has grown and expanded over the years. It's interesting to note how it's become more and more used as a tool as time goes on. As always, I'm eager to hear your thoughts, either on this article or on hybrid mana. You can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That ends our tale of the history of hybrid mana. I hope you enjoyed seeing how the mechanic has grown and expanded over the years. It's interesting to note how it's become more and more used as a tool as time goes on. As always, I'm eager to hear your thoughts, either on this article or on hybrid mana. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for this year's "Nuts & Bolts" column where I take a look at Play Boosters.
 

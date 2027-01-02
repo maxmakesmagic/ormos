@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:32:44+00'
   template: contentful
   sha256: 59841a4df4ea18370e6894835befd91086c56630a654fb2a6fd650da7ed2487a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Many years ago on my blog (Blogatog on [Tumblr](http://markrosewater.tumblr.com/)), I created a scale which I used to judge how likely a certain mechanic or other feature was to return to a Standard-legal set. I called it the Storm Scale as the mechanic storm was so unlikely to return. I've since done a number of Storm Scale columns:
 
@@ -657,7 +650,7 @@ Eternalize was designed as a very narrow answer to a story need. Between its unp
 
 # The Calm After the Storm Scale
 
-That's a wrap for today. I hope you all enjoyed the Storm Scale coming back. As always, I'd love to hear any feedback on this column or any of my ratings through email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's a wrap for today. I hope you all enjoyed the Storm Scale coming back. As always, I'd love to hear any feedback on this column or any of my ratings through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when *War of the Sparks* previews begin.
 

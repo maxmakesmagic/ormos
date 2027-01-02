@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-07-11 20:52:03+00'
   template: drupal
   sha256: ba6f39f44177ecd1545d844277584c39abbbf884d0cc4ca5e1ebf84fd34a7ee5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 deck_sources:
 - capture_id: 269932
   url: http://magic.wizards.com/en/articles/archive/command-tower/tricky-online-deck-2015-11-12
@@ -451,7 +444,7 @@ You can follow along with [some of the adjustments online](http://bit.ly/1O0JzNA
 
 This week's question is specifically for those "*Magic Online* meets [Sidisi, Brood Tyrant](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant)" types out there: **What would you change in our *Magic Online* [Sidisi, Brood Tyrant](https://web.archive.org/web/20151112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) deck?** 
 
-*   Feedback via email in English.
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English.
 *   300-word limit to explain the card(s) and reasons.
 *   **Sample decklist** (does not count against word limit).
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type. Submissions that don't follow this rule will be ignored.

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 14
-- code: unsupported_link
-  element: a
-  target: mailto:ReConstructedDecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ReConstructedDecks@gmail.com
-  occurrences: 1
 ---
 Aggro. Control. Combo.
 
@@ -1052,7 +1045,7 @@ It's hard to believe, but there's only a few weeks left in the DailyMTG year! An
 
 Like what, for example? Well, coming up shortly is a mailbag column! I'll be putting out the call on social media, as well as through my ReConstructed email address, for you to send me your general deck-building questions! I'll answer many of them here on DailyMTG. So if you've ever had a question about deck-building you really wanted to have answered, send it my way!
 
-**Send all questions to** **ReConstructedDecks@gmail.com**
+**Send all questions to** **<a href="mailto:" data-archived-email="ReConstructedDecks@gmail.com">ReConstructedDecks@gmail.com</a>**
 
 I've actually never really done a mailbag answering of general deck-building questions and tips, so I'm excited to give this a try and see how it goes.
 

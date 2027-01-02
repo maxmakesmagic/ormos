@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:42:29+00'
   template: contentful
   sha256: e100dcad0f75c9e2f4964a74b7ba09ea0f07a917822c19d02704ea0859893f5f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to my first *Streets of New Capenna* preview article. Today, I'll start by telling you the story of the set's design and then show off two cool preview cards. Hope that sounds fun.
 
@@ -171,7 +164,7 @@ Our second preview card also has a flavorful name, but rather than being designe
 
 This card came about because we were trying to find cool ways at rare to execute on the Maestro's faction mechanic, casualty. (I'll be talking more about the creation of this mechanic next week.) One of the great things about the trope space of the crime genre is that it came with a host of great words and phrases.
 
-That's all the time I have for today. I hope you're enjoying getting to know *Streets of New Capenna*. As always, I'm eager to hear your thoughts on today's column, any of the stories I've told, or on the set itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you're enjoying getting to know *Streets of New Capenna*. As always, I'm eager to hear your thoughts on today's column, any of the stories I've told, or on the set itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about how we mechanically brought each family to life.
 

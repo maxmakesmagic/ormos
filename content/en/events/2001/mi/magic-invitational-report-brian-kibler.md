@@ -235,13 +235,6 @@ render_recovery:
   labels:
   - Viscerid Drone
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 ### 
 
@@ -289,4 +282,4 @@ The next day was the Auction of the People and the finals. I’d come to some co
 
 That victory put Dan in the finals, which made it less stinging for me. Sadly, Dan was unable to prevail over Kai, making it two years in a row that a talented Bay Area player has fallen to the unstoppable juggernaut of the time – Ben Rubin last year and Clegg this year. After the finals, I plead with Kai to make his card a creature of some sort, not only to follow in the Invitational tradition but also because it just seems so much cooler to me – I mean, how great is it that you can attack with Pikula, and how funny is it that people choose removal spells for their decks based on the fact that they kill Finkel? I mean, I’ve occasionally had the desire to kill Finkel, but when people expound upon the importance of being able to kill you in their internet strategy articles, you’ve got to start to get a little nervous. I know I would.
 
-So there you have it – my Invitational experience. It had its ups and its downs, but all in all, I was delighted to be a part of it. Lots of unforgettable memories, and even a few I wish I could forget. And hey, I got to eat KFC on a continent not even Pat Chapin has conquered in the name of the Colonel. Thanks to everyone who voted for me who let me be a part of this particular sliver of the **Magic** story – I owe you one. Thanks to everyone who helped me test and loaned me cards – from people I’ve never met online to Dave Jafari in Atlanta and Cutting Edge Collectables in England. And seeing as I’ve picked up Chris Pikula’s torch as finals color commentator at Pro Tours, perhaps that means I’ll continue his legacy as perennial Invitational competitor – or maybe it means that I’ll just get the “never do well on the Pro Tour again” part of the legacy. I, for one, hope for the former. Thanks again – hope you enjoyed reading this, and, as always, feel free to email me at majesk@aol.com.
+So there you have it – my Invitational experience. It had its ups and its downs, but all in all, I was delighted to be a part of it. Lots of unforgettable memories, and even a few I wish I could forget. And hey, I got to eat KFC on a continent not even Pat Chapin has conquered in the name of the Colonel. Thanks to everyone who voted for me who let me be a part of this particular sliver of the **Magic** story – I owe you one. Thanks to everyone who helped me test and loaned me cards – from people I’ve never met online to Dave Jafari in Atlanta and Cutting Edge Collectables in England. And seeing as I’ve picked up Chris Pikula’s torch as finals color commentator at Pro Tours, perhaps that means I’ll continue his legacy as perennial Invitational competitor – or maybe it means that I’ll just get the “never do well on the Pro Tour again” part of the legacy. I, for one, hope for the former. Thanks again – hope you enjoyed reading this, and, as always, feel free to email me at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>.

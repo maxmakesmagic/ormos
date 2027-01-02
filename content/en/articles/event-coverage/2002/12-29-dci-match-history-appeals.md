@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2009-06-04 02:49:54+00'
   template: aspx
   sha256: 32e22ca95f4bb365262d3f6ca42d5724b621a4c7fbabbeb783aeea2989f3e16c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCI@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCI@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ## Welcome to the DCI Tournament Appeals Page
 
@@ -96,7 +89,7 @@ If you have participated in a DCI sanctioned event, and it is listed as Delinque
 
 *   Once you find the event in question, click on the name of the event to check the status of the event. If the event is more than six weeks old and is listed as Delinquent, you can file a Missing Tournament Inquiry.
 
-Send an email with the following information to DCI@wizards.com with "Missing Tournament Inquiry" in the subject line of the email:
+Send an email with the following information to <a href="mailto:" data-archived-email="DCI@wizards.com">DCI@wizards.com</a> with "Missing Tournament Inquiry" in the subject line of the email:
 
 *   Player's complete name, address, and DCI number,
 *   The date of the event,

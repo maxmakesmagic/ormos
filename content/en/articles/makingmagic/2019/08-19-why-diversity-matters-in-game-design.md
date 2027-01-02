@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-07-14 14:40:55+00'
   template: contentful
   sha256: 758e5d308212881ed44826d78902a288e0c000412d449f2e3fba601f96af154f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 As my title hopefully gives away, today I'm going to be talking about diversity. The point of this article isn't about explaining why diversity is good in general (it is, that's just not my topic), but why having diversity in your game is good for game design. To do this, I'm going to be revisiting a bunch of lessons that I shared from my top-rated 2016 Game Developer Conference talk, "Twenty Years, Twenty Lessons" (available in numerous forms—[video](https://www.youtube.com/watch?v=QHHg99hwQGY), articles [part 1](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1), [part 2](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2), and [part 3](/en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3), and [podcasts](https://podcasts.apple.com/us/podcast/magic-the-gathering-drive-to-work-podcast/id580709168)).
 
@@ -155,7 +148,7 @@ Part of allowing your game to expand is a willingness to push boundaries and div
 
 As you can see, diversity is a powerful tool for a game designer. It can help players connect with your game and change how they interact with it. It can create growth as it brings new players to your game. It can help you push it in new directions and keep your game fresh. In short, adding diversity to your game will make it better.
 
-Today's column was a slightly different take on diversity, so I hope you all enjoyed it. As always, I'm eager to hear your feedback through email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+Today's column was a slightly different take on diversity, so I hope you all enjoyed it. As always, I'm eager to hear your feedback through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for my annual State of Design column.
 

@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2014-02-19 23:01:35+00'
   template: aspx
   sha256: 37c16c05c6a313d151d5d51491839ad72340044b9ae1b90d930ec73aad1d1e9e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:hotelservice@rai.nl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - hotelservice@rai.nl
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/65/38/65389231aaf2e39935ca38f386485c24d59de48c171d6b1365d4f424830e5032.jpg) 
 
@@ -97,7 +83,7 @@ Pro Tour–Amsterdam is an Extended / ***Magic** 2011* Booster Draft format even
 
 ### About Amsterdam
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Travel Information</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <a href="https://www.rai-hotelservice.com/compass/webdirect.cfm?code=PTG10">&#10;                    <div>&#10;                      <img src="https://i.ormos.uk/c4/07/c4072a4897d8e52c161860b04a47c3213314496614c30c207157b2a5051eac69.jpg">&#10;                    </div>&#10;                  </a>&#10;                  <p>When it comes to arranging accommodation and travel, the smart solution is to turn to the experts. Amsterdam RAI Hotel &amp; Travel Service has enormous experience and can offer you considerable savings in money, time and hassle.</p>&#10;                  <p>It couldn't be easier. Our <a href="https://www.rai-hotelservice.com/compass/webdirect.cfm?code=PTG10">online reservation system</a> allows you to search for hotels by star rating and area. Additionally you can view a map showing the location of the hotel in relation to Amsterdam Factory and find detailed information about each hotel. For group bookings and tailor-made advice contact us via email at <a>hotelservice@rai.nl</a>.</p>&#10;                  <p>Discounted room rates at the official hotels are limited so don't delay as the demand for rooms is high during Pro Tour–Amsterdam.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Travel Information</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <a href="https://www.rai-hotelservice.com/compass/webdirect.cfm?code=PTG10">&#10;                    <div>&#10;                      <img src="https://i.ormos.uk/c4/07/c4072a4897d8e52c161860b04a47c3213314496614c30c207157b2a5051eac69.jpg">&#10;                    </div>&#10;                  </a>&#10;                  <p>When it comes to arranging accommodation and travel, the smart solution is to turn to the experts. Amsterdam RAI Hotel &amp; Travel Service has enormous experience and can offer you considerable savings in money, time and hassle.</p>&#10;                  <p>It couldn't be easier. Our <a href="https://www.rai-hotelservice.com/compass/webdirect.cfm?code=PTG10">online reservation system</a> allows you to search for hotels by star rating and area. Additionally you can view a map showing the location of the hotel in relation to Amsterdam Factory and find detailed information about each hotel. For group bookings and tailor-made advice contact us via email at <a href="mailto:" data-archived-email="hotelservice@rai.nl">hotelservice@rai.nl</a>.</p>&#10;                  <p>Discounted room rates at the official hotels are limited so don't delay as the demand for rooms is high during Pro Tour–Amsterdam.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The capital and largest city in the Netherlands, Amsterdam began as a small fishing village but later grew into one of the most important ports in the world. The historic canals criss-cross the city in four concentric circles, combining to form more than 100 kilometers of waterways with 1,500 bridges. Amsterdam receives more than 3.5 million tourists annually.
 
@@ -135,7 +121,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a press credential for Pro Tour–Amsterdam. Wizards asks that all media requests be submitted by August 20 (two weeks prior to the event).
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a press credential for Pro Tour–Amsterdam. Wizards asks that all media requests be submitted by August 20 (two weeks prior to the event).
 
 ### Site Attractions
 

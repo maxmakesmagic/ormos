@@ -66,16 +66,9 @@ archive_source:
   captured_at: '2016-05-02 23:40:52+00'
   template: drupal
   sha256: 10d18e1e28ad6e28e9e24fdb90401e6fdcee37e185a4863bf2196a0c7e64f7ca
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards a monthly feature that gives you a chance to ask us questions and have them answered. If you'd like to submit a question, please email it to AskWizards@wizards.com. We aren't able to answer every question we receive, [but, if we can](/en/articles/uncategorised/2014/06-17-ask-wizards-tuesday-june-17), it might show up in the coming months!
+Ask Wizards a monthly feature that gives you a chance to ask us questions and have them answered. If you'd like to submit a question, please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive, [but, if we can](/en/articles/uncategorised/2014/06-17-ask-wizards-tuesday-june-17), it might show up in the coming months!
 
 This month, we compile some questions and answers from Mark Rosewater's Tumblr, Blogatog. We start with one of his most reblogged answers ever.
 

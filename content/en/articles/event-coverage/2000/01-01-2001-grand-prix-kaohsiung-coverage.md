@@ -41,21 +41,7 @@ archive_source:
   captured_at: '2022-06-25 18:04:35+00'
   template: drupal
   sha256: 4ad619c63a7d3a1ceaf4078489a64bb4556dbdbfaba9168d279724e894519a43
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magic@spp.com.tw
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magic@spp.com.tw
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:merfolk@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - merfolk@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 [![Grand Prix](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)](/en/articles/feature/2007/01-04-grand-prixamsterdam)
 
@@ -94,11 +80,11 @@ NT$1,000 (on site)
 Jacky Yang  
  Phone: 886-2-22181582, ext. 318  
  Fax: 886-2-22182046  
- Email: magic@spp.com.tw
+ Email: <a href="mailto:" data-archived-email="magic@spp.com.tw">magic@spp.com.tw</a>
 
 ### TRADING SPACE
 
-Limited space is available for professional traders. If you are interested in reserving space, please write to merfolk@wizards.com for details.
+Limited space is available for professional traders. If you are interested in reserving space, please write to <a href="mailto:" data-archived-email="merfolk@wizards.com">merfolk@wizards.com</a> for details.
 
 ## TOURNAMENT
 

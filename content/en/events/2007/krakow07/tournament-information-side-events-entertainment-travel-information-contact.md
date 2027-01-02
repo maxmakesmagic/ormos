@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-02 22:30:57+00'
   template: aspx
   sha256: c784119710b55832cda5e93aad6eb379b0c271aeb5926eee963d54fd12490ba1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 3 & 4 November 2007
 
@@ -257,4 +250,4 @@ The Targi W Krakovie is located about 20 minutes drive from downtown Krakow.
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

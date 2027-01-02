@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-03 11:57:25+00'
   template: drupal
   sha256: 14e44b9dba365ec05d799a8f9525ba7b1555727bb59786a6a317aac5fd85796d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Kendall@professor-oak.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Kendall@professor-oak.com
-  occurrences: 1
+render_recovery: []
 ---
 *Kendall Redburn*
 
@@ -98,4 +91,4 @@ Judges must have presence of authority. They must use that authority to keep the
 This understanding came to me in a dispute over trash. Several players came to me and told me the table they had been assigned to was full of trash, and they had seen the people leave it there. They pointed out the main offender. I went over to the young man and asked if he had left trash on the table. He looked straight at me and said an emphatic no! My first thought was "You didn't even look!" I asked again, and received a second no. I let the matter drop and helped the players clean up the mess. When I discussed the incident with another judge, I was told I should have stood my ground, and issued a penalty to the player who I felt had left the trash. I don't ever like making threats to players, and "Clean up the trash or you will get a game loss" is a threat. So I backed down. I was wrong to do so. I should have trusted my instincts, trusted my authority and understood that I would have been supported in my decision. Next time I will know better.
 
 Kendall Redburn  
-Kendall@professor-oak.com
+<a href="mailto:" data-archived-email="Kendall@professor-oak.com">Kendall@professor-oak.com</a>

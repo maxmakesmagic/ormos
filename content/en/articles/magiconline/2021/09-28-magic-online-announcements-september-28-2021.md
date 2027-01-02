@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-25 05:47:54+00'
   template: drupal
   sha256: a9f43e30fba2db586662c763c8ab1658542dfd6ec5aec632c290bbbe3bef2fea
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ***Magic Online*** **Announcements, September 28, 2021**
 
@@ -121,7 +114,7 @@ In 2018, we unveiled[Core Set CubeonMagic Online](/en/articles/magiconline/2018/
 
 Since Wednesday, September 22, we've been running a Constructed Commander League! It adheres to the official [Commander ban list](https://web.archive.org/web/20210928000000/https://magic.wizards.com/en/game-info/gameplay/rules-and-formats/banned-restricted) and runs for two weeks. Each League course allows you to play three four-player games of Commander. Much like how we ran *Commander Legends* draft, each player votes for a player at the culmination of the event, with the game winner automatically receiving "two" votes just for winning! So, if you win in a cool way that everybody likes, then the votes should come pouring in!
 
-We are always trying to find new ways for players to play Commander on *Magic Online*, so please let us know your thoughts by emailing MagicOnlineFeedback@wizards.com or tweeting [@MagicOnline](https://twitter.com/MagicOnline).
+We are always trying to find new ways for players to play Commander on *Magic Online*, so please let us know your thoughts by emailing <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a> or tweeting [@MagicOnline](https://twitter.com/MagicOnline).
 
 ### Full Details
 

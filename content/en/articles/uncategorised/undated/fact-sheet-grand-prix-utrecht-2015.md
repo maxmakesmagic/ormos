@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 6e05f38306bec01576e8e7b97149c947fa1980d69314b3b7338d5daa8d8dbcdd
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## GENERAL INFORMATION
@@ -238,5 +231,5 @@ A relatively new face to the *Magic* art world, Titus Lunter is a concept artist
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [TournamentCenter.EU](http://tournamentcenter.eu/news)  
-**Email:** info@tournamentcenter.eu  
+**Email:** <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>\
 **Phone:** +32 53 39 88 83

@@ -42,58 +42,9 @@ archive_source:
   captured_at: '2009-06-03 15:30:32+00'
   template: aspx
   sha256: 62d7aa65d2c081713346306993ea357854360677ec7c70a65d399d16808006b1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:glen@gravesendmagic.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:stephen.avann@ntlworld.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dave@fanboy3.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gary.campbell1@btconnect.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:cardsale@psi-soft.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:kbrophy@iol.ie
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:play@thegamesclub.org?subject=ptq%20kobe%20(magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Date</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Location</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Organiser</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Website</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Email</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Telephone</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>16-Jul</td>&#10;    <td>Bradford</td>&#10;    <td>Nick Sephton</td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;  </tr>&#10;  <tr>&#10;    <td>23-Jul</td>&#10;    <td>Gravesend</td>&#10;    <td>Glen White</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.gravesendmagic.co.uk">Website</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>07813 719154</td>&#10;  </tr>&#10;  <tr>&#10;    <td>12-Aug</td>&#10;    <td>Stafford</td>&#10;    <td>Stephen Avann</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>07989 201 808</td>&#10;  </tr>&#10;  <tr>&#10;    <td>13-Aug</td>&#10;    <td>High Wycombe</td>&#10;    <td>The Place for Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.theplaceforgames.com">Website</a>&#10;    </td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;  </tr>&#10;  <tr>&#10;    <td>20-Aug</td>&#10;    <td>Manchester</td>&#10;    <td>Fan Boy Three</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.fanboy3.co.uk">Website</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>0161 247 7735</td>&#10;  </tr>&#10;  <tr>&#10;    <td>20-Aug</td>&#10;    <td>Glasgow</td>&#10;    <td>Highlander Games</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>01382 666 315</td>&#10;  </tr>&#10;  <tr>&#10;    <td>26-Aug</td>&#10;    <td>Colchester</td>&#10;    <td>The Place for Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.theplaceforgames.com">Website</a>&#10;    </td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;  </tr>&#10;  <tr>&#10;    <td>26-Aug</td>&#10;    <td>Nailsworth</td>&#10;    <td>Psisoft Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.psi-soft.co.uk">Website</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>08702 427 428</td>&#10;  </tr>&#10;  <tr>&#10;    <td>03-Sep</td>&#10;    <td>Altrincham</td>&#10;    <td>Altrincham Gamers</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.altrinchamgamers.co.uk">Website</a>&#10;    </td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;  </tr>&#10;  <tr>&#10;    <td>03-Sep</td>&#10;    <td>Dublin</td>&#10;    <td>Jim Brophy</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>00 353 862 623 952</td>&#10;  </tr>&#10;  <tr>&#10;    <td>09-Sep</td>&#10;    <td>London</td>&#10;    <td>The Games Club</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.thegamesclub.org/mtg/tournaments/ptq/kobe_06.htm">Website</a>&#10;    </td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;    <td>07958 224 08</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Date</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Location</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Organiser</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Website</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Email</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers">Telephone</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>16-Jul</td>&#10;    <td>Bradford</td>&#10;    <td>Nick Sephton</td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;  </tr>&#10;  <tr>&#10;    <td>23-Jul</td>&#10;    <td>Gravesend</td>&#10;    <td>Glen White</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.gravesendmagic.co.uk">Website</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="glen@gravesendmagic.co.uk">Email</a>&#10;    </td>&#10;    <td>07813 719154</td>&#10;  </tr>&#10;  <tr>&#10;    <td>12-Aug</td>&#10;    <td>Stafford</td>&#10;    <td>Stephen Avann</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="stephen.avann@ntlworld.com">Email</a>&#10;    </td>&#10;    <td>07989 201 808</td>&#10;  </tr>&#10;  <tr>&#10;    <td>13-Aug</td>&#10;    <td>High Wycombe</td>&#10;    <td>The Place for Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.theplaceforgames.com">Website</a>&#10;    </td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;  </tr>&#10;  <tr>&#10;    <td>20-Aug</td>&#10;    <td>Manchester</td>&#10;    <td>Fan Boy Three</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.fanboy3.co.uk">Website</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="dave@fanboy3.co.uk">Email</a>&#10;    </td>&#10;    <td>0161 247 7735</td>&#10;  </tr>&#10;  <tr>&#10;    <td>20-Aug</td>&#10;    <td>Glasgow</td>&#10;    <td>Highlander Games</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="gary.campbell1@btconnect.com">Email</a>&#10;    </td>&#10;    <td>01382 666 315</td>&#10;  </tr>&#10;  <tr>&#10;    <td>26-Aug</td>&#10;    <td>Colchester</td>&#10;    <td>The Place for Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.theplaceforgames.com">Website</a>&#10;    </td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;  </tr>&#10;  <tr>&#10;    <td>26-Aug</td>&#10;    <td>Nailsworth</td>&#10;    <td>Psisoft Games</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.psi-soft.co.uk">Website</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="cardsale@psi-soft.co.uk">Email</a>&#10;    </td>&#10;    <td>08702 427 428</td>&#10;  </tr>&#10;  <tr>&#10;    <td>03-Sep</td>&#10;    <td>Altrincham</td>&#10;    <td>Altrincham Gamers</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.altrinchamgamers.co.uk">Website</a>&#10;    </td>&#10;    <td>--</td>&#10;    <td>--</td>&#10;  </tr>&#10;  <tr>&#10;    <td>03-Sep</td>&#10;    <td>Dublin</td>&#10;    <td>Jim Brophy</td>&#10;    <td>--</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="kbrophy@iol.ie">Email</a>&#10;    </td>&#10;    <td>00 353 862 623 952</td>&#10;  </tr>&#10;  <tr>&#10;    <td>09-Sep</td>&#10;    <td>London</td>&#10;    <td>The Games Club</td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090603153032/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.thegamesclub.org/mtg/tournaments/ptq/kobe_06.htm">Website</a>&#10;    </td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="play@thegamesclub.org?subject=ptq%20kobe%20(magicthegathering.com)">Email</a>&#10;    </td>&#10;    <td>07958 224 08</td>&#10;  </tr>&#10;</tbody></table>
 
   
  

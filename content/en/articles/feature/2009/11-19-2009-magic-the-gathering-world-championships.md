@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2017-06-23 21:23:02+00'
   template: drupal
   sha256: acd0d28d1a783359aa727cc6edff84b9dc123592761f702077e8c1403cb8df06
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:helene.bergeot@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - helene.bergeot@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/d4/88/d488bbeee0ff295c6433d569a1fa73a7b41ee72c8e453720665c969563be027a.jpg)
 
@@ -118,7 +111,7 @@ Wednesday, November 18: 2 p.m. - 10 p.m.
 
 We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can make it official! Catch the Pro Tour and Worlds on Facebook. Become a fan, find out about new updates, view exclusive photos, share your story with the community, and more!
 
-Please contact Hélène Bergeot at helene.bergeot@wizards.com if you wish to set up a press credential for the 2009 World Championships. Wizards asks that all media requests be submitted by November 12 (one week prior to the event).
+Please contact Hélène Bergeot at <a href="mailto:" data-archived-email="helene.bergeot@wizards.com">helene.bergeot@wizards.com</a> if you wish to set up a press credential for the 2009 World Championships. Wizards asks that all media requests be submitted by November 12 (one week prior to the event).
 
 ### Public Events
 

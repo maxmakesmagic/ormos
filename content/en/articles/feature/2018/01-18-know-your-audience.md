@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-12 15:31:52+00'
   template: drupal
   sha256: dd5f811710869af13557d3280ca0acfecd884e5ad5739101c0298ebfe3d4427e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 "Why do you think *Magic* is so successful?"
 
@@ -241,7 +234,7 @@ But that's a story for another day.
 
 Hopefully this helped give you a little more perspective on that process and how we choose to deploy certain pieces in certain places.
 
-Is there a product for which you'd love to know more about the audience and design? I'd love to hear from you! Perhaps it could even turn into a whole article. I'm always happy to field questions or suggestions on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or via e-mail at BeyondBasicsMagic@gmail.com.
+Is there a product for which you'd love to know more about the audience and design? I'd love to hear from you! Perhaps it could even turn into a whole article. I'm always happy to field questions or suggestions on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or via e-mail at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Speaking of finding a target audience, I'll be back next month to talk all about Challenger Decks. Now *those* are a product with a pretty specific audience! But you'll have to wait just a little bit longer to hear about them.
 

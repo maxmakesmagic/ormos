@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 0ce0f5b37f36cbe9545368472dc075d456d11fa86522fefaca502bd475c68ccd
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:taikai@bigmagic.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - taikai@bigmagic.net
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -199,5 +192,5 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Big Magic](http://bigmagic.net/)  
-**Email:** taikai@bigmagic.net  
+**Email:** <a href="mailto:" data-archived-email="taikai@bigmagic.net">taikai@bigmagic.net</a>\
 **Phone:** 06-6245-7767 (Mon-Fri 10:00-18:45)

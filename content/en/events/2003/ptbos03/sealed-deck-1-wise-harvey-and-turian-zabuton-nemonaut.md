@@ -202,13 +202,6 @@ render_recovery:
   - Voidmage Apprentice
   - Warped Researcher
   occurrences: 195
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:mturian@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mturian@yahoo.com
-  occurrences: 1
 ---
 Though the name "Zabuton Nemonaut" may not mean much to you, don't fret. That is by design. The name sounds more like an experimental submarine than a team of known Pro Tour commodities, but I have faith that the nonsensical moniker will eventually be explained. I also have faith that to understand everything about this grouping, you need only know the names of the individual members: Eugene Harvey, Gary Wise, and Mike Turian. In other words, a former U.S. National Champion, plus two of the three guys that won Pro Tour - New York 2000, another team event.
 
@@ -310,7 +303,7 @@ Mike smiled. "Hey, I like it!"
 
 With time winding down, they made a few quick changes to the sideboards. Mike took the Lightning Rift for his sideboard, as he might be boarding in a duo of Slipstream Eels against blue mages. Mike then leaned over to me and asked that I include in this piece of writing some birthday wishes to his sister, Amy. Happy birthday, Amy!
 
-Mike then went on to ask that I also let people know that it is his birthday on Sunday, and that if you want to send happy birthday wishes, you can mail him at mturian@yahoo.com
+Mike then went on to ask that I also let people know that it is his birthday on Sunday, and that if you want to send happy birthday wishes, you can mail him at <a href="mailto:" data-archived-email="mturian@yahoo.com">mturian@yahoo.com</a>
 
 Gary rolled his eyes and allowed himself a barely perceptible shaking of his head. I could tell from his body language that he is used to putting up with the antics of his friend Mike Turian. "Yeah," he muttered sarcastically, "and wish happy birthday to Nemo."
 

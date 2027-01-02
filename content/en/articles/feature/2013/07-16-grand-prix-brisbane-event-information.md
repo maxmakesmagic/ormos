@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-19 00:24:20+00'
   template: drupal
   sha256: 5153056539f1a67de5291c4e548704698eb780642c19f97c9264e0bc9a95b84a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:lindsay@topdeckevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lindsay@topdeckevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpbri13/gp_Brisbane_wide.jpg)**Information**
 
@@ -241,7 +234,7 @@ We are delighted to announce that Raymond Swanland will be attending Grand prix 
 ### Contact Information
 
 Tournament Organizer: [Top Deck Events](http://www.topdeckevents.com/)  
- Email: lindsay@topdeckevents.com  
+ Email: <a href="mailto:" data-archived-email="lindsay@topdeckevents.com">lindsay@topdeckevents.com</a>\
  Phone: +61 423 311 178 
 
 **Venue Address**

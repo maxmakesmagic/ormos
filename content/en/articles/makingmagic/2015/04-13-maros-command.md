@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:16:22+00'
   template: contentful
   sha256: c663f539f04b3a905fc10fce5c1d27fc7283b5ccc59426ac79617043e6bcba3d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Choose one option now, then select your second option after you have read that section.
 
@@ -294,7 +287,7 @@ When *New Phyrexia* design started, I showed Ken [Inquisitor Exarch](https://web
 
 # "You Have Chosen Wisely"
 
-I hope those two origin stories give a good sense of how we make modal spells. You can see how one affected the other. As always, I am eager to hear any feedback you have on today's column. You can email me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+I hope those two origin stories give a good sense of how we make modal spells. You can see how one affected the other. As always, I am eager to hear any feedback you have on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I teach you how to exploit friends and influence people.
 

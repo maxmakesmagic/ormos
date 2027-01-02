@@ -539,13 +539,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Black_Vise','/global/images/magic/general/Black_Vise.jpg')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -795,6 +788,6 @@ The power of Lin Sivvi lies in her ability to create something from nothing. Lik
 
 Please vote for which card you would like to be the next All-Time MVP. There are many cards that deserve to be included, but only three slots on the poll. Don't worry; we'll get to the rest of them soon! 
 
-The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at AllTimeMVPs@Hotmail.com and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column. 
+The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a> and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column.
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>Which card should be the next All-Time MVP?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Black Vise<br><figure class="card-frame"><a><img alt="Black Vise" src="https://i.ormos.uk/34/68/346850f8e29b114dab19b3f26a00adb75982d275baa8b44f6ec70075fee90da8.jpg"></a></figure><br>Winter Orb<br><figure class="card-frame"><a><img alt="Winter Orb" src="https://i.ormos.uk/7f/cb/7fcb0c40bd4b336282986707bccc1eef812925d0cee1e37797e4f13c37ca3dc5.jpg"></a></figure><br>Nevinyrral's Disk<br><figure class="card-frame"><a><img alt="Nevinyrral's Disk" src="https://i.ormos.uk/91/99/9199a1fb5658a27fb3dc8880d771cebe5ede3932a0573a576c6df42b6594acf7.jpg"></a></figure><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

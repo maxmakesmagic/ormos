@@ -106,14 +106,7 @@ archive_source:
   captured_at: '2024-05-18 01:52:53+00'
   template: contentful
   sha256: 64598763b947da3fa50307042d38ff800e02faf344b586ba183a6167fb1e16e7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 *(Editor's Note: This article originally ran November 29, 2021. With* Unfinity *previews beginning September 20, we wanted to refresh everyone with what's been shared about the set so far. Mark's introduction is just the breakdown you need to get ready for all the reveals to come!)*
 
@@ -296,7 +289,7 @@ Yes, Water Gun Balloon Game was the one carnival trope we couldn't do because we
 
 # *Un-* Believable
 
-That's all I'm allowed to tell you and show you from *Unfinity* for now. I hope this will whet your appetite for the full set, releasing on October 7, 2022. When we get to the official previews, I'll introduce all the mechanics, show off the galaxy foil, and tell you the full story of how the set was designed. It's a fun one. As always—and probably even more so than normal—I'm excited to hear what you have to say about today's article, any of the preview cards, and *Unfinity* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all I'm allowed to tell you and show you from *Unfinity* for now. I hope this will whet your appetite for the full set, releasing on October 7, 2022. When we get to the official previews, I'll introduce all the mechanics, show off the galaxy foil, and tell you the full story of how the set was designed. It's a fun one. As always—and probably even more so than normal—I'm excited to hear what you have to say about today's article, any of the preview cards, and *Unfinity* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I begin answering player questions about the design of *Innistrad: Crimson Vow*.
 

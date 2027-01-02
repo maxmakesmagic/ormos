@@ -126,13 +126,6 @@ render_recovery:
   labels:
   - Battle of Wits
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -235,4 +228,4 @@ That's right. A Battle of Wits deck won a Grudge Match. Navigated by Sideboard a
 
 You can check out Toby's deck list and read his excellent article at [neutralground.net](http://www.neutralground.net/Forums/ForumItem.asp?NewsID=1826&BackupLink=Main.asp).
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

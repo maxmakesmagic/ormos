@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 01:29:39+00'
   template: contentful
   sha256: c7b778e812942ba1809e6a34f97b0617897d491921be4d933b325b30968b8509
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to [*The Brothers' War*](https://web.archive.org/web/20221107000000/https://magic.wizards.com/en/products/the-brothers-war) Prerelease Primer!
 
@@ -201,7 +194,7 @@ I hope this helped you on your Prerelease journey! And as always, if you have an
 Enjoy this blast from the past, and have fun!
 
 Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

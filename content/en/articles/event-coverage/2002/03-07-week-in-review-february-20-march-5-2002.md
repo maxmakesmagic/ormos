@@ -162,13 +162,6 @@ render_recovery:
   labels:
   - Beast Attack
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### Grand Prix-Tampa
 
@@ -233,4 +226,4 @@ In the first game it was the end of my opponent's turn. I sacrificed an Abandone
 
 In the second game, things seemed to be going very well. I got Ambassaror Laquatus into play and tricked my opponent into blocking a Springing Tiger with three 1/1 Squirrel tokens. I then used the Ambassor to mill myself and make the Tiger 5/5 - so far, so good. On the next turn with the board cleared, I sent both my Tiger and my Ambassador Laquatus in! And then my opponent cast his Beast Attack. Out of the graveyard. I already dealt with the first Beast Attack token several turns earlier, and completely forgot about it sitting in the graveyard. Poor Ambassador Laquatus met an untimely demise, and I went on to lose the game I thought I had in the bag. I did win the match by taking game 3, but it hardly made up for the stories of my awful mistakes that already spread throughout the room. 
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

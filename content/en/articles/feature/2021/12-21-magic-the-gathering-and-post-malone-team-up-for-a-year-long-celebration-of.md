@@ -83,21 +83,7 @@ archive_source:
   captured_at: '2024-05-18 01:50:39+00'
   template: contentful
   sha256: ed024c52d9d5d6d3afc4c38e9140427a162bf0c6f32122e2b6db9c599ecd7304
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:James.Reilly@rogersandcowanpmk.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - James.Reilly@rogersandcowanpmk.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Beau.Benton@umusic.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Beau.Benton@umusic.com
-  occurrences: 1
+render_recovery: []
 ---
 **RENTON, Wash. – Dec 21, 2021** – Wizards of the Coast, a division of Hasbro, Inc. (NASDAQ: HAS), today announced a collaboration between Grammy-nominated recording artist Post Malone and their popular gaming brand *Magic: The Gathering*. The partnership will kickoff with the return of Friday Night Magic (FNM), a global play program celebrated by millions of players across more than 8,000 stores worldwide every week.
 
@@ -112,11 +98,11 @@ For the latest news on Magic: The Gathering and their upcoming collaborations wi
 **Wizards of the Coast PR Contact:**  
 Rogers & Cowan PMK on behalf of Wizards of the Coast  
 James Reilly  
-James.Reilly@rogersandcowanpmk.com
+<a href="mailto:" data-archived-email="James.Reilly@rogersandcowanpmk.com">James.Reilly@rogersandcowanpmk.com</a>
 
 **Post Malone PR Contact:**  
 Beau Benton on behalf of Post Malone  
-Beau.Benton@umusic.com
+<a href="mailto:" data-archived-email="Beau.Benton@umusic.com">Beau.Benton@umusic.com</a>
 
 * * *
 

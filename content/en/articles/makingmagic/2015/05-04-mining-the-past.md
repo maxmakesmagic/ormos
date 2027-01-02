@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:14:47+00'
   template: contentful
   sha256: 99497ac52d2a1bedb25d45e87fbbfe0769a3e2826f2381eda2b438c0ebeb4c78
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's Preview Week for *Modern Masters 2015 Edition*, so it's time to start talking about the follow-up to the very successful *Modern Masters*, which came out in 2013. I'm going to introduce you to the design team, walk you through its design, and then talk a little about some of the challenges of designing when you can only use pre-existing cards. Also, I have a cool preview card to show off along the way. Sound fun? Good, then let's get started.
 
@@ -221,7 +214,7 @@ Design is about iteration, and iteration is contingent upon you learning new thi
 
 # A House of Cards
 
-I hope you enjoyed the peek at *Modern Masters 2015 Edition* design as well as a few thoughts about the kinds of things to think about when building an environment out of only pre-existing cards. As always, I am interested in hearing your feedback be it through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+I hope you enjoyed the peek at *Modern Masters 2015 Edition* design as well as a few thoughts about the kinds of things to think about when building an environment out of only pre-existing cards. As always, I am interested in hearing your feedback be it through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I talk about a set you all will never get to play.
 

@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-08-07 22:00:53+00'
   template: drupal
   sha256: 7748291edebe25a70ad5e57a1ce1a46a26f21d180201d5682faaae844e23d968
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 We are making changes to the entry requirements for Draft and Sealed events as well as to the redemption timeline for sets *Kaladesh* and forward. If you haven't done so already, read [Worth Wollpert's article](/en/articles/magiconline/2016/09-29-magic-online-economy-changes) on these changes first. In this article, I'll discuss how these changes affect *Magic Online* events, starting with the *Magic Online* Prereleases.
 
@@ -242,7 +235,7 @@ Currently, *Magic Online* offers Draft support for all Standard-legal sets. Movi
 
 # Times Are Changing!
 
-We're excited for what these changes will mean for growing the *Magic Online* community and enabling many players to play more. If you have any feedback on these changes or other issues related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](http://www.twitter.com/MagicOnline) or [@mtg\_lee](http://www.twitter.com/mtg_lee) on Twitter, or email MagicOnlineFeedback@wizards.com. Thanks!
+We're excited for what these changes will mean for growing the *Magic Online* community and enabling many players to play more. If you have any feedback on these changes or other issues related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](http://www.twitter.com/MagicOnline) or [@mtg\_lee](http://www.twitter.com/mtg_lee) on Twitter, or email <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>. Thanks!
 
 —Lee Sharpe  
  Digital Product Manager, *Magic Online*

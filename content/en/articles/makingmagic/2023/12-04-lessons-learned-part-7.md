@@ -74,13 +74,6 @@ render_recovery:
   target: https://share.transistor.fm/e/a6fc6646?color=FFFFFF&background=30343C
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -205,6 +198,6 @@ The lesson here is that gameplay is important, but it doesn't live in a vacuum. 
 
 I started my "Lessons Learned" columns earlier this year and have caught up to where I am in my podcasts. (I have led or co-led three sets that I haven't talked about yet—*Phyrexia: All Will Be One*, *March of the Machine*, and *The Lost Caverns of Ixalan*, but I haven't recorded "Lessons Learned" podcasts for them yet.) I assume I'll do an eighth "Lessons Learned" column sometime next year and future ones when enough sets I've designed have come out.
 
-As always, if you have any feedback on today's column, any of my lessons, or on any of the sets I talked about, feel free to email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As always, if you have any feedback on today's column, any of my lessons, or on any of the sets I talked about, feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk all about the innovations of the original *Ravnica* block.

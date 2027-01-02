@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-03 04:49:00+00'
   template: drupal
   sha256: 4108eea1724973c6eef639950684dd7904ded704c1f1fe47b04fbe33e70b1e0f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 It's an exciting time to be a Commander player!
 
@@ -150,7 +143,7 @@ And if you're going to be at Gen Con or Magicfest Las Vegas, feel free to let me
 I'm looking forward to a great month of Commander!
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](http://www.twitter.com/GavinVerhey)

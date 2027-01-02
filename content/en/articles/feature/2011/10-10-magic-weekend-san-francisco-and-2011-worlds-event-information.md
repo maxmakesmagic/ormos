@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-05-03 08:37:38+00'
   template: drupal
   sha256: 6f6e287afb422d45e2cb01680d54c5a0ed1c91787d5ce96b59efe392837d76b0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/91/62/91628558006cea97646a0a3697aeafabb5607c8b52a7e24b6b2144fdf732fbb6.jpg)**INFORMATION**
 
@@ -127,7 +120,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a press credential for the 2011 World Championships. Wizards asks that all media requests be submitted by November 3 (two weeks prior to the event).
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a press credential for the 2011 World Championships. Wizards asks that all media requests be submitted by November 3 (two weeks prior to the event).
 
 ### 2011 Magic Online Championship
 

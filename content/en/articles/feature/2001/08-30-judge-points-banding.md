@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-11-30 01:10:59+00'
   template: drupal
   sha256: a69cc842a204d78afcf3fa18de79f0fdf45de34d9abccb17347e9bfc78cf972d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:juggernt@acsalaska.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - juggernt@acsalaska.net
-  occurrences: 1
+render_recovery: []
 ---
 *Sheldon Menery*
 
@@ -109,4 +102,4 @@ Bands with Other is special form of Banding, but otherwise basically follows all
 
 > Example: Jules has an Unholy Citadel in play. She attacks with her Crosis (6/6, Flying) and her Lord of Tresserhorn (10/4). She can form a band because they're both black (as well red and blue) and both Legends. Peter blocks the Crosis with his Yawgmoth Demon (6/6, Flying, First Strike). Normally, the Yawgmoth Demon would kill the Crosis, but Jules can use the damage sharing ability to assign 3 to the Lord of Tresshorn and 3 to the Crosis. Since both creatures live through the First Strike Combat Damage Step, they deal a total of 16 to the Yawgmoth Demon.
 
-Banding has historically been difficult for players and judges alike to grasp, but is relatively simple once it's broken down. Section 502.10 of the Comprehensive Rules covers the ability in its entirety. If you're still having trouble, email me at juggernt@acsalaska.net, and I'll be happy to lend you a hand figuring it out.
+Banding has historically been difficult for players and judges alike to grasp, but is relatively simple once it's broken down. Section 502.10 of the Comprehensive Rules covers the ability in its entirety. If you're still having trouble, email me at <a href="mailto:" data-archived-email="juggernt@acsalaska.net">juggernt@acsalaska.net</a>, and I'll be happy to lend you a hand figuring it out.

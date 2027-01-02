@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2006-03-10 21:49:42+00'
   template: classic_asp
   sha256: 0f8ddacb74461b37e9ab5db1ae16f370a75a16b93866a4231665401fa2fdc06d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjohnson3@andrew.cmu.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - johnson3@andrew.cmu.edu
-  occurrences: 1
+render_recovery: []
 ---
 For those readers who missed the first installment of this series, please read it [here](/en/articles/event-coverage/2002/07-02-concepts-of-magic-introduction). Before we move on to the meat of the article, I would like to respond to a couple of posts that I have seen on the Wizards [boards](https://web.archive.org/web/20020709000000/http://boards.wizards.com/tcg-bin/ultimatebb.cgi?ubb=get_topic;f=55;t=000148):
 
@@ -144,6 +137,6 @@ Here's a small example from our draw. Our opponent leads with an island, and we 
 
 Our next discussion will expand on the fundamentals of tempo in Magic. Tempo will help fully show how we can manipulate our safety and card advantage to better implement our plan for winning. Please post to the boards, and I will address well thought-out posts in my article.
 
-You can also email me any comments/criticism to johnson3@andrew.cmu.edu. 
+You can also email me any comments/criticism to <a href="mailto:" data-archived-email="johnson3@andrew.cmu.edu">johnson3@andrew.cmu.edu</a>.
 
 It is a further goal of mine to try and analyze specific drafts and games in my writings. If you have a well-annotated game or draft you want to send in for discussion, I may be able to discuss it in a future columns. All games and drafts should come with as much detail as possible, since the more detail, the easier it is for me to use and the more likely I am to use it.

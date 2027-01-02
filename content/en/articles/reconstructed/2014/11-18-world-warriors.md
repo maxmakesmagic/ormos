@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 13
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 Put on your Mardu hats ladies and gentlemen, because it's time to brawl!
 
@@ -933,7 +926,7 @@ So here's what I'm looking for
 **Format:** Competitive Standard  
 **Restrictions:** Your deck should be aimed at being competitive. Additionally, please send what you think two decks are that your deck would pair well with in a Standard team tournament.  
 **Deadline:** Monday, November 24, at 6 p.m. Pacific Time.  
- Submit all decklists by emailing me at reconstructeddecks@gmail.com.
+ Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 
@@ -944,7 +937,7 @@ Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath sh
 
 ...and so on. Please don't use anything but a space to separate the card numbers and names—don't write "4x Lightning Bolt," for example. Well-formatted decklists have a much better chance of being read and making it into the column. Poorly formatted decklists are more likely to be ignored. (If I can't read your decklist, I certainly can't talk about it!)
 
-Also, take note that, for this week, please send your decks to reconstructeddecks@gmail.com. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+Also, take note that, for this week, please send your decks to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 All right! Well, with all that said, start sending in decks—I'm excited to see how Unified Standard plays out this year.
 

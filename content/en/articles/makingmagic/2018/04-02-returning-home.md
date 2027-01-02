@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:44+00'
   template: contentful
   sha256: d43ed904f95c2b403ad8c3691d40f42902120d26f5b725ac526c23d5c03d8c48
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Mark kicks off *Dominaria* Preview Week with a look at how the vision design for the set came together.
 
@@ -227,7 +220,7 @@ I don't want to give away any of the story, but I can say some names you might k
 
 ![BOARD THE WEATHERLIGHT](https://media.wizards.com/2018/dom/en_u8lN3Jn8bL.png)![WEATHERLIGHT](https://media.wizards.com/2018/dom/en_pBCRiVF52x.png)
 
-That's all I've got for today. There are many more *Dominaria* stories to come, but I hope today gives you a sense of how the vision design for the set came together. As always, I'm eager for your feedback, even more so because we're finally talking about *Dominaria*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all I've got for today. There are many more *Dominaria* stories to come, but I hope today gives you a sense of how the vision design for the set came together. As always, I'm eager for your feedback, even more so because we're finally talking about *Dominaria*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for more *Dominaria* goodness.
 

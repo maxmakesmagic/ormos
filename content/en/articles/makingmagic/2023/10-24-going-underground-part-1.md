@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: d5b767697c1fc33cb688152b0c0855d10c2a0ffb788a335d0fbb34b6f12d0ddc
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -196,7 +189,7 @@ Creating the craft mechanic was just the first step in realizing what *The Lost 
 
 ## Underground Rules
 
-That's all the time I have for today. As always, I'm eager for any input, whether it's on today's column, the craft mechanic, or *The Lost Caverns of Ixalan* itself. You can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager for any input, whether it's on today's column, the craft mechanic, or *The Lost Caverns of Ixalan* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for "Going Underground, Part 2."
 

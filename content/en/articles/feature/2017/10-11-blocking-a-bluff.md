@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:03+00'
   template: contentful
   sha256: fe21aa3ea4f440f682547f4859ade6d10beaeca1a241d98957d5074a5d28289b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You're in the middle of a game of *Ixalan* Limited against Merida. Some creatures have traded, things have gone back and forth, and you find yourself here. You're each at 10 life.
 
@@ -222,7 +215,7 @@ The process discussed here can be applied for any kind of similar situation, for
 
 So much for a "simple" question!
 
-What do you think? There are fine arguments on either side for blocking or not blocking. Agree? Disagree? Let me know! You can always reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me (in English, please) at BeyondBasicsMagic@Gmail.com.
+What do you think? There are fine arguments on either side for blocking or not blocking. Agree? Disagree? Let me know! You can always reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 I'll be back next week with more Beyond the Basics. Keep having fun with *Ixalan*, and I'll talk with you again then!
 

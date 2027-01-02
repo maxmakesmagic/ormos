@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-20 05:03:36+00'
   template: contentful
   sha256: da08720f0fc1df026c48fd45c8aa1a562481a012f0c5e9dc71ffcddd27dd727f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Dominaria is a world of stories. *Dominaria*, interestingly, is also a world of stories, some of which I'm going to get to tell over the next three weeks. So sit back as I begin telling the many card-by-card design stories of *Dominaria*.
 
@@ -225,7 +218,7 @@ The design started with the third chapter. It put a planeswalker from a graveyar
 
 # One Down, Two to Go
 
-That's all the time I have for today. As always, I'm eager to hear your feedback on today's article as well as the set of *Dominaria* as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. As always, I'm eager to hear your feedback on today's article as well as the set of *Dominaria* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two.
 

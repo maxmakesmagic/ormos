@@ -591,13 +591,6 @@ render_recovery:
   labels:
   - Pyroclasm
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 ### Two fantastic answers to creature sweepers
 
@@ -675,4 +668,4 @@ Finally, don't be afraid to stay the course. Recurrable removal like Reckless As
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:26:26+00'
   template: contentful
   sha256: 0f2184b13e097b5ed61503531607534920a965bf4e840c0a4eebdde6f9d59af5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Every set, I like to do a mailbag column or two where I answer all your questions about the set. Today, I'll be talking about *Theros Beyond Death*.
 
@@ -164,7 +157,7 @@ You have to remember we work far ahead. We committed to what was in *Theros Beyo
 
 # Time's Up
 
-That's all the time I have today to answer questions, but I'll be back next week to answer more. As always, I'm eager to hear your feedback on any of my answers or about *Theros Beyond Death*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have today to answer questions, but I'll be back next week to answer more. As always, I'm eager to hear your feedback on any of my answers or about *Theros Beyond Death*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I answer more of your questions.
 

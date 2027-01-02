@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: eccf6a146f22f8f63fecee35cc592e1efec5bb2921e0c9dcf16d231237be1d61
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/6b1704a1
@@ -257,7 +250,7 @@ The next version tweaked the card to make it closer to Liesa's last version. The
 
 # Done for the *Midnight*
 
-That's all the time I have for stories today. I hoped you enjoyed them. As always, I'm eager to hear your feedback on this column, any of the stories I shared, or on *Innistrad: Midnight Hunt* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for stories today. I hoped you enjoyed them. As always, I'm eager to hear your feedback on this column, any of the stories I shared, or on *Innistrad: Midnight Hunt* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I continue sharing *Innistrad: Midnight Hunt* card-by-card design stories.
 

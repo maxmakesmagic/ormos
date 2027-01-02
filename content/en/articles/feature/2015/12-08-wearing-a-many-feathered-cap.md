@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-26 10:48:41+00'
   template: drupal
   sha256: 71062158121c30258fc23d36134ea098e5b2f8a147462aaebaed5bb137a5a3c5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judge@gamesnet.org
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@gamesnet.org
-  occurrences: 1
+render_recovery: []
 ---
 *George Macoukji*
 
@@ -163,6 +156,6 @@ Alternately, lock up your product during rounds. When you finish each round, you
 
 Events run under the Three-Judge System can be a great way to allow judges to get in the hot-seat and have fun playing the odd game. However, you should be aware of the multiple roles involved and what you plan to do to handle them. As with all things, a plan can be a great way to start. I hope this article helps you get started with your plan.
 
-If you have any questions or comments, I can always be reached at judge@gamesnet.org.
+If you have any questions or comments, I can always be reached at <a href="mailto:" data-archived-email="judge@gamesnet.org">judge@gamesnet.org</a>.
 
    

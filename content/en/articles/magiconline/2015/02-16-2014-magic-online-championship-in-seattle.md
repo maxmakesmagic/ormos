@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-10 15:53:11+00'
   template: drupal
   sha256: b1a17da9b7721c8c3b0274cde21588fd13ef23ab6d112d48514568a3cf1f5cba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Seattle  
  May 15–17, 2015**
@@ -93,7 +86,7 @@ Here is the full list of competitors for the 2014 *Magic Online* Championship:
 
 **Media Requests**
 
-Please send an email to press@wizards.com if you wish to set up a media credential for the *Magic Online* Championship. Wizards of the Coast asks that all media requests be submitted by Thursday, April 30 (two weeks prior to the event). Requests made after that date, including requests made on site, may be denied.
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for the *Magic Online* Championship. Wizards of the Coast asks that all media requests be submitted by Thursday, April 30 (two weeks prior to the event). Requests made after that date, including requests made on site, may be denied.
 
 The *Magic Online* Championship is not open to the public.
 

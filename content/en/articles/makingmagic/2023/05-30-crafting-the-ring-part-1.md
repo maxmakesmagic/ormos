@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 82b9a43a100107cfb25698ddbbcffadfc212778330e4d0b279325b3afc7f6269
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -207,7 +200,7 @@ Before vision design was done, we had one last problem to solve. There were lots
 
 In the end, the solution we liked was putting the Elves in both green and blue. While blue is not traditionally an Elf color, we felt philosophically they made sense being partially blue on Middle-earth. One of the things we like to do in planes is find places where we can shift creature types outside of their normal colors when it flavorfully makes sense, and Elves fit in blue for *The Lord of the Rings: Tales of Middle-earth*.
 
-As vision design wrapped up, we handed over a Ring mechanic, amass Orcs, and green-blue Elves, but there was a lot of work left be done, which I'll talk about next week in part two. As always, I'm eager to hear any thoughts on today's column, *The Lord of the Rings: Tales of Middle-earth*, or any of the mechanics I talked about today. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As vision design wrapped up, we handed over a Ring mechanic, amass Orcs, and green-blue Elves, but there was a lot of work left be done, which I'll talk about next week in part two. As always, I'm eager to hear any thoughts on today's column, *The Lord of the Rings: Tales of Middle-earth*, or any of the mechanics I talked about today. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about *The Lord of the Rings: Tales of Middle-earth* set design.
 

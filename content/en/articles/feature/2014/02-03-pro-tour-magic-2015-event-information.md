@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2022-06-25 04:16:52+00'
   template: drupal
   sha256: 7d1678b8a9a39f88479dea8f2db23784da8bb7c3aa65c395b88b325e789d3708
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://wizards.com//mtg/images/daily/events/ptm15/M15_PTHeader.jpg)
 
@@ -107,7 +100,7 @@ amp;D Session: Aaron Forsythe and Tom LaPille answer your questions and talk abo
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](http://www.facebook.com/MagicTheGathering): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour ***Magic**2015*. Wizards of the Coast asks that all media requests be submitted according to this schedule: 
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour ***Magic**2015*. Wizards of the Coast asks that all media requests be submitted according to this schedule:
 
 *   Video coverage: By July 4 (4 weeks prior to the event)
 *   Non-video coverage: By July 18 (two weeks prior to the event)

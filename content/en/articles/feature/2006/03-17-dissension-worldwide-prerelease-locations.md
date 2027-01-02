@@ -50,79 +50,9 @@ archive_source:
   captured_at: '2021-05-02 11:16:05+00'
   template: drupal
   sha256: 7d42b0a7bbc5998cc6b0f9769299c7897f16a44f392a313e9c3099774a6416e1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ralphey@mtgmelb.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:infinity@chariot.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:foggin@idx.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:glenn@logicalchoice.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:scott@perthdci.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:dubbo_mtg@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:stan@trump.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:genis@gameon.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:dragonlord147@paradise.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:williamd@anz.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
+render_recovery: []
 ---
-<table><tbody><tr><td><b>TO</b></td>&#10;			<td><b>Date</b></td>&#10;			<td><b>Venue</b></td>&#10;			<td><b>Address</b></td>&#10;			<td><b>Phone </b></td>&#10;			<td><b>Email</b></td>&#10;		</tr><tr><td>Russell Alphey</td>&#10;			<td>4/22/2006</td>&#10;			<td>RMIT Student Cafeteria</td>&#10;			<td>Melbourne</td>&#10;			<td>0401 994 352</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Russell Alphey</td>&#10;			<td>4/23/2006</td>&#10;			<td>RMIT Student Cafeteria</td>&#10;			<td>Melbourne</td>&#10;			<td>0401 994 352</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Lee Copus</td>&#10;			<td>4/22/2006</td>&#10;			<td>The Irish Club</td>&#10;			<td>11 Carrington Street, Adelaide</td>&#10;			<td>0412 909 582</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Lee Copus</td>&#10;			<td>4/23/2006</td>&#10;			<td>The Irish Club</td>&#10;			<td>11 Carrington Street, Adelaide</td>&#10;			<td>0412 909 582</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Chris Foggin</td>&#10;			<td>4/22/2006</td>&#10;			<td>Bowlers Club of NSW</td>&#10;			<td>95 York Street, Sydney</td>&#10;			<td>0402 231 366</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Chris Foggin</td>&#10;			<td>4/23/2006</td>&#10;			<td>Dooleys Lidcombe Catholic and Community Club</td>&#10;			<td>24 John St, Lidcombe</td>&#10;			<td>0402 231 366</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Chris Foggin</td>&#10;			<td>4/23/2006</td>&#10;			<td>Imperial Center</td>&#10;			<td>Mann Street, Gosford</td>&#10;			<td>0402 231 366</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Glenn Doyle</td>&#10;			<td>4/22/2006</td>&#10;			<td>ANU Rooms G030 and G031 Copeland Building</td>&#10;			<td>Kingsley Street, Acton</td>&#10;			<td>02 6248 7722</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Glenn Doyle</td>&#10;			<td>4/23/2006</td>&#10;			<td>ANU Rooms G030 and G031 Copeland Building</td>&#10;			<td>Kingsley Street, Acton</td>&#10;			<td>02 6248 7722</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Scott Paisley</td>&#10;			<td>4/22/2006</td>&#10;			<td>Stadium Sports Bar Function Room</td>&#10;			<td>1120 Albany Highway, Bentley</td>&#10;			<td>0431 895 475</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Scott Paisley</td>&#10;			<td>4/23/2006</td>&#10;			<td>Stadium Sports Bar Function Room</td>&#10;			<td>1120 Albany Highway, Bentley</td>&#10;			<td>0431 895 475</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Mel Parry</td>&#10;			<td>22-23/04/2006</td>&#10;			<td>Townsville Plaza Hotel</td>&#10;			<td>James Cook Room, level 1</td>&#10;			<td>07 3366 9166</td>&#10;			<td><a href="http://www.onlinegamecentre.com.au/">Website</a></td>&#10;		</tr><tr><td>Mel Parry</td>&#10;			<td>4/22/2006</td>&#10;			<td>Italo Australian Club</td>&#10;			<td>23 Foster Street, Newmarket</td>&#10;			<td>07 3366 9166</td>&#10;			<td><a href="http://www.onlinegamecentre.com.au/">Website</a></td>&#10;		</tr><tr><td>Mel Parry</td>&#10;			<td>4/23/2006</td>&#10;			<td>Italo Australian Club</td>&#10;			<td>23 Foster Street, Newmarket</td>&#10;			<td>07 3366 9166</td>&#10;			<td><a href="http://www.onlinegamecentre.com.au/">Website</a></td>&#10;		</tr><tr><td>Angus Foster</td>&#10;			<td>4/22/2006</td>&#10;			<td>UNE Bistro</td>&#10;			<td>Northern Road, Armidale</td>&#10;			<td>0439 847 611</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Angus Foster</td>&#10;			<td>4/23/2006</td>&#10;			<td>Dubbo RSL</td>&#10;			<td>cnr Brisbane &amp; Wingewarra Street Dubbo</td>&#10;			<td>0439 847 611</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Stan Hutchinson</td>&#10;			<td>4/22/2006</td>&#10;			<td>Rosetta Yatch Club</td>&#10;			<td>Main Rd Rosetta</td>&#10;			<td>0417 447 826</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Gene Brumby</td>&#10;			<td>4/22/2006</td>&#10;			<td>Wellington Bridge Club</td>&#10;			<td>Tinakori Road, Wellington</td>&#10;			<td>64 21 259 4849</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Gene Brumby</td>&#10;			<td>4/23/2006</td>&#10;			<td>Wellington Bridge Club</td>&#10;			<td>Tinakori Road, Wellington</td>&#10;			<td>64 21 259 4849</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>James White</td>&#10;			<td>4/22/2006</td>&#10;			<td>Parnell Conference Centre</td>&#10;			<td>545 Parnell Rd, Parnell</td>&#10;			<td>64 2 142 6366</td>&#10;			<td><a href="http://www.gameplayer.co.nz/">Website</a></td>&#10;		</tr><tr><td>James White</td>&#10;			<td>4/23/2006</td>&#10;			<td>Parnell Conference Centre</td>&#10;			<td>545 Parnell Rd, Parnell</td>&#10;			<td>64 2 142 6366</td>&#10;			<td><a href="http://www.gameplayer.co.nz/">Website</a></td>&#10;		</tr><tr><td>Chris Williams</td>&#10;			<td>4/22/2006</td>&#10;			<td>Christchurch Bridge Club</td>&#10;			<td>Nova Place, Christchurch</td>&#10;			<td>64 21 164 4561</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>Chris Williams</td>&#10;			<td>4/23/2006</td>&#10;			<td>Christchurch Bridge Club</td>&#10;			<td>Nova Place, Christchurch</td>&#10;			<td>64 21 164 4561</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>David Williams</td>&#10;			<td>4/22/2006</td>&#10;			<td>Hamilton Bridge Club</td>&#10;			<td>Richmond Street, Hamilton</td>&#10;			<td>64 7 850 8285</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>David Williams</td>&#10;			<td>4/23/2006</td>&#10;			<td>Hamilton Bridge Club</td>&#10;			<td>Richmond Street, Hamilton</td>&#10;			<td>64 7 850 8285</td>&#10;			<td><a>Email</a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><b>TO</b></td>&#10;			<td><b>Date</b></td>&#10;			<td><b>Venue</b></td>&#10;			<td><b>Address</b></td>&#10;			<td><b>Phone </b></td>&#10;			<td><b>Email</b></td>&#10;		</tr><tr><td>Russell Alphey</td>&#10;			<td>4/22/2006</td>&#10;			<td>RMIT Student Cafeteria</td>&#10;			<td>Melbourne</td>&#10;			<td>0401 994 352</td>&#10;			<td><a href="mailto:" data-archived-email="ralphey@mtgmelb.com">Email</a></td>&#10;		</tr><tr><td>Russell Alphey</td>&#10;			<td>4/23/2006</td>&#10;			<td>RMIT Student Cafeteria</td>&#10;			<td>Melbourne</td>&#10;			<td>0401 994 352</td>&#10;			<td><a href="mailto:" data-archived-email="ralphey@mtgmelb.com">Email</a></td>&#10;		</tr><tr><td>Lee Copus</td>&#10;			<td>4/22/2006</td>&#10;			<td>The Irish Club</td>&#10;			<td>11 Carrington Street, Adelaide</td>&#10;			<td>0412 909 582</td>&#10;			<td><a href="mailto:" data-archived-email="infinity@chariot.net.au">Email</a></td>&#10;		</tr><tr><td>Lee Copus</td>&#10;			<td>4/23/2006</td>&#10;			<td>The Irish Club</td>&#10;			<td>11 Carrington Street, Adelaide</td>&#10;			<td>0412 909 582</td>&#10;			<td><a href="mailto:" data-archived-email="infinity@chariot.net.au">Email</a></td>&#10;		</tr><tr><td>Chris Foggin</td>&#10;			<td>4/22/2006</td>&#10;			<td>Bowlers Club of NSW</td>&#10;			<td>95 York Street, Sydney</td>&#10;			<td>0402 231 366</td>&#10;			<td><a href="mailto:" data-archived-email="foggin@idx.com.au">Email</a></td>&#10;		</tr><tr><td>Chris Foggin</td>&#10;			<td>4/23/2006</td>&#10;			<td>Dooleys Lidcombe Catholic and Community Club</td>&#10;			<td>24 John St, Lidcombe</td>&#10;			<td>0402 231 366</td>&#10;			<td><a href="mailto:" data-archived-email="foggin@idx.com.au">Email</a></td>&#10;		</tr><tr><td>Chris Foggin</td>&#10;			<td>4/23/2006</td>&#10;			<td>Imperial Center</td>&#10;			<td>Mann Street, Gosford</td>&#10;			<td>0402 231 366</td>&#10;			<td><a href="mailto:" data-archived-email="foggin@idx.com.au">Email</a></td>&#10;		</tr><tr><td>Glenn Doyle</td>&#10;			<td>4/22/2006</td>&#10;			<td>ANU Rooms G030 and G031 Copeland Building</td>&#10;			<td>Kingsley Street, Acton</td>&#10;			<td>02 6248 7722</td>&#10;			<td><a href="mailto:" data-archived-email="glenn@logicalchoice.com.au">Email</a></td>&#10;		</tr><tr><td>Glenn Doyle</td>&#10;			<td>4/23/2006</td>&#10;			<td>ANU Rooms G030 and G031 Copeland Building</td>&#10;			<td>Kingsley Street, Acton</td>&#10;			<td>02 6248 7722</td>&#10;			<td><a href="mailto:" data-archived-email="glenn@logicalchoice.com.au">Email</a></td>&#10;		</tr><tr><td>Scott Paisley</td>&#10;			<td>4/22/2006</td>&#10;			<td>Stadium Sports Bar Function Room</td>&#10;			<td>1120 Albany Highway, Bentley</td>&#10;			<td>0431 895 475</td>&#10;			<td><a href="mailto:" data-archived-email="scott@perthdci.com">Email</a></td>&#10;		</tr><tr><td>Scott Paisley</td>&#10;			<td>4/23/2006</td>&#10;			<td>Stadium Sports Bar Function Room</td>&#10;			<td>1120 Albany Highway, Bentley</td>&#10;			<td>0431 895 475</td>&#10;			<td><a href="mailto:" data-archived-email="scott@perthdci.com">Email</a></td>&#10;		</tr><tr><td>Mel Parry</td>&#10;			<td>22-23/04/2006</td>&#10;			<td>Townsville Plaza Hotel</td>&#10;			<td>James Cook Room, level 1</td>&#10;			<td>07 3366 9166</td>&#10;			<td><a href="http://www.onlinegamecentre.com.au/">Website</a></td>&#10;		</tr><tr><td>Mel Parry</td>&#10;			<td>4/22/2006</td>&#10;			<td>Italo Australian Club</td>&#10;			<td>23 Foster Street, Newmarket</td>&#10;			<td>07 3366 9166</td>&#10;			<td><a href="http://www.onlinegamecentre.com.au/">Website</a></td>&#10;		</tr><tr><td>Mel Parry</td>&#10;			<td>4/23/2006</td>&#10;			<td>Italo Australian Club</td>&#10;			<td>23 Foster Street, Newmarket</td>&#10;			<td>07 3366 9166</td>&#10;			<td><a href="http://www.onlinegamecentre.com.au/">Website</a></td>&#10;		</tr><tr><td>Angus Foster</td>&#10;			<td>4/22/2006</td>&#10;			<td>UNE Bistro</td>&#10;			<td>Northern Road, Armidale</td>&#10;			<td>0439 847 611</td>&#10;			<td><a href="mailto:" data-archived-email="dubbo_mtg@hotmail.com">Email</a></td>&#10;		</tr><tr><td>Angus Foster</td>&#10;			<td>4/23/2006</td>&#10;			<td>Dubbo RSL</td>&#10;			<td>cnr Brisbane &amp; Wingewarra Street Dubbo</td>&#10;			<td>0439 847 611</td>&#10;			<td><a href="mailto:" data-archived-email="dubbo_mtg@hotmail.com">Email</a></td>&#10;		</tr><tr><td>Stan Hutchinson</td>&#10;			<td>4/22/2006</td>&#10;			<td>Rosetta Yatch Club</td>&#10;			<td>Main Rd Rosetta</td>&#10;			<td>0417 447 826</td>&#10;			<td><a href="mailto:" data-archived-email="stan@trump.net.au">Email</a></td>&#10;		</tr><tr><td>Gene Brumby</td>&#10;			<td>4/22/2006</td>&#10;			<td>Wellington Bridge Club</td>&#10;			<td>Tinakori Road, Wellington</td>&#10;			<td>64 21 259 4849</td>&#10;			<td><a href="mailto:" data-archived-email="genis@gameon.net.nz">Email</a></td>&#10;		</tr><tr><td>Gene Brumby</td>&#10;			<td>4/23/2006</td>&#10;			<td>Wellington Bridge Club</td>&#10;			<td>Tinakori Road, Wellington</td>&#10;			<td>64 21 259 4849</td>&#10;			<td><a href="mailto:" data-archived-email="genis@gameon.net.nz">Email</a></td>&#10;		</tr><tr><td>James White</td>&#10;			<td>4/22/2006</td>&#10;			<td>Parnell Conference Centre</td>&#10;			<td>545 Parnell Rd, Parnell</td>&#10;			<td>64 2 142 6366</td>&#10;			<td><a href="http://www.gameplayer.co.nz/">Website</a></td>&#10;		</tr><tr><td>James White</td>&#10;			<td>4/23/2006</td>&#10;			<td>Parnell Conference Centre</td>&#10;			<td>545 Parnell Rd, Parnell</td>&#10;			<td>64 2 142 6366</td>&#10;			<td><a href="http://www.gameplayer.co.nz/">Website</a></td>&#10;		</tr><tr><td>Chris Williams</td>&#10;			<td>4/22/2006</td>&#10;			<td>Christchurch Bridge Club</td>&#10;			<td>Nova Place, Christchurch</td>&#10;			<td>64 21 164 4561</td>&#10;			<td><a href="mailto:" data-archived-email="dragonlord147@paradise.net.nz">Email</a></td>&#10;		</tr><tr><td>Chris Williams</td>&#10;			<td>4/23/2006</td>&#10;			<td>Christchurch Bridge Club</td>&#10;			<td>Nova Place, Christchurch</td>&#10;			<td>64 21 164 4561</td>&#10;			<td><a href="mailto:" data-archived-email="dragonlord147@paradise.net.nz">Email</a></td>&#10;		</tr><tr><td>David Williams</td>&#10;			<td>4/22/2006</td>&#10;			<td>Hamilton Bridge Club</td>&#10;			<td>Richmond Street, Hamilton</td>&#10;			<td>64 7 850 8285</td>&#10;			<td><a href="mailto:" data-archived-email="williamd@anz.com">Email</a></td>&#10;		</tr><tr><td>David Williams</td>&#10;			<td>4/23/2006</td>&#10;			<td>Hamilton Bridge Club</td>&#10;			<td>Richmond Street, Hamilton</td>&#10;			<td>64 7 850 8285</td>&#10;			<td><a href="mailto:" data-archived-email="williamd@anz.com">Email</a></td>&#10;		</tr></tbody></table>
 
 ### Sneak Peak Australia
 

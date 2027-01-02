@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-20 00:20:10+00'
   template: drupal
   sha256: 7466ce70531dce94da9d74b44572be3325b85efb38ba39f625c48cdb10c03707
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:david.ong@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - David Ong
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Sinclair.yuen@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Sinclair Yuen
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/98/75/98752d7435270ae4fcbd55376171581de295ff8e54e4929367688ee527264c13.jpg)**Information**
 
@@ -229,7 +215,7 @@ There are two airports close to Taipei. Taipei's international airport is offici
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: David Ong | Sinclair Yuen  
+ Email: <a href="mailto:" data-archived-email="david.ong@wizards.com">David Ong</a> | <a href="mailto:" data-archived-email="Sinclair.yuen@wizards.com">Sinclair Yuen</a>\
  Phone:+65-63095279 / +65-8125-5817
 
 **Venue Address**

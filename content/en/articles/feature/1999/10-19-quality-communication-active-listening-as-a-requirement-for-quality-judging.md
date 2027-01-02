@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-01 05:25:44+00'
   template: drupal
   sha256: b0b1890fa82cae10b7772b1974d819ab25f82ee3611e8b915c842c0f1cd09e5e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:tweissm@pdq.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tweissm@pdq.net
-  occurrences: 1
+render_recovery: []
 ---
 *Tim Weissman*
 
@@ -83,6 +76,6 @@ Once you get explanations from both players, engaging in active listening with b
 
 Another strategy is to work in a team approach. I do this at all my events, especially when a serious ruling needs to be made. Players trust a team of judges much more than they trust a single one. The reason I bring these strategies up is because the building of trust is crucial in quality communication. If the receiver does not trust what the sender is sending, an open exchange of information is impossible. Thus, building trust is of utmost importance. This can be accomplished with these types of strategies, as well as with active listening. When the player feels heard, and they trust that the judge is being impartial, the actual ruling feels much more acceptable, and the player is much more likely to believe the judge, as well as the event, is professional.
 
-In conclusion, let's recap what active listening is and how it influences communication and judging. Active listening is a style of listening in which the receiver of the message participates fully in the transfer. They ask clarification questions, nod their head in affirmation, look the speaker in the eye and pay attention to the message until such time as the message is finished. When a judge uses this technique of listening, it helps engender trust in the player and facilitates a smooth rule-making process. It also helps moderate emotionality in players, as well as build up confidence in the judge as a competent professional. So, engage in active listening and remember that communication is more effective when trust and rapport are established. Next time you here "JUDGE!" called out, use it as an opportunity to practice quality communication and witness the results first-hand. I'm sure you will be pleased with the response from players, as well as with how smooth rulings can go. Also, feel free to email me with any questions or ideas of your own - tweissm@pdq.net
+In conclusion, let's recap what active listening is and how it influences communication and judging. Active listening is a style of listening in which the receiver of the message participates fully in the transfer. They ask clarification questions, nod their head in affirmation, look the speaker in the eye and pay attention to the message until such time as the message is finished. When a judge uses this technique of listening, it helps engender trust in the player and facilitates a smooth rule-making process. It also helps moderate emotionality in players, as well as build up confidence in the judge as a competent professional. So, engage in active listening and remember that communication is more effective when trust and rapport are established. Next time you here "JUDGE!" called out, use it as an opportunity to practice quality communication and witness the results first-hand. I'm sure you will be pleased with the response from players, as well as with how smooth rulings can go. Also, feel free to email me with any questions or ideas of your own - <a href="mailto:" data-archived-email="tweissm@pdq.net">tweissm@pdq.net</a>
 
 Tim Weissman, M.A.

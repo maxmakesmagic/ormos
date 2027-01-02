@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-03 00:23:00+00'
   template: drupal
   sha256: 020e553f9062cd810187cfd6f0ced85567d6851e3199742c0156b5aa1799c526
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* content comes in all shapes and sizes. Between articles, YouTube videos, and streaming content, you can get your *Magic* fix using pretty much any medium you want. In my life, articles and podcasts are how I consume *Magic*. I spend most of my day in front of a computer, so it is fairly easy for me to slip on a pair of headphones and listen to any one of hundreds of *Magic* podcasts.
 
@@ -163,7 +156,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

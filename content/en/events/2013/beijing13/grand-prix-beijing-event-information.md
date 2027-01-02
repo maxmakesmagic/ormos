@@ -57,13 +57,6 @@ render_recovery:
   - Garruk Relentless
   - Olivia Voldaren
   occurrences: 8
-- code: unsupported_link
-  element: a
-  target: mailto:legendtony@263.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - legendtony@263.net
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/b2/10/b2109f445767398f8b09a165e87ffa9e800b36286078312ca85cf02498524b5f.jpg) 
 
@@ -260,7 +253,7 @@ Information coming soon.
 ### Contact Information
 
 Tournament Organizer: Tony Li  
- Email: legendtony@263.net  
+ Email: <a href="mailto:" data-archived-email="legendtony@263.net">legendtony@263.net</a>\
  Phone: +86 - 13801110286 
 
 **Venue Address**

@@ -46,13 +46,6 @@ archive_source:
   template: drupal
   sha256: f948e1987cd29bc93a002d03f4efa623562e850ddc9405cc35c22b82439cc6bd
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judgercac@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judgercac@gmail.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## MAGIC JUDGES
@@ -99,7 +92,7 @@ Created last September, the RCAC acts as a sounding board and outlet for judges 
 
 The RCAC advises Wizards and the leadership of the Judge Program on issues arising from the Judge Program, including education, knowledge management, judge and player sanctions, and judge complaints, and will provide other general recommendations as the need arises. The RCAC is comprised of judges, as well as player representative Jon Finkel, who was elected by the Hall of Fame selection committee, to provide feedback and the perspective of a player to the RCAC. 
 
-Any judge in the Judge Program can contact the RCAC at judgercac@gmail.com.
+Any judge in the Judge Program can contact the RCAC at <a href="mailto:" data-archived-email="judgercac@gmail.com">judgercac@gmail.com</a>.
 
 ## USEFUL LINKS
 

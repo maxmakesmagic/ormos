@@ -66,16 +66,9 @@ archive_source:
   captured_at: '2022-01-27 12:13:28+00'
   template: drupal
   sha256: 99036cbdd2548a9ce96a2262ae79b1405a7eb512d2f2e0449eb1644e8a77d5f6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 Today's answer comes from the Tumblr of one Doug Beyer, member of the R&D creative team and retired author of Savor the Flavor. His Tumblr is titled "[A Voice for Vorthos](http://dougbeyermtg.tumblr.com/)" and he answers many questions from **Magic** fans.
 

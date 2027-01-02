@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-11-29 09:44:32+00'
   template: drupal
   sha256: 45fb6173a05c6167045f495c7bb78d6c0cd90772b503b376a75809b07f89b044
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:nicholas.a.hable@uwrf.edu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nicholas.a.hable@uwrf.edu
-  occurrences: 1
+render_recovery: []
 ---
 *Nick Hable*
 
@@ -81,7 +74,7 @@ In the blitz to study, don't forget to stay in contact with the most important p
 
 The more experience you have as a judge the more you will realize the immense value of well-developed communication skills. When making rulings you must be able to communicate the actual ruling and the reasons behind it. If you are unable to explain the rule that governs the situation, the less likely the players will believe you.
 
-One final suggestion, be confident. The more confident you are in being a judge, the more the players will like you as a judge, and the fewer mistakes you will make. I hope that this article has been of value to you, the judge trainee, and also to anyone interested in advancing their level. Questions or comments may be sent to me at nicholas.a.hable@uwrf.edu. Good Luck.
+One final suggestion, be confident. The more confident you are in being a judge, the more the players will like you as a judge, and the fewer mistakes you will make. I hope that this article has been of value to you, the judge trainee, and also to anyone interested in advancing their level. Questions or comments may be sent to me at <a href="mailto:" data-archived-email="nicholas.a.hable@uwrf.edu">nicholas.a.hable@uwrf.edu</a>. Good Luck.
 
 Nick Hable  
  DCI Certified Level 2 Judge

@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: 21d0d942106d69b8a3e226798a31c69961d91472f2e817b326b1c006dbfcdaa5
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -210,7 +203,7 @@ So, where are Odric, Thalia, and Geralf? In *Innistrad: Crimson Vow*.
 
 # Dawn Approaches
 
-That's all the time I have today to answer questions. As always, I'm eager to hear all your feedback on my answers, on the cards I talked about, or just on the set in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have today to answer questions. As always, I'm eager to hear all your feedback on my answers, on the cards I talked about, or just on the set in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I answer more mail.
 

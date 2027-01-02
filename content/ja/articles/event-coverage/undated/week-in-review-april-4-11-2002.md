@@ -82,13 +82,6 @@ render_recovery:
   labels:
   - Beloved Chaplain
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### グランプリ－ナポリ
 
@@ -174,4 +167,4 @@ Ed Fear は Ben Stein の賞金をもらえるくらいなのかもしれない�
 
 Fear はスレッショルドしていたので《シートンの願望》は「ルアー」を持っていたが、《敬愛される司祭》の「プロテクション（クリーチャー）」が無効にするから、対戦相手はのんびりとブロックすることができたのだ。 言うまでも鳴く、Fear はこのゲームに負けた。 次のゲームに勝って 32 位に入賞したFearであったが、賞金の $250 はチャリティーに寄付することにした。 「あんなミスをするようじゃ、賞金をもらうには値しないよ」と彼は言う。 「もう二度とこんなひどいプレイはしない！」 
 
-みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは ashv80@hotmail.com へメールにて連絡を。
+みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> へメールにて連絡を。

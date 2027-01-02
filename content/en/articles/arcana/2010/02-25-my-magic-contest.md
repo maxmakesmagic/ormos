@@ -68,14 +68,7 @@ archive_source:
   captured_at: '2021-12-01 07:55:25+00'
   template: drupal
   sha256: 8737cee993a4867627280add36d3f865232ef87b38a3a769e3c6ebc3ae753f7a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mymagic@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mymagic@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Submit your story to win a trip for two to Pro Tour San Juan!**
 
@@ -87,7 +80,7 @@ Do you think you have a great **Magic: The Gathering** story? Wizards of the Coa
 
 The first-place prize includes travel and accommodations for yourself and a friend. A second-place winner will receive travel and accommodations for him- or herself.
 
-Share your story by emailing mymagic@wizards.com by 11:59 p.m. (PST) March 31, 2010. Need inspiration? Try thinking about this:
+Share your story by emailing <a href="mailto:" data-archived-email="mymagic@wizards.com">mymagic@wizards.com</a> by 11:59 p.m. (PST) March 31, 2010. Need inspiration? Try thinking about this:
 
 *   What is the most fun you've ever had playing **Magic**?
 *   How long have you been playing **Magic** and what keeps you coming back for more?

@@ -90,14 +90,7 @@ archive_source:
   captured_at: '2024-05-18 01:42:25+00'
   template: contentful
   sha256: 3155aa2c22e37b0aaadafaf436567c23ee90e53ca75376667cb5b12315256f8e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second week of *Streets of New Capenna* previews. [Last week](/en/articles/makingmagic/2022/04-07-hitting-the-streets-of-new-capenna-part-1), I started telling the story of the set's design and showed off some preview cards. Today, I'm going to introduce you to the Vision and Set Design teams, continue telling the story of the set's design, and show off a cool new preview card, a legendary creature no less.
 
@@ -261,7 +254,7 @@ The Cabaretti want you to have a lot of creatures, and the Brokers protect creat
 
 # Family Gatherings
 
-And that is how *Streets of New Capenna* was put together. I hope you all enjoyed the story, and I'm eager to hear any feedback about this column, any of the mechanics I talked about, or the set itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And that is how *Streets of New Capenna* was put together. I hope you all enjoyed the story, and I'm eager to hear any feedback about this column, any of the mechanics I talked about, or the set itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I tell some card-by-card stories from the set.
 

@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-25 15:37:33+00'
   template: drupal
   sha256: e9f707d8ad6a5ea6e880572c75e106ebe4610f52276c3024b3c773c5657af484
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:%20custserv@hasbro.be%20
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dieter.schoeters@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dieter.schoeters@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/19/fa/19fa1c1d24e1f35e8593658bab4f4126797b6b0fe76ff215a30f9c5b4c1e0199.jpg)**Information**
 
@@ -317,7 +303,7 @@ You can find a map and directions to the Goteborg Convention Centre [here](http:
 
 Tournament Organizer: Wizards of the Coast  
  Phone: +32.70.233.277  
- Email: custserv@hasbro.be 
+ Email: <a href="mailto:" data-archived-email="%20custserv@hasbro.be%20">custserv@hasbro.be</a>
 
 **Venue Address**
 
@@ -326,4 +312,4 @@ Göteborg Convention Centre
  SE-402 26  
  Gothenburg 
 
-Prize payout information for top 64 finishing players: Contact Dieter Schoeters at dieter.schoeters@hasbro.be.
+Prize payout information for top 64 finishing players: Contact Dieter Schoeters at <a href="mailto:" data-archived-email="dieter.schoeters@hasbro.be">dieter.schoeters@hasbro.be</a>.

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:33:40+00'
   template: contentful
   sha256: ffe90278f5ab1302b9c32ff1249817e4dfbb57b913ff2a40e73add7ed48c816d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 I spend a lot of time in this column talking about the various skills needed to be a good game designer. Today, I thought I'd talk about a skill that I don't think I've ever mentioned in my column before, but one that's very important—empathy. I plan to use today's article to explain why empathy is so important to game design and how you can be more empathetic with your audience (and other people, for those of you who like to apply my game design lessons to real life).
 
@@ -185,7 +178,7 @@ To bring this back to *Magic*, let's talk about the red enchantment destruction 
 
 As a *Magic* designer, I'm never going to be all the things that our player base is. I don't play every format with regularity. I don't have experience with every style of deck. I'm a particular psychographic (Johnny, if that wasn't already pretty clear). Many of our players aren't like me, but I still have to make cards for them. That means I not only have to listen, but I must relate to what they care about. It takes time, it takes energy, it takes focus, but it's important and makes me a better designer.
 
-I know today's column was a bit different, so I'm interested in hearing all your thoughts on it. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+I know today's column was a bit different, so I'm interested in hearing all your thoughts on it. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me next week when I talk about reasons not to design something.
 

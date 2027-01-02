@@ -50,20 +50,13 @@ archive_source:
   captured_at: '2022-01-25 00:16:35+00'
   template: drupal
   sha256: e8c7eeb615af81534ca16177222620dcf4e0a1c9724ea4480ba38be757d522a3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:hotelservice@rai.nl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - hotelservice@rai.nl
-  occurrences: 1
+render_recovery: []
 ---
 **Travel Information**[![](https://i.ormos.uk/c4/07/c4072a4897d8e52c161860b04a47c3213314496614c30c207157b2a5051eac69.jpg)](https://www.rai-hotelservice.com/compass/external/index.cfm?meeting_ID=1401&Meeting_ID_Code=615110067)
 
 When it comes to arranging accommodation and travel, the smart solution is to turn to the experts. Amsterdam RAI Hotel & Travel Service has enormous experience and can offer you considerable savings in money, time and hassle.
 
-It couldn't be easier. Our [online reservation system](https://www.rai-hotelservice.com/compass/external/index.cfm?meeting_ID=1401&Meeting_ID_Code=615110067) allows you to search for hotels by star rating and area. Additionally you can view a map showing the location of the hotel in relation to Amsterdam Factory and find detailed information about each hotel. For group bookings and tailor-made advice contact us via email at hotelservice@rai.nl.
+It couldn't be easier. Our [online reservation system](https://www.rai-hotelservice.com/compass/external/index.cfm?meeting_ID=1401&Meeting_ID_Code=615110067) allows you to search for hotels by star rating and area. Additionally you can view a map showing the location of the hotel in relation to Amsterdam Factory and find detailed information about each hotel. For group bookings and tailor-made advice contact us via email at <a href="mailto:" data-archived-email="hotelservice@rai.nl">hotelservice@rai.nl</a>.
 
 Discounted room rates at the official hotels are limited so don't delay as the demand for rooms is high during Pro Tour–Amsterdam.
 

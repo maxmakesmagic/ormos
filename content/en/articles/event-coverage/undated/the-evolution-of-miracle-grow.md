@@ -323,13 +323,6 @@ render_recovery:
   labels:
   - Chimeric Idol
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            ashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 * * *
 
@@ -647,7 +640,7 @@ That covers the most popular decks today. Donate and Walamies, the decks that do
 
 Now that the current qualifier season is at an end, the metagame is unlikely to change. Whether you plan on playing in some Extended tournaments soon, or will come back to the format about nine months from now for another round of PTQs, Miracle Grow has now become a major archetype that will certainly show up in tournaments for years to come.
 
-You can send your comments, questions, and suggestions regarding this article to me at ashv80@hotmail.com. 
+You can send your comments, questions, and suggestions regarding this article to me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.
 
 * * *
 

@@ -67,13 +67,6 @@ archive_source:
   template: aspx
   sha256: 36684afe72b8b1365322a2e5647dfdd53ac55834550d1053c012663d6066169d
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ask@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Glory_Seeker')
@@ -436,7 +429,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>June 30, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Has a card ever been designed just because someone had a cool name they wanted to use? I think a card based on the name 'Deadlock' could be quite cool.&quot;<br> --Ian, West Bloomfield, MI </p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Brian Tinsman</b>, R&amp;D game designer:<br> &quot;I can't think of any that have been printed, although it's something designers have discussed. It's not a bad idea. We've done cards based on art and story concepts, so why not names? There actually have been a few thrown into design files here and there, but in general they tend to be cards that could go in any set, so they are often the first ones bumped out when we run out of space. When a good cycling card comes in, it can only go in the <i>Onslaught </i>block, so it will take the place of a card that's not tied to a block-specific mechanic. Sometimes cards get bumped from one set to the next like this for years on end. In the future I expect that we'll start to see a few name-inspired cards make it to print. Maybe Deadlock could go on the list of cool card names to think about.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

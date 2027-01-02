@@ -54,13 +54,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### U.S. Nationals
 
@@ -149,4 +142,4 @@ Courtesy of Max Mai:
 
 Two players were battling in a *Odyssey*-*Torment*-*Judgment* booster draft. One of them was at three life points and had only five cards remaining in his library, but made a comeback in midgame and had a significant creature advantage. His opponent had just one turn remaining to draw something, and he topdecked... Book Burning! He could win the game right there and then by targeting his opponent with the card – but did not realize it and instead cast it on himself, to no good effect whatsoever. His opponent untapped and attacked with all of his creatures to win the game.
 
-Got an interesting news story, comment, quote, Play of the Week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, Play of the Week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

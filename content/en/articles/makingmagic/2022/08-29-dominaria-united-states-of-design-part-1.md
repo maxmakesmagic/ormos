@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:34:28+00'
   template: contentful
   sha256: 79e4bf5eeee475bdb97cb633515204ffb0507a35cdd0a80e23aea84ac95dcaa7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 For today and the next two weeks, I'm going to tell a bunch of card-by-card design stories from *Dominaria United*. In today's column, I'm just going to tell two stories, but they involved characters that each had a whole storyline that never happened. I'll walk you through the story that could have been and then introduce you to the character's card in *Dominaria United*.
 
@@ -298,7 +291,7 @@ Finally, here is her art description:
 
 # What Might Have Been
 
-I hope you enjoyed my peering into stories that didn't come to be. As always, I'm eager to hear any feedback on my column, on any of the cards I talked about, or on *Dominaria United* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed my peering into stories that didn't come to be. As always, I'm eager to hear any feedback on my column, on any of the cards I talked about, or on *Dominaria United* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for more card-by-card design stories from *Dominaria United*.
 

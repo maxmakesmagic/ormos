@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:40:45+00'
   template: contentful
   sha256: d610e134b2b55310f6e2d84b22efa96cfd6bd9c6eb779a04025ee8e39cb5a724
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I began sharing card-by-card design stories from *Dominaria*. As "Part 2" in the title indicates, I'm not done yet.
 
@@ -221,7 +214,7 @@ This was another of the cards I designed when trying to make resonant historic c
 
 # Two Down, One to Go
 
-We've run out of time for today. I hope you've enjoyed hearing all these stories about *Dominaria*. As always, I'm eager to hear any feedback, either on today's article or on *Dominaria* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+We've run out of time for today. I hope you've enjoyed hearing all these stories about *Dominaria*. As always, I'm eager to hear any feedback, either on today's article or on *Dominaria* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I get to the third and final installment of card-by-card design stories of *Dominaria*.
 

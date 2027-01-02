@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 I have been playing *Magic* for a long time. I mentioned in [my Origin story](/en/articles/seriousfun/2015/06-02-a-spark-ignites) that I started playing around *Ice Age*.\[[1](#ftn_1)\] While "a long time" is a relative term, I define it as "long enough to play against players who weren’t alive when I bought my first *Magic* cards." The first time I played against someone younger than part of my collection, I realized just how long I’ve been playing this game.
 
@@ -194,7 +187,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

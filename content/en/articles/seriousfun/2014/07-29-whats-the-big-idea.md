@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 I like to imagine that I'm an "Idea Guy." We all have that friend who always seems to have interesting ideas or inventions. She's the one who comes up with an interesting new way to do something or build something and you say to yourself, "Why didn't I think of that?"
 
@@ -318,7 +311,7 @@ When it comes right down to it, a big part of getting ideas is time. Divine Insp
 
 Bruce Richard  
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

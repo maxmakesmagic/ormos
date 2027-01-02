@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:38+00'
   template: contentful
   sha256: 4ddd1c41110bf40309ad548a74db0a913319eb35ed355be2fe558628fc9233cb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Old favorites. New pals. Lots of Chandra in your face everywhere. That can only mean one thing: it's time for *Core Set 2020*!
 
@@ -234,7 +227,7 @@ Wondering what to expect? Have any thoughts or questions? Feel free to send them
 Have an amazing time with the set, and I'll talk to you soon!
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  Tumblr: [GavInsight](http://www.gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

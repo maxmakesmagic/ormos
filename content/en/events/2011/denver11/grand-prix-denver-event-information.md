@@ -76,13 +76,6 @@ render_recovery:
   - Enlightened Tutor
   - Jester’s Cap
   occurrences: 12
-- code: unsupported_link
-  element: a
-  target: mailto:events@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@starcitygames.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/63/59/63597826ba53257f1f6c84738a93fbd8cfba997a5a33107a4525d31a24e8c6b4.jpg) 
 
@@ -370,7 +363,7 @@ The Crowne Plaza Denver International Airport is conveniently located just 12 mi
 
 Tournament Organizer: Star City Games  
  Web site: [www.starcitygames.com](http://www.starcitygames.com/)  
- Email: events@starcitygames.com 
+ Email: <a href="mailto:" data-archived-email="events@starcitygames.com">events@starcitygames.com</a>
 
 **Venue Address** 
 

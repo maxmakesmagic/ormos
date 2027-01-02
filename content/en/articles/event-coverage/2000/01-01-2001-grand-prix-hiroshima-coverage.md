@@ -44,20 +44,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:rfoster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rfoster@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:hobby-cj@kb3.so-net.ne.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - hobby-cj@kb3.so-net.ne.jp
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void(null)
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -114,7 +100,7 @@ Preregister by January 12
 **Contact for Non-Japanese Players**  
  Ron Foster, Territory Manager, Japan & South Korea  
  Phone: (425) 917-6182  
- Email: rfoster@wizards.com 
+ Email: <a href="mailto:" data-archived-email="rfoster@wizards.com">rfoster@wizards.com</a>
 
 ### TOURNAMENT
 
@@ -198,7 +184,7 @@ Standard, Extended: 500yen
 ### MAGIC: THE GATHERING® TRADING SPACE
 
 10,000 yen a booth (one half of a table 1800mm wide with one chair)  
- Pre-registration is accepted only for consecutive use on 27th and 28th. Please write your name, your phone number and the requested number of booth and apply to hobby-cj@kb3.so-net.ne.jp with the subject "GP-Hiroshima Trading Space" by January 12. 
+ Pre-registration is accepted only for consecutive use on 27th and 28th. Please write your name, your phone number and the requested number of booth and apply to <a href="mailto:" data-archived-email="hobby-cj@kb3.so-net.ne.jp">hobby-cj@kb3.so-net.ne.jp</a> with the subject "GP-Hiroshima Trading Space" by January 12.
 
 ### MAGIC ARTISTS
 

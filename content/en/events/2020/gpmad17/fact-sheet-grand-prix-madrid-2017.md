@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 0b062bbc8b4bd57f7c2840e5f4743953ddbaa677d30ac662ede763d87b00e3d2
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@play-mtg.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@play-mtg.eu
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -71,7 +64,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/yrvaeq2FVV52)
 
 **Tournament Organizer:** play-mtg.eu  
-**Email:** info@play-mtg.eu  
+**Email:** <a href="mailto:" data-archived-email="info@play-mtg.eu">info@play-mtg.eu</a>\
 **Phone:** +32.5359.0102.  
   
 **Main Event Registration Fee:** €180/team until midnight Saturday, October 21; €195/team from Sunday, October 22-Thursday, December 7; €210/team on-site  

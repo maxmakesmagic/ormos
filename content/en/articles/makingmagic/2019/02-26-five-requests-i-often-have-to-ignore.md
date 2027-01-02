@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:33:38+00'
   template: contentful
   sha256: dc5dbd7568c416b5223ae0fa61496b2c450bf968232b94cb62f69bbb5945dfdb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 As I'm very active on social media, I interact a lot with the players. A very common interaction is players telling me things they'd like to see us do. Now, I love hearing all the suggestions, and many of them are things we can and will act upon, but I realized the other day there are several requests I often get that I don't think we're going to do, at least not for the reasons they're being suggested. So, I thought I would take today's column to talk about some of the requests I get and why I feel they're poor reasons to design a *Magic* product (or a game in general, for those who like to apply my lessons more broadly). I chose to talk about five as that's what fit in my word count.
 
@@ -161,7 +154,7 @@ There's a thread running through today's column. You can redeem your failures. Y
 
 Good design is about understanding the needs of your system and making sure your jumping-off point is setting you up for success. Yes, you want to leave yourself open to the possibility of the unknown, but that shouldn't be what leads you. I understand it's exciting from the outside to want to zig where the game normally zags, but as a game designer, you must temper that chaos with structure. You have to make sure any new elements are reinforcing what you're doing, not driving you to do things you shouldn't.
 
-And that brings us to the wrap-up of today's column. I hope you enjoyed it, and as always, I'm eager to hear your thoughts. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+And that brings us to the wrap-up of today's column. I hope you enjoyed it, and as always, I'm eager to hear your thoughts. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me next week when I hear a who.
 

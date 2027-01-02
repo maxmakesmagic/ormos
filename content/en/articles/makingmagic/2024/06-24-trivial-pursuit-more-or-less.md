@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 0f1fb34e39b5d29ef6c98192fa6fb8f81772237b4a41cd19b2252117f52f13a2
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -527,7 +520,7 @@ Now it's time to add up your correct answers and see how you did:
 *   **18-19 correct**: You have mad *Magic* trivia skills.
 *   **20 correct**: I bow down to you.
 
-I hope you enjoyed today's trivia quiz. As always, I'm eager to hear your thoughts on today's column or *Magic* trivia columns in general. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed today's trivia quiz. As always, I'm eager to hear your thoughts on today's column or *Magic* trivia columns in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I walk through the stages of design.
 

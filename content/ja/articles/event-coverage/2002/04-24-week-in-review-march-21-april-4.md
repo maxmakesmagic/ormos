@@ -95,13 +95,6 @@ render_recovery:
   labels:
   - Ravenous Rats
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Obsessive_Search')
@@ -189,7 +182,7 @@ Rosebeary 自身は無事クアラルンプールに到着し、金曜の夜は�
 
 ### 情報募集中
 
-今後数週間にわたって、多くの国で地区選手権、国別選手権が開催される。 私はこのコラムで結果をできるだけカバーしたいと考えている。 以上のトーナメントについてデッキリストや最終順位を提供するウェブを知っていたら ashv80@hotmail.com まで連絡を。 
+今後数週間にわたって、多くの国で地区選手権、国別選手権が開催される。 私はこのコラムで結果をできるだけカバーしたいと考えている。 以上のトーナメントについてデッキリストや最終順位を提供するウェブを知っていたら <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> まで連絡を。
 
 ### マジック小噺 ― Magic Trivia
 
@@ -218,4 +211,4 @@ Alex は Magic Online の Standard でプレイしていた。 彼の対戦相�
 
 先週ニースマスターズへの招待者が発表され、ボーダーは 40 ポイントであった。 Meraghni の名は 39 プロポイントの欄にあった。 彼が大阪に参加していれば、少なくともあと 2 点のプロポイントと、ニースで最低 $2000 の賞金が約束されていた。 ときどき、やらかすことができる最悪のプレイとは、まったくプレイしないことである。 
 
-みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは ashv80@hotmail.com へメールにて連絡を。
+みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> へメールにて連絡を。

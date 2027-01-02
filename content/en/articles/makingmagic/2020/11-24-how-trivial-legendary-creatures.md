@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:12:31+00'
   template: contentful
   sha256: d1b706a65a4972c7d02f54b4efeb40b3a5e91d934ba62dfa42cc0a2b56bd724c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's time for another trivia column. Inspired by *Commander Legends*, I've decided to focus this one on legendary creatures. Want to see how many of the 30 questions you can answer correctly? Record your answers as you take the quiz and then check below to see how you did.
 
@@ -693,7 +686,7 @@ Now, it's time to add up your correct answers and see how you did:
 
 # What Do You Know?
 
-I hope you enjoyed the quiz. If you have any thoughts about this quiz or topics you'd be interested in seeing in future quizzes, please email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed the quiz. If you have any thoughts about this quiz or topics you'd be interested in seeing in future quizzes, please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I answer your questions about *Commander Legends*.
 

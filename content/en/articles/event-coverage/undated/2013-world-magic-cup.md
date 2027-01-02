@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2014-02-17 00:59:42+00'
   template: aspx
   sha256: f7c1347bc5530eef76dc8848d1e16a1848c160f073bc7778e80e53164fbcd213
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/94/9e/949ef951f66dad215e6f538c41d59a87e5fa0bf59fb9481135990f22c0401745.jpg)
 
@@ -81,7 +67,7 @@ The official Twitter hashtag for the World **Magic** Cupis [#mtgwmc](http://twit
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](http://www.facebook.com/MagicTheGathering): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for the World **Magic** Cup. Wizards of the Coast asks that all media requests be submitted by July 19 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied. 
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for the World **Magic** Cup. Wizards of the Coast asks that all media requests be submitted by July 19 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
 * * *
 
@@ -115,7 +101,7 @@ Thursday: 5 p.m. - 10 p.m.
 
 Single-card vendors [Card Haus](http://www.cardhaus.com/) and [Gaming Etc.](http://www.gamingetc.com/) will be at the venue starting Thursday night for player registration through Saturday at noon. To ensure specific card availability, we encourage players to contact these vendors in advance of the World **Magic** Cup. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <table>&#10;          <tbody><tr>&#10;            <td>&#10;                 <b>Registration</b></td>&#10;            <td> </td>&#10;            <td>&#10;              <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;            </td>&#10;          </tr>&#10;          <tr>&#10;            <td colspan="3">&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>&#10;                      <b>Time:</b> Thursday, August 1: 6 p.m. - 9 p.m. (18:00 - 21:00) <br> Friday, August 2: 9 a.m. - 9:30 a.m. (9:00 to 9:30)</p>&#10;                    <p>&#10;                      <b>Location:</b> The Amsterdam Convention Factory <br> Czaar Peterstraat 213 <br> 1018 PL Amsterdam, The Netherlands </p>&#10;                    <p>Players must have a signed waiver and consent form to compete at the 2013 World <b>Magic </b> Cup. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                    <p>&#10;                      <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                    </p>&#10;                    <p>To register, all participants must present one of the following forms of identification:</p>&#10;                    <ul>&#10;                      <li>a driver’s license, or</li>&#10;                      <li>a passport, or</li>&#10;                      <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                    </ul>&#10;                    <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                    <p>We encourage players to register on Thursday, August 1. However we understand that delays might cause players to miss this and we will have late registration on Friday morning, August 2 from 9 a.m. - 9:30 a.m. (9;00 to 9:30).</p>&#10;                    <p>The 2013 World <b>Magic </b> Cup will begin at 10:00 a.m. (10:00) on Friday, August 2. Players who have not registered by 9:30 a.m. (9:30) on Friday, August 2, 2013 may be denied entry to the 2013 World <b>Magic </b> Cup.</p>&#10;                    <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a>scott.larabee@wizards.com</a> or +1-206-793-3534.</p>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <table>&#10;          <tbody><tr>&#10;            <td>&#10;                 <b>Registration</b></td>&#10;            <td> </td>&#10;            <td>&#10;              <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;            </td>&#10;          </tr>&#10;          <tr>&#10;            <td colspan="3">&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>&#10;                      <b>Time:</b> Thursday, August 1: 6 p.m. - 9 p.m. (18:00 - 21:00) <br> Friday, August 2: 9 a.m. - 9:30 a.m. (9:00 to 9:30)</p>&#10;                    <p>&#10;                      <b>Location:</b> The Amsterdam Convention Factory <br> Czaar Peterstraat 213 <br> 1018 PL Amsterdam, The Netherlands </p>&#10;                    <p>Players must have a signed waiver and consent form to compete at the 2013 World <b>Magic </b> Cup. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                    <p>&#10;                      <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                    </p>&#10;                    <p>To register, all participants must present one of the following forms of identification:</p>&#10;                    <ul>&#10;                      <li>a driver’s license, or</li>&#10;                      <li>a passport, or</li>&#10;                      <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                    </ul>&#10;                    <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                    <p>We encourage players to register on Thursday, August 1. However we understand that delays might cause players to miss this and we will have late registration on Friday morning, August 2 from 9 a.m. - 9:30 a.m. (9;00 to 9:30).</p>&#10;                    <p>The 2013 World <b>Magic </b> Cup will begin at 10:00 a.m. (10:00) on Friday, August 2. Players who have not registered by 9:30 a.m. (9:30) on Friday, August 2, 2013 may be denied entry to the 2013 World <b>Magic </b> Cup.</p>&#10;                    <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a> or +1-206-793-3534.</p>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **National Team Composition**  
 

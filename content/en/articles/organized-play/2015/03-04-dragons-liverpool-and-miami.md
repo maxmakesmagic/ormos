@@ -57,16 +57,7 @@ archive_source:
   captured_at: '2016-03-29 20:10:49+00'
   template: drupal
   sha256: ea61ed980c83fa7a0b1c4960c65da07793dcee3a995893e740d8104d124fe8b8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Scan and email your document to us
-  - please let us know immediately
-  - let us know
-  occurrences: 3
+render_recovery: []
 ---
 While most writers here on DailyMTG are talking about *Dragons of Tarkir* previews, I'm thinking a little bit further into the future. Specifically, I'm thinking about the Pro Tour, which is just over five weeks away.
 
@@ -109,7 +100,7 @@ In addition, you'll need to provide a copy of identification that verifies your 
 You can send the required documents in via the following methods:
 
 *   Fax (+1-425-254-2924)
-*   Scan and email your document to us
+*   <a href="mailto:" data-archived-email="premierplay@wizards.com">Scan and email your document to us</a>
 *   Mail them in to the following address:
 
 Wizards of the Coast  
@@ -129,7 +120,7 @@ In general, it is recommended that you send in everything even if you've already
 
 Approximately two weeks after you earn a travel award and invitation to the Pro Tour, we will contact you with travel booking instructions to the email address in your [Wizards Account](https://web.archive.org/web/20150304000000/https://accounts.wizards.com/) profile.
 
-If you are reading this and have *not* been contacted yet by Wizards of the Coast *and* you believe you have won a travel award, please let us know immediately!
+If you are reading this and have *not* been contacted yet by Wizards of the Coast *and* you believe you have won a travel award, <a href="mailto:" data-archived-email="premierplay@wizards.com">please let us know immediately</a>!
 
 Once you have received an email from us, follow the instructions on contacting the travel agency at Hasbro to book your travel. Once you receive an itinerary from Hasbro Travel, you will have 24 hours to approve your itinerary or make changes. These travel bookings have to be finalized no later than 30 days before the first date of travel to the Pro Tour.
 
@@ -147,7 +138,7 @@ It is your responsibility to determine if a travel visa is required for your r t
 
 If you live within reasonable driving distance you may be eligible for a Travel Equivalency Award. If you are interested in this option, please let us know when you receive your travel booking instructions via email.
 
-Whether you've already booked your travel or have just finishing that up, we look forward to seeing all of last season's recipients of a Pro Tour invitation in Brussels in a few weeks! And if you haven't received anything and you are expecting an email, then *please*, let us know soon!
+Whether you've already booked your travel or have just finishing that up, we look forward to seeing all of last season's recipients of a Pro Tour invitation in Brussels in a few weeks! And if you haven't received anything and you are expecting an email, then *please*, <a href="mailto:" data-archived-email="premierplay@wizards.com">let us know</a> soon!
 
 And if you didn't earn an invitation to compete at Pro Tour *Dragons of Tarkir*, keep your eyes open for opportunities to qualify for the Pro Tour. After all, more often than not, qualifying for the Pro Tour means more than competing on the main *Magic* stage. It's also often the chance to visit an exciting destination, with the flight costs covered by us.
 

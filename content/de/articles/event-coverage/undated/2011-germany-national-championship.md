@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-07-07 10:14:30+00'
   template: aspx
   sha256: 064777f7fc284df34d0e314570e693531161e06eca00ca4b48c52c1bbc77463e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:mail@auenland.de"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mail@auenland.de
-  occurrences: 1
+render_recovery: []
 ---
 **Datum**: 12-14 August 2011  
 **Halle**: Parkhalle Iserlohn  
@@ -154,7 +147,7 @@ Auenland
  Gutenbergstr.38  
  44139 Dortmund  
  Tel.: 0231 / 52 98 55  
- Email: mail@auenland.de
+ Email: <a href="mailto:" data-archived-email="mail@auenland.de">mail@auenland.de</a>
 
 ### Public Events
 

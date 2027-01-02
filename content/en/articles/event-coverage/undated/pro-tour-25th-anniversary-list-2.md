@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 9093e928a201cf259df5343731f98443584f90d8d9eaba05d74b48c2b0ad03c7
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Invited Teams
@@ -52,7 +45,7 @@ Team Invitations to Pro Tour 25th Anniversary are awarded in the following manne
 
 1) The team members from the top sixteen (16) teams in the 2017-2018 Pro Tour Team Series Leaderboard after Pro Tour *Dominaria*.
 
-1a) Players who qualify via this method must have their team captains submit to premierplay@wizards.com the two teams of three that will be comprise of their Team Series roster no later than July 5, 2018.
+1a) Players who qualify via this method must have their team captains submit to <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a> the two teams of three that will be comprise of their Team Series roster no later than July 5, 2018.
 
 2) The three (3) team members from a top four (4) finishing team plus any team members from a team that finishes with 36 or more match points from each team-format Grand Prix that awards invitations to Pro Tour 25th Anniversary.
 

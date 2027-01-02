@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:48:48+00'
   template: contentful
   sha256: 8339c1e34dedc5f637de6a531f029b3308fc4b5386ebbc40cc9179004cb4ecba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2017/04-24-amonkhet-talking-part-1) I started sharing some *Amonkhet* card-by-card design stories. I only made it to *D*, which means I have a lot more stories to tell.
 
@@ -223,7 +216,7 @@ The *Mirage* design team (Bill Rose, Joel Mick, Charlie Catino, Don Felice, Howa
 
 # *Amonkhet* on My Way
 
-That's all the time we have for today. Obviously since I didn't finish yet, there will be more stories to come. As always, I'm eager to hear your thoughts on both today's article and *Amonkhet*. You can email me or reach me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. Obviously since I didn't finish yet, there will be more stories to come. As always, I'm eager to hear your thoughts on both today's article and *Amonkhet*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or reach me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 3.
 

@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2003-10-01 18:28:31+00'
   template: classic_asp
   sha256: 6841967fa283d263bffce0c068865828a5f8d425ace1a90c8804ce31fb05643e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcustserv@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -82,4 +75,4 @@ Players already holding an invitation to Pro Tour–Amsterdam are prohibited fro
 ### Registration Information
 
 *   Players who want more specific local tournament or registration information should call their local contact phone number.
-*   Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast, Inc., the **Magic: The Gathering** Pro Tour, Arena–The League for **Magic: The Gathering**, DCI players' organization, Qualifier tournaments, the **Magic** World Championships, National Championships, State/Provincial Championships, or Regionals should call Wizards of the Coast at (800) 324-6496, or send email to custserv@wizards.com.
+*   Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast, Inc., the **Magic: The Gathering** Pro Tour, Arena–The League for **Magic: The Gathering**, DCI players' organization, Qualifier tournaments, the **Magic** World Championships, National Championships, State/Provincial Championships, or Regionals should call Wizards of the Coast at (800) 324-6496, or send email to <a href="mailto:" data-archived-email="custserv@wizards.com">custserv@wizards.com</a>.

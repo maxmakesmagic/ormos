@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:49+00'
   template: contentful
   sha256: 5f4d5c3b0de1d08890fad870f048e1acb0872487a4ef591b1e73144f7e837934
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Growing up, I played a lot of sports. And like many kids in the '90s who played sports, in summer I'd go to some kind of sports camp.
 
@@ -258,7 +251,7 @@ Well, may your perfect practice make perfection permanent.
 
 Whether you're a tournament veteran or new on the scene, from Friday Night *Magic* to the Pro Tour, I hope this helped give you some direction when playtesting.
 
-Do you have any comments, thoughts, or questions? Please, feel free to contact me via [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail in English at BeyondBasicsMagic@Gmail.com. It's always great to hear from you!
+Do you have any comments, thoughts, or questions? Please, feel free to contact me via [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>. It's always great to hear from you!
 
 Enjoy playtesting, and have a great time playing *Magic*! I'll talk with you again next week.
 

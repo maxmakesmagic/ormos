@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:59:48+00'
   template: contentful
   sha256: 61925721b2de8f4d6658d4326049de20568468d857c2e82113e17f4d41e46dde
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 Combat is at the core of *Magic*—and it can be hard.
 
@@ -405,7 +398,7 @@ Your opponent just cast [Death-Hood Cobra](https://web.archive.org/web/201607210
 
 Enjoy those situations! Let me know what you'd do.
 
-Feel free to send me any feedback you have on this article through the aforementioned [Twitter](https://twitter.com/gavinverhey), [Tumblr](http://gavinverhey.tumblr.com/), or [Reddit](https://www.reddit.com/r/magicTCG/) channels—or if e-mail is more your thing, you can contact me at BeyondBasicsMagic@gmail.com.
+Feel free to send me any feedback you have on this article through the aforementioned [Twitter](https://twitter.com/gavinverhey), [Tumblr](http://gavinverhey.tumblr.com/), or [Reddit](https://www.reddit.com/r/magicTCG/) channels—or if e-mail is more your thing, you can contact me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Hopefully this helped prepare you for the many combats in *Magic*! Whether you're playing Constructed or Limited, wacky drafts or *Shadows over Innistrad*-*Eldritch Moon* drafts, you'll encounter untold numbers of different situations. May you navigate them at least a little more easily now!
 
@@ -416,4 +409,4 @@ Happy attacking and blocking! Talk with you again next week,
 Gavin  
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [GavInsight](http://gavinverhey.tumblr.com/)  
-BeyondBasicsMagic@gmail.com
+<a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>

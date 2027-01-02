@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-06-25 06:29:26+00'
   template: aspx
   sha256: 51816b2c9928ea3129ad39d3e6c90f86e3707e5dd5266df2aa953c1f44271bb6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 5 & 6 May 2007
 
@@ -225,4 +218,4 @@ From Centralstation Saturday morning
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

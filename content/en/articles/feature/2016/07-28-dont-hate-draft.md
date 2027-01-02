@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:46+00'
   template: contentful
   sha256: db5593dda1c30500e2459d09dc9d7df7e171e2da39ac09080be07bc8d2b6b573
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 A little while back, I wrote a column about [when to switch colors in a draft](/en/articles/feature/2016/06-23-abandon-ship). The situation posed was with [Archangel Avacyn](https://web.archive.org/web/20160728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) and what might happen if you opened her up in various situations. For example, if you open her pack three and you have no chance of playing her, what do you do?
 
@@ -181,7 +174,7 @@ Like every general rule, there are plenty of corner-case exceptions. But hopeful
 
 Thoughts? Questions? Have different feelings? Definitely send them my way!
 
-You can always find me on [Twitter](http://www.twitter.com/GavinVerhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or cruising around the [*Magic* subreddit](https://www.reddit.com/r/magicTCG). If you're more into electronic mail, you can also contact me at BeyondBasicsMagic@gmail.com.
+You can always find me on [Twitter](http://www.twitter.com/GavinVerhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or cruising around the [*Magic* subreddit](https://www.reddit.com/r/magicTCG). If you're more into electronic mail, you can also contact me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Additionally, if you have a strategy question you'd like discussed in more depth, whether it's a deck-building decision, a specific game state, a tournament preparation question, or otherwise, send it my way! I'm compiling all of them to answer in an upcoming mailbag column.
 

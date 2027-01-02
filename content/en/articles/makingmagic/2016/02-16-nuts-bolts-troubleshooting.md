@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-02-27 07:33:49+00'
   template: contentful
   sha256: f0849e9d5d3d7262cf50c0969199400d558919c7802419540b7acc4bca48c9f1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - through my email
-  occurrences: 1
+render_recovery: []
 ---
 Once each year, I write an article in my "Nuts & Bolts" series. It's dedicated to the players who are interested in designing their own personal *Magic* sets. It's a much more technical inside look at how we design *Magic* sets, but even if you aren't interested in making your own, this series will help you get a better sense of how we do it behind the scenes.
 
@@ -233,7 +226,7 @@ The key to solving the board stalls is figuring out either why you don't have en
 
 # Looking for Trouble
 
-That's all the time I have for today. Hopefully I've either given you a few ideas about how to solve some of the problems you're facing or helped you better understand the problems design faces every day. As always, I am eager to hear your feedback on today's column. You can write to me through my email or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Hopefully I've either given you a few ideas about how to solve some of the problems you're facing or helped you better understand the problems design faces every day. As always, I am eager to hear your feedback on today's column. You can write to me <a href="mailto:" data-archived-email="making.magic@hotmail.com">through my email</a> or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I tell some seldom told stories.
 

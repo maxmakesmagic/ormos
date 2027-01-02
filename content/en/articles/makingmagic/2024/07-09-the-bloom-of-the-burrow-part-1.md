@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: fc3ea0e467ba1ba0b5244e2418f65438f3248a0346ccd4205d8fa62284a3160a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -280,7 +273,7 @@ The number of typal cards can vary slightly, but that will give you a rough idea
 
 ## Scurrying Away
 
-That's all the time I have for today. Next week, I will talk about the mechanics in the set and go through the ten draft archetypes. As always, I'm eager to hear your thoughts on today's article, the choice of animals, and *Bloomburrow* in general. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. Next week, I will talk about the mechanics in the set and go through the ten draft archetypes. As always, I'm eager to hear your thoughts on today's article, the choice of animals, and *Bloomburrow* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of the design story.
 

@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2022-07-02 05:55:51+00'
   template: drupal
   sha256: 097ceea86f4d98a0bb77d45d31c8edf7e6edcbaa664f3d9afd23b5fa14d47e60
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:clifford@playeventsllp.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - clifford@playeventsllp.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://wizards.com/mtg/images/daily/events/gpkl14/gp_kualalumpur_wide.jpg)  
 
@@ -274,7 +267,7 @@ Strategically located in the heart of Petaling Jaya, the bustling suburb of Kual
 Contact Information
 
 Tournament Organizer: [Play! Events](http://www.playeventsasia.com/)  
- Email: clifford@playeventsllp.com  
+ Email: <a href="mailto:" data-archived-email="clifford@playeventsllp.com">clifford@playeventsllp.com</a>\
  Phone Number: +65 9763 9833 
 
 **Venue Information**

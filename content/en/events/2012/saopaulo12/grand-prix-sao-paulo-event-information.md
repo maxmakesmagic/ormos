@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-09-04 18:45:03+00'
   template: aspx
   sha256: e6dc94259091583b5d3e94e8cebe3aa840e7d7631371ef500433223b3d4f6658
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:henrique@devir.com.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - henrique@devir.com.br
-  occurrences: 3
+render_recovery: []
 ---
 ![](https://i.ormos.uk/82/85/8285abafa88020a38da719c67465d31875938adfd64438f2336f91d7490456a9.jpg) 
 
@@ -123,7 +116,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Grand Prix São Paulo Head Judge will be Damian Hiller from Argentina. The DCI Certified Judges interested to judge at GP São Paulo can send an application to henrique@devir.com.br. Send your name, DCI, country, DCI level and any other relevant information. Volunteers willing to help with the GP or interested to gain experience as judge and organizer can send the same info above to henrique@devir.com.br.
+ The Grand Prix São Paulo Head Judge will be Damian Hiller from Argentina. The DCI Certified Judges interested to judge at GP São Paulo can send an application to <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>. Send your name, DCI, country, DCI level and any other relevant information. Volunteers willing to help with the GP or interested to gain experience as judge and organizer can send the same info above to <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>.
 
 **Notes**  
 
@@ -238,7 +231,7 @@ Hotel Banri
 ### Contact Information
 
 Tournament Organizer: Devir Livraria  
- Email: henrique@devir.com.br  
+ Email: <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>\
  Web: [www.devir.com.br/magic](http://www.devir.com.br/magic)  
  Telefone: +55 11 2127-8787
 

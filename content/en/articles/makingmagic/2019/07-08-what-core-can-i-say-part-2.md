@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:43+00'
   template: contentful
   sha256: 169d7dde2b0f9d92d95c1ed8e25ce67db3a44934e504a4d29f92311c89e4b422
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/07-01-what-core-can-i-say-part-1), I started talking about all the legendary cards in *Core Set 2020*. I only made it halfway, so today I'll get to the other half.
 
@@ -208,7 +201,7 @@ To add some black to the card, the creature was given two black abilities, death
 
 # Legends in Your Own Mind
 
-That's all the legendary cards in *Core Set 2020*. I hope you all enjoyed the two-week walk through them. As always, I'm interested in any feedback you have, be it on today's column, any of the cards I discussed, or on *Core Set 2020* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the legendary cards in *Core Set 2020*. I hope you all enjoyed the two-week walk through them. As always, I'm interested in any feedback you have, be it on today's column, any of the cards I discussed, or on *Core Set 2020* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I explain the difference between constraints and defaults.
 

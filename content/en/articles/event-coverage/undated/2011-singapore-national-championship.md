@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:27:41+00'
   template: aspx
   sha256: 9995e26f545ef3bfc0675c517cb89fd239e085d569755116a3b421c10c17555e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:sinclair.yuen@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sinclair.yuen@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: June 25-26, 2011  
 **Event Location**: Singapore Expo Conference Hall G-H  
@@ -139,7 +132,7 @@ Registration for Singapore Nationals will be open at the event venue from 3pm-8p
 
 ### Contact information
 
-**Email**: sinclair.yuen@wizards.com
+**Email**: <a href="mailto:" data-archived-email="sinclair.yuen@wizards.com">sinclair.yuen@wizards.com</a>
 
 ### Additional information
 

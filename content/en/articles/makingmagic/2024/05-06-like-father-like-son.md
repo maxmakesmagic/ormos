@@ -64,13 +64,6 @@ render_recovery:
   target: https://share.transistor.fm/e/d5b7ce40?color=FFFFFF&background=30343C
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -233,7 +226,7 @@ This lesson is easy to apply to design. When I'm designing a set, the goal is no
 
 ![](https://i.ormos.uk/1c/78/1c78dc293a229805f1b6ea223e8a77d41d260d286d2130d7d649d8e6e8bcddf4.jpg)
 
-Today's article is only a small glimpse into who my dad was, but I hoped to give a hint at what a wonderful man he was and how his philosophy about life and games lives on through me and thus through *Magic*. As always, I'm eager to hear any feedback on today's column. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)) to let me know.
+Today's article is only a small glimpse into who my dad was, but I hoped to give a hint at what a wonderful man he was and how his philosophy about life and games lives on through me and thus through *Magic*. As always, I'm eager to hear any feedback on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)) to let me know.
 
 Join me next week for a return to the Rabiah Scale.
 

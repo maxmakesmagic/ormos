@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 There's a ton of tools and tricks backed into *Battle for Zendikar*. [Last week's rundown of great things in the set](/en/articles/command-tower/2015/09-24-the-new-zendikar-toolkit) covered tools at a high level. Seeing all the potential waiting to be unlocked makes opening packs at the Prerelease events and first Friday Night *Magic* so exciting.
 
@@ -506,7 +499,7 @@ But does anyone every really need [Deadeye Navigator](https://web.archive.org/we
 
 It's been a while since we've checked in with the volunteer team that helps guide the Commander format, so I'd like to know what you want to know from them: **What question would you ask the Commander Rules Committee about Commander?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   Name and email required (non-personal information to be used in column)
 
 While there are plenty of questions that won't get answered, I'm 100% sure your minds will find queries I'd never consider. Send in your best questions and I'll see what we can do to get them answered.

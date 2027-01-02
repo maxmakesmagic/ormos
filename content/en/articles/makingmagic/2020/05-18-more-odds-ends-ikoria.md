@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:21:52+00'
   template: contentful
   sha256: d980f1685dfc1e51561d5b1e52b34372ce7abae20ae8b4cafbc985c7b8aae7dc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/05-11-odds-ends-ikoria), I began answering your questions about *Ikoria: Lair of the Behemoths*. You had a lot of questions, so I will continue answering them today.
 
@@ -167,7 +160,7 @@ I think *Ikoria* is about as far as I expect complexity to swing in a Standard-l
 
 # Time's Up
 
-That's all the questions I have time to answer today. Thanks for joining me. As always, I'm eager to hear your thoughts on any of my answers or on *Ikoria* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the questions I have time to answer today. Thanks for joining me. As always, I'm eager to hear your thoughts on any of my answers or on *Ikoria* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about the complexity of *Ikoria*.
 

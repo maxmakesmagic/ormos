@@ -44,52 +44,10 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:dciarg@netizen.com.ar
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dciarg@netizen.com.ar
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:reid@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reid@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:lauraw@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lauraw@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void(null)
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
   - John Matson
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:diplomat@sinectis.com.ar
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - diplomat@sinectis.com.ar
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@hotelphoenix.com.ar
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@hotelphoenix.com.ar
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@nh-florida.com.ar
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@nh-florida.com.ar
   occurrences: 1
 ---
 ![Grand Prix](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)  
@@ -122,8 +80,8 @@ The **Magic: The Gathering**® Grand Prix tournament series is an international 
 **COST**  
  $15 (Players may register in advance or on site.) 
 
-*   Argentine and Uruguayan players, please contact Juan del Compare at dciarg@netizen.com.ar for advance registration.
-*   For players outside Argentina and Uruguay, please contact Reid Schmadeka at reid@wizards.com for advance registration.
+*   Argentine and Uruguayan players, please contact Juan del Compare at <a href="mailto:" data-archived-email="dciarg@netizen.com.ar">dciarg@netizen.com.ar</a> for advance registration.
+*   For players outside Argentina and Uruguay, please contact Reid Schmadeka at <a href="mailto:" data-archived-email="reid@wizards.com">reid@wizards.com</a> for advance registration.
 
 **TOURNAMENT** 
 
@@ -159,14 +117,14 @@ The **Magic: The Gathering**® Grand Prix tournament series is an international 
  If you would like to have a card dealer booth at GP-Buenos Aires, please contact Laura by October 31, 2000. Space is limited.  
  Laura Waniuk, Events Manager, Asia Pacific & Latin America  
  Phone: 425-204-7284  
- Email: **lauraw@wizards.com**
+ Email: **<a href="mailto:" data-archived-email="lauraw@wizards.com">lauraw@wizards.com</a>**
 
 **MAGIC ARTISTS**  
 
 *   John Matson
 
 **JUDGES AND VOLUNTEERS**  
- If you are interested in working as a volunteer or judge at Grand Prix - Buenos Aires, please contact Juan Del Compare at dciarg@netizen.com.ar for more details on compensation and scheduling.
+ If you are interested in working as a volunteer or judge at Grand Prix - Buenos Aires, please contact Juan Del Compare at <a href="mailto:" data-archived-email="dciarg@netizen.com.ar">dciarg@netizen.com.ar</a> for more details on compensation and scheduling.
 
 **PLAYER ACCOMMODATIONS**  
  Each of the following hotels is within three blocks of the Grand Prix venue.
@@ -175,7 +133,7 @@ The **Magic: The Gathering**® Grand Prix tournament series is an international 
  San Martin 918  
  Buenos Aires, Argentina 1004  
  Telephone: 54-11-3412-6124  
-diplomat@sinectis.com.ar
+<a href="mailto:" data-archived-email="diplomat@sinectis.com.ar">diplomat@sinectis.com.ar</a>
 
 The following rates include breakfast and taxes  
  $55 for a double room  
@@ -187,7 +145,7 @@ The following rates include breakfast and taxes
  Buenos Aires, Argentina 1004  
  Telephone: 54-11-4845-4647  
 [www.hotelphoenix.com.ar](http://www.hotelphoenix.com.ar/)  
-info@hotelphoenix.com.ar
+<a href="mailto:" data-archived-email="info@hotelphoenix.com.ar">info@hotelphoenix.com.ar</a>
 
 The following rates include breakfast and taxes  
  (Regular rates are cut by 15% if you pay cash.)  
@@ -201,7 +159,7 @@ The following rates include breakfast and taxes
  Buenos Aires, Argentina 1004  
  Telephone: 54-11-4321-9850  
 [www.nh-hoteles.com](http://www.nh-hoteles.com/)  
-info@nh-florida.com.ar
+<a href="mailto:" data-archived-email="info@nh-florida.com.ar">info@nh-florida.com.ar</a>
 
 Please call for special event room rates.
 

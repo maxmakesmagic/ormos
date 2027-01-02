@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-06-28 09:31:28+00'
   template: drupal
   sha256: e6bfb8d1cfcd13fe24748d908667eb8832dbdaf54c736b585f08ae7cba8bc46c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizardscusthelp@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizardscusthelp@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *UPDATE: Our first round of invites went out November 30 at approximately 5 p.m. PT, so be sure to check your inbox if you signed up and follow the instructions to join us as soon as possible!*
 
@@ -93,7 +86,7 @@ If you do get into the Closed Beta and you find yourself having any issues, here
 *   Use [support.wizards.com](https://web.archive.org/web/20171121000000/https://support.wizards.com/hc/en-us) to submit bug reports or if you are having issues getting into the game.
 *   Once in the game, use the Beta Forums to post all feedback and ask our developers questions.
 *   You may tweet [@MTG\_Arena](http://www.twitter.com/MTG_Arena) (just remember you are under NDA and Twitter is a public channel, so don't share any confidential information). For example, you can tweet about trouble logging in, but not to discuss gameplay.
-*   Invitation, download, and important service update emails will come from wizardscusthelp@wizards.com.
+*   Invitation, download, and important service update emails will come from <a href="mailto:" data-archived-email="wizardscusthelp@wizards.com">wizardscusthelp@wizards.com</a>.
 
 Before I sign off, I want to give a special thank you to everyone who joined in the Alpha playtests. Your feedback is helping us to create a game we're excited to get in front of more fans, and we wouldn't be moving on to the Closed Beta without your assistance. We hope you've had a bit of fun along the way, and we're really looking forward to the next step in making *Magic: The Gathering Arena* a game our fans love and deserve.
 

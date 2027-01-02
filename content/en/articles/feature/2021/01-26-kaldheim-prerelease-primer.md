@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:10:57+00'
   template: contentful
   sha256: f5f4ae7ead783f78f383163c3bad5a2f400aa57667bf48007fa03cf64bcc7aec
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 Break out the longboats and put on your helmets—we're headed to *Kaldheim*!
 
@@ -278,12 +271,12 @@ While you're at your local store to pick up your Prerelease pack, you can also b
 
 Players have been asking about a Norse world for ages—and we're finally here! I'm so excited to share it with all of you, and I hope it lives up to the lofty expectations.
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 I hope you've enjoyed *Kaldheim* previews, and whenever and however you play with the set, have fun! See you on the frozen tundra!
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

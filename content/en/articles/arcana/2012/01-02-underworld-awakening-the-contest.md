@@ -68,14 +68,7 @@ archive_source:
   captured_at: '2013-01-23 19:33:03+00'
   template: aspx
   sha256: 08d639561f2c5483e4dda8356b4402316f9c03124001be4366538d50bef5a994
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:mymagic@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mymagic@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -97,7 +90,7 @@ There may be up to fifty second-place winners, who will each receive six *Innist
 
   
 
-So! How do you get in on this? All you have to do is write a brief essay about why your local WPN store is a great place to go. Keep your essay under 500 words. And when it's done, print out and sign [the Entry Form](https://media.ormos.uk/47/7e/477ec0045456c43c5b573ad97ea48413bd28478a2601e5e362b7483d91f945e8.pdf), then scan it in and send the Entry Form and your essay to mymagic@wizards.com. You can also mail physical copies if you prefer; all the details are in the [official rules](https://media.ormos.uk/bc/df/bcdf9872592520ab712f3d5cd7dff8db50529b844a3fe118291e11666c9101b2.pdf).
+So! How do you get in on this? All you have to do is write a brief essay about why your local WPN store is a great place to go. Keep your essay under 500 words. And when it's done, print out and sign [the Entry Form](https://media.ormos.uk/47/7e/477ec0045456c43c5b573ad97ea48413bd28478a2601e5e362b7483d91f945e8.pdf), then scan it in and send the Entry Form and your essay to <a href="mailto:" data-archived-email="mymagic@wizards.com">mymagic@wizards.com</a>. You can also mail physical copies if you prefer; all the details are in the [official rules](https://media.ormos.uk/bc/df/bcdf9872592520ab712f3d5cd7dff8db50529b844a3fe118291e11666c9101b2.pdf).
 
 Winners will be notified on or about January 18, 2012. It's just that simple!
 

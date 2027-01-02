@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:mtgcannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgcannon@gmail.com
-  occurrences: 1
 ---
 Welcome, everyone! To your DOOM!
 
@@ -333,4 +326,4 @@ Finally, [Condescend](https://web.archive.org/web/20140811000000/https://gathere
 
 # Time to Rebuild
 
-It was great to see the different ideas you all came up with for this theme. As a reminder, there's no need to wait for the next contest to shoot me your favorite Johnny decks. My door is always open at mtgcannon@gmail.com, and if the deck you send in fits with the theme I'm working with or just happens to strike my fancy, you might see it featured in a future article. See ya!
+It was great to see the different ideas you all came up with for this theme. As a reminder, there's no need to wait for the next contest to shoot me your favorite Johnny decks. My door is always open at <a href="mailto:" data-archived-email="mtgcannon@gmail.com">mtgcannon@gmail.com</a>, and if the deck you send in fits with the theme I'm working with or just happens to strike my fancy, you might see it featured in a future article. See ya!

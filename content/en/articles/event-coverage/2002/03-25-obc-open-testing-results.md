@@ -386,13 +386,6 @@ render_recovery:
   labels:
   - Compulsion
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 On my way to Osaka, my greatest concern was not doing well in the Pro Tour. I was hoping that I did not make a total fool of myself with the decks posted over the course of the open testing. Although many people doubted it, I held back nothing, listing the decks I had at the time. I really did not want to show up in Osaka and find out that other pros have archetypes I have not even thought of, or even vastly superior versions of the decks I posted. Fortunately, I was not embarrassed.
 
@@ -573,4 +566,4 @@ The only well-represented archetype at Osaka that Open Testing failed to really 
 
 So was the Open Testing a success or a failure? There are many ways to answer this. On one hand, I missed Day 2, and exposed my potential opponents to decks that may have been better than what they currently had. An uber-deck failed to materialize from the readers and I must unfortunately admit that only about 10% of the emails I received contained interesting and fresh ideas. Another 5% or so were Standard decks - guess that not everyone pays attention to what they are reading.
 
-On the other hand, it was a spectacular success as an article series. It got a tremendous amount of response, with readers either sending in their own ideas - sometimes helpful, sometimes not - and just wanting to follow it and see how decks evolve through testing. Finally, it was simply a very interesting experiment worth doing. It taught me a lot about the way an average player thinks - and builds his decks. In coming weeks, I will mostly concentrate on testing Standard. Although I cannot play in Regionals, this is the format that is of interest to most of you at the moment, and I will post the decks I am able to come up with, or others email me with. As always, you can contact me at ashv80@hotmail.com - by the time you read this article I will be off to Grand Prix-Kuala Lumpur, but I will catch up with all emails when I get back in a week or so. Until then, good luck with your Regionals testing!
+On the other hand, it was a spectacular success as an article series. It got a tremendous amount of response, with readers either sending in their own ideas - sometimes helpful, sometimes not - and just wanting to follow it and see how decks evolve through testing. Finally, it was simply a very interesting experiment worth doing. It taught me a lot about the way an average player thinks - and builds his decks. In coming weeks, I will mostly concentrate on testing Standard. Although I cannot play in Regionals, this is the format that is of interest to most of you at the moment, and I will post the decks I am able to come up with, or others email me with. As always, you can contact me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> - by the time you read this article I will be off to Grand Prix-Kuala Lumpur, but I will catch up with all emails when I get back in a week or so. Until then, good luck with your Regionals testing!

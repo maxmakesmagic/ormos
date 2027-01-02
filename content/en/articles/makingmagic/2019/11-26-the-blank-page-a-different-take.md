@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:29:09+00'
   template: contentful
   sha256: 4343a8d3ac6a50d2375cc5e7f1a1bf1e8b2fa346f5a09e60ece53821d31ec51f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 One of the challenges of creating so much content is that from time to time, I forget I've written on a topic and write another article about the same thing. That's what happened here. I finished writing my article for this week only to realize that I've tackled the same issue four years ago (in an article called "[The Blank Page](/en/articles/makingmagic/2015/11-24-the-blank-page)"). I was going to toss this article and write something else, but when I went back and looked at the original article, I realized that I approached it in a slightly different way, so I thought it might be interesting for you all to see my latest take on the same topic.
 
@@ -165,7 +158,7 @@ The final stage is putting your design through its paces. For *Magic* (or any ga
 
 # Come Together
 
-And that is how you get from a blank piece of paper to the first pass at a completed design. I hope this look into the process was helpful, and I'm eager for any feedback about today's column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
+And that is how you get from a blank piece of paper to the first pass at a completed design. I hope this look into the process was helpful, and I'm eager for any feedback about today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
 
 Join me next week when I interview myself.
 

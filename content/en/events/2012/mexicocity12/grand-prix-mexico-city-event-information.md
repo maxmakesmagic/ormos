@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-07-02 03:28:56+00'
   template: aspx
   sha256: 4295fed53fddfc85ae9a038f543059afffeda1713e4563949d2244ba02200acc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:hector@necrotower.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - hector@necrotower.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:saul@necrotower.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - saul@necrotower.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/70/84/70847f154deecad8d8a1d01a69957f8f123788b48c38c23f4fa68049aa10a0ec.jpg) 
 
@@ -131,7 +117,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Primary Head Judge for Grand Prix Mexico City is Damian Hiller, Level 4 from Buenos Aires, Argentina. If you wish to volunteer as a judge at Grand Prix Mexico City, please contact hector@necrotower.com.
+ The Primary Head Judge for Grand Prix Mexico City is Damian Hiller, Level 4 from Buenos Aires, Argentina. If you wish to volunteer as a judge at Grand Prix Mexico City, please contact <a href="mailto:" data-archived-email="hector@necrotower.com">hector@necrotower.com</a>.
 
 **Notes**  
  
@@ -225,7 +211,7 @@ You can check a map of the area, and venue location [here](http://maps.google.co
 ### Contact Information
 
 Tournament Organizer: [Necrotower](http://www.necrotower.com/)  
- Email: saul@necrotower.com
+ Email: <a href="mailto:" data-archived-email="saul@necrotower.com">saul@necrotower.com</a>
 
 **Venue Address** 
 

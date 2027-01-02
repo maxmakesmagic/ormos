@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-03 12:08:56+00'
   template: drupal
   sha256: 688687e32bd6f45888203dbf244ed59fe4d2904086cdaf88c8c100bfe1607823
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mark@magiccan.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mark@magiccan.com
-  occurrences: 1
+render_recovery: []
 ---
 *Mark Comey*
 
@@ -95,4 +88,4 @@ If all goes well at the end of the day you'll be a Level 1 Judge, looking forwar
 
 Mark Comey  
  Level II Judge  
-mark@magiccan.com
+<a href="mailto:" data-archived-email="mark@magiccan.com">mark@magiccan.com</a>

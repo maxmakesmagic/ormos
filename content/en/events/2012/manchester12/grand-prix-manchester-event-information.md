@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-06-29 11:42:58+00'
   template: aspx
   sha256: 6f7b01a4dbfa0f59f365444f4567fef9568c81291caaed33cc6365cce1957eec
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:GPPrizes@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/44/75/447577b99ca5b84955653132efd8816549da60be7ef997f7bab7d3695887cd9a.jpg) 
 
@@ -263,7 +242,7 @@ If you are using sat nav, type in M2 3GX which will take you to the car park at 
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Glen White (Gordian Knot Games)  
- Email: wizards@hasbro.co.uk | Glen@GordianKnotGames.co.uk
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.co.uk</a> | <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>
 
 **Venue Address** 
 
@@ -271,4 +250,4 @@ Manchester Central
  Petersfield  
  Manchester M2 3GX, United Kingdom 
 
-**Top 64 payout information**: GPPrizes@GordianKnotGames.co.uk
+**Top 64 payout information**: <a href="mailto:" data-archived-email="GPPrizes@GordianKnotGames.co.uk">GPPrizes@GordianKnotGames.co.uk</a>

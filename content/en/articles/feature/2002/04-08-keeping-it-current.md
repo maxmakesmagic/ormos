@@ -214,13 +214,6 @@ render_recovery:
   labels:
   - Radiate
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 ### The question of old cards in Magic Online
 
@@ -274,4 +267,4 @@ I expect **Magic** Online to be a dazzling part of **Magic**'s future as opposed
 
 * * *
 
-*Questions? Comments? Email editor@wizards.com.*
+*Questions? Comments? Email <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

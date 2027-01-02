@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-31 00:18:12+00'
   template: drupal
   sha256: d34cf19f8b358973e416d6d9518f6e7f4f02cb8c47bbc12a063f46269f958d8b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 If there's one thing that is constantly innovated around and carefully considered to improve *Magic*, it's this:
 
@@ -219,7 +212,7 @@ So please, let me know what you think about anything and everything. Constructiv
 
 So on that note . . .
 
-Do you want to deliver some of that feedback? Feel free to contact me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at BeyondBasicsMagic@gmail.com.
+Do you want to deliver some of that feedback? Feel free to contact me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 And who knows, maybe it'll be what you say that impacts something we're doing next. I'd love to know what you think about our current product mix, what you like and don't like, and especially what you think about things we're trying like Challenger Decks, Brawl, and theme boosters.
 

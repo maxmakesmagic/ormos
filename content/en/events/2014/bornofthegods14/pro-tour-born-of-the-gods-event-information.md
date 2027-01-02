@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2014-03-01 18:39:00+00'
   template: aspx
   sha256: c6fa634325149d606e1b88f88e5c7c34370715dc928d3f280a2e42e103b897d7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:courtney.maheras@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - courtney.maheras@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/65/4c/654c14b1ddb56e18ef93f870f76a2a1c63d6f457d804573f80ca44e8cf19a6d0.jpg)
 
@@ -121,9 +107,9 @@ Sunday features a full slate of festivities that begin at 9 a.m. Key activities 
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](http://www.facebook.com/MagicTheGathering): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Born of the Gods*. Wizards of the Coast asks that all media requests be submitted by February 7 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Born of the Gods*. Wizards of the Coast asks that all media requests be submitted by February 7 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, February 20 from 4 p.m. - 8:30 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, February 20 from 4 p.m. - 8:30 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -189,7 +175,7 @@ Single-card vendors [Card Haus](http://www.cardhaus.com/) and [Gaming Etc.](http
 *   Playoff quarterfinal and semifinal matches will be best 2 of 3. The finals match will be best 3 of 5.
 *   Standings after the Swiss rounds will be used to determine final order in the standings for losing players in the quarterfinal and semifinal playoff rounds.
 
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                 <b>Pro Tour Registration</b></td>&#10;                  <td> </td>&#10;                  <td>&#10;                    <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td colspan="3">&#10;                    <table>&#10;                      <tbody><tr>&#10;                        <td>&#10;                          <p>&#10;                            <b>Time:</b> 4-8:30 p.m., Thursday, February 20 </p>&#10;                          <p>If you are unable to attend the official player registration Thursday evening, please email <a>courtney.maheras@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.</p>&#10;                          <p>&#10;                            <b>Location:</b> Ciudad de las Artes y las Ciencias <br> Museo de las Ciencias Príncipe Felipe <br> Avenida Professor López Piñero #3 y #7 <br> 46013 Valencia, ES <br> (+34) 902 100 031 <br> NN5-95-LB7 </p>&#10;                          <p>Players must have a signed waiver and consent form to compete at Pro Tour <i>Born of the Gods</i>. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                          <p>&#10;                            <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                          </p>&#10;                          <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                          <p>To register, all participants must present one of the following forms of identification:</p>&#10;                          <ul>&#10;                            <li>a driver’s license, or</li>&#10;                            <li>a passport, or</li>&#10;                            <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                          </ul>&#10;                        </td>&#10;                      </tr>&#10;                    </tbody></table>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
+<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                 <b>Pro Tour Registration</b></td>&#10;                  <td> </td>&#10;                  <td>&#10;                    <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td colspan="3">&#10;                    <table>&#10;                      <tbody><tr>&#10;                        <td>&#10;                          <p>&#10;                            <b>Time:</b> 4-8:30 p.m., Thursday, February 20 </p>&#10;                          <p>If you are unable to attend the official player registration Thursday evening, please email <a href="mailto:" data-archived-email="courtney.maheras@wizards.com">courtney.maheras@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.</p>&#10;                          <p>&#10;                            <b>Location:</b> Ciudad de las Artes y las Ciencias <br> Museo de las Ciencias Príncipe Felipe <br> Avenida Professor López Piñero #3 y #7 <br> 46013 Valencia, ES <br> (+34) 902 100 031 <br> NN5-95-LB7 </p>&#10;                          <p>Players must have a signed waiver and consent form to compete at Pro Tour <i>Born of the Gods</i>. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                          <p>&#10;                            <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                          </p>&#10;                          <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                          <p>To register, all participants must present one of the following forms of identification:</p>&#10;                          <ul>&#10;                            <li>a driver’s license, or</li>&#10;                            <li>a passport, or</li>&#10;                            <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                          </ul>&#10;                        </td>&#10;                      </tr>&#10;                    </tbody></table>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
 
 *   While there are no time limits in the playoff rounds, players are expected to play at a reasonable pace and finish their matches within 60 minutes (for quarterfinal and semifinal matches) and 90 minutes (for the finals match).
 *   For the first game of each match in the playoff rounds, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each playoff match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game.)

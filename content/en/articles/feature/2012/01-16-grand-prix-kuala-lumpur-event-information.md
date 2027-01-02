@@ -58,35 +58,7 @@ archive_source:
   captured_at: '2022-05-17 05:56:50+00'
   template: drupal
   sha256: 8537c13aee69784bfb01900c4cbe38f91021698920e073eeaf9b6c4c5aabb45b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:resvn@cititelmidvalley.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - resvn@cititelmidvalley.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@cititelmidvalley.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cititelmidvalley.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:david.ong@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:sinclair.yuen@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sinclair.yuen@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f9/7f/f97f0f85564e08ee8c4a7c5076bb915aec1a77def99cfc648273c09e387afe68.jpg)**Information**
 
@@ -222,15 +194,15 @@ Hotel:
  Tel: 603-2296 1188  
  Fax: 603-2283 5551
 
-E-mail: resvn@cititelmidvalley.com  
- Enquiries: info@cititelmidvalley.com
+E-mail: <a href="mailto:" data-archived-email="resvn@cititelmidvalley.com">resvn@cititelmidvalley.com</a>\
+ Enquiries: <a href="mailto:" data-archived-email="info@cititelmidvalley.com">info@cititelmidvalley.com</a>
 
 * * *
 
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: david.ong@wizards.com | sinclair.yuen@wizards.com  
+ Email: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a> | <a href="mailto:" data-archived-email="sinclair.yuen@wizards.com">sinclair.yuen@wizards.com</a>\
  Phone: :+65-63095279 / +65-8125-5817
 
 **Venue Address**

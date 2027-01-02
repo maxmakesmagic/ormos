@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: f4e94578be88c712708fa50542abdc7438139c7d9a19a29385949e7ac2269625
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -196,7 +189,7 @@ There was also a common cycle that had cycling using a single hybrid mana. The i
 
 ## To Be Continued …
 
-We've come to the end of today's column, but we haven't reached the end of hybrid's story. (Perhaps the "Part 1" clued you in.) Part two will be available in two weeks, as I have a preview column next week. As always, I'm eager for any feedback on today's column or on hybrid mana in general. You can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+We've come to the end of today's column, but we haven't reached the end of hybrid's story. (Perhaps the "Part 1" clued you in.) Part two will be available in two weeks, as I have a preview column next week. As always, I'm eager for any feedback on today's column or on hybrid mana in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for *Magic: The Gathering® – Fallout®* Commander deck previews and the following week for part two of the hybrid story.
 

@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:32:02+00'
   template: aspx
   sha256: 59b841d06862c946339089b03c55bde7792b64584ae9cc37d92093f14e65e111
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:dci@fantasiapelit.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@fantasiapelit.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 20-21 August 2011  
 **Event Location**: Servin Mökki  
@@ -117,7 +110,7 @@ The top 4 players will receive a 400 EUR travel award for the World Championship
 ### Contact information
 
 Telephone: 09-72693080  
- Email: dci@fantasiapelit.com  
+ Email: <a href="mailto:" data-archived-email="dci@fantasiapelit.com">dci@fantasiapelit.com</a>\
  Website: [http://www.magicpelaaja.com/suomenmestaruuskisat-2011](http://www.magicpelaaja.com/suomenmestaruuskisat-2011)
 
 ### Public Events

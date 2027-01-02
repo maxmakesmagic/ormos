@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:latestdevelopments@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - latestdevelopments@wizards.com
-  occurrences: 1
 ---
 One of the cool new mechanics in *Torment* is the Nightmares. They’re a bunch of creatures, mostly black, that remove something from the game when they come into play, but give it back when they leave. We called them the "Stranglers" during playtesting and when we played them we would say "strangle you" or "strangle that guy," and so on.
 
@@ -157,4 +150,4 @@ Ever since then, whenever we’re forced to figure out whether a decision-free i
 
 * * *
 
-*Randy may be reached at latestdevelopments@wizards.com.*
+*Randy may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*

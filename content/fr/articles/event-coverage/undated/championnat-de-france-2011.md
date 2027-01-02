@@ -34,28 +34,7 @@ archive_source:
   captured_at: '2013-07-06 02:57:04+00'
   template: aspx
   sha256: 051d760a748cc103c61ed2787d568b0685450ce203b8532e56beb306e196842c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:damien.guillemard@hasbro.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - damien.guillemard@hasbro.fr
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:magic_ci_2000@yahoo.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magic_ci_2000@yahoo.fr
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:contact@ffmtg.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contact@ffmtg.fr
-  occurrences: 1
+render_recovery: []
 ---
 **Date** : du 21 au 24 juillet  
 **Lieu** : La Rochelle  
@@ -175,8 +154,8 @@ Les inscriptions seront possibles :
 
 ### Contact
 
-**Damien Guillemard**, *WPN Store Community Manager France*, damien.guillemard@hasbro.fr  
-**Antoine Fruscio**, *vice-président FFMTG*, magic\_ci\_2000@yahoo.fr
+**Damien Guillemard**, *WPN Store Community Manager France*, <a href="mailto:" data-archived-email="damien.guillemard@hasbro.fr">damien.guillemard@hasbro.fr</a>\
+**Antoine Fruscio**, *vice-président FFMTG*, <a href="mailto:" data-archived-email="magic_ci_2000@yahoo.fr">magic\_ci\_2000@yahoo.fr</a>
 
 ### Les classiques du week-end
 
@@ -340,7 +319,7 @@ Tous les jours, de 9h à 10h et de 17h à 18h, tous les tournois à 8 joueurs so
  2 - Standard - Inscriptions : 10h, Début : 11h  
  Dotation : 36 boosters pour le vainqueur, 10 pour le finaliste, 6 pour les demi-finalistes, 3 pour les quarts de finalistes et 1 pour les huitième de finalistes
 
-Pour toute remarque ou question sur le calendrier des tournois annexes : contact@ffmtg.fr
+Pour toute remarque ou question sur le calendrier des tournois annexes : <a href="mailto:" data-archived-email="contact@ffmtg.fr">contact@ffmtg.fr</a>
 
 ### Boutiques
 

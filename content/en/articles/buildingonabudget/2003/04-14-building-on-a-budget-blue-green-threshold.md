@@ -322,13 +322,6 @@ render_recovery:
   labels:
   - Phantom Centaur
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### Blue-Green Threshold
 
@@ -403,4 +396,4 @@ Until next week--Good luck!
 Nate Heiss  
  Team CMU  
  nateheiss on ***Magic** Online*  
-nateheiss@yahoo.com
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>

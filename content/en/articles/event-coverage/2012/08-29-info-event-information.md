@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-08-10 05:59:47+00'
   template: drupal
   sha256: 009036d9b50590407736664b4e18ec6561a5d3a6a678d31ad0a2727464c80be8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 The 2012 Magic Players Championship showcases the best players in the world battling against one another for the title of Player of the Year. Sixteen players will be invited to compete across three formats for the title and $40,000 first prize, with a total cash purse exceeding $100,000. In addition to the prize money, players earn one Pro Point for each match win during the first two days and two points per match win on the final day.
 
@@ -70,7 +63,7 @@ The official Twitter hashtag for the 2012 *Magic* Players Championship is [#mtgp
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a media credential for the 2012 *Magic* Players Championship. Wizards of the Coast asks that all media requests be submitted by August 15 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for the 2012 *Magic* Players Championship. Wizards of the Coast asks that all media requests be submitted by August 15 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
 ### Event Location
 

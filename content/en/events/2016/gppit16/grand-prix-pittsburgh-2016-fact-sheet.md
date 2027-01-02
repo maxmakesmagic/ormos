@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 603543b0a1113de317bbd78a217b2dfd0b2d7c0f1c1f45c6d304612b07bb542b
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:tjcollect@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tjcollect@aol.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -168,5 +161,5 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [TJ Collectibles](http://tjcollectibles.com/)  
-**Email:** tjcollect@aol.com  
+**Email:** <a href="mailto:" data-archived-email="tjcollect@aol.com">tjcollect@aol.com</a>\
 **Telephone:** 508-404-8245

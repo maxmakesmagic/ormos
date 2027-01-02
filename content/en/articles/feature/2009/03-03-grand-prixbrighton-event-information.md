@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-26 00:10:26+00'
   template: drupal
   sha256: c97f7a1529f7a2a9ad525f5005a16c10af98289a4b20fe2e5a46d0a4147d1089
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/be/76/be761a9614189666933a4cc16e679a9c0a10ae88f7caa98cd5bfe7dc2abec88f.jpg)**Information**
 
@@ -376,7 +369,7 @@ If you want to explore Brighton, you can take a look at the websites [www.visitb
 
 **Wizards of the Coast**  
 **Web**: [www.wizards.com](https://web.archive.org/web/20090303000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
 **Phone**: +32.70.233.277
 
 **Venue address**  

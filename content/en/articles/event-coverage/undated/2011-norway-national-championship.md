@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:07:15+00'
   template: aspx
   sha256: 91833af7ba8a8e0dcd5f02cb9b2b832d9e41307e5fc0775ee03f0a3ea9accf90
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:jry@bergsalaenigma.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jry@bergsalaenigma.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 25-26 June 2011  
 **Event Location**: Arcon  
@@ -109,5 +102,5 @@ Additional prizes will be determined by attendance
 Jens Rysgaard
 
 **Telephone:** +4532973070  
-**Email:** jry@bergsalaenigma.com  
+**Email:** <a href="mailto:" data-archived-email="jry@bergsalaenigma.com">jry@bergsalaenigma.com</a>\
 **Website:** [http://www.svenskamagic.com/artiklar/index.php?ID=1106](http://www.svenskamagic.com/artiklar/index.php?ID=1106)

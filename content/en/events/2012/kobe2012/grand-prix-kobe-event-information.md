@@ -78,13 +78,6 @@ render_recovery:
   - Paraselene
   - Command Tower
   occurrences: 14
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/4e/e6/4ee628dc2a901c834393a04c202cac0f305f79f748714eb70d01e7ab072547d0.jpg) 
 
@@ -347,4 +340,4 @@ The Portopia Hotel is conveniently located a short walk from the Kobe Internatio
 
 ### Contact Information
 
-For additional information about the event, please contact Ron Foster, Japan Organized Play Premier Event Manager, at ron.foster@wizards.com.
+For additional information about the event, please contact Ron Foster, Japan Organized Play Premier Event Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>.

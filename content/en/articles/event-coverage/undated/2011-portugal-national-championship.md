@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:19:31+00'
   template: aspx
   sha256: 209c682f880b2c5d6da969d70827e0550c87fa246c5e9fc289989589313a7332
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:dci.pt@devir.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci.pt@devir.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 23-24, 2011  
 **Event Location**: Inatel da Caparica  
@@ -97,7 +90,7 @@ Check-in 8:30 Inatel da Caparica
 ### Contact information
 
 **Telephone:** +351 212139440  
-**Email:**dci.pt@devir.com  
+**Email:**<a href="mailto:" data-archived-email="dci.pt@devir.com">dci.pt@devir.com</a>\
 **Website:**[www.devir.pt](http://www.devir.pt/)
 
 ### Public Events

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:42:58+00'
   template: contentful
   sha256: c2f58ac777f8789676b542680c9d68886dea7e7172b85f052ec783678c107ca9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I started telling some *Unstable* card-by-card design stories. As I worked on the set for over six years, I have a lot of stories to tell. So much so that I'm not done yet. But enough of me yapping, let's get to more stories.
 
@@ -249,7 +242,7 @@ Ben is shocked and asks, "Why'd you do that?" Tim replies, "To teach you that ne
 
 # Unstable Service
 
-Once again, I am out of time yet not out of stories. As always, I'm interested in any feedback both on *Unstable* and on this column. You can write to me through email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) to give me feedback.
+Once again, I am out of time yet not out of stories. As always, I'm interested in any feedback both on *Unstable* and on this column. You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) to give me feedback.
 
 Join me next week for my final card-by-card stories on *Unstable*, my last new article of 2017.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:25+00'
   template: contentful
   sha256: 183ea42e67c95a23aa97c3557abe9776385dbfee2b4e3ff94d083b800eb17a7e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 We have a new set with lots of cool cards. I like telling stories. Seems like a perfect match. So, without further ado, let's start the card-by-card stories of *Rivals of Ixalan*.
 
@@ -205,7 +198,7 @@ From that point forward, which was super early in the process, very little chang
 
 # The End of Story Time
 
-That's all the time I have for today. As always, I'm eager to hear your feedback on this column, any cards I talked about, or *Rivals of Ixalan* as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. As always, I'm eager to hear your feedback on this column, any cards I talked about, or *Rivals of Ixalan* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as the stories continue.
 

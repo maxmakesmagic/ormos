@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-07-02 17:49:39+00'
   template: aspx
   sha256: 91bc82de95806c697a3ababa7aca5edf156a33dc02fd109f44630b2265bd4059
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/99/52/99520801d409f3e531e47bea0efec32a5f8434f9142f9fe6ea90f38767da240d.jpg) 
 
@@ -214,7 +207,7 @@ Transit from the Minneapolis airport to the downtown area is very easy and inexp
 ### Contact Information
 
 Tournament Organizer: [Legion Events](http://www.legionevents.com/)  
- Email: steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
  Phone: (608) 616-0841 
 
 **Venue Address** 

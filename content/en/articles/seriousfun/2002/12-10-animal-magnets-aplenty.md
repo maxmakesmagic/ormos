@@ -2141,13 +2141,6 @@ render_recovery:
   labels:
   - Riptide Chronologist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 ### The results of "Break This Card!"
 
@@ -2269,4 +2262,4 @@ Whether listed or not, I hope everyone who entered will find the time and energy
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

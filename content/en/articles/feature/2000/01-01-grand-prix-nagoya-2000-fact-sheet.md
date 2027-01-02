@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-23 05:54:36+00'
   template: drupal
   sha256: 161ea0937d43fcca7b3d2258fb90edad63c4d4486e8510ff0e05f9f7b6463f8a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:padachi@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - padachi@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Magic: The Gathering**™ **-  Pro Tour** **\- New York Qualifier**
 
@@ -104,7 +97,7 @@ Japan DCI Tournament Center
 
 Paul Adachi, Japan Country Manager, Wizards of the Coast, Inc.  
  Tel: (425) 204-5384  
- Email: padachi@wizards.com
+ Email: <a href="mailto:" data-archived-email="padachi@wizards.com">padachi@wizards.com</a>
 
 **Head Judge**
 

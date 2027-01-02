@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:26:24+00'
   template: contentful
   sha256: 6b1173507b46b6f84873beb69e38a8d4a2991f24c2b4a6516f3d8d31bd8e12be
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 With *Theros Beyond Death* out of the way, it's time to start talking about the design of the next product, one near and dear to my heart—*Unsanctioned*. Over the years, I've designed numerous *Un-* sets (aka silver-bordered sets that lean into the more humorous and jovial side of the game). *Unsanctioned* is the first *Un-* product that is not sold in a randomized booster. How did it come to be and how did we design the sixteen new cards in it? Well, sit back, and I'll spin you a tale of the latest *Un-* product.
 
@@ -183,7 +176,7 @@ May you make many Bat- creatures.
 
 # *Un-* Trick Pony
 
-That's all the time I have for today. Hopefully, the title having "Part 1" gave you a hint that I wasn't going to finish. I'm eager to hear your thoughts on today's column, *Unsanctioned*, or any of the cards I talked about. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Hopefully, the title having "Part 1" gave you a hint that I wasn't going to finish. I'm eager to hear your thoughts on today's column, *Unsanctioned*, or any of the cards I talked about. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 2.
 

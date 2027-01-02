@@ -176,13 +176,6 @@ render_recovery:
   - Conquer
   - Orgg
   occurrences: 208
-- code: unsupported_link
-  element: a
-  target: mailto:webcastfeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - webcastfeedback@wizards.com
-  occurrences: 1
 ---
 Welcome to [Pro Tour–Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory)! The crack reporting squad of Bill Stark, Rich Hagon, Josh Bennett, Monty Ashley, Marc Calderaro, and Craig Gibson are combing the halls of the Austin Convention Center for all the inside information.
 
@@ -954,7 +947,7 @@ Eating lunch at PF Chang’s between Champion Challenge and demoing **Duels of t
 
 *2:35 p.m. Aaron Booker, Onsite Technical Support and live Webcast* 
 
-Setting webcast computers up. Quicktime encoding, Windows Media encoding, Flash encoding. If you’d like to see our beta test, email webcastfeedback@wizards.com.
+Setting webcast computers up. Quicktime encoding, Windows Media encoding, Flash encoding. If you’d like to see our beta test, email <a href="mailto:" data-archived-email="webcastfeedback@wizards.com">webcastfeedback@wizards.com</a>.
 
 *2:57 p.m. Chris Lachmann, Pro Tour–San Diego Champion* 
 

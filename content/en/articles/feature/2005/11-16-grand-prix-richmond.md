@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-11 21:56:22+00'
   template: drupal
   sha256: f0b9f0e1112e0b411787694cd12746302c200af182670e43041b1035a421512a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@starcitygames.com
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 
@@ -109,7 +102,7 @@ The main tournament at Grand Prix–Richmond is open to **Magic** players of all
      The structure for Grand Prix–Richmond will be modified Swiss-style (50-minute rounds). If the event has 799 participants or less, the Top 64 players advance to the second day of competition for prizes and invitations. If the event has 800 or more participants, the top 128 will advance to day 2. The top 16 players will receive invitations to Pro Tour-Prague.
 *   **Judges**
     The Head Judge for Grand Prix–Richmond will be Level 5 judge Sheldon Menery.
-     If you wish to volunteer as a judge at Grand Prix–Richmond, please contact Matt Villamaino at events@starcitygames.com
+     If you wish to volunteer as a judge at Grand Prix–Richmond, please contact Matt Villamaino at <a href="mailto:" data-archived-email="events@starcitygames.com">events@starcitygames.com</a>
 *   **Tournament Divisions and Prizes**
      Grand Prix–Richmond will feature the standard “main-tournament” prize schedule as well as a special “Amateur" prize schedule. The Amateur prizes will be paid to the highest-finishing amateur players *regardless of their standing in the Grand Prix*. All prizes are in U.S. Dollars.
 

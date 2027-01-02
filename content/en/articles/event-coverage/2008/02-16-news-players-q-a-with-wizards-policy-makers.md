@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-01-22 00:55:14+00'
   template: drupal
   sha256: 22c8441d0ff3eb75ca3f5b2bac6c1e4ef9374c03d36fd4a3026784d644a6a8f2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 In [a recent article](/en/articles/theweekthatwas/2008/01-18-your-2008-to-do-list) by Brian David-Marshall on the front page of **magicthegathering.com**, a number of changes to the Organized Play programs for **Magic: The Gathering** were announced. While many of these announcements dealt specifically with the Pro Tour, additional announcements about the **Magic** Scholarship Series and State Championships left many players, both professional and not, with important questions about **Magic**, Organized Play, and the Pro Tour.
 
@@ -94,4 +87,4 @@ While Wizards certainly can't make financial promises about future seasons that 
 
 The session ended after more than an hour of discussion and it seemed that most involved left feeling more satisfied than they had been at the beginning of the meeting. Several people were heard saying that they appreciated how much Wizards was trying to let players know what they could, and that the company was even willing to hold sessions like these compared to the way most other companies treat their customers. While some were understandably disappointed in the specifics of some changes, few were willing to argue that Galvin and the individuals involved in making the decisions regarding the OP programs had anything other than the best interests of players and **Magic** in mind, even if they weren't able to provide all of the information some wanted when it came to exact things like budgeting. As Chris said, "These decisions \[regarding the OP programs\] represent the best thinking of the people who have taken **Magic** this far over the past decade and more."
 
-As all of the Wizards employees present stressed, the company definitely cares about its customers and wants to hear your opinions and suggestions. If you're interested in asking more questions or offering up solutions you can use the message boards attached to this article, contact Scott Larabee at scott@wizards.com or speak with a Wizards staff member at the next premier **Magic** event in your area.
+As all of the Wizards employees present stressed, the company definitely cares about its customers and wants to hear your opinions and suggestions. If you're interested in asking more questions or offering up solutions you can use the message boards attached to this article, contact Scott Larabee at <a href="mailto:" data-archived-email="scott@wizards.com">scott@wizards.com</a> or speak with a Wizards staff member at the next premier **Magic** event in your area.

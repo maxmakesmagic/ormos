@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2022-07-01 13:07:33+00'
   template: drupal
   sha256: e89cd972771ecde53bd8e1576fd6c38ba1ff01375197b0f13da9540326b7d227
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gp@gamekeeper.ca
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gp@gamekeeper.ca
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/00/e6/00e6f43032201c1fcdac104cbd348030867affa25bb43f62e79505ca65b3e432.jpg)  
 
@@ -287,7 +280,7 @@ Check [GamekeeperOnline.com GP Montreal page](http://www.gamekeeper.ca/gpmontrea
 Contact Information
 
 Tournament Organizer: [Gamekeeperonline.com](http://www.gamekeeperonline.com/) (Mauro Bongiovanni)  
- Email: gp@gamekeeper.ca  
+ Email: <a href="mailto:" data-archived-email="gp@gamekeeper.ca">gp@gamekeeper.ca</a>\
  Phone Number: 514-272-1984 
 
 **Tournament Location**  

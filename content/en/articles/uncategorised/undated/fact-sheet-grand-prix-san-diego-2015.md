@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 9bda0c4841312c92b61ce588d530353e4fab63ac1c4e78bc1accec63c89d550f
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## GENERAL INFORMATION
@@ -275,4 +268,4 @@ Magali Villeneuve is a fantasy illustrator. She has mainly worked on licences su
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Cascade Games LLC](https://www.facebook.com/CascadeGames)  
-**Email:** questions@cascadegames.com
+**Email:** <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>

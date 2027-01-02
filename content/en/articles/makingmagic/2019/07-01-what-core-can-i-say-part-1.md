@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:46+00'
   template: contentful
   sha256: f7a5f9fa77c7546bb7be2e52041f335559e91ecb1adcb1fea0e1ae8fe2c0fea1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's time for me to start sharing some card-by-card stories. As this wasn't a set I was on the design team for, I'll be talking through cards from more of a head designer perspective. Also, I've decided to focus on all the legendary items in the set, the seven planeswalkers, the eleven creatures, and one noncreature artifact.
 
@@ -166,7 +159,7 @@ Golos is a perfect example of the impact Commander is making throughout the desi
 
 # Living Legends
 
-That's all the time I have for today. I hope you've enjoyed part one of my look at all the legendary cards of *Core Set 2020*. As always, I'm eager for any feedback on today's column, on any of the cards I discussed, or about the set itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you've enjoyed part one of my look at all the legendary cards of *Core Set 2020*. As always, I'm eager for any feedback on today's column, on any of the cards I discussed, or about the set itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two as I talk about the rest of the legendary cards.
 

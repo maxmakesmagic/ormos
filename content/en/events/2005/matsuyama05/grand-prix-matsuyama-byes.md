@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-08-27 20:05:17+00'
   template: classic_asp
   sha256: 2335ac5caab41d78562ac43b64f4816ed039dc86968b96b2610b4de54cb093db
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjgrant@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 [グランプリ松山バイリスト](https://web.archive.org/web/20050913015133/http://www.wizards.com/default.asp?x=grandprix/matsuyama05/byes,,ja)
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-Matsuyama, go to the appropri
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20050522073306/http://www.wizards.com/default.asp?x=grandprix/byes/apla1a">A-G</a></td>&#10;<td><a href="https://web.archive.org/web/20050308074211/http://www.wizards.com/default.asp?x=grandprix/byes/apla2a">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-march-may-2005-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2019-03-20 07:39:43+00'
   template: drupal
   sha256: f03e0224316930e031c7a36eaa6e6e0ba477cb8dda4eea75a36c0044d02d59c3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 When we last [checked on Brawl](/en/articles/feature/2018/07-09-checking-in-on-brawl), I talked about additional Brawl support. Today I'm happy to announce something that is part of this continued support at all levels.
 
@@ -105,7 +98,7 @@ Whether you're already a Brawl player or just curious about the format, this is 
 
 Curious for more details? Check out the [format championships page](https://www.cfbevents.com/richmond-format-championships) over on the Grand Prix website for the event date and further information.
 
-Have any questions or thoughts at all? Feel free to reach out on [Twitter](http://www.twitter.com/gavinverhey) or [Tumblr](http://www.gavinverhey.tumblr.com/), or email me at BeyondBasicsMagic@gmail.com. I'd love to hear from you.
+Have any questions or thoughts at all? Feel free to reach out on [Twitter](http://www.twitter.com/gavinverhey) or [Tumblr](http://www.gavinverhey.tumblr.com/), or email me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd love to hear from you.
 
 I'll be there in Richmond playing in the Brawl Championship, and I hope you'll join me there! If you see me at any point during the weekend, feel free to come by and say hello.
 

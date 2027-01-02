@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-22 06:37:48+00'
   template: drupal
   sha256: 847e2a56117bb84b2b2679e5e6a76a875aeb4e153f0e1eba41535a3f148f6ef7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Predator Week. In honor of Garruk's dark transformation highlighted in *Magic 2015*, we are dedicating a week looking at the darker side of *Magic*. Back during Nicol Bolas Week, [I wrote an article about the nature of villainy](/en/articles/makingmagic/2009/04-06-if-i-had-a-nicol) and what it takes to make a good villain. Today, I'm going to be talking about what it takes to make a good villain card. I'll be doing this by walking through numerous villain cards of the past that I had a hand in designing and talk about how they were created. In other words, today is card-design stories—villain edition.
 
@@ -201,7 +194,7 @@ To flesh out this idea, I turned this card into a white uncommon cycle. Ken like
 
 We're out of time for today. I hope you had fun peeking into the designs of some of *Magic*'s most infamous villains. A story often hangs on the quality of its villain, so it's something we spend a lot of time on.
 
-As always I would love hearing any feedback on today's column. You can email me or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
+As always I would love hearing any feedback on today's column. You can <a href="mailto:" data-archived-email="making.magic@Hotmail.com">email me</a> or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
 
 Join me next week when I get explosive.
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-06 13:52:53+00'
   template: drupal
   sha256: 65a56cd1818f9371440d95212644aa9e2fee3d17b2329f8d49d60fa43979fcc5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:david.vogin@wanadoo.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.vogin@wanadoo.fr
-  occurrences: 1
+render_recovery: []
 ---
 *David Vogin*
 
@@ -176,6 +169,6 @@ I used to believe that I was the best... Why?
 At this point I would like to add important area, greatly inspired by Jaap and Cyril: helping everybody to have fun. Yes, it's definitely an underrated plus to be good at that. As a team member or leader, it helps long days to be shorter and other judges being even happier about their tournament. A judge who's having fun will definitely want to continue and improve. As the Head Judge of a tournament, I'm always very happy when I can make all the players in the tournament applaud or laugh because of a random announcement which is a bit less serious than what players are used to hear. A player who's having fun is a player who will come back.
 
 Many thanks for reading.  
- David VOGIN, david.vogin@wanadoo.fr
+ David VOGIN, <a href="mailto:" data-archived-email="david.vogin@wanadoo.fr">david.vogin@wanadoo.fr</a>
 
 Also many thanks to Cyril, Abdé, Gis and to all the judges who, knowingly or not, helped me a lot in improving and a special thanks to Jaap for his huge help to this article.

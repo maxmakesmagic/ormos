@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: ba8e6c0be1261af7a92620c42c86980688c9cb9c8e3d38c0b0f97e62fead0668
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -203,7 +196,7 @@ Interestingly, the fact that the card shrunk the creature rather than destroyed 
 
 ## "And That's the End!"
 
-We've come to the end of today's column. I hope you've enjoyed these two weeks of design stories. If you have any feedback about today's column, any of the cards I talked about, or *Commander Masters* in general, you can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+We've come to the end of today's column. I hope you've enjoyed these two weeks of design stories. If you have any feedback about today's column, any of the cards I talked about, or *Commander Masters* in general, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for this year's "State of Design" article.
 

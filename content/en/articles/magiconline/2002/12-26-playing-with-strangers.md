@@ -75,13 +75,6 @@ render_recovery:
   labels:
   - Spiritmonger
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmagicconduct@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magicconduct@wizards.com
-  occurrences: 1
 ---
 ### Comments On The Community
 
@@ -139,6 +132,6 @@ Why people still fall for this is beyond me, but I'll say it again. When someone
 
 In my experience, companies and other people who run online services never ask for your password because of security issues. And so Wizards has said, repeatedly, that no one from Wizards will ever ask for your password.
 
-If you get an email supposedly from Wizards of the Coast, check to see if they are writing from a name@wizards.com address--and I don't mean just looking at the address listed. Check the full headers of the email and see if the address really is from Wizards of the Coast. Then, contact the ***Magic** Online* Community Support Group (magicconduct@wizards.com) with the email information and tell them this person is running a scam.
+If you get an email supposedly from Wizards of the Coast, check to see if they are writing from a name@wizards.com address--and I don't mean just looking at the address listed. Check the full headers of the email and see if the address really is from Wizards of the Coast. Then, contact the ***Magic** Online* Community Support Group (<a href="mailto:" data-archived-email="magicconduct@wizards.com">magicconduct@wizards.com</a>) with the email information and tell them this person is running a scam.
 
 Two final pieces of advice, from "The Notebooks of Lazarus Long" by Robert Heinlein: "Never argue with an idiot. Other people may not be able to tell the difference." And my personal favorite: "Never try to have the last word. You might get it."

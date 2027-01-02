@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:28:48+00'
   template: contentful
   sha256: 4c56a5f3f27370d051d6c7b571d7084229b593ee661ee8b6070617264d689f75
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 One of the things you learn when it's your job to continually design *Magic* sets is that sometimes it takes ideas a while to make it to print. Sometimes it's months, sometimes it's years—and sometimes, it can even take over a decade. That's why I've learned over the years the value of patience. As I like to say, "*Magic* is a hungry monster. If you have a good idea, we'll get to it eventually." Today's column is about many of the things I've had to wait for. I'll talk about when I first had the idea, why it didn't happen then, and what eventually got it to print.
 
@@ -211,7 +204,7 @@ This allowed me to dip my toe back into the poison pool and stir some player int
 
 # Playing the Long Game
 
-I hope today's column shows how patience plays into *Magic* design. Sometimes the way to get what you want is to wait for the right opportunity to come along. It can take a while, but it comes eventually. Which brings us to next week. A week from today, I'll have my first *Throne of Eldraine* preview column, which starts with a story of patience as I'll explain how my idea to do a fairy-tale Plane took over a decade to come to fruition. As always, I'm eager for feedback on today's column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+I hope today's column shows how patience plays into *Magic* design. Sometimes the way to get what you want is to wait for the right opportunity to come along. It can take a while, but it comes eventually. Which brings us to next week. A week from today, I'll have my first *Throne of Eldraine* preview column, which starts with a story of patience as I'll explain how my idea to do a fairy-tale Plane took over a decade to come to fruition. As always, I'm eager for feedback on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I *finally* get to talk about *Throne of Eldraine*'s journey to becoming a set.
 

@@ -601,13 +601,6 @@ render_recovery:
   labels:
   - Forsaken Wastes
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -768,4 +761,4 @@ To close this week's treatment of three-player games, here are a few suggestions
 
 Readers should feel free to put more ideas for “triumvariants” up on the message boards. I prefer that to email, since I'll likely read them sooner (and would therefore be more likely to put them in a future article). Thanks in advance for your enthusiasm and good ideas!
 
-*You may contact Anthony at seriousfun@wizards.com. Anthony cannot give deck help. The whole issue of Goldberry has simply upset him too much.*
+*You may contact Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Anthony cannot give deck help. The whole issue of Goldberry has simply upset him too much.*

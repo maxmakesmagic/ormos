@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:59:52+00'
   template: contentful
   sha256: a50cd146b0808f08a783317f945a5ecda6f63b6329c538b93371794f314ce23e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Last week I began my look behind the scenes at the design of *Aether Revolt*, and this week I'm back with the second part. If you haven't read [last week's column](/en/articles/makingmagic/2017/01-03-a-revolting-development-and-design-part-1), I suggest you do as this week's column assumes you have. (If I had the time and materials, I'd have a "Previously in Making *Magic*" video on all Part 2s.) That said, let's continue our story.
 
@@ -169,7 +162,7 @@ All in all, I think that *Aether Revolt* does a wonderful job of finding the spa
 
 That's all the time I have for today. Hopefully, I've given you a little glimpse into the design of *Aether Revolt*. If you have a chance, I heartily encourage you to check out the Prerelease this weekend. This is definitely a set that has to be played to be properly absorbed.
 
-As always, I am eager to hear your feedback on both this column and the new set. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+As always, I am eager to hear your feedback on both this column and the new set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week when I start telling card-by-card design stories.
 

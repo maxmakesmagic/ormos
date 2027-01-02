@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-24 16:27:17+00'
   template: drupal
   sha256: f553e7f9e8528836a504629f01aeaa5cb06bcef7db2b9f3be1563b5f6a78c717
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ***Magic Online*** **Announcements, February 11, 2020**
 
@@ -107,7 +100,7 @@ Sets that can be opened in this CHAOS DRAFT! include:
 
 ## Preliminary Schedule Adjustment
 
-In order to improve the Premier Play experience and maximize participation, we are adjusting the formats of three of our weekly Preliminary events. We expect that there will be additional adjustments in upcoming months as we continue to fine-tune the system. We welcome additional feedback on this system at MagicOnlineFeedback@wizards.com.
+In order to improve the Premier Play experience and maximize participation, we are adjusting the formats of three of our weekly Preliminary events. We expect that there will be additional adjustments in upcoming months as we continue to fine-tune the system. We welcome additional feedback on this system at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>.
 
 <table><thead><tr><th>Time Slot (PT)</th>&#10;			<th>Current Format</th>&#10;			<th>New Format</th>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Monday 12 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy</p>&#10;			</td>&#10;			<td>&#10;			<p>Pauper</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Monday 11 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Pauper</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Friday 12 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Pauper</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy</p>&#10;			</td>&#10;		</tr></tbody></table>
 

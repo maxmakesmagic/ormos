@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: bc971822577a4ce65582be03dec549c1639ad2bfb4f1887464fe55113a408c45
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -357,7 +350,7 @@ Here's the art description for the card:
 
 ## Common Ground
 
-I hope you enjoyed my peek at the design of some of *Phyrexia: All Will Be* *One*'s commons. As always, I'm eager for any feedback, be it about the column, the cards I talked about today, or *Phyrexia: All Will Be One*. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed my peek at the design of some of *Phyrexia: All Will Be* *One*'s commons. As always, I'm eager for any feedback, be it about the column, the cards I talked about today, or *Phyrexia: All Will Be One*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I share more card-by-card stories from *Phyrexia: All Will Be One*.
 

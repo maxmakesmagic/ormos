@@ -79,13 +79,6 @@ render_recovery:
   target: https://share.transistor.fm/e/e387d042/dark
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -174,7 +167,7 @@ Real-world resonance has a different issue. Because it's tied to everyday life, 
 
 ## Proper Education
 
-That's all the time I have for today. I hope you enjoyed this insight into some of the things I learned while designing specific sets. If you enjoyed today's column, I heartily recommend you listen to my podcast. I go much more in depth in my 30-minute episodes. If you have any thoughts on today's column, any of my lessons, or on any of the sets I talked about, you can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)). I plan to do a seventh installment of this column, but not until after I've recorded my "Lessons Learned" podcasts for the next batch, which probably won't be for at least a few months.
+That's all the time I have for today. I hope you enjoyed this insight into some of the things I learned while designing specific sets. If you enjoyed today's column, I heartily recommend you listen to my podcast. I go much more in depth in my 30-minute episodes. If you have any thoughts on today's column, any of my lessons, or on any of the sets I talked about, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)). I plan to do a seventh installment of this column, but not until after I've recorded my "Lessons Learned" podcasts for the next batch, which probably won't be for at least a few months.
 
 Join me next week for a look at something new.
 

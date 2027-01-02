@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-19 05:37:20+00'
   template: drupal
   sha256: d582c6d7e7a3ca202cfe736658490d1845591e1fc4ce226b8563b66ea867a101
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@starcitygames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/63/59/63597826ba53257f1f6c84738a93fbd8cfba997a5a33107a4525d31a24e8c6b4.jpg)**Information**
 
@@ -323,7 +316,7 @@ The Crowne Plaza Denver International Airport is conveniently located just 12 mi
 
 Tournament Organizer: Star City Games  
  Web site: [www.starcitygames.com](http://www.starcitygames.com/)  
- Email: events@starcitygames.com 
+ Email: <a href="mailto:" data-archived-email="events@starcitygames.com">events@starcitygames.com</a>
 
 **Venue Address**
 

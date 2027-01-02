@@ -105,13 +105,6 @@ render_recovery:
   labels:
   - Standstill
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -183,4 +176,4 @@ At a side draft of Grand Prix-Houston, Jeff Taylor managed to draft a combo deck
 
 He played with Time Stretch, a pair of Anarchists and Malevolent Awakening. This is not a very fast combo, but an early Standstill bought him some time. He then cast Time Stretch and used an Anarchist to bring it back. Another Anarchist brought it back yet again, and then he proceeded to use Malevolent Awakening to trade a live Anarchist for a dead one, and take infinite turns. This may in fact have been the first Limited game where player managed to take infinite turns. Taylor placed 2nd in his draft with this deck.
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-01-27 08:42:19+00'
   template: classic_asp
   sha256: 45bfb588f0b14c609bf7b8959f4e080da410d815c7918ca2eee5a94d0cd56e08
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tron.foster@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Japan
 
@@ -79,6 +72,6 @@ Players already holding an invitation to Pro Tour—Columbus are prohibited from
 
 ### Registration Information
 
-Preregistration is required for all Pro Tour—Columbus Qualifier tournaments. Players must register no later than 10 days before the event they wish to participate in. Players may register by contacting Ron Foster, Wizards of the Coast Japan Organized Play Manager, at ron.foster@wizards.com.
+Preregistration is required for all Pro Tour—Columbus Qualifier tournaments. Players must register no later than 10 days before the event they wish to participate in. Players may register by contacting Ron Foster, Wizards of the Coast Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>.
 
 <table><tbody><tr><td><b>Event</b></td>&#10;<td><b>Date</b></td>&#10;<td><b>Location</b></td>&#10;<td><b>Address</b></td>&#10;<td><b>Invites</b></td>&#10;</tr>&#10;<tr><td>Nagoya 1</td>&#10;<td>2008/07/11</td>&#10;<td>Nagoya Waterfront Center</td>&#10;<td>2-1-17 Irifune, Minato-ku, Nagoya-shi, Aichi-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Kyoto</td>&#10;<td>2008/07/17</td>&#10;<td>Kyoto Asny Yamashina</td>&#10;<td>9-2 Juraku-mawari Matsushita-chou, Nakagyou-ku, Kyoto-shi, Kyoto-fu</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Hiroshima</td>&#10;<td>2008/07/18</td>&#10;<td>Green Arena</td>&#10;<td>4-1 Moto-machi, Naka-ku, Hiroshima-shi, Hiroshima-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Kawasaki</td>&#10;<td>2008/07/18</td>&#10;<td>Takatsu Shimin Kaikan</td>&#10;<td>1-4-1 Mizo-no-kuchi, Takatsu-ku, Kawasaki-shi, Kanagawa-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Saitama</td>&#10;<td>2008/07/31</td>&#10;<td>Kawagoe Fukushi Center</td>&#10;<td>1-17-7 Arajuku-machi, Kawagoe-shi, Saitama-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Sapporo</td>&#10;<td>2008/07/31</td>&#10;<td>Kaderu 2.7</td>&#10;<td>Kita 2-jou Nishi 7, Chuuou-ku, Sapporo-shi, Hokkaido</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Fukuoka</td>&#10;<td>2008/08/01</td>&#10;<td>Nishi-shimin Center</td>&#10;<td>957-1 Meinohama-machi, Nishi-ku, Fukuoka-shi, Fukuoka-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Osaka 1</td>&#10;<td>2008/08/01</td>&#10;<td>Yodogawa Kumin Center</td>&#10;<td>2-1-5 Nonaka-minami, Yodogawa-ku, Osaka-shi, Osaka-fu</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Sendai</td>&#10;<td>2008/08/01</td>&#10;<td>Hearnel Sendai</td>&#10;<td>2-12-7 Hon-machi, Aoba-ku, Sendai-shi, Miyagi-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Chiba</td>&#10;<td>2008/08/14</td>&#10;<td>Chiba Shimin Kaikan</td>&#10;<td>1-1 Kaname-machi, Chuuou-ku, Chiba-shi, Chiba-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Tokyo</td>&#10;<td>2008/08/14</td>&#10;<td>Zenriren Building</td>&#10;<td>1-36-4 Yoyogi, Shibuya-ku, Tokyo-to</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Osaka 2</td>&#10;<td>2008/08/15</td>&#10;<td>Yodogawa Kumin Cener</td>&#10;<td>2-1-5 Nonaka-minami, Yodogawa-ku, Osaka-shi, Osaka-fu</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Shikoku</td>&#10;<td>2008/08/15</td>&#10;<td>Marugame Shimin Kaikan</td>&#10;<td>2-4-20 Oote-machi, Marugame-shi, Kagawa-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Nagoya 2</td>&#10;<td>2008/08/29</td>&#10;<td>GP Nagoya Side Event</td>&#10;<td>2-6-3 Fukiage, Chigusa-ku, Nagoya-shi, Aichi-ken</td>&#10;<td>2</td>&#10;</tr>&#10;</tbody></table>

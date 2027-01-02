@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-06-24 22:19:56+00'
   template: drupal
   sha256: e7d0cbfafef5bdbbb49cec503a1379074ae87de737b5c2aa29af4834fef91fc7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Let's talk Commander.
 
@@ -201,7 +194,7 @@ In the meantime, do you have any thoughts about this set, Commander, design, or 
 Have fun with *Core Set 2020* and with building your Commander decks. Here's to a new set!
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](https://twitter.com/gavinverhey)

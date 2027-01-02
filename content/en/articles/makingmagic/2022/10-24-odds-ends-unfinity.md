@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:30:28+00'
   template: contentful
   sha256: 422479f680536fd53572cb86723bd74fe9517034c030be271656f92bf497d5c9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Whenever possible, I like to do mailbag columns about current sets. [*Unfinity*](https://web.archive.org/web/20221024000000/https://magic.wizards.com/en/products/unfinity) is out at [local games stores](https://web.archive.org/web/20221024000000/https://locator.wizards.com/) and online retailers like [Amazon](https://gtly.to/5q6LNEg08), so it's time to answer all your questions about the latest *Un-* set.
 
@@ -267,7 +260,7 @@ For many years, full-art lands were an exclusive of the *Un-* sets. Because full
 
 # "That's It for the Mail"
 
-That's all the time I have for answering questions. Thanks to everyone who sent in a question. I'm sorry I couldn't get to them all. As always, I'd love feedback on this column, on any of my answers, or on *Unfinity* itself. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for answering questions. Thanks to everyone who sent in a question. I'm sorry I couldn't get to them all. As always, I'd love feedback on this column, on any of my answers, or on *Unfinity* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when *The Brothers' War* previews begin.
 

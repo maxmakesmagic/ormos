@@ -53,13 +53,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:volunteer@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - volunteer@pastimes.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -138,7 +131,7 @@ $35.00
 > 
 > If you wish to volunteer as a judge at Grand Prix–Indianapolis, please fill out the form at [www.pastimes.net/gpvolunteer.htm](https://web.archive.org/web/20130630125357/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.pastimes.net/gpvolunteer.htm)
 > 
-> If you have additional questions, please e-mail volunteer@pastimes.net
+> If you have additional questions, please e-mail <a href="mailto:" data-archived-email="volunteer@pastimes.net">volunteer@pastimes.net</a>
 
 ### Notes
 

@@ -73,14 +73,7 @@ archive_source:
   captured_at: '2020-11-08 13:57:08+00'
   template: drupal
   sha256: daea10cd8cd3d37d817d1bbcd30fc76177f5f08852850d038a525071367d6479
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Sealed is great. Maybe the greatest. But we think we can make it even better.
 
@@ -165,4 +158,4 @@ If you want more *Oath of the Gatewatch* action, fear not! We'll have that for y
 *   Wednesday, February 3, with the downtime:
     *   Constructed booster prizes become a mix of *Battle for Zendikar* and *Oath of the Gatewatch* boosters
 
-Your feedback is valuable in helping to create fun experiences on *Magic Online*. You can direct feedback to so very many places. There's the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), [my personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at magiconlinefeedback@wizards.com. No bonus points will be awarded for hitting all four.
+Your feedback is valuable in helping to create fun experiences on *Magic Online*. You can direct feedback to so very many places. There's the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), [my personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. No bonus points will be awarded for hitting all four.

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:32:27+00'
   template: contentful
   sha256: cc7ba8957e9570a752769eea3988d25e2760585157433d55b9ac846e4e64efcc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Every day, I answer questions on my blog (called [Blogatog](https://markrosewater.tumblr.com/); check it out if you've never seen it) about all sorts of *Magic*/game design–related things. On many days, one topic will grab people's attention and become the issue of the day. Today's article was inspired by one such "issue of the day." One involving this little guy:
 
@@ -183,7 +176,7 @@ The key is recognizing what the rule adds to the game and what happens when it g
 
 # Rule Out
 
-And that brings us to the end of today's column. I've been doing a bunch of podcasts using my blog as fodder for topics. I'm curious what you all think of me doing it more for my column. As always, you can contact me through my email or any of my social media accounts ([Tumblr](http://markrosewater.tumblr.com/), [Twitter](https://twitter.com/maro254), and [Instagram](http://instagram.com/mtgmaro)). Please let me know your thoughts on today's column and any points I made in it. As always, I appreciate your feedback.
+And that brings us to the end of today's column. I've been doing a bunch of podcasts using my blog as fodder for topics. I'm curious what you all think of me doing it more for my column. As always, you can contact me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Tumblr](http://markrosewater.tumblr.com/), [Twitter](https://twitter.com/maro254), and [Instagram](http://instagram.com/mtgmaro)). Please let me know your thoughts on today's column and any points I made in it. As always, I appreciate your feedback.
 
 Join me next week (in the evening on Saturday, July 20, after our San Diego Comic-Con panel) for one of those articles I do that gets everyone talking.
 

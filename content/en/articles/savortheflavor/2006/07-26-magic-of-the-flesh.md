@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-08-13 19:30:13+00'
   template: drupal
   sha256: 6ad9ceddd994759f8a59efeae892913a10891c8bfd0b43f4300546f857ec7f1d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:nametheformat@wizards.com?subject=Magic%20Ink%20Submission
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - this email link
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -119,4 +112,4 @@ Drawing power through ink is not limited to the **Magic** world. Every day, all 
 
 A few years ago, I got an email from a fella in Russia (if I remember correctly.) He sent me a photo of his shoulder tattoo of [Goblin Piledriver](https://web.archive.org/web/20060726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver). I was amazed at his love and commitment to **Magic** and to my artwork. I was flattered and jazzed all at once. Somehow, he had taken a horizontal, color composition and did it up in spectacular fashion vertically and in black ink only. Awesome!
 
-If you have some **Magic** tatts, and you want to show them off to the world, click to download [this release form](https://web.archive.org/web/20060726000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/MTG_Tattoo_Image_Release.doc) and then fill it out completely. Then you can use this email link to send in your attachments (pictures and the completed release form). The release form requires a signature, so you can either scan in the completed form and attach it or just take a picture of it with your camera and just attach that. We'll keep the email address open for now to see how long we keep getting quality submissions. One thing I can't stress enough, if you don't include the fully completed release form in the email we simply can't show the pictures, so make sure you've got everything when you hit send. (Also, the email link will automatically generate a subject line - please leave that subject line alone as that's what we'll be using to separate these out from the inevitable spam.) We'll share the best with the world, so keep watching!
+If you have some **Magic** tatts, and you want to show them off to the world, click to download [this release form](https://web.archive.org/web/20060726000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/MTG_Tattoo_Image_Release.doc) and then fill it out completely. Then you can use <a href="mailto:" data-archived-email="nametheformat@wizards.com?subject=Magic%20Ink%20Submission">this email link</a> to send in your attachments (pictures and the completed release form). The release form requires a signature, so you can either scan in the completed form and attach it or just take a picture of it with your camera and just attach that. We'll keep the email address open for now to see how long we keep getting quality submissions. One thing I can't stress enough, if you don't include the fully completed release form in the email we simply can't show the pictures, so make sure you've got everything when you hit send. (Also, the email link will automatically generate a subject line - please leave that subject line alone as that's what we'll be using to separate these out from the inevitable spam.) We'll share the best with the world, so keep watching!

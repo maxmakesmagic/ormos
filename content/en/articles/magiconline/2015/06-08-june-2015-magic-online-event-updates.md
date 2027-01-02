@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-09-06 20:15:09+00'
   template: drupal
   sha256: 4836150edc5662aed2345c7b1807879dc0bb2d3af7a00b2313981e8859bd8214
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Since my last [article](/en/articles/magiconline/2015/03-16-april-2015-event-changes), the team I am leading, the *Magic Online* Economy Strike Force, is hard at work evaluating the *Magic Online* economy and event structure, especially focused on constructed events. I hope to talk to you about this more soon, but we do have some events coming up that I want to share with you today.
 
@@ -110,7 +103,7 @@ Obviously, as we transition, we will be giving players full credit for the Phant
 
 The *Dragons of Tarkir/Fate Reforged* Phantom Sealed events will begin using the new Play Points after that downtime, as will future Cube Events, but no event types beyond those already using Phantom Points will be using Play Points at this time. You can see the details of the *Dragons of Tarkir/Fate Reforged* Sealed Event as it will exist after July 22 [below](#DTKFRFSealed).
 
-As always, feedback on any of these changes can be made on Twitter to the official Twitter account ([@MagicOnline](https://twitter.com/MagicOnline)), my own twitter account ([@mtg\_lee](https://twitter.com/mtg_lee)), or to magiconlinefeedback@wizards.com.
+As always, feedback on any of these changes can be made on Twitter to the official Twitter account ([@MagicOnline](https://twitter.com/MagicOnline)), my own twitter account ([@mtg\_lee](https://twitter.com/mtg_lee)), or to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Lee Sharpe  
  Digital Product Manager—*Magic Online* Events

@@ -42,98 +42,7 @@ archive_source:
   captured_at: '2013-04-11 22:53:01+00'
   template: aspx
   sha256: 4ab0a8d68c6ceeec9e19bfc7a007164e9ee4ccedc07642d104111e20de503973
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@icacup.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:meg-h@beige.plala.or.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:miyaken@lom.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:kamoya@io.ocn.ne.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ume-nao@myad.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtg.japan@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:jylnet@beige.ocn.ne.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dianna@mvb.biglobe.ne.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:pao@f-o-rainbow.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:events@nekoyan.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:tachio@dream-egg.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:kyushumtg@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:kuin@magikuin.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/grandprix/images/GPtrials.jpg) 
 
@@ -192,4 +101,4 @@ render_recovery:
 
 **Note:** The date for the Nagano trial has changed.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Date</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Location</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Venue</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Registration</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Tournament Organizer</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Email or Website</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-08</td>&#10;    <td>Hokkaido, Sapporo-shi</td>&#10;    <td>Chieria</td>&#10;    <td>9:30-10:00</td>&#10;    <td>Mitsunori Makino</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-22</td>&#10;    <td>Miyagi-ken, Sendai-shi</td>&#10;    <td>Tsutsuji-ga-oka Shi-min Center</td>&#10;    <td>9:30-10:30</td>&#10;    <td>Toshiyuki Seino</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-22</td>&#10;    <td>Chiba-ken, Chiba-shi</td>&#10;    <td>Chiba Shi-min Kaikan</td>&#10;    <td>9:30-10:20</td>&#10;    <td>Takeshi Miyasaka</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-11</td>&#10;    <td>Chiba-ken, Chiba-shi</td>&#10;    <td>Chiba Shi-min Kaikan</td>&#10;    <td>9:30-10:20</td>&#10;    <td>Takeshi Miyasaka</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-08</td>&#10;    <td>Saitama-ken, Kawagoe-shi</td>&#10;    <td>Kawagoe Fukushi Center</td>&#10;    <td>9:20-10:00</td>&#10;    <td>Kazuhiro Wakatsuki</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-21</td>&#10;    <td>Tokyo-to, Itabashi-ku</td>&#10;    <td>Itabashi Ku-ritsu Green Hall</td>&#10;    <td>10:00-10:20</td>&#10;    <td>Naoaki Umesaki</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-12</td>&#10;    <td>Tokyo-to, Itabashi-ku</td>&#10;    <td>Itabashi Ku-ritsu Green Hall</td>&#10;    <td>10:00-10:20</td>&#10;    <td>Naoaki Umesaki</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-22</td>&#10;    <td>Kanagawa-ken, Yokohama-shi</td>&#10;    <td>Nishi Koukaidou</td>&#10;    <td>9:30-10:30</td>&#10;    <td>Tomoya Nakajima</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-04</td>&#10;    <td>Kanagawa-ken, Yokohama-shi</td>&#10;    <td>Nishi Koukaidou</td>&#10;    <td>9:30-10:30</td>&#10;    <td>Tomoya Nakajima</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-20</td>&#10;    <td>Nagano-ken, Nagano-shi</td>&#10;    <td>Monzen Plaza</td>&#10;    <td>10:10-10:30</td>&#10;    <td>Jun Yanagisawa</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-15</td>&#10;    <td>Aich-ken, Nagoya-shi</td>&#10;    <td>Nagoya Kouwan Kaikan</td>&#10;    <td>9:10-10:30</td>&#10;    <td>Yuu Kanazawa</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-05</td>&#10;    <td>Aich-ken, Nagoya-shi</td>&#10;    <td>Nagoya Kouwan Kaikan</td>&#10;    <td>9:10-10:30</td>&#10;    <td>Yuu Kanazawa</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-15</td>&#10;    <td>Ishikawa-ken, Kanazawa-shi</td>&#10;    <td>Kanazawa Kageki-za</td>&#10;    <td>10:00-10:30</td>&#10;    <td>Kaoru Yonemura</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-08</td>&#10;    <td>Fukui-ken, Fukui-shi</td>&#10;    <td>Fukui-shi Chiiki Kouryuu Plaza</td>&#10;    <td>12:30-13:00</td>&#10;    <td>Kaoru Yonemura</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-15</td>&#10;    <td>Osaka-fu, Osaka-shi</td>&#10;    <td>Minato Ku-min Center</td>&#10;    <td>10:00-10:30</td>&#10;    <td>Satoshi Miyamoto</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-15</td>&#10;    <td>Hyogo-ken, Nishinomiya-shi</td>&#10;    <td>Nishinomiya Shi-min Kaikan</td>&#10;    <td>9:30-10:00</td>&#10;    <td>Satoshi Miyamoto</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-15</td>&#10;    <td>Ehime-ken, Matsuyama-shi</td>&#10;    <td>Table Game Square &quot;Draw&quot;</td>&#10;    <td>12:20-12:50</td>&#10;    <td>Shin'ichirou Tachibana</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-12</td>&#10;    <td>Hiroshima-ken, Fukuyama-shi</td>&#10;    <td>Fukuyama Shi-min Sankaku Center</td>&#10;    <td>9:20-9:50</td>&#10;    <td>Shin'ichirou Tachibana</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-14</td>&#10;    <td>Fukuoka-ken, Fukuoka-shi</td>&#10;    <td>Jounan Shi-min Center</td>&#10;    <td>9:50-10:20</td>&#10;    <td>Makoto Oobayashi</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-11</td>&#10;    <td>Fukuoka-ken, Fukuoka-shi</td>&#10;    <td>Sawara Shi-min Center</td>&#10;    <td>9:50-10:20</td>&#10;    <td>Makoto Oobayashi</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-12</td>&#10;    <td>Hokkaido, Muroran-shi</td>&#10;    <td>Nakajima Kaikan</td>&#10;    <td>10:00-10:30</td>&#10;    <td>Yuusuke Miwa</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-12</td>&#10;    <td>Osaka-fu, Osaka-shi</td>&#10;    <td>Kita Ku-min Center</td>&#10;    <td>10:00-10:30</td>&#10;    <td>Satoshi Miyamoto</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Date</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Location</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Venue</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Registration</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Tournament Organizer</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2009/kobe09/grand-prixkobe-2009-trials">&#10;        <b>Email or Website</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-08</td>&#10;    <td>Hokkaido, Sapporo-shi</td>&#10;    <td>Chieria</td>&#10;    <td>9:30-10:00</td>&#10;    <td>Mitsunori Makino</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@icacup.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-22</td>&#10;    <td>Miyagi-ken, Sendai-shi</td>&#10;    <td>Tsutsuji-ga-oka Shi-min Center</td>&#10;    <td>9:30-10:30</td>&#10;    <td>Toshiyuki Seino</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="meg-h@beige.plala.or.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-22</td>&#10;    <td>Chiba-ken, Chiba-shi</td>&#10;    <td>Chiba Shi-min Kaikan</td>&#10;    <td>9:30-10:20</td>&#10;    <td>Takeshi Miyasaka</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="miyaken@lom.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-11</td>&#10;    <td>Chiba-ken, Chiba-shi</td>&#10;    <td>Chiba Shi-min Kaikan</td>&#10;    <td>9:30-10:20</td>&#10;    <td>Takeshi Miyasaka</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="miyaken@lom.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-08</td>&#10;    <td>Saitama-ken, Kawagoe-shi</td>&#10;    <td>Kawagoe Fukushi Center</td>&#10;    <td>9:20-10:00</td>&#10;    <td>Kazuhiro Wakatsuki</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="kamoya@io.ocn.ne.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-21</td>&#10;    <td>Tokyo-to, Itabashi-ku</td>&#10;    <td>Itabashi Ku-ritsu Green Hall</td>&#10;    <td>10:00-10:20</td>&#10;    <td>Naoaki Umesaki</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ume-nao@myad.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-12</td>&#10;    <td>Tokyo-to, Itabashi-ku</td>&#10;    <td>Itabashi Ku-ritsu Green Hall</td>&#10;    <td>10:00-10:20</td>&#10;    <td>Naoaki Umesaki</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ume-nao@myad.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-22</td>&#10;    <td>Kanagawa-ken, Yokohama-shi</td>&#10;    <td>Nishi Koukaidou</td>&#10;    <td>9:30-10:30</td>&#10;    <td>Tomoya Nakajima</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="mtg.japan@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-04</td>&#10;    <td>Kanagawa-ken, Yokohama-shi</td>&#10;    <td>Nishi Koukaidou</td>&#10;    <td>9:30-10:30</td>&#10;    <td>Tomoya Nakajima</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="mtg.japan@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-20</td>&#10;    <td>Nagano-ken, Nagano-shi</td>&#10;    <td>Monzen Plaza</td>&#10;    <td>10:10-10:30</td>&#10;    <td>Jun Yanagisawa</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jylnet@beige.ocn.ne.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-15</td>&#10;    <td>Aich-ken, Nagoya-shi</td>&#10;    <td>Nagoya Kouwan Kaikan</td>&#10;    <td>9:10-10:30</td>&#10;    <td>Yuu Kanazawa</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="dianna@mvb.biglobe.ne.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-05</td>&#10;    <td>Aich-ken, Nagoya-shi</td>&#10;    <td>Nagoya Kouwan Kaikan</td>&#10;    <td>9:10-10:30</td>&#10;    <td>Yuu Kanazawa</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="dianna@mvb.biglobe.ne.jp">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-15</td>&#10;    <td>Ishikawa-ken, Kanazawa-shi</td>&#10;    <td>Kanazawa Kageki-za</td>&#10;    <td>10:00-10:30</td>&#10;    <td>Kaoru Yonemura</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="pao@f-o-rainbow.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-08</td>&#10;    <td>Fukui-ken, Fukui-shi</td>&#10;    <td>Fukui-shi Chiiki Kouryuu Plaza</td>&#10;    <td>12:30-13:00</td>&#10;    <td>Kaoru Yonemura</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="pao@f-o-rainbow.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-02-15</td>&#10;    <td>Osaka-fu, Osaka-shi</td>&#10;    <td>Minato Ku-min Center</td>&#10;    <td>10:00-10:30</td>&#10;    <td>Satoshi Miyamoto</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@nekoyan.net">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-15</td>&#10;    <td>Hyogo-ken, Nishinomiya-shi</td>&#10;    <td>Nishinomiya Shi-min Kaikan</td>&#10;    <td>9:30-10:00</td>&#10;    <td>Satoshi Miyamoto</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@nekoyan.net">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-15</td>&#10;    <td>Ehime-ken, Matsuyama-shi</td>&#10;    <td>Table Game Square &quot;Draw&quot;</td>&#10;    <td>12:20-12:50</td>&#10;    <td>Shin'ichirou Tachibana</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="tachio@dream-egg.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-12</td>&#10;    <td>Hiroshima-ken, Fukuyama-shi</td>&#10;    <td>Fukuyama Shi-min Sankaku Center</td>&#10;    <td>9:20-9:50</td>&#10;    <td>Shin'ichirou Tachibana</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="tachio@dream-egg.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-03-14</td>&#10;    <td>Fukuoka-ken, Fukuoka-shi</td>&#10;    <td>Jounan Shi-min Center</td>&#10;    <td>9:50-10:20</td>&#10;    <td>Makoto Oobayashi</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="kyushumtg@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-11</td>&#10;    <td>Fukuoka-ken, Fukuoka-shi</td>&#10;    <td>Sawara Shi-min Center</td>&#10;    <td>9:50-10:20</td>&#10;    <td>Makoto Oobayashi</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="kyushumtg@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-12</td>&#10;    <td>Hokkaido, Muroran-shi</td>&#10;    <td>Nakajima Kaikan</td>&#10;    <td>10:00-10:30</td>&#10;    <td>Yuusuke Miwa</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="kuin@magikuin.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2009-04-12</td>&#10;    <td>Osaka-fu, Osaka-shi</td>&#10;    <td>Kita Ku-min Center</td>&#10;    <td>10:00-10:30</td>&#10;    <td>Satoshi Miyamoto</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="events@nekoyan.net">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

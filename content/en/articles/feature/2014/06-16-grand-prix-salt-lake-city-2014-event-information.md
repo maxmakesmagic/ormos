@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-21 12:29:16+00'
   template: drupal
   sha256: f832964770b40854f7bcfd8493715b81185d118792088a73e399db93afa67bf8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpslc14/GP_SaltLakeCity_wide.jpg)**Information**
 
@@ -261,7 +254,7 @@ The following **Magic** artists will be attending the Grand prix to sign cards, 
 ### Contact Information
 
 Tournament Organizer: [Cascade Games, LLC.](http://www.cascadegames.com/)  
- Email: questions@cascadegames.com 
+ Email: <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>
 
 **Venue Address**
 

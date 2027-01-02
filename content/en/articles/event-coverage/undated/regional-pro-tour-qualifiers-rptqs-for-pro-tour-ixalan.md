@@ -35,265 +35,6 @@ archive_source:
   template: drupal
   sha256: 83b87d484e5376716ea7f6d64ee6a79a4a19049465095c3099252e56cb5b4d17
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:PremierPlay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - PremierPlay@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:ptqfeedback@wizards.com?subject=PTQ%20Feedback
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - click here
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:v.alvarez@facetofacegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:contact@magicbazar.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:magic@tcgwarehouse.de
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:sklep@planeswalker.pl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@dragonslair.se
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:srobbins01@cox.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jeff@enchantedgrounds.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@gametimeindy.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@dreamersvault.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:johnathan@playgamecafe.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ron@mrniceguygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@madnessgames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:fstanley@moxboardinghouse.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mad_scientist@gameslaboratory.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:atendimento@bazardebagda.com.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:toronto@facetofacegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@magicsur.cl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:284675387@qq.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:support@darksphere.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:hideout.news@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:bigmagic.mtg@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@hareruyamtg.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ventas@gamesmart.mx
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@magicunited.nl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:edinorognov@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@tiendaitaca.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jc01556580@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:hobby.bugong@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@eudomonia.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mgr.maitland@coolstuffgames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@pandemoniumbooks.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@topdeckgamesonline.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:admin@eventhorizonsgames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:rickm@tnlg.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -333,7 +74,7 @@ The following players may ***not*** compete in Regional Pro Tour Qualifiers for 
 *   Players that are members of the Pro Tour Hall of Fame.
 *   Players that are otherwise already qualified for Pro Tour *Ixalan*.
 
-If you have any questions as to your eligibility to play in a particular Preliminary Pro Tour Qualifier, please email your inquiry to PremierPlay@wizards.com.
+If you have any questions as to your eligibility to play in a particular Preliminary Pro Tour Qualifier, please email your inquiry to <a href="mailto:" data-archived-email="PremierPlay@wizards.com">PremierPlay@wizards.com</a>.
 
 Complete information about invitations to Pro Tours can be found in the [*Magic: The Gathering* Invitation Policy](https://web.archive.org/web/20220814061256/http://wpn.wizards.com/en/document/magic-premier-event-invitation-policy).
 
@@ -405,7 +146,7 @@ Players who have general questions about the *Magic: The Gathering* trading card
 
 The round of Regional Pro Tour Qualifiers taking place between August 12 and August 20, 2017 will have two *Magic Online* Regional Pro Tour Qualifiers in which qualified players may participate. The first will take place on August 19 at 2 p.m. PT, and the second one will take place August 26 at 5 a.m. PT.
 
-To register for a *Magic Online* Regional Pro Tour Qualifier, a player who is qualified to compete in that round of Regional Pro Tour Qualifiers must send an email to PremierPlay@wizards.com with the following elements:
+To register for a *Magic Online* Regional Pro Tour Qualifier, a player who is qualified to compete in that round of Regional Pro Tour Qualifiers must send an email to <a href="mailto:" data-archived-email="PremierPlay@wizards.com">PremierPlay@wizards.com</a> with the following elements:
 
 *   The title of the email should be "*Magic Online* RPTQ."
 
@@ -428,7 +169,7 @@ The prize structures for Magic Online Regional Pro Tour Qualifiers differ from t
 
 ## Tell Us About Your Regional PTQ!
 
-Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please click here and provide us with the date and location of the event(s) you participated in and a brief description of your experience.
+Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please <a href="mailto:" data-archived-email="ptqfeedback@wizards.com?subject=PTQ%20Feedback">click here</a> and provide us with the date and location of the event(s) you participated in and a brief description of your experience.
 
 Your feedback is very valuable. Thank you in advance for your time!
 
@@ -436,4 +177,4 @@ Your feedback is very valuable. Thank you in advance for your time!
 
 Regional Pro Tour Qualifiers (RPTQs) for Pro Tour *Ixalan* take place August 12-13, 2017 and August 19-20, 2017. The format for this round of RPTQs is Standard.
 
-<table><colgroup><col><col><col><col><col><col><col><col></colgroup><tbody><tr><td>LCQ Date</td>&#10;			<td>RPTQ Date</td>&#10;			<td>Format</td>&#10;			<td>Location</td>&#10;			<td>City</td>&#10;			<td>Region</td>&#10;			<td>Country</td>&#10;			<td>Email</td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=214683&amp;addrid=214683&amp;p=Canada">Jeux Face a Face</a></td>&#10;			<td>Verdun (Montréal)</td>&#10;			<td>Quebec</td>&#10;			<td>Canada</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=339599&amp;addrid=339599&amp;p=France">Magic Bazar Paris</a></td>&#10;			<td>Paris</td>&#10;			<td>Paris</td>&#10;			<td>France</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376951&amp;addrid=376951&amp;p=Germany">TCG Warehouse</a></td>&#10;			<td>Leipzig</td>&#10;			<td>Sachsen</td>&#10;			<td>Germany</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354826&amp;addrid=354826&amp;p=Poland">Planeswalker.pl</a></td>&#10;			<td>Warsaw</td>&#10;			<td> </td>&#10;			<td>Poland</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=227427&amp;addrid=227427&amp;p=Sweden">Dragons Lair - Stockholm</a></td>&#10;			<td>Stockholm</td>&#10;			<td> </td>&#10;			<td>Sweden</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=347068&amp;addrid=347068&amp;p=United%20States">Game Empire - San Diego</a></td>&#10;			<td>San Diego</td>&#10;			<td>California</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=363079&amp;addrid=363079&amp;p=United%20States">Enchanted Grounds - Littleton</a></td>&#10;			<td>Littleton</td>&#10;			<td>Colorado</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=344100&amp;addrid=344100&amp;p=United%20States">Pastimes</a></td>&#10;			<td>Niles</td>&#10;			<td>Illinois</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=347214&amp;addrid=347214&amp;p=United%20States">Game Time</a></td>&#10;			<td>Indianapolis</td>&#10;			<td>Indiana</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376628&amp;addrid=376628&amp;p=United%20States">Dreamers Vault Games - Burnsville</a></td>&#10;			<td>Burnsville</td>&#10;			<td>Minnesota</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=287497&amp;addrid=287497&amp;p=United%20States">Game Cafe</a></td>&#10;			<td>Independence</td>&#10;			<td>Missouri</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354850&amp;addrid=354850&amp;p=United%20States">Mr Nice Guy Games</a></td>&#10;			<td>Monroeville</td>&#10;			<td>Pennsylvania</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=353602&amp;addrid=353602&amp;p=United%20States">Madness Games and Comics - Plano</a></td>&#10;			<td>Plano</td>&#10;			<td>Texas</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=360230&amp;addrid=360230&amp;p=United%20States">Mox Boarding House</a></td>&#10;			<td>Bellevue</td>&#10;			<td>Washington</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=357715&amp;addrid=357715&amp;p=Australia">Games Laboratory</a></td>&#10;			<td>MELBOURNE</td>&#10;			<td>Victoria</td>&#10;			<td>Australia</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=375346&amp;addrid=375346&amp;p=Brazil">Terramedia</a></td>&#10;			<td>Sao Paulo</td>&#10;			<td>São Paulo</td>&#10;			<td>Brazil</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=374132&amp;addrid=374132&amp;p=Canada">Face To Face Games - Toronto</a></td>&#10;			<td>Toronto</td>&#10;			<td>Ontario</td>&#10;			<td>Canada</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=358148&amp;addrid=358148&amp;p=Chile">Magicsur Chile</a></td>&#10;			<td>Santiago</td>&#10;			<td>Región Metropolitana de Santiago</td>&#10;			<td>Chile</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=355179&amp;addrid=355179&amp;p=China">曲多卡牌/Qu Duo Card Store</a></td>&#10;			<td>北京</td>&#10;			<td>Beijing</td>&#10;			<td>China</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=355458&amp;addrid=355458&amp;p=England">Dark Sphere</a></td>&#10;			<td>London</td>&#10;			<td> </td>&#10;			<td>England</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=355745&amp;addrid=355745&amp;p=Guatemala">The Hideout</a></td>&#10;			<td>Guatemala City</td>&#10;			<td>Guatemala</td>&#10;			<td>Guatemala</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=353774&amp;addrid=353774&amp;p=Japan">BIG MAGICなんば店</a></td>&#10;			<td>大阪市</td>&#10;			<td>Osaka-fu</td>&#10;			<td>Japan</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354031&amp;addrid=354031&amp;p=Japan">晴れる屋トーナメントセンター</a></td>&#10;			<td>新宿区</td>&#10;			<td>Tokyo-to</td>&#10;			<td>Japan</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=343828&amp;addrid=343828&amp;p=Mexico">Gamesmart</a></td>&#10;			<td>México City</td>&#10;			<td>Distrito Federal</td>&#10;			<td>Mexico</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=320877&amp;addrid=320877&amp;p=Netherlands">Magic United</a></td>&#10;			<td>Rotterdam</td>&#10;			<td> </td>&#10;			<td>Netherlands</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=351742&amp;addrid=351742&amp;p=Russian%20Federation">Edinorog</a></td>&#10;			<td>Moscow</td>&#10;			<td> </td>&#10;			<td>Russian Federation</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=377225&amp;addrid=377225&amp;p=Spain">Hotel VP Jardin Metropolitano</a></td>&#10;			<td>Madrid</td>&#10;			<td>Madrid</td>&#10;			<td>Spain</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376224&amp;addrid=376224&amp;p=Taiwan,%20Province%20of%20China">Cat's Footprint Playground/貓腳印遊樂園</a></td>&#10;			<td>Taoyuan City</td>&#10;			<td>Taoyuan</td>&#10;			<td>Taiwan, Province of China</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=363043&amp;addrid=363043&amp;p=Thailand">Hobby Bugong</a></td>&#10;			<td>Bangkok</td>&#10;			<td>Krung Thep Maha Nakhon [Bangkok]</td>&#10;			<td>Thailand</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=234638&amp;addrid=234638&amp;p=United%20States">Eudemonia</a></td>&#10;			<td>Berkeley</td>&#10;			<td>California</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=349923&amp;addrid=349923&amp;p=United%20States">Cool Stuff Games - Maitland</a></td>&#10;			<td>Maitland</td>&#10;			<td>Florida</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=296882&amp;addrid=296882&amp;p=United%20States">Pandemonium Books and Games</a></td>&#10;			<td>Cambridge</td>&#10;			<td>Massachusetts</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=343925&amp;addrid=343925&amp;p=United%20States">Top Deck Games</a></td>&#10;			<td>Westmont</td>&#10;			<td>New Jersey</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354070&amp;addrid=354070&amp;p=United%20States">Event Horizon Games</a></td>&#10;			<td>Raleigh</td>&#10;			<td>North Carolina</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376563&amp;addrid=376563&amp;p=United%20States">The Next Level Games</a></td>&#10;			<td>Nashville</td>&#10;			<td>Tennessee</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr></tbody></table>
+<table><colgroup><col><col><col><col><col><col><col><col></colgroup><tbody><tr><td>LCQ Date</td>&#10;			<td>RPTQ Date</td>&#10;			<td>Format</td>&#10;			<td>Location</td>&#10;			<td>City</td>&#10;			<td>Region</td>&#10;			<td>Country</td>&#10;			<td>Email</td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=214683&amp;addrid=214683&amp;p=Canada">Jeux Face a Face</a></td>&#10;			<td>Verdun (Montréal)</td>&#10;			<td>Quebec</td>&#10;			<td>Canada</td>&#10;			<td><a href="mailto:" data-archived-email="v.alvarez@facetofacegames.com">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=339599&amp;addrid=339599&amp;p=France">Magic Bazar Paris</a></td>&#10;			<td>Paris</td>&#10;			<td>Paris</td>&#10;			<td>France</td>&#10;			<td><a href="mailto:" data-archived-email="contact@magicbazar.fr">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376951&amp;addrid=376951&amp;p=Germany">TCG Warehouse</a></td>&#10;			<td>Leipzig</td>&#10;			<td>Sachsen</td>&#10;			<td>Germany</td>&#10;			<td><a href="mailto:" data-archived-email="magic@tcgwarehouse.de">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354826&amp;addrid=354826&amp;p=Poland">Planeswalker.pl</a></td>&#10;			<td>Warsaw</td>&#10;			<td> </td>&#10;			<td>Poland</td>&#10;			<td><a href="mailto:" data-archived-email="sklep@planeswalker.pl">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=227427&amp;addrid=227427&amp;p=Sweden">Dragons Lair - Stockholm</a></td>&#10;			<td>Stockholm</td>&#10;			<td> </td>&#10;			<td>Sweden</td>&#10;			<td><a href="mailto:" data-archived-email="info@dragonslair.se">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=347068&amp;addrid=347068&amp;p=United%20States">Game Empire - San Diego</a></td>&#10;			<td>San Diego</td>&#10;			<td>California</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="srobbins01@cox.net">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=363079&amp;addrid=363079&amp;p=United%20States">Enchanted Grounds - Littleton</a></td>&#10;			<td>Littleton</td>&#10;			<td>Colorado</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="jeff@enchantedgrounds.com">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=344100&amp;addrid=344100&amp;p=United%20States">Pastimes</a></td>&#10;			<td>Niles</td>&#10;			<td>Illinois</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="info@pastimes.net">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=347214&amp;addrid=347214&amp;p=United%20States">Game Time</a></td>&#10;			<td>Indianapolis</td>&#10;			<td>Indiana</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="events@gametimeindy.com">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376628&amp;addrid=376628&amp;p=United%20States">Dreamers Vault Games - Burnsville</a></td>&#10;			<td>Burnsville</td>&#10;			<td>Minnesota</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="info@dreamersvault.com">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=287497&amp;addrid=287497&amp;p=United%20States">Game Cafe</a></td>&#10;			<td>Independence</td>&#10;			<td>Missouri</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="johnathan@playgamecafe.com">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354850&amp;addrid=354850&amp;p=United%20States">Mr Nice Guy Games</a></td>&#10;			<td>Monroeville</td>&#10;			<td>Pennsylvania</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="ron@mrniceguygames.com">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=353602&amp;addrid=353602&amp;p=United%20States">Madness Games and Comics - Plano</a></td>&#10;			<td>Plano</td>&#10;			<td>Texas</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="events@madnessgames.com">Email</a></td>&#10;		</tr><tr><td>8/12/2017</td>&#10;			<td>8/13/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=360230&amp;addrid=360230&amp;p=United%20States">Mox Boarding House</a></td>&#10;			<td>Bellevue</td>&#10;			<td>Washington</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="fstanley@moxboardinghouse.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=357715&amp;addrid=357715&amp;p=Australia">Games Laboratory</a></td>&#10;			<td>MELBOURNE</td>&#10;			<td>Victoria</td>&#10;			<td>Australia</td>&#10;			<td><a href="mailto:" data-archived-email="mad_scientist@gameslaboratory.com.au">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=375346&amp;addrid=375346&amp;p=Brazil">Terramedia</a></td>&#10;			<td>Sao Paulo</td>&#10;			<td>São Paulo</td>&#10;			<td>Brazil</td>&#10;			<td><a href="mailto:" data-archived-email="atendimento@bazardebagda.com.br">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=374132&amp;addrid=374132&amp;p=Canada">Face To Face Games - Toronto</a></td>&#10;			<td>Toronto</td>&#10;			<td>Ontario</td>&#10;			<td>Canada</td>&#10;			<td><a href="mailto:" data-archived-email="toronto@facetofacegames.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=358148&amp;addrid=358148&amp;p=Chile">Magicsur Chile</a></td>&#10;			<td>Santiago</td>&#10;			<td>Región Metropolitana de Santiago</td>&#10;			<td>Chile</td>&#10;			<td><a href="mailto:" data-archived-email="info@magicsur.cl">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=355179&amp;addrid=355179&amp;p=China">曲多卡牌/Qu Duo Card Store</a></td>&#10;			<td>北京</td>&#10;			<td>Beijing</td>&#10;			<td>China</td>&#10;			<td><a href="mailto:" data-archived-email="284675387@qq.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=355458&amp;addrid=355458&amp;p=England">Dark Sphere</a></td>&#10;			<td>London</td>&#10;			<td> </td>&#10;			<td>England</td>&#10;			<td><a href="mailto:" data-archived-email="support@darksphere.co.uk">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=355745&amp;addrid=355745&amp;p=Guatemala">The Hideout</a></td>&#10;			<td>Guatemala City</td>&#10;			<td>Guatemala</td>&#10;			<td>Guatemala</td>&#10;			<td><a href="mailto:" data-archived-email="hideout.news@gmail.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=353774&amp;addrid=353774&amp;p=Japan">BIG MAGICなんば店</a></td>&#10;			<td>大阪市</td>&#10;			<td>Osaka-fu</td>&#10;			<td>Japan</td>&#10;			<td><a href="mailto:" data-archived-email="bigmagic.mtg@gmail.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354031&amp;addrid=354031&amp;p=Japan">晴れる屋トーナメントセンター</a></td>&#10;			<td>新宿区</td>&#10;			<td>Tokyo-to</td>&#10;			<td>Japan</td>&#10;			<td><a href="mailto:" data-archived-email="info@hareruyamtg.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=343828&amp;addrid=343828&amp;p=Mexico">Gamesmart</a></td>&#10;			<td>México City</td>&#10;			<td>Distrito Federal</td>&#10;			<td>Mexico</td>&#10;			<td><a href="mailto:" data-archived-email="ventas@gamesmart.mx">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=320877&amp;addrid=320877&amp;p=Netherlands">Magic United</a></td>&#10;			<td>Rotterdam</td>&#10;			<td> </td>&#10;			<td>Netherlands</td>&#10;			<td><a href="mailto:" data-archived-email="info@magicunited.nl">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=351742&amp;addrid=351742&amp;p=Russian%20Federation">Edinorog</a></td>&#10;			<td>Moscow</td>&#10;			<td> </td>&#10;			<td>Russian Federation</td>&#10;			<td><a href="mailto:" data-archived-email="edinorognov@gmail.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=377225&amp;addrid=377225&amp;p=Spain">Hotel VP Jardin Metropolitano</a></td>&#10;			<td>Madrid</td>&#10;			<td>Madrid</td>&#10;			<td>Spain</td>&#10;			<td><a href="mailto:" data-archived-email="info@tiendaitaca.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376224&amp;addrid=376224&amp;p=Taiwan,%20Province%20of%20China">Cat's Footprint Playground/貓腳印遊樂園</a></td>&#10;			<td>Taoyuan City</td>&#10;			<td>Taoyuan</td>&#10;			<td>Taiwan, Province of China</td>&#10;			<td><a href="mailto:" data-archived-email="jc01556580@gmail.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=363043&amp;addrid=363043&amp;p=Thailand">Hobby Bugong</a></td>&#10;			<td>Bangkok</td>&#10;			<td>Krung Thep Maha Nakhon [Bangkok]</td>&#10;			<td>Thailand</td>&#10;			<td><a href="mailto:" data-archived-email="hobby.bugong@gmail.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=234638&amp;addrid=234638&amp;p=United%20States">Eudemonia</a></td>&#10;			<td>Berkeley</td>&#10;			<td>California</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="info@eudomonia.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=349923&amp;addrid=349923&amp;p=United%20States">Cool Stuff Games - Maitland</a></td>&#10;			<td>Maitland</td>&#10;			<td>Florida</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="mgr.maitland@coolstuffgames.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=296882&amp;addrid=296882&amp;p=United%20States">Pandemonium Books and Games</a></td>&#10;			<td>Cambridge</td>&#10;			<td>Massachusetts</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="events@pandemoniumbooks.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=343925&amp;addrid=343925&amp;p=United%20States">Top Deck Games</a></td>&#10;			<td>Westmont</td>&#10;			<td>New Jersey</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="info@topdeckgamesonline.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354070&amp;addrid=354070&amp;p=United%20States">Event Horizon Games</a></td>&#10;			<td>Raleigh</td>&#10;			<td>North Carolina</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="admin@eventhorizonsgames.com">Email</a></td>&#10;		</tr><tr><td>8/19/2017</td>&#10;			<td>8/20/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220814061256/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376563&amp;addrid=376563&amp;p=United%20States">The Next Level Games</a></td>&#10;			<td>Nashville</td>&#10;			<td>Tennessee</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="rickm@tnlg.net">Email</a></td>&#10;		</tr></tbody></table>

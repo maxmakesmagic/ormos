@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-01 01:10:32+00'
   template: drupal
   sha256: 8cf59589759996d41249b934db74a18a2bd45b2ad122ed9a1bdd78c4bdd2f550
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:doriananders@comcast.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - doriananders@comcast.net
-  occurrences: 1
+render_recovery: []
 ---
 *Sheldon Menery and Dorian Anders*
 
@@ -77,7 +70,7 @@ When reviewing articles and reports for their possible posting to the judge's we
 
 The judge's web site seeks something different than the traditional "tournament report" with its emphasis on player personalities, the metagame, and the decks being played. While this information may be included, the content of the articles and reports need to focus on matters of judging and tournament management.
 
-Frequently the most difficult part of writing an interesting article, is deciding upon the topic. Good topics often arise from questions asked by your players or other judges. "How to " articles are always good. Learn to make a mental note of questions that arise. Remember, if you are not sure how to do something, then you can be sure that other judges also share your uncertainty. If you are interested in writing an article, but would like feedback before you start investing time in developing an idea, please do not hesitate to email Dorian Anders at doriananders@comcast.net. We are happy to review topics in advance or to make suggestions.
+Frequently the most difficult part of writing an interesting article, is deciding upon the topic. Good topics often arise from questions asked by your players or other judges. "How to " articles are always good. Learn to make a mental note of questions that arise. Remember, if you are not sure how to do something, then you can be sure that other judges also share your uncertainty. If you are interested in writing an article, but would like feedback before you start investing time in developing an idea, please do not hesitate to email Dorian Anders at <a href="mailto:" data-archived-email="doriananders@comcast.net">doriananders@comcast.net</a>. We are happy to review topics in advance or to make suggestions.
 
 ![](http://archive.wizards.com/dci/judge/images/dla.jpg)  
 *Send your articles to Dorian Anders, Judge site submissions editor*

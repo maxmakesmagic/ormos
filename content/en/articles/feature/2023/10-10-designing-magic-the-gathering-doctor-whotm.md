@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2024-05-21 01:18:55+00'
   template: contentful
   sha256: 2a5db0ecfdddc85d0cf1a606b593406251cce1a2bf1f99b734fea862dbfbbf5a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 "All of time and space, everything that ever happened or ever will—where do *we* want to start?"
 
@@ -195,7 +188,7 @@ Have a blast and enjoy your time in the many adventures of *Doctor Who*!
 
 Gavin Verhey
 
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

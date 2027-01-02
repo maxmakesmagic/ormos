@@ -57,28 +57,7 @@ archive_source:
   captured_at: '2013-10-08 05:07:06+00'
   template: aspx
   sha256: 6e3f3d283ae63c84fe3e73c30399217ad36eb7e7720dfb6a839b16f32533f2ab
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:glen@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpprizes@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/41/5d/415dbd3d9b19d4aa22ac748c248bb9d28f364f46b14a663d37b465f9748ab314.jpg) 
 
@@ -296,7 +275,7 @@ Mike Bierek and Mathias Kollros will be in attendance at Grand Prix Gothenburg.
 ### Contact Information
 
 Tournament Organizer: Hasbro SA, represented by Glen White (Gordian Knot Games)  
- Email: wizards@hasbro.be | Glen@GordianKnotGames.co.uk  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a> | <a href="mailto:" data-archived-email="glen@gordianknotgames.co.uk">Glen@GordianKnotGames.co.uk</a>\
  Phone: +44207 193 6603 
 
 **Venue Address**
@@ -306,4 +285,4 @@ Tournament Organizer: Hasbro SA, represented by Glen White (Gordian Knot Games)
  Gothenburg, Sweden  
 [Click here for map](http://goo.gl/maps/a1Ld3)
 
-Top 64 payout information: GPPrizes@GordianKnotGames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="gpprizes@gordianknotgames.co.uk">GPPrizes@GordianKnotGames.co.uk</a>

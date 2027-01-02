@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-21 17:59:11+00'
   template: drupal
   sha256: f3d2e4220d7f06c695dd429712e8b99f0e1022b5286a1349a3cf7c22a1d9e52b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/17/ed/17ed12b1acfe03e85876f461ec56dfdc7683a7349184742a950965a5201eef63.jpg)
 
@@ -101,9 +94,9 @@ The official Twitter hashtag for Pro Tour Avacyn Restored is [#ptavr](http://twi
 Pro Tour *Avacyn Restored* also features the return of the [**Fantasy Pro Tour on Facebook**](https://apps.facebook.com/magicfantasyprotour/). Pick your roster of cards by type and earn points based on how many times those cards show up in decks that record at least 18 points in the 10 Constructed rounds of Swiss play. Compete against your friends to see who can best predict the Block Constructed metagame! Season 2 of the Fantasy Pro Tour launches the week of April 30.
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Avacyn Restored*. Wizards of the Coast asks that all media requests be submitted by April 27 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Avacyn Restored*. Wizards of the Coast asks that all media requests be submitted by April 27 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, May 10 from 3 p.m. - 8 p.m. at the event site. If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, May 10 from 3 p.m. - 8 p.m. at the event site. If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 

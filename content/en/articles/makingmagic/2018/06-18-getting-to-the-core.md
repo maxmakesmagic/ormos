@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:38:33+00'
   template: contentful
   sha256: e67d4a23ad4b727d472871b3dc9e0f3bc90096629302bc49948d33af9fd338f5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Hello, everyone. It's the start of *Core Set 2019* previews. I'm going to pull back a bit and talk about why the core sets are returning and how they're going to be similar and different from core sets of old. I even have two preview cards, one old and one new, which I promise to show off before the column is done.
 
@@ -171,7 +164,7 @@ The creative team also used *Core Set 2019* to take some peeks into the larger w
 
 In many ways, the new core sets share a lot of similarities with core sets of the past, but these three big changes are going to lead to what we feel is a better overall core set experience, both for the newer player just being introduced to *Magic* and the enfranchised player who knows it well.
 
-As always, I'm eager to get feedback from all of you, both on today's column and on *Core Set 2019*. Do you like the new core set and the changes we've made to it? Good or bad, let me know either through email or by contacting me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm eager to get feedback from all of you, both on today's column and on *Core Set 2019*. Do you like the new core set and the changes we've made to it? Good or bad, let me know either through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or by contacting me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I start my card-by-card stories of *Core Set 2019*.
 

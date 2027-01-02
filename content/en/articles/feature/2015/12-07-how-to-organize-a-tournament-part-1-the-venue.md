@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-07 03:35:34+00'
   template: drupal
   sha256: e5929036bb297daed504690eb600803fdab621536a16dc3ef291b5a75de99b5a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:deke.young@sciatl.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - deke.young@sciatl.com
-  occurrences: 1
+render_recovery: []
 ---
 *Deke Young*
 
@@ -114,7 +107,7 @@ The first consideration will be traffic flow. Determine where you want your play
 
 Rows of tables should be spaced 5 feet apart for regular rows and 7 feet apart in walkways. This is the distance between tables where chairs are placed. Spacing between table's ends should be 4 feet. There should be 4 feet between the wall and any table. Resist the temptation to place a table end against a wall, unless your space is so small that you cannot set up tables end to end.
 
-If you want my opinion, send me an e-mail to deke.young@sciatl.com with your measurements and I can help you out on a floor plan.
+If you want my opinion, send me an e-mail to <a href="mailto:" data-archived-email="deke.young@sciatl.com">deke.young@sciatl.com</a> with your measurements and I can help you out on a floor plan.
 
 **TABLE NUMBERING**
 

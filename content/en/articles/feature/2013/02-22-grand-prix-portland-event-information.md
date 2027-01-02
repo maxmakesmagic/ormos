@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-26 18:32:44+00'
   template: drupal
   sha256: f8190d75dfd374e5e006f09056c0b688a0e71051142b046eff9b95f7d4c20fc2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/2a/64/2a64e1f7f12804ef96efc1a09e99a9d04b0a4041ca87d0bf703b70c552c746bb.jpg)**Information**
 
@@ -163,7 +156,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix Portland is Chris Richter. Judges may apply for this event via Judge Apps at the [**Magic** judge website](http://apps.magicjudges.org/) ). Level 1 judge certification testing will be available all weekend. Level 2 judge certification testing will be available by appointment. Contact questions@cascadegames.com for more information. 
+ The Head Judge for Grand Prix Portland is Chris Richter. Judges may apply for this event via Judge Apps at the [**Magic** judge website](http://apps.magicjudges.org/) ). Level 1 judge certification testing will be available all weekend. Level 2 judge certification testing will be available by appointment. Contact <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a> for more information.
 
 **Notes**  
 
@@ -278,7 +271,7 @@ It is Portland after all. Yes, there are bike racks at the Convention Center. Ye
 ### Contact Information
 
 Tournament Organizer: Cascade Games, LLC  
- Email: [www.cascadegames.com](http://www.cascadegames.com/) | questions@cascadegames.com 
+ Email: [www.cascadegames.com](http://www.cascadegames.com/) | <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>
 
 **Venue Address**
 

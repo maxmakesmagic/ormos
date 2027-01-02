@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 970238c05201ef67e48696bfac15dd97f78ec308396ff8e6b7f13284a8bddee1
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu​
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -185,7 +178,7 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [TournamentCenter.EU](http://tournamentcenter.eu/)  
-**Email:** info@tournamentcenter.eu​  
+**Email:** <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>​\
 **Phone:** +32 5339 8883
 
  

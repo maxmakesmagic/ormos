@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-09-13 14:37:32+00'
   template: classic_asp
   sha256: 2ab8b044af559e3ff1c6a1110c4cb844aaf2702356f6c8a3eaf5176ca91c1552
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmolworldsqt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 * * *
 
@@ -87,7 +80,7 @@ PRIZE SUPPORT: 2x Prizes, Top 8
 
 All who participate in a 2x Prize Premier Event Flight will get the Birds of Paradise avatar. The Top 2 finishers will receive that Magic Online Avatar of their choice. In addition, the Top 4 finishers will qualify for the *Vanguard* Release Event Championship on Saturday May 14 @ 9:00 am PST.
 
-Those who finish 1st or 2nd in each 2x Premier Event Flight must email the following to molworldsqt@wizards.com:
+Those who finish 1st or 2nd in each 2x Premier Event Flight must email the following to <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a>:
 
 Account Name  
  Event ID Number  
@@ -128,7 +121,7 @@ PRIZE SUPPORT: 6x, Manual pay to Top 64:
 <table><tbody><tr><td><b>Place</b></td>&#10;<td><b>Boosters</b></td>&#10;</tr>&#10;<tr><td>1</td>&#10;<td>72</td>&#10;</tr>&#10;<tr><td>2</td>&#10;<td>54</td>&#10;</tr>&#10;<tr><td>3-4</td>&#10;<td>36</td>&#10;</tr>&#10;<tr><td>5-8</td>&#10;<td>18</td>&#10;</tr>&#10;<tr><td>9-16</td>&#10;<td>12</td>&#10;</tr>&#10;<tr><td>17-32</td>&#10;<td>6</td>&#10;</tr>&#10;<tr><td>33-64</td>&#10;<td>3</td>&#10;</tr>&#10;</tbody></table>
 
 The Top 8 of the Championship will also receive the Magic Online Avatar of their choice.  
- Those who finish Top 8 in the Vanguard Release Event Championship must email the following to molworldsqt@wizards.com:
+ Those who finish Top 8 in the Vanguard Release Event Championship must email the following to <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a>:
 
 Account Name  
  Choice of avatar (from the following list; refer to the [Vanguard fact sheet](/en/articles/faq/2005/04-28-magic-online-vanguard) for complete information):

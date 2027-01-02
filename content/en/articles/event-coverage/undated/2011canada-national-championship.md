@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-30 21:24:29+00'
   template: aspx
   sha256: 9400f5f716281c8a5a50614eaa198609c1c60d411b33ec750dea6f56f37beae5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:snoman321@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: August 20-21, 2011  
 **Event Location**: Hilton Toronto Hotel & Suites – Mississauga Ballroom  
@@ -140,7 +133,7 @@ All prizes are in USD
 
 **Jason Ness**  
  Telephone: 403-554-4388  
- Email: snoman321@hotmail.com  
+ Email: <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>\
  Website: [http://www.westcanevents.com/cannats.htm](http://www.westcanevents.com/cannats.htm)
 
 ### Public Events

@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:43:31+00'
   template: contentful
   sha256: 9820f46f3ddcc8f149035ece91a10e3f80284c51b580ddb3410d5f0aea5115d2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - and you can here
-  occurrences: 1
+render_recovery: []
 ---
 Today, I'm going to go into some depth on a term R&D has used for a long time but is something I've never delved into much in my column—the term "deciduous." What exactly does it mean and how does it impact how we design sets? Today, I answer those questions.
 
@@ -306,7 +299,7 @@ Let me make a few notes about things we care about:
 3.  One of the areas we're considering is where we have a keyword for something but write it out much of the time.
 4.  Finally, deciduous mechanics want to be things that have wide functionality and utility. What tools would allow designers to do cool fine-tuning in sets?
 
-I, and the rest of R&D, are eager to hear your thoughts on this topic. While normally I enjoy you all emailing me (and you can here), this is a topic that I'd love to discuss more in the public space so that there can be a dialogue between players. Conversations with me can be started through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)). Let me know what you think should be deciduous.
+I, and the rest of R&D, are eager to hear your thoughts on this topic. While normally I enjoy you all emailing me (<a href="mailto:" data-archived-email="making.magic@hotmail.com">and you can here</a>), this is a topic that I'd love to discuss more in the public space so that there can be a dialogue between players. Conversations with me can be started through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)). Let me know what you think should be deciduous.
 
 Join me later in the week next week for my first *Streets of New Capenna* preview article.
 

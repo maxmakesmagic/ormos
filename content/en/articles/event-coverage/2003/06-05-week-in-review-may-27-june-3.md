@@ -432,13 +432,6 @@ render_recovery:
   labels:
   - Enormous Baloth
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tffejontheirc@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ffejontheirc@yahoo.com
-  occurrences: 1
 ---
 Good evening, and welcome to Week in Review. 
 
@@ -697,4 +690,4 @@ It’s Type 1, you’re on the first turn of the game. It’s your upkeep step. 
 *   Will the real CoolAeo please stand up?
 *   16 **Magic** pros talk about their families
 
-Hot news items and plays of the week can be sent to me at ffejontheirc@yahoo.com.
+Hot news items and plays of the week can be sent to me at <a href="mailto:" data-archived-email="ffejontheirc@yahoo.com">ffejontheirc@yahoo.com</a>.

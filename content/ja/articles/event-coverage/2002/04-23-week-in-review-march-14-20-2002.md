@@ -127,13 +127,6 @@ render_recovery:
   labels:
   - Circular Logic
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### プロツアー大阪
 
@@ -344,4 +337,4 @@ Greedo1210 の話：
  すると彼はにっこり笑って 《堂々巡り/Circular Logic(TO)》 をマッドネスでプレイしてきました。  
  ……たったいま空っぽになったばかりの彼の墓場を確認してから、私は 0 マナを支払うと、きょろきょろした彼はそそくさとカードを片付け始めたのでした」
 
-みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときはashv80@hotmail.com へメールにて連絡を。
+みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは<a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> へメールにて連絡を。

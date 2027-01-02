@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:01:44+00'
   template: contentful
   sha256: 608b8cbbebe0b7dcdd30ccce2308d9f06dab6fb5980c2cd56d48bc0bd786a528
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 There's something big coming over the horizon. Or should I say. . .horizons?
 
@@ -227,12 +220,12 @@ And if you do pick one up, you'll also grab one of these to boot (while supplies
 
 *Modern Horizons 2* is clearly a set for Modern—it's right there in the name! But while you're getting cards for your favorite Modern deck, I highly recommend you don't skip out on the great Limited format. With so many mechanics rolling around, you're going to have plays here that are hard to find anywhere else!
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 I hope you've enjoyed *Modern Horizons 2* previews so far. Wherever, whenever, and however you play with the set, have fun! I look forward to seeing what you all think.
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

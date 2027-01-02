@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-04 17:53:14+00'
   template: drupal
   sha256: 805818fa9b12d3ff6c886238a28e33506b57c603f84b464aea36414ed1456dcd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:nick@dcijudge.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nick@dcijudge.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ### Introduction
 
@@ -176,7 +169,7 @@ The following effects are applied in chronological order to your [Gray Ogre](htt
 
 ### Summary
 
-In my opinion, this is the most complex rule in the book. Even after a fair amount of study, I still find myself tripped up occasionally, with sometimes disastrous consequences (Sorry JB!). If you have any questions about this topic or feedback on this article, I'd welcome it (nick@dcijudge.co.uk).
+In my opinion, this is the most complex rule in the book. Even after a fair amount of study, I still find myself tripped up occasionally, with sometimes disastrous consequences (Sorry JB!). If you have any questions about this topic or feedback on this article, I'd welcome it (<a href="mailto:" data-archived-email="nick@dcijudge.co.uk">nick@dcijudge.co.uk</a>).
 
 *Many thanks to Frank Wareman, Falko Goerres and Johanna Virtanen for Proof reading!*
 

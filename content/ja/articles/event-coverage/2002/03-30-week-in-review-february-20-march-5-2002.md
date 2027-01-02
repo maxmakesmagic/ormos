@@ -159,13 +159,6 @@ render_recovery:
   labels:
   - Beast Attack
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### グランプリ－タンパ
 
@@ -230,4 +223,4 @@ Player of the Year レースの上位陣では、Farid Meraghni と Jens Thoren 
 
 2 戦目は、とてもいい感じで進んでいるように思えた。 《ラクァタス大使》 は既に場にいたし、 《飛びかかる虎/Springing Tiger(OD)》 を 1/1 リストークン 3 体でブロックさせる作戦はうまくいったし。 もちろん 《ラクァタス大使》 の能力を自分に使って《飛びかかる虎》 を 5/5 に成長させた。 なかなかいい感じだ。 次のターン、すっかりキレイになった相手のフィールドに 《飛びかかる虎》 と 《ラクァタス大使》 を殴りこませた！ すると、相手は 《獣の襲撃/Beast Attack(OD)》 をプレイした。 墓地から。 ……え？ 私は数ターン前に使われた 《獣の襲撃》 のトークンで殴られていたにもかかわらず、そいつが墓場に居座っていたことをすっかり忘れていたのだ。 あわれな 《ラクァタス大使》 はお亡くなりになり、ほとんど勝利を手にしていたこのゲームを落としてしまった。 最後のゲームに勝ってこのマッチを取りはしたが、すっかり広まってしまったプレイミスの話を帳消しにすることはできなかった。 
 
-みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは ashv80@hotmail.com へメールにて連絡を。
+みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> へメールにて連絡を。

@@ -50,28 +50,7 @@ archive_source:
   captured_at: '2013-07-02 13:59:12+00'
   template: aspx
   sha256: b75952c251e41edce585bb8530a497109e1c2256f0b0e3329e1ae5096e665ed8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:michael@qldpe.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - michael@qldpe.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:reservations_southbank@rydges.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reservations_southbank@rydges.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:teirner@hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
-  occurrences: 1
+render_recovery: []
 ---
 The Magic: The Gathering® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour™ events.
 
@@ -156,7 +135,7 @@ Grand Prix – Brisbane features the standard main tournament prize schedule as 
 
 ### SIDE EVENTS
 
-michael@qldpe.com 
+<a href="mailto:" data-archived-email="michael@qldpe.com">michael@qldpe.com</a>
 
 ### Magic Artist
 
@@ -165,7 +144,7 @@ Rob Alexander
 
 ### Accommodations
 
-**Rydges Southbank** 9 Glenelg Street BRISBANE, 4101 Tel: 03 3255 0822 Fax: 03 32550899 [//www.rydges.com/locations/Rydges.asp?hotel=RQSOUT&cat=CitySuburban](https://web.archive.org/web/20130702135912/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.rydges.com/locations/rydges.asp?hotel=rqsout&cat=citysuburban) E-mail: reservations\_southbank@rydges.com
+**Rydges Southbank** 9 Glenelg Street BRISBANE, 4101 Tel: 03 3255 0822 Fax: 03 32550899 [//www.rydges.com/locations/Rydges.asp?hotel=RQSOUT&cat=CitySuburban](https://web.archive.org/web/20130702135912/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.rydges.com/locations/rydges.asp?hotel=rqsout&cat=citysuburban) E-mail: <a href="mailto:" data-archived-email="reservations_southbank@rydges.com">reservations\_southbank@rydges.com</a>
 
 For other Brisbane hotels, please check [here](https://web.archive.org/web/20130702135912/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.travelhops.com.au/displayresults.asp?categories=accommodation&location=brisbane&state=queensland&country=australia%20http://www.australiatravelsearch.com.au/accommodation/queensland/brisbane_%26_surrounds/)
 
@@ -195,7 +174,7 @@ Events and activities in Brisbane
 
 ### ALL OTHER ENQUIRIES
 
-For all general enquiries please contact Rob Teirney: Telephone: +61 2 9804 4122 Email: teirner@hasbro.com  
+For all general enquiries please contact Rob Teirney: Telephone: +61 2 9804 4122 Email: <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>\
 [](https://web.archive.org/web/20130702135912/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.wotif.com/)
 
 [### Map of Brisbane

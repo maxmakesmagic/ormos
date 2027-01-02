@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-01-26 18:35:57+00'
   template: drupal
   sha256: f4e52c03a858e95e7d89f30a702cf49ef4f2bf91ce196ee4d64fdb6dbd50901a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MTGOfeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGOfeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hi folks,  
  I wanted to take a moment to personally apologize for the issues on **Magic Online** over the past couple of days, especially with regard to the premier-level events. It's not acceptable for your experience with **Magic Online** to be anything less than ideal, and we recognize that the system has been having performance issues for quite some time now. As a longtime **Magic** player myself, who spent many years on the Pro Tour, I understand that we need to deliver a world-class tournament experience. We have fallen down on that, and we are going to fix it. 
@@ -92,7 +85,7 @@ The whole **Magic Online** team is working on a plan right now to address the ev
 
 Queue-level events such as 8–4 drafts will remain open, as will all casual play, and we will be introducing a few new Queue events to supplement the number of play opportunities available to you. In addition, we will still host the makeup MOCS and PTQ events this coming weekend. More details on that can be found [here](https://web.archive.org/web/20131113000000/http://community.wizards.com/content/blog/3953896). 
 
-I sincerely appreciate the feedback that we received. The team here is committed to bringing you the best experiences possible that honor the incredible game that **Magic** is. If you would like to share feedback with the **Magic Online** team, please send an email to MTGOfeedback@wizards.com. 
+I sincerely appreciate the feedback that we received. The team here is committed to bringing you the best experiences possible that honor the incredible game that **Magic** is. If you would like to share feedback with the **Magic Online** team, please send an email to <a href="mailto:" data-archived-email="MTGOfeedback@wizards.com">MTGOfeedback@wizards.com</a>.
 
 Thank you all for your patience.
 

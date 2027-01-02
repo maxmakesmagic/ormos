@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-05-28 22:46:48+00'
   template: drupal
   sha256: 1cd7c0e7d2e49eb9044c17c5cb3c45c9c90983c5b36c4e3db223babd6dfdf340
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:bmoy@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bmoy@aol.com
-  occurrences: 1
+render_recovery: []
 deck_sources:
 - capture_id: 462447
   url: http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93prague-qualifying-season-top-8-decklists-2006-03-15-12
@@ -299,7 +292,7 @@ Thanks to tournament organizer Barratt Moy for the decklists. Each decklist show
 </div>
 </section>
 
-Barrat Moy (bmoy@aol.com)
+Barrat Moy (<a href="mailto:" data-archived-email="bmoy@aol.com">bmoy@aol.com</a>)
 
 <section class="archive-deck" data-deck id="lucas_hager">
 <h2>Lucas Hager</h2>

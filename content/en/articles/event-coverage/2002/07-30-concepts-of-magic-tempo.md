@@ -168,13 +168,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjohnson3@andrew.cmu.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - johnson3@andrew.cmu.edu
-  occurrences: 1
 ---
 After a brief case study last week, we move back into our main series, bridging the gap between safety and card advantage by describing the tempo of the game. Tempo is easy to conceptualize. The person who uses the most mana over the course of the game will almost always win. Think about it. How does a game usually go? Why is going first so important? The reason is clear. It's not the fact that you get the first first turn, but the first fifth turn. This is not to be taken literally, but that the player who goes first gets the first Xth turn.
 
@@ -254,6 +247,6 @@ Now, one cannot make the argument that the opponent may Giant Growth the Scout w
 
 In order to wait with the Torturer, we have to have a strong suspicion that our opponent will wrongly play the Giant Growth effect during his attack step. But, if we are assuming reasonably good play, we should immediately kill the creature.
 
-You can also email me any comments/criticism to johnson3@andrew.cmu.edu. From now on, I will be answering forum questions in the forum, though I will respond to all reasonable email. 
+You can also email me any comments/criticism to <a href="mailto:" data-archived-email="johnson3@andrew.cmu.edu">johnson3@andrew.cmu.edu</a>. From now on, I will be answering forum questions in the forum, though I will respond to all reasonable email.
 
 It is a further goal of mine to try and analyze specific drafts and games in my writings. If you have a well-annotated game or draft you want to send in for discussion, I may be able to discuss it in a future column. All games and drafts should come with as much detail as possible, since the more detail, the easier it is for me to use and the more likely I am to use it.

@@ -51,13 +51,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:dailymtgcast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -74,7 +67,7 @@ This is the biweekly audio podcast for DailyMTG.com. Intro music by Bern Menth.
 
 The Daily MTG Podcast is now on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20130205000000/http://www.wizards.com/dailymtgpodcast.xml). 
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="dailymtgcast@wizards.com">DailyMTGCast@wizards.com</a>
 
   
 

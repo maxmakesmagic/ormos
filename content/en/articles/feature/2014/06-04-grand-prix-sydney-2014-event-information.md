@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 16:58:21+00'
   template: drupal
   sha256: 9c340d8c1dc2c0c7a293e9a477ebe150965d370056d0d1eff8ca7db6aafc8680
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Lindsay@topdeckevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Lindsay@topdeckevents.com (Lindsay Heming)
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpsyd14/gp_sydney_wide.jpg)**Information**
 
@@ -272,7 +265,7 @@ Although trading is both allowed and encouraged, please note that the following 
 ### Contact Information
 
 Tournament Organizer: [Top Deck Events](http://www.topdeckevents.com/)  
- Email: Lindsay@topdeckevents.com (Lindsay Heming)  
+ Email: <a href="mailto:" data-archived-email="Lindsay@topdeckevents.com">Lindsay@topdeckevents.com (Lindsay Heming)</a>\
  Phone: +61.423.311.178 
 
 **Venue Address**

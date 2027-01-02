@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:09:06+00'
   template: contentful
   sha256: b9bbb429f7388ded08ddc0102f7b43889e35b3406c6762ffd16b1c4fd91e72c0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Time Spiral Remastered* previews! I'm going to walk you through the story of how this product came to be and then show off a few cards from the set. Hope that sounds fun.
 
@@ -207,7 +200,7 @@ I hope many of you enjoy throwing some, or all, of these cards in a black deck s
 
 # Out of Time
 
-And with that, it's time to wrap up for today. I hope you enjoyed hearing how *Time Spiral Remastered* came together. As always, I'm eager to hear your thoughts on today's column or on *Time Spiral Remastered*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And with that, it's time to wrap up for today. I hope you enjoyed hearing how *Time Spiral Remastered* came together. As always, I'm eager to hear your thoughts on today's column or on *Time Spiral Remastered*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I share some design details you might not be aware of about original *Time Spiral* block.
 

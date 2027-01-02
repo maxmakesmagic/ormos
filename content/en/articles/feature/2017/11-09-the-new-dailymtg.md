@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-04 16:37:28+00'
   template: drupal
   sha256: a222c21d13887895706fc5d4502e3142bcab2dfd611859385224cf60b49f82e5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:NewMagicWebsite@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - NewMagicWebsite@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 It's hard to believe I've been here just three and a half years. Given my time spent on coverage, my many, many years reading the website, and how much running a daily website has aged me (I'm 72 in editor years), it feels like I've had a connection to this website for a long, long time.
 
@@ -203,4 +196,4 @@ First of all, thank you. That's high praise. Second, this page basically *is* th
 
 # Feedback Welcome!
 
-As always, I'm happy to take feedback. The actual fact of this transition is locked in stone, but we'll have opportunities to tweak and update it in future builds, so never hesitate to share thoughts with me at NewMagicWebsite@wizards.com or on Twitter [@blakepr](https://twitter.com/blakepr).
+As always, I'm happy to take feedback. The actual fact of this transition is locked in stone, but we'll have opportunities to tweak and update it in future builds, so never hesitate to share thoughts with me at <a href="mailto:" data-archived-email="NewMagicWebsite@wizards.com">NewMagicWebsite@wizards.com</a> or on Twitter [@blakepr](https://twitter.com/blakepr).

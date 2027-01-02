@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:20+00'
   template: contentful
   sha256: 6259bee4521e8f1680cbfdd1cce310d891130e7d663fb4b9b55997f505d44874
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2018/01-09-a-rivals-like-no-other-part-1), I started telling some card-by-card stories from *Rivals of Ixalan*. It was fun, so I've decided to do it again.
 
@@ -205,7 +198,7 @@ This is definitely one of those cards that doesn't read as elegantly as it plays
 
 # Almost Done
 
-I've run out of time today. As I've only gotten to *N*, that's a big hint that I have one more *Rivals of Ixalan* card-by-card column coming. As always, I'm eager to hear your thoughts on today's column, cards, or set. You can write me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I've run out of time today. As I've only gotten to *N*, that's a big hint that I have one more *Rivals of Ixalan* card-by-card column coming. As always, I'm eager to hear your thoughts on today's column, cards, or set. You can write me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I hit *O* through *Z*.
 

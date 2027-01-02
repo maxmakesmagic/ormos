@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Deckliste
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 The first set I had any advance knowledge of was *Zendikar*. The only thing I knew was that [Lorthos, the Tidemaker](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos%2C+the+Tidemaker) was coming and that it was a sweet card. In the emerging days of Commander, when 60-card decks ruled the tables I played at, I found it a wonderful treat of game-ending power.
 
@@ -571,7 +564,7 @@ Lands are valuable tools to spruce up decks. Lands are invaluable utility effect
 
 This week's question is one that you'll have time to answer, so don't rush into it if you want to wait until you've seen more: **What card from *Battle for Zendikar* are you most excited about for Commander?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   300 word limit to share the card(s) and decklist
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type. Submissions that don't follow this rule will be ignored.

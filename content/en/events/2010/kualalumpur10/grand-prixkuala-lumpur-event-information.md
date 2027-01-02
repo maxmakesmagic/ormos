@@ -57,28 +57,7 @@ archive_source:
   captured_at: '2013-07-02 00:11:10+00'
   template: aspx
   sha256: 27e0803d7bcd3eb0cdb5a50e07880c3dd21e0a4d39d9cc1423ad4c9cf46432f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:david.ong@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:resvn@cititelmidvalley.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - resvn@cititelmidvalley.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@cititelmidvalley.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cititelmidvalley.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/fc/0e/fc0efade559f778f9c241c5aa552ca7d9a7f8cb8d7ecc36e59ab83d45d26e09a.jpg) 
 
@@ -149,7 +128,7 @@ The main tournament at Grand Prix–Kuala Lumpur is open to **Magic** players of
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The head judge for Grand Prix–Kuala Lumpur is Wearn Ee Chong. If you wish to volunteer as a judge at Grand Prix–Kuala Lumpur, please contact David Ong at david.ong@wizards.com.
+ The head judge for Grand Prix–Kuala Lumpur is Wearn Ee Chong. If you wish to volunteer as a judge at Grand Prix–Kuala Lumpur, please contact David Ong at <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>.
 
 **Notes**  
  
@@ -252,7 +231,7 @@ To be announced soon.
 ### Contact Information
 
 Wizards of the Coast Web:www.wizards.com  
- Email: david.ong@wizards.com  
+ Email: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>\
  Phone:+65-63095279  
 
 **Venue address**  
@@ -262,5 +241,5 @@ Wizards of the Coast Web:www.wizards.com
  59200 Kuala Lumpur, Malaysia  
  Tel: 603-2296 1188  
  Fax: 603-2283 5551  
- E-mail: resvn@cititelmidvalley.com  
- Enquiries : info@cititelmidvalley.com
+ E-mail: <a href="mailto:" data-archived-email="resvn@cititelmidvalley.com">resvn@cititelmidvalley.com</a>\
+ Enquiries : <a href="mailto:" data-archived-email="info@cititelmidvalley.com">info@cititelmidvalley.com</a>

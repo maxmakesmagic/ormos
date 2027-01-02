@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:candres@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - candres@gmail.com
-  occurrences: 1
 ---
 The only creature on my side of the table was a [Jötun Owl Keeper](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=J%C3%B6tun+Owl+Keeper).
 
@@ -216,4 +209,4 @@ When it comes to basic lands, both *Champions of Kamigawa* Plains #290 and *Mira
 
 If you find yourself enjoying the [Dovescape](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovescape) subgame (everything is birds!!), I suggest adding a few copies of an X spell like [Braingeyser](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braingeyser) or [Overrule](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrule). These cards may not technically be on-flavor, but paying X to make X birds certainly fits the spirit of the deck.
 
-That's all for this week! If you have any deck ideas or suggestions for flavor-based formats you'd like me to try out, feel free to hit me up on Twitter [@ChasAndres](http://www.twitter.com/ChasAndres/) or email me at candres@gmail.com.
+That's all for this week! If you have any deck ideas or suggestions for flavor-based formats you'd like me to try out, feel free to hit me up on Twitter [@ChasAndres](http://www.twitter.com/ChasAndres/) or email me at <a href="mailto:" data-archived-email="candres@gmail.com">candres@gmail.com</a>.

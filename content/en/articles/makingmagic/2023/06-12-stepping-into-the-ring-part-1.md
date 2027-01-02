@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 87abd4b3ea7ae58dab127923a1ac499f70e060c375efa80664121f5dbefb042e
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -241,7 +234,7 @@ I think we're early in the design evolution of equip . I expect us to do a lot m
 
 ## *Ring* Out
 
-That's all the time I have for today. As always, I'm eager to hear your feedback on today's column, on any of the cards I've talked about, or on *The Lord of the Rings: Tales of Middle-earth* itself. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager to hear your feedback on today's column, on any of the cards I've talked about, or on *The Lord of the Rings: Tales of Middle-earth* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part four in my "Lessons Learned" series, and I'll continue card design stories for *The Lord of the Rings: Tales of Middle-earth* the week following.
 

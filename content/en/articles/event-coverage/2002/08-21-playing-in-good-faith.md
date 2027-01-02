@@ -156,13 +156,6 @@ render_recovery:
   labels:
   - Pilgim of Virtue
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 Sometimes a month of preparation, thousands of games of playtesting, and three days of grueling competition can come down to two words - "Mirari it". As many of you have read by now in [Gary Wise's "Sitting in Singapore" column](/en/events/2002/ww/wise-words-sitting-in-singapore), in my round seventeen Feature Match against not-yet-World-Champion Carlos Romao, I made a huge mistake in game one, failing to Mirari my Haunting Echoes when Romao had Bearscape in play and a stocked graveyard. Romao Enveloped my Echoes and was able to produce a string of blockers to keep my enormous Nantuko Shade at bay, while killing me with those same Bears two turns later. If I'd simply Mirari'd my Echoes, his graveyard would've been stripped completely except for three basic lands, and my Shade would've been lethal within two turns.
 
@@ -196,4 +189,4 @@ I'm not saying all of this to brag. In fact, bragging couldn't be farther from w
 
 Now, it would seem, I've gotten good - but not quite good enough. I made a mistake that likely cost me a Top 8 finish and maybe even the World Championship title. I'm not going to beat myself up over it, however - I did that enough already. What I am going to do, though, is use it as an opportunity to realize that even though I'm leagues better than I used to be, there's still room for me to improve my game. Even though maybe now I can honestly be considered among the best in the game, I can still get better - and you can too. But not until you start being honest with yourself - "playing in good faith", perhaps - and recognize that sometimes you, too, make mistakes. Only then can you improve. 
 
-I'm writing this just before leaving for my flight back to the U.S. from Australia, and I must apologize for failing to send in a final pre-Worlds Mini-Colony report. I was too busy with last-minute playtesting and checking out Sydney to have much time left for writing, but I'll have my Worlds tourney report, along with my concluding thoughts on the whole experience, coming soon enough when I return to the States. I start classes not long after I get back, so I can't promise to have things done immediately, but I'll try not to make you wait. As always, feel free to email me at majesk@aol.com with your thoughts and questions about this article, and I'll try to get back to you as soon as I can.
+I'm writing this just before leaving for my flight back to the U.S. from Australia, and I must apologize for failing to send in a final pre-Worlds Mini-Colony report. I was too busy with last-minute playtesting and checking out Sydney to have much time left for writing, but I'll have my Worlds tourney report, along with my concluding thoughts on the whole experience, coming soon enough when I return to the States. I start classes not long after I get back, so I can't promise to have things done immediately, but I'll try not to make you wait. As always, feel free to email me at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a> with your thoughts and questions about this article, and I'll try to get back to you as soon as I can.

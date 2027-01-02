@@ -333,13 +333,6 @@ render_recovery:
   labels:
   - Bargains with Yawgmoth
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### They *Wish* They Were X-Men
 
@@ -383,5 +376,5 @@ Until next time, may your Fires be from Yavimaya and your Bargains with Yawgmoth
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
  NateHeiss on ***Magic** Online*

@@ -82,13 +82,6 @@ render_recovery:
   labels:
   - Faceless Butcher
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### Coming Up: Pro Tour-Osaka
 
@@ -176,4 +169,4 @@ Tony Tsai was playing in an early round of a PTQ last weekend. His opponent had 
 
 Despite this, Tsai won the match and went on to win the qualifier. Congratulations!
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

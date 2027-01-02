@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-20 07:16:19+00'
   template: contentful
   sha256: 77053a30bbebc9c0d804ce932869c2d1e02ff9b158f00652b6519a580ec80525
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You're playing a game of *Kaladesh*-*Aether Revolt* Limited. You're still in early turns of Game 1, facing off with your green-white deck against your opponent's white-black deck. You both have five lands on the battlefield.
 
@@ -199,7 +192,7 @@ This process may take just a few seconds in your head, but walking through each 
 
 There are plenty of interesting variations on this question. For example, what if you only have four lands instead of five. Do you want to keep the Plains and the Tiger then? Do you want to chance it? Is the Archangel too far away? The next time you are forced to discard a card of your choice, remember the options. Discuss it with others. I'd even love to see it; send it my way! There's so much to discuss, and it really can make a huge difference.
 
-Speaking of sending things to me, you can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail at BeyondBasicsMagic@gmail.com. Feel free to send me your questions, discard-related or otherwise.
+Speaking of sending things to me, you can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. Feel free to send me your questions, discard-related or otherwise.
 
 Have a great week, and may your discards be the right ones. Speaking of discarding, there will be plenty of opportunities to discard in *Amonkhet*, right around the corner. Don't miss next week as previews for *Amonkhet* kick off! You won't want to miss them.
 

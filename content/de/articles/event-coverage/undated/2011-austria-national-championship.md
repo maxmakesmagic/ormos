@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:23:46+00'
   template: aspx
   sha256: 12004817bf393ca21ca6a08ba090e7dacbf0d628337c775edc9697f7acd4e25a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:wien@spielraum.co.at"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wien@spielraum.co.at
-  occurrences: 1
+render_recovery: []
 ---
 **Datum**: 23-24 Juli 2011  
 **Halle**: Haus der Begegnung Mariahilf  
@@ -150,6 +143,6 @@ Die Anmeldung zur Österreichischen Staatsmeisterschaft findet am Freitag, den 2
  Otto Bauer Gasse 17  
  1060 Wien  
  Tel.: (+43)1 - 8900884  
- E-Mail: wien@spielraum.co.at
+ E-Mail: <a href="mailto:" data-archived-email="wien@spielraum.co.at">wien@spielraum.co.at</a>
 
 Als günstige Unterkunft in der Umgebung empfehlen wir das [www.westendhostel.at](http://www.westendhostel.at/).

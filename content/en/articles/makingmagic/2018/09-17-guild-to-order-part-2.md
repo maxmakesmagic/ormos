@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:37:12+00'
   template: contentful
   sha256: b542e383577b9cc0ce4ecd5cc154b132a820bf3f18f81ef6af1eb0a613cbcea8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Hello, everyone! [Last week](/en/articles/makingmagic/2018/09-10-guild-to-order-part-1), I started talking about how *Guilds of Ravnica* was designed and introduced you to the Vision Design team. I only got to one of the four guilds, so I'm back today to finish the story. Also, I have another cool preview card to show off. That said, let's jump back in. We left with me talking about Izzet, so let's move onto Dimir (I'm following the path of colors that overlap between guilds).
 
@@ -234,7 +227,7 @@ Another old component coming back are guild watermarks. Guild watermarks show up
 
 # Guilding a Better Future
 
-That's all the time I have for today. I hope you all are as excited for Ravnica to return as I am. If you have any comments on today's article, *Guilds of Ravnica*, or any of the guilds, please feel free to drop me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you all are as excited for Ravnica to return as I am. If you have any comments on today's article, *Guilds of Ravnica*, or any of the guilds, please feel free to drop me an <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I share some card-by-card design stories from *Guilds of Ravnica*.
 

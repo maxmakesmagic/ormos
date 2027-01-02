@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgcannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgcannon@gmail.com
-  occurrences: 1
 ---
 What's up, guys? Come on in, have a seat, grab some grub. You'll need the energy, because today we're running with the Mardu Horde. This clan reveres the speed of dragons, so we gotta go fast if we want to keep up. I've learned a lot from these guys, and if you hurry, I might have time to share a few new ideas with you on the way.
 
@@ -231,7 +224,7 @@ It seems like it's about time I held another contest for you guys, this week I s
 
 Here's what you need to do. Pick your favorite film or TV show and build a deck that represents it. You can choose cards to represent certain characters, or you can try to make the deck play out in a way reminiscent of the film's plot. It's up to you how you choose to make the connection. Now, let's get down to the nitty gritty.
 
-*   All decks should be sent to mtgcannon@gmail.com
+*   All decks should be sent to <a href="mailto:" data-archived-email="mtgcannon@gmail.com">mtgcannon@gmail.com</a>
 *   Decks should be formatted with only a number before the card name (3 Zap, not x3 Zap) and cards should not be separated by type.
 *   Give the deck a name, and give me yours as well. It can be a username or pseudonym if you'd like to remain anonymous.
 *   Since this is all about your ideas, make sure you include an explanation of what you're trying to represent and why you chose each card.

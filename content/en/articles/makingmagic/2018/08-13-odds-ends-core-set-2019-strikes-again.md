@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:36:35+00'
   template: contentful
   sha256: 5d92222c0bf027384de994f9dcddb401f885137692b26fc02e938fea3be3f111
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 During these last two weeks, I've been answering your questions about *Core Set 2019*. You asked so many good questions, I decided to make a third and final column.
 
@@ -182,7 +175,7 @@ Two things:
 
 # Until We Tweet Again
 
-Once again, that's all the time I have for today. As always, if you have any comments on today's article, on any of my answers, or on *Core Set 2019* itself, please feel free to email me or contact me through social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Once again, that's all the time I have for today. As always, if you have any comments on today's article, on any of my answers, or on *Core Set 2019* itself, please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for this year's State of Design article.
 

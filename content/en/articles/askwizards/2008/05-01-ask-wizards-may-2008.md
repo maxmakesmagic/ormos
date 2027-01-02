@@ -151,13 +151,6 @@ render_recovery:
   - Stonehewer Giant
   - Maralen of the Mornsong
   occurrences: 119
-- code: unsupported_link
-  element: a
-  target: mailto:kenneth.nagle@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Send me an email
-  occurrences: 1
 ---
 *Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your name and location, to us via this email form. We'll post a new question and answer each day.* 
 
@@ -238,7 +231,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>May 2, 2008</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q: </b>Who designs the abilities for <b>Magic Online</b>'s Vanguard cards?<br> –Doc, New York, NY, USA</p>&#10;                  <p>&#10;                    <b>A: </b>From <b>Ken Nagle</b>, <b>Magic</b> R&amp;D:</p>&#10;                  <p>Dear Doc M.C.,</p>&#10;                  <p>I do!</p>&#10;                  <p>Actually, <b>Magic Online</b> Vanguard Avatar final abilities involve quite a few people. The creative team selects the &quot;most flavorful&quot; and &quot;most renderable&quot; characters, I select from the list what I believe will make for the most appealing avatars and abilities, and the <b>Magic Online</b> programming team lets me know what abilities are and aren't doable online. <b>Magic</b> developer extraordinaire Erik Lauer helps balance abilities and starting hand / life totals.</p>&#10;                  <p>That said, it's no accident that two of my first ever card designs, <a>Stonehewer Giant</a> and <a>Maralen of the Mornsong</a>, ended up becoming the <i>Morningtide</i> avatars. How lucky! :D</p>&#10;                  <p>If you have any complements, complaints, or concerns regarding <b>Magic Online</b> Vanguard Avatars, I want to hear them. <a>Send me an email</a>!</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>May 2, 2008</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q: </b>Who designs the abilities for <b>Magic Online</b>'s Vanguard cards?<br> –Doc, New York, NY, USA</p>&#10;                  <p>&#10;                    <b>A: </b>From <b>Ken Nagle</b>, <b>Magic</b> R&amp;D:</p>&#10;                  <p>Dear Doc M.C.,</p>&#10;                  <p>I do!</p>&#10;                  <p>Actually, <b>Magic Online</b> Vanguard Avatar final abilities involve quite a few people. The creative team selects the &quot;most flavorful&quot; and &quot;most renderable&quot; characters, I select from the list what I believe will make for the most appealing avatars and abilities, and the <b>Magic Online</b> programming team lets me know what abilities are and aren't doable online. <b>Magic</b> developer extraordinaire Erik Lauer helps balance abilities and starting hand / life totals.</p>&#10;                  <p>That said, it's no accident that two of my first ever card designs, <a>Stonehewer Giant</a> and <a>Maralen of the Mornsong</a>, ended up becoming the <i>Morningtide</i> avatars. How lucky! :D</p>&#10;                  <p>If you have any complements, complaints, or concerns regarding <b>Magic Online</b> Vanguard Avatars, I want to hear them. <a href="mailto:" data-archived-email="kenneth.nagle@wizards.com">Send me an email</a>!</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

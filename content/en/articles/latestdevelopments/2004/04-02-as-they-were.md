@@ -239,13 +239,6 @@ render_recovery:
   labels:
   - Starstorm
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tlatestdevelopments@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - latestdevelopments@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -396,4 +389,4 @@ That's great stuff. As a player, I never had any problems with the cards Wizards
 
 * * *
 
-*Aaron may be reached at latestdevelopments@wizards.com.*
+*Aaron may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*

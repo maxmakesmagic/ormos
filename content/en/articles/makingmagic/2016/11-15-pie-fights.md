@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:22+00'
   template: contentful
   sha256: 51ddd96c2ef007968c71222625eb7590b8072e9be8e64767af52210653670169
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 It's no secret that I love the color pie. It's the foundation that both the mechanics and flavor of *Magic* are built upon. Last summer, I wrote a series of five articles where I revisited the color philosophies ([white](/en/articles/makingmagic/2015/07-13-the-great-white-way-revisited), [blue](/en/articles/makingmagic/2015/07-20-true-blue-revisited), [black](/en/articles/makingmagic/2015/07-27-in-the-black-revisited), [red](/en/articles/makingmagic/2015/08-03-seeing-red-revisited), and [green](/en/articles/makingmagic/2015/08-10-its-not-easy-being-green-revisited)).
 
@@ -317,7 +310,7 @@ One of the things you're taught as you learn creative writing is that fiction is
 
 To boil the conflicts down for a single column, I simplified them a bit. As you explore them, you'll see that any single conflict has many different facets. Two different stories, for instance, could be created with a red vs. white conflict without the stories being similar. (*The Dark Knight*, for example, is a far cry from *Ferris Buehler's Day Off*.)
 
-I'm always eager for your feedback, but as the color pie is a passion of mine (my red is showing), I am especially eager to hear your take on what I discussed today. You can drop me an email or talk me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)) and tell me your thoughts.
+I'm always eager for your feedback, but as the color pie is a passion of mine (my red is showing), I am especially eager to hear your take on what I discussed today. You can drop me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or talk me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)) and tell me your thoughts.
 
 Join me next week for another Storm Scale column.
 

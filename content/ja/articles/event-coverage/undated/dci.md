@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2006-02-22 03:53:01+00'
   template: classic_asp
   sha256: 5ee306e73f319972c029e8e9a8f57b0655ad7e361b776e3f29bb44d76ee13c02
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:tarotarou2002@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tarotarou2002@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ういっす、こんにちはジョンです。SBJ 一の異色コラム「 ＤＣＩ 認定トーナメントに出よう」の 3 回目です。大分定着してきたかな？
 
@@ -160,6 +153,6 @@ render_recovery:
 
 次回は様々な DCI 認定トーナメントを詳しく紹介していきます。
 
-なおこの連載のご意見やご質問、あるいは「 DCI 認定トーナメントに関してこういう話を扱ってほしい」などのご要望がありましたら、tarotarou2002@hotmail.comまでお送りください。
+なおこの連載のご意見やご質問、あるいは「 DCI 認定トーナメントに関してこういう話を扱ってほしい」などのご要望がありましたら、<a href="mailto:" data-archived-email="tarotarou2002@hotmail.com">tarotarou2002@hotmail.com</a>までお送りください。
 
 自らのためにも、**マナーとルールを守って楽しいトーナメント**を作っていきましょう。では今回はこの辺で。

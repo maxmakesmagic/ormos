@@ -67,24 +67,10 @@ archive_source:
   template: contentful
   sha256: d5fc56a29a00170d83495ee328f9ebef9763053a88535bb03f069c74a91c40fe
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
   occurrences: 1
 ---
 You've recently started playing, you have some cards. You're building decks. You've got some grips on strategy. What next?
@@ -189,7 +175,7 @@ Hopefully you enjoyed this take on Standard! Whether you're a new player or a ve
 
 Especially with the [Standard Showdowns](/en/articles/feature/2016/11-14-announcing-standard-showdown) happening across the globe right now, it's a great time to be a Standard player!
 
-Have any thoughts or questions? It's always great to hear from you! Feel free to reach out by [sending me a tweet](http://www.twitter.com/GavinVerhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or e-mailing me in English at BeyondBasicsMagic@gmail.com.
+Have any thoughts or questions? It's always great to hear from you! Feel free to reach out by [sending me a tweet](http://www.twitter.com/GavinVerhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or e-mailing me in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back next week with some more Beyond the Basics. Talk with you again then!
 
@@ -210,6 +196,6 @@ Looking for a Standard Showdown tournament near you? Use this locator to find yo
 
  
 
-Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at standardshowdown@wizards.com or by filling out the form below.
+Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a> or by filling out the form below.
 
 [Content loading...](http://www.snapapp.com/)

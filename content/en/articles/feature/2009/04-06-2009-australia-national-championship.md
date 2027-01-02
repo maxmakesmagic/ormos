@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-25 10:24:28+00'
   template: drupal
   sha256: 91b13fc9e569511133d17ca9aec649d12163bb2180f783cbaff518c2d4d61b26
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:teirner@hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
-  occurrences: 2
+render_recovery: []
 ---
 **Date: July 18 - 19**  
 **Event Location: Rydges Lakeside**  
@@ -81,7 +74,7 @@ The **Magic: The Gathering** Australia National Championship is an invitation-on
 
 ### Registration Requirements
 
-Players must have a signed waiver and consent form to compete in Australia Nationals. These forms will be available will be available onsite at the event or can be obtained by writing to teirner@hasbro.com. 
+Players must have a signed waiver and consent form to compete in Australia Nationals. These forms will be available will be available onsite at the event or can be obtained by writing to <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>.
 
 Minors (those under 18 years of age) must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!
 
@@ -152,7 +145,7 @@ The Top 4 players receive invitations to the 2009 World Championships in Rome It
 *   Players are required to use the same Standard deck for day 1, day 2, and Top 8.
 *   All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document
 
-For any additional information or if you are interested in judging at this event, please contact Robert Teirney at teirner@hasbro.com 
+For any additional information or if you are interested in judging at this event, please contact Robert Teirney at <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>
 
 ### Public Events
 

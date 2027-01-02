@@ -58,20 +58,13 @@ archive_source:
   captured_at: '2016-03-23 23:12:00+00'
   template: drupal
   sha256: 799505f0bc29fe7695577c6e980e47eb03718287a550aebcee752986d40922e8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *We are remembering Mike McArtor by taking a look at some of the best articles he produced while working a job he clearly loved. This is only a glimpse into Mike’s world, but as we all reflect on this loss, we wanted to highlight some of the joy he brought to us through his own words.*
 
 * * *
 
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 * * *
 

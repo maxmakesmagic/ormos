@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-29 12:04:52+00'
   template: drupal
   sha256: 6ef68c3851d29744066cfddf8a86b9e9b2d0b2401b236c20ac1ce09dd3e2c2d4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:macoukji@gamesnet.org
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - macoukji@gamesnet.org
-  occurrences: 1
+render_recovery: []
 ---
 *George Macoukji*
 
@@ -152,7 +145,7 @@ Finally, remember that you're there to have fun, not just to judge. Premier even
 
 I hope this overview has given you an idea of what is involved in judging a premier event. Judging at this level is a difficult but highly rewarding task. It can be quite confusing the first time you try it, so always remember: if you have a question, ask! The head judge, the senior judges, and all the other judges at the event are all there to help you make it a memorable experience, for you and for the players. Let me know if anyone has any questions about this. Keep in mind that a lot of this stuff isn't written down officially anywhere, so many of my answers may be based on things we've actually done in practice.
 
-George Macoukji (macoukji@gamesnet.org)
+George Macoukji (<a href="mailto:" data-archived-email="macoukji@gamesnet.org">macoukji@gamesnet.org</a>)
 
 * * *
 

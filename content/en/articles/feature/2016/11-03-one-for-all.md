@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:51+00'
   template: contentful
   sha256: b5846f0ca36752b613f47260400f4484e7ca30ac91c26182ac8c1bd6e85c7652
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 A fundamental aspect of deck building is deciding how many copies of a card to put into your deck.
 
@@ -177,7 +170,7 @@ And with that all said, the compendium of how many copies to play in your deck i
 
 Hopefully you enjoyed this deep dive and journey into how many copies of each card to play in your deck and found it useful for your own deck building! May you go forth, find initial builds, and tune your deck well.
 
-Have any questions or thoughts? I'd love to hear from you! You can always reach me by [sending me a tweet](http://www.twitter.com/GavinVerhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an e-mail (in English, please) at BeyondBasicsMagic@Gmail.com.
+Have any questions or thoughts? I'd love to hear from you! You can always reach me by [sending me a tweet](http://www.twitter.com/GavinVerhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 I'll be back next week. Talk with you all again then!
 

@@ -506,13 +506,6 @@ render_recovery:
   labels:
   - Ray of Revelation
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 Last year’s Standard-format Masters Series was the debutante ball for everyone’s favorite – or, perhaps, most hated – Atog. A full fifty percent of the Masters competitors in San Diego played a deck built around Mr. Teeth, including three of the Top 4 and both of the finalists. Since then, Psychatog has been a powerhouse on the tournament scene, taking titles in everything from Regionals to Nationals to World Championships. With the rotation of *Invasion* block from the Standard environment and the loss of such staples as Fact or Fiction, Repulse and Nightscape Familiar, many thought Psychatog’s reign had ended with the coming of *Onslaught*.
 
@@ -667,4 +660,4 @@ Things get even more lopsided after sideboarding. At best, Psychatog decks get t
 
 With all these advantages, unfortunately, come a number of weaknesses. Between rounds of the Masters Gateway, I played my r-g deck against Gabriel Nassif, who was playing the same deck as Franck, or at least something very similar. The disruption-heavy, big creature-light build that serves so well against Psychatog is at a loss here, with Elves and Birds dying to burn spells left and right, stranding uncastable spells in the Opposition player’s hand. The matchup improves considerably after sideboarding, with Phantom Centaurs and the Quiet Speculation-Roar plan making things less hopeless, at least, but the deck’s low land count and the vulnerability of its mana creatures to damage-based removal make aggressive decks with burn a difficult matchup.
 
-Despite these problems, either Franck’s or Ken’s deck would be an excellent choice for the current Standard environment. Ken’s deck is in desperate need of enchantment removal in the sideboard, as his trouncing in the finals at the hands of Canu displayed and Franck’s deck might be less effective in a field without such a high concentration of ‘Tog, but both have the tools it takes to win in the current metagame. Take them to your local FNM or JSS and enjoy kicking Psychatog in that big toothy grin over and over again. As always, if you have any questions or comments about this article, contact me at majesk@aol.com.
+Despite these problems, either Franck’s or Ken’s deck would be an excellent choice for the current Standard environment. Ken’s deck is in desperate need of enchantment removal in the sideboard, as his trouncing in the finals at the hands of Canu displayed and Franck’s deck might be less effective in a field without such a high concentration of ‘Tog, but both have the tools it takes to win in the current metagame. Take them to your local FNM or JSS and enjoy kicking Psychatog in that big toothy grin over and over again. As always, if you have any questions or comments about this article, contact me at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>.

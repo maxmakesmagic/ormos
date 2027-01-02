@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 6262c908b5d89656ca4460865172e9676b38061080ec66e65f38e4d34e32a851
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com?subject=Grand%20Prix%20Los%20Angeles%202016%20Inquiry
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -169,5 +162,5 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## Contact Information
 
 **Tournament Organizer:** [ChannelFireball](http://www.channelfireball.com/)  
-**Email:** events@channelfireball.com  
+**Email:** <a href="mailto:" data-archived-email="events@channelfireball.com?subject=Grand%20Prix%20Los%20Angeles%202016%20Inquiry">events@channelfireball.com</a>\
 **Phone:** 1-408-727-7827

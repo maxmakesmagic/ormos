@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:27:39+00'
   template: contentful
   sha256: a5f5db0f3f2c32d7809da2501d2ec5ca4c65c1829487d2e0f0601c5807ec4c24
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Every once in a while, I like to sit down with myself and do an interview. I started [last week](/en/articles/makingmagic/2019/12-03-more-maro-on-maro) (which you might want to go back and read if you missed it) with a hard-hitting question, so let's do the same again today.
 
@@ -168,7 +161,7 @@ Before I get to my list, each and every set (barring one I'll get to) had an awe
 
 # "That Will Be All"
 
-That's all the time I have for my interview. I hope you guys enjoyed it. As always, I'm eager to hear your feedback on any of my answers. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
+That's all the time I have for my interview. I hope you guys enjoyed it. As always, I'm eager to hear your feedback on any of my answers. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
 
 Join me next week when I talk about an important aspect of game design that I haven't discussed before (well, at least I never dedicated a whole column to it).
 

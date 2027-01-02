@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2021-10-21 22:25:39+00'
   template: drupal
   sha256: 110bf10e40f23259e19e8fd959ffde6cc63e795f389536efe6d5166141220e7e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/27/d3/27d3ec1824e5a06d640da530a39d3a3e13d7b9b4f9750d39fcd58a9750365811.jpg)
 
@@ -103,7 +96,7 @@ For everyone who has earned 35 or more QPs in each of the first six MOCS seasons
 
 I understand that everyone is looking forward to the return of Pro Tour-level play on **Magic Online**, and we are committed to finding the best way to get these events back to you all as soon as possible at the quality level everyone is comfortable with. Before the end of July and well ahead of Pro Tour “Dewey” season, I will update you all again on their status.
 
-As always, you can send feedback to magiconlinefeedback@wizards.com, or send me a note on Twitter at [@mtgworth](https://twitter.com/mtgworth). While we cannot respond directly to all feedback, it is all read and appreciated.
+As always, you can send feedback to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>, or send me a note on Twitter at [@mtgworth](https://twitter.com/mtgworth). While we cannot respond directly to all feedback, it is all read and appreciated.
 
 Thanks for your continued patience.
 

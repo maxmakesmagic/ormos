@@ -66,16 +66,9 @@ archive_source:
   captured_at: '2022-01-21 11:06:56+00'
   template: drupal
   sha256: 43325866464aab49258f1003f26cde62b3aec9b566be6668080bc08425de703a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 Last Friday, *Journey into Nyx* Lead Designer Ethan Fleischer did an AMA (ask me anything) on Reddit. Trick showed a few questions in [last night's Arcana](https://web.archive.org/web/20140506000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1486). For tonight's Ask Wizards, we're going to show a few more. Enjoy!
 

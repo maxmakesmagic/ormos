@@ -56,13 +56,6 @@ render_recovery:
   target: http://www.youtube.com/v/U1fYQ8SGJUQ
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@wizards.com
-  occurrences: 1
 ---
 <table><tbody><tr><td><b>Play the Game, See the World</b></td></tr><tr><td><li><a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</li></td></tr></tbody></table>
 
@@ -128,6 +121,6 @@ Players already holding an invitation to Pro Tour–Valencia are prohibited from
 ### Registration Information
 
 *   Players who want more specific local tournament or registration information should call their local contact phone number.
-*   Players who have general questions about the Magic: The Gathering® trading card game, Wizards of the Coast, Inc., the Magic: The Gathering Pro Tour, DCI players’ organization, Qualifier tournaments, the Magic® World Championships, National Championships, State/Provincial Championships, or Regionals should call Wizards of the Coast at (800) 324-6496, or send email to custserv@wizards.com.
+*   Players who have general questions about the Magic: The Gathering® trading card game, Wizards of the Coast, Inc., the Magic: The Gathering Pro Tour, DCI players’ organization, Qualifier tournaments, the Magic® World Championships, National Championships, State/Provincial Championships, or Regionals should call Wizards of the Coast at (800) 324-6496, or send email to <a href="mailto:" data-archived-email="custserv@wizards.com">custserv@wizards.com</a>.
 
 Wizards of the Coast, Magic: The Gathering, Magic, *Time Spiral, Planar Chaos* and *Future Sight*, DCI, and Magic: The Gathering Pro Tour are trademarks of Wizards of the Coast, Inc. ©2007 Wizards of the Coast, Inc.

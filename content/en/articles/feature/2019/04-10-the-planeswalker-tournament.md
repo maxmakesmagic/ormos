@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-05 17:08:23+00'
   template: drupal
   sha256: 5f0b9764543c37faaf9506f7e488d3724e0bf498086bd6f97de411d7272b946a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicCommunityTeam@Wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicCommunityTeam@Wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Do you like walking the Planes? Do you consider yourself a Planes . . . walker? Well, as you may know, *War of the Spark* features 36 Planeswalkers! That's a lotta Planeswalkers. And you know what one does when there are that many Planeswalkers? Well, you vote for your favorite in a head-to-head competition, duh. What else would one do?
 
@@ -73,7 +66,7 @@ Do you like walking the Planes? Do you consider yourself a Planes . . . walker? 
 
 We are proud to announce the Planeswalker Tournament! We have seeded these 36 Planeswalkers into a bracket using the most advanced algorithm in the Multiverse, and we want you to vote on them! But before you vote, be sure to download the bracket (available in [.pdf](https://media.ormos.uk/f4/fc/f4fc6e5058ecbdec27a0f73732d7fdb263883fe14c81a698dce7074d76ce1984.pdf) and [.png](https://i.ormos.uk/9e/6b/9e6b26a2960412d9e4c08c0fdccaabd444ff758d557a1973dfc5488b2f810908.png) formats) and fill it out. Because those who (somehow) get a perfect bracket will receive a **foil set of all 36 planeswalkers in *War of the Spark*!** Win, and you'll slide into your next Friday Night *Magic* as the coolest person there, sunglasses indoors and all.
 
-You have until Friday, April 12, to fill out your bracket and submit it to **MagicCommunityTeam@Wizards.com**. But be sure to have both a Wizards Account in good standing as well as an Organized Play Account. One bracket per person, naturally. Also, read all the [legal stuff](https://forums.mtgarena.com/forums/threads/54548) before entering so there are no surprises.
+You have until Friday, April 12, to fill out your bracket and submit it to **<a href="mailto:" data-archived-email="MagicCommunityTeam@Wizards.com">MagicCommunityTeam@Wizards.com</a>**. But be sure to have both a Wizards Account in good standing as well as an Organized Play Account. One bracket per person, naturally. Also, read all the [legal stuff](https://forums.mtgarena.com/forums/threads/54548) before entering so there are no surprises.
 
 Starting on Monday, April 15, voting will commence via [Instagram](https://www.instagram.com/wizards_magic/), [Twitter](https://twitter.com/wizards_magic), and [Facebook](https://www.facebook.com/MagicTheGathering/). Voting rounds will last 24 hours (except for the final round), and all channel results will be combined to determine who advances. After each round, we will post the updated bracket reflecting which Planeswalkers advanced. The voting will be broken down in phases, as seen below:
 

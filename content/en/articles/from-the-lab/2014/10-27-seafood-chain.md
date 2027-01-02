@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Greetings, laboratorians! Today is a very special day here at the lab, because I have a new preview card to share with you! *Commander 2014* is right around the corner, and each of these preconstructed decks will add a few unique cards to the format. Although all of these cards are pretty impressive, the one I'm showing off is possibly the most scary. When it hits the board, your opponents will be wondering how in the world they're going to deal with the awesome might of the Reef Worm.
 
@@ -336,4 +329,4 @@ Once you have a Kiki-Jiki up and running, [Duplicant](https://web.archive.org/we
 
 *Commander* (2014 Edition) will be released next Friday, but for me it's time to get back to *Khans of Tarkir*. There's still a lot left to explore in the set, and next week I'll be taking a look at the clan that leans toward Johnny ideals more than any other. Red and blue are undoubtedly the kings of combo these days, although older players may remember when black securely held that title. Combine them with the versatility of white, and there are plenty of opportunities for crazy combo shenanigans.
 
-In the meantime, check out the other new cards of C14, and if one of them gets your Johnny senses tingling, throw a deck together and send the list to MTGCannon@gmail.com. If you're lucky, you might even see it pop up in a future article. See ya!
+In the meantime, check out the other new cards of C14, and if one of them gets your Johnny senses tingling, throw a deck together and send the list to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. If you're lucky, you might even see it pop up in a future article. See ya!

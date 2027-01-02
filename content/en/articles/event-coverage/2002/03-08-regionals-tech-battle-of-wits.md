@@ -266,13 +266,6 @@ render_recovery:
   labels:
   - Skizzik
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tt_wachter@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - t_wachter@yahoo.com
-  occurrences: 1
 ---
 *"You got so lucky, you drew one of the four cards in your deck out of 240."*
 
@@ -440,7 +433,7 @@ Here are some brief notes on some of the cards that were taken out of my first v
 
 I hope this analysis provided some Regionals inspiration for you. Even if you don't have the fortitude to run this at the big event, I suggest at least doing some playtesting against it. In any case, I highly recommend at least trading up for the cards to play this on **Magic** Online. Cary Newburger and Hogan Long are two longtime local Neutral Ground players who almost always play Limited, and rarely play Constructed. They both put the deck together online, and told me how much fun they were having with it. I guarantee you have a blast playing it too, but you should be prepared to receive a verbal thrashing from disgruntled opponents who are unarmed to battle you.
 
-If you have any questions or comments, feel free to email me at t\_wachter@yahoo.com. I will also respond to posts on the message board that is linked at the end of this article. 
+If you have any questions or comments, feel free to email me at <a href="mailto:" data-archived-email="t_wachter@yahoo.com">t\_wachter@yahoo.com</a>. I will also respond to posts on the message board that is linked at the end of this article.
 
 I have a final piece of inspiration for those brave souls who are considering playing this deck at Regionals:
 

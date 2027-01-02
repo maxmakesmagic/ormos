@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:48+00'
   template: contentful
   sha256: b3e744a1b473163f2c42e5b02f3c81c7e240ea2b9257d61a82c78d5277b9413a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Each turn in *Magic* consists of many, many parts.
 
@@ -185,7 +178,7 @@ You have to be very careful with this one because if it doesn't work out, it can
 
 *Magic* is a game of little edges, and they can absolutely make a big difference. With few exceptions, which main phase only matters if you are planning to attack that turn ([Boiling Blood](https://web.archive.org/web/20170803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boiling+Blood) and removing mana your opponent has floated from their mana pool aside), but that tiny edge can be everything you need.
 
-Hopefully, now you have a stronger idea of which main phase to cast your spells in and when to do it. Have any additional questions, thoughts, or comments at all? I'd love to hear from you! You can always find me online, so feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on my [Tumblr](http://www.gavinverhey.tumblr.com/), or send over an e-mail (in English, please) at BeyondBasicsMagic@gmail.com.
+Hopefully, now you have a stronger idea of which main phase to cast your spells in and when to do it. Have any additional questions, thoughts, or comments at all? I'd love to hear from you! You can always find me online, so feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on my [Tumblr](http://www.gavinverhey.tumblr.com/), or send over an e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Next week is finally *Commander (2017 Edition)* previews! As the lead designer, I've been waiting years to tell you about this set, so I'm taking the next two weeks to write something a little different. Stay tuned for that. You won't want to miss some of the exciting cards in this set!
 

@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: ae4e7575e7593b511fedc8c5f11a7f0726defe81dd5b7eb25bb649d99a5f1563
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -329,7 +322,7 @@ Lastly, here's the art description:
 
 ## "I Like Your *Energy*"
 
-That's all the time I have for today. I hope you enjoyed my look at some of the energy designs and the cards and/or mechanics that inspired them. As always, I'm eager for any feedback, be it on today's article, any of the cards or mechanics I talked about, or *Modern Horizons 3*. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed my look at some of the energy designs and the cards and/or mechanics that inspired them. As always, I'm eager for any feedback, be it on today's article, any of the cards or mechanics I talked about, or *Modern Horizons 3*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Next Tuesday, look forward to my card preview article for the upcoming *Universes Beyond* release, *Magic: The Gathering® – Assassin's Creed®*.
 

@@ -50,13 +50,6 @@ render_recovery:
   labels:
   - Savageborn Hydra
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:clifford@playeventsllp.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - clifford@playeventsllp.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/43/b4/43b4553ad3d780808222376333c2e3a70f5ec3e25d58e3e8146ca5238ab9f057.jpg) 
 
@@ -270,7 +263,7 @@ CentralWorld LIVE is the event space located on the 8th floor of Zone A - Atrium
 ### Contact Information
 
 Tournament Organizer: [Play! Events](https://www.facebook.com/PlayEventsLLP)  
- Email: clifford@playeventsllp.com  
+ Email: <a href="mailto:" data-archived-email="clifford@playeventsllp.com">clifford@playeventsllp.com</a>\
  Phone: +65 9763 9833 
 
 **Venue Address**

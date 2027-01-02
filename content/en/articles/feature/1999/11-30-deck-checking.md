@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-06 11:21:54+00'
   template: drupal
   sha256: b07e11ccada3333638bade08b17eb5ca5778a1116a31ebdc214618d83abe8f48
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:russell_bulmer@3com.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - russell_bulmer@3com.com
-  occurrences: 1
+render_recovery: []
 ---
 *Russell K Bulmer*
 
@@ -119,7 +112,7 @@ I'll end with a couple of tips for getting better at deck checking.
 **Practice**  
  Apparently practice makes perfect... so it's probably worth doing. There are lots of ways to practice. Obviously one way is to do so is to do real deck checks, but it isn't the only way. Look at your own decks to practice looking for patterns and sleeve markings (you'll probably find that a few sleeves need replacing... so you get to kill 2 birds with once stone). Or at a small club or store event without deck checks, when someone gets a bye, ask if you can look at their deck. It's unfair to slap out warnings for this as they're the only ones getting checked, so just correct the errors and let the player continue in the next round.
 
-So, that's all I've got to say about deck checking for now. I hope some of it will be of some use to some people. If anyone has any questions, just drop me a line: russell\_bulmer@3com.com
+So, that's all I've got to say about deck checking for now. I hope some of it will be of some use to some people. If anyone has any questions, just drop me a line: <a href="mailto:" data-archived-email="russell_bulmer@3com.com">russell\_bulmer@3com.com</a>
 
 Cheers  
  Russell

@@ -74,13 +74,6 @@ render_recovery:
   labels:
   - Ambassador Laquatus
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 ### The hunt for the Mirari comes to an end
 
@@ -104,4 +97,4 @@ Will Kamahl be the final holder of the Mirari? If not, who? And what will this m
 
 * * *
 
-*Comments? Questions? Email editor@wizards.com.*
+*Comments? Questions? Email <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

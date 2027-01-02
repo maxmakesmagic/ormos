@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-08-11 21:33:05+00'
   template: drupal
   sha256: ccc087086bff49fc255c42d8c5c9db4beb5e968d20de0e6cb94ac37e6ac36b36
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:esports@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - esports@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 *For more information, please refer to the [Mythic Championship Qualifier Event Information](https://web.archive.org/web/20190523000000/https://magic.wizards.com/sites/mtg/files/mcqwmciii_event-info_final/mcqwmciii_event-info_final.docx) document.*
 
@@ -110,7 +103,7 @@ The matchmaking queue for Day 1 will be disabled at 4PM PT (23:00 UTC). Any in-p
 
 Players who achieved 7 or more match wins have locked in their spot for Day 2. Additional players who qualified based on tie-breakers will be notified via email. All players who qualified for Day 2 will receive an email approximately two hours after the end of Day 1. This email will contain important information on participating on Day 2, so please read the email carefully!
 
-If you have finished Day 1 with 7 or more match wins, please send the following information to esports@wizards.com. All players will have until Sunday, May 26th at 3AM PT (10:00 UTC) to send the required information to esports@wizards.com.
+If you have finished Day 1 with 7 or more match wins, please send the following information to <a href="mailto:" data-archived-email="esports@wizards.com">esports@wizards.com</a>. All players will have until Sunday, May 26th at 3AM PT (10:00 UTC) to send the required information to <a href="mailto:" data-archived-email="esports@wizards.com">esports@wizards.com</a>.
 
 *   Full Name
 *   Full Display Name (Including the five digits after the #, please remember that display names are case sensitive!)

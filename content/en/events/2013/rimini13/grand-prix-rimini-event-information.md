@@ -61,13 +61,6 @@ render_recovery:
   - Grindclock
   - Delver of Secrets
   occurrences: 12
-- code: unsupported_link
-  element: a
-  target: 'mailto:gpwinner@tournamentcenter.eu '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpwinner@tournamentcenter.eu
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/53/c9/53c9f0814ad43ac5fc11780c974b5bf9054ee33ab9d4cd688b7273e26cadaffe.jpg) 
 
@@ -330,4 +323,4 @@ Tournament Organizer: [Dazzle Events](http://www.tournamentcenter.eu/)
  Italy  
 [Click here for map](http://goo.gl/maps/Ud6Og)
 
-Top 64 payout information: gpwinner@tournamentcenter.eu
+Top 64 payout information: <a href="mailto:" data-archived-email="gpwinner@tournamentcenter.eu">gpwinner@tournamentcenter.eu</a>

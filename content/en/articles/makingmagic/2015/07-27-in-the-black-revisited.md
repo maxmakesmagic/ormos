@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-07-16 23:27:13+00'
   template: contentful
   sha256: fa208637bcdffced91c8ff1b214495ba18868ec2f3ae94e7b44aba61fff2a577
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 For the next five weeks, I am revisiting five articles about color philosophy that I wrote thirteen years ago. Two weeks ago, I talked about white ("[The Great White Way Revisited](/en/articles/makingmagic/2015/07-13-the-great-white-way-revisited)") and last week I talked about blue ("[True Blue Revisited](/en/articles/makingmagic/2015/07-20-true-blue-revisited)"). Today, I'm going to talk all about black.
 
@@ -261,7 +254,7 @@ Bart not only looks out for Bart over and above anything else, he does so while 
 
 **Back in Black**
 
-And that is what black is all about. For each of these weeks on color philosophy, I am quite eager to hear your thoughts through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that is what black is all about. For each of these weeks on color philosophy, I am quite eager to hear your thoughts through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when it will be time to talk red.
 

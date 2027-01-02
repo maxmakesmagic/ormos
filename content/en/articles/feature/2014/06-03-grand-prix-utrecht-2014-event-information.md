@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 17:38:47+00'
   template: drupal
   sha256: 4c22b6164abc6c86715572675bf69a1877a67c400ba82d0813a706044839702f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gputr14/gp_Utrecht_wide.jpg)**Information**
 
@@ -261,7 +254,7 @@ Check the travel information from the venue [here](http://www.jaarbeurs.nl/10/ro
 ### Contact Information
 
 Tournament Organizer: [tournamentcenter BVBA](http://www.tournamentcenter.eu/)  
- Email: info@tournamentcenter.eu  
+ Email: <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>\
  Phone: +32 53 39 88 83  
  Oudenaardsesteenweg 283 B1  
  9420 Erpe-Mere  

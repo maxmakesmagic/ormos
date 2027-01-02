@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2019-04-09 23:24:01+00'
   template: drupal
   sha256: 268798190cf818ab00d84862fb2f51451d5cf577e5af0421d43d1b06ee6b5cc9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 I'll never forget the first moment I saw him.
 
@@ -191,7 +184,7 @@ The "shuffle back in" is a final, nice little nod. You just can't quite get rid 
 
 I doubt this is the last you've seen of Fblthp. (In fact, he is pictured on at least one other card in the set . . . ) But for now, I hope you enjoy building with this version. What's the coolest way you plan to cast Fblthp from your library? Let me know!
 
-How? Well, you can reach me all over the internet! Send me an email, [tweet](http://www.twitter.com/gavinverhey), [Tumblr question](http://www.gavinverhey.tumblr.com/), [Instagram note](https://www.instagram.com/gavinverhey/) . . . I'm easy to find. And I'd love to hear from you! What do you think of *War of the Spark* so far? Send your feedback my way—and we'll take our learnings from this and apply it to the future of *Magic*.
+How? Well, you can reach me all over the internet! Send me an <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">email</a>, [tweet](http://www.twitter.com/gavinverhey), [Tumblr question](http://www.gavinverhey.tumblr.com/), [Instagram note](https://www.instagram.com/gavinverhey/) . . . I'm easy to find. And I'd love to hear from you! What do you think of *War of the Spark* so far? Send your feedback my way—and we'll take our learnings from this and apply it to the future of *Magic*.
 
 Talk to you soon, and have fun with *War of the Spark*!
 

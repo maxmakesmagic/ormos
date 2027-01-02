@@ -34,28 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:08:22+00'
   template: aspx
   sha256: 2013c3033e610e41030914766f1dca00834ea483c6b44e2ecfbb1ac1cac6f1bf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:gracrom@icon.co.za"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gracrom@icon.co.za
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:savvas@imaginet.co.za"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - savvas@imaginet.co.za
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:treveshan@blowfishentertainment.co.za"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - treveshan@blowfishentertainment.co.za
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 27-28 August 2011  
 **Event Location**: Bernie’s Grill  
@@ -128,13 +107,13 @@ Product Prize support to be allocated per attendance.
 
 **Tournament Organiser: Grant Charlton**  
  Telephone: +27828237199  
- Email: gracrom@icon.co.za
+ Email: <a href="mailto:" data-archived-email="gracrom@icon.co.za">gracrom@icon.co.za</a>
 
 **Head Judge: Savvas Themistocleous**  
- Email: savvas@imaginet.co.za
+ Email: <a href="mailto:" data-archived-email="savvas@imaginet.co.za">savvas@imaginet.co.za</a>
 
 **Distributor Representative: Treveshan Pather**  
- Email: treveshan@blowfishentertainment.co.za
+ Email: <a href="mailto:" data-archived-email="treveshan@blowfishentertainment.co.za">treveshan@blowfishentertainment.co.za</a>
 
 Website: [http://www.magicsa.co.za](http://www.magicsa.co.za/)
 

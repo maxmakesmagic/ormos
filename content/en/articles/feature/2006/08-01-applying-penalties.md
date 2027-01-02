@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-18 12:15:29+00'
   template: drupal
   sha256: c6dd4ad59b429844a7c01d74c0c5fa070fcccff7a9787ff7766c84a8dbd45cae
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:solrackhamul@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - solrackhamul@hotmail.com
-  occurrences: 2
+render_recovery: []
 ---
 Judges spend endless hours studying complex rules and policies, practicing good manners and trying to learn from each other. It’s not easy to learn all these aspects of judging, but one of the hardest tasks a judge has to face is to apply penalties.
 
@@ -96,9 +89,9 @@ With that in mind here are a few tips.
 4.  **Make sure that everything was understood**. Once you have finish explaining all the relevant rules and policies to the players or they have finish asking about your ruling make sure that everything is okay by asking the players if they understood your explanation. Sometimes a player doesn’t fully understand and if you have time and think that the tournament won’t suffer too much for that interruption try to explain it more clearly. If time is an issue, tell the player that you will explain it later more precisely, but that they have to continue playing now.
 5.  **Look to the eyes**. Remember to always keep visual contact with the person you are speaking with. When you are listening to a player’s explanations you should watch the player’s face and eyes. Facial expressions can provide very important information. When you give your ruling it is also strongly recommended that you look directly at the players so you have visual confirmation that what you are telling them is being understood.
 
-I hope that these tips will help everyone to successfully handle all the problems that they may encounter regarding penalties and their application. If somebody has any other useful tips I would like to listen your feedback at solrackhamul@hotmail.com.
+I hope that these tips will help everyone to successfully handle all the problems that they may encounter regarding penalties and their application. If somebody has any other useful tips I would like to listen your feedback at <a href="mailto:" data-archived-email="solrackhamul@hotmail.com">solrackhamul@hotmail.com</a>.
 
 If this topic interests you, I would also like to suggest that you read the article “[Dealing with difficult players](https://web.archive.org/web/20060801000000/http://magic.wizards.com/en/articles/archive/dealing-difficult-players-2004-12-21)” by Thomas Ralph, where you can find the profiles of some of the players you can face in a tournament and how to deal with them efficiently.
 
 Carlos Navarrete Granado  
-solrackhamul@hotmail.com
+<a href="mailto:" data-archived-email="solrackhamul@hotmail.com">solrackhamul@hotmail.com</a>

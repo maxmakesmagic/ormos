@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-07-16 23:27:13+00'
   template: contentful
   sha256: 581ca93ed3adb1ec092438f6097e2495df35778f405ca8e7962eaf73d75dc5fc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 For five weeks in a row, I am revisiting a series of five articles I wrote thirteen years ago on color philosophy. I am updating them with some of the thoughts I've had since writing the original articles over a decade ago as well as updating them with some more recent examples. Last week, I talked about White ("[The Great White Way Revisited](/en/articles/makingmagic/2015/07-13-the-great-white-way-revisited)") and today I'm going to be talking about blue.
 
@@ -278,7 +271,7 @@ And finally, the Simpson:
 
 # Big Blue
 
-And that, in so many words, is what blue believes and cares about. As always, I am eager to hear your take on my take on blue. You can contact me through my email or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that, in so many words, is what blue believes and cares about. As always, I am eager to hear your take on my take on blue. You can contact me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when it will be time to talk black.
 

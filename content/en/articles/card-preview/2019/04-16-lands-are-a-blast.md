@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-01-23 03:44:42+00'
   template: drupal
   sha256: a63f3cd2a39b7c0b931fd669868b388a657bf7d26e14fe6929ce11cb90385322
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/14/14/14146600771cdd2e942734c75f8c68ec3130cbf277e3b2423faf01c3e5586a6d.jpg)![](https://i.ormos.uk/90/1e/901e7132d27b71a483e21edeaeae733ba8024dba13608defc9ed8408ff31fb5d.jpg)![](https://i.ormos.uk/d1/7f/d17f5ef5bad8173055dbc96f02c397218cd783191fe583f1c2af77f7dfe3102c.jpg)](https://web.archive.org/web/20190416000000/https://magic.wizards.com/en/mtgarena?inline) 
 
@@ -197,7 +190,7 @@ Have feedback you want to let us know about? Send it my way! You can hit me up b
 Enjoy the last bit of previews, and I hope your deck building goes well. And remember: play more lands.
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://instagram.com/gavinverhey)  
  Tumblr: [GavInsight](http://gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

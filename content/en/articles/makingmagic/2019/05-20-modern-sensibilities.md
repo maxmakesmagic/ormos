@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:28+00'
   template: contentful
   sha256: 744f32ed66f2fce8f4635f45efded24908efb2013a0a3cbc5d8bdd8ff1ff0edf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Modern Horizons* previews. I'm going to talk about the new set, how it came into being, and how it was designed. I'll then show you a cool preview card. If that sounds like fun, proceed to the next paragraph.
 
@@ -184,7 +177,7 @@ Just like *Lorwyn*, changeling could be the glue that held *Modern Horizons* tog
 
 This card came about because my list of player wants included a giant number cards that essentially were commanders for specific creature types with the creature type suggestions being all over the board. I knew we couldn't design all of them, so I set out to make a card that could serve as a commander for any one creature type. My goal was simple: It had to be generally useful for any creature type and it had to have a five-color color identity so that any combination of colors could use it as the commander. The card went through multiple iterations, but I love the cost reduction ability being the clever way to make it have a five-color color identity (when I first designed it, it cost WUBRG). The +1/+1 ability has been there since the very first iteration, because what creatures don't enjoy getting bigger? I hope all the tribal Commander players have fun with Morophon.
 
-That's all the time I have for today. I hope this article has given you a glimpse into how fun *Modern Horizons* is going to be. As always, I'm eager to hear any feedback on today's column, Morophon, the Boundless, or *Modern Horizons* in general. You can reach me through my email or on social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope this article has given you a glimpse into how fun *Modern Horizons* is going to be. As always, I'm eager to hear any feedback on today's column, Morophon, the Boundless, or *Modern Horizons* in general. You can reach me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or on social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I continue my story of *Modern Horizons* vision design.
 

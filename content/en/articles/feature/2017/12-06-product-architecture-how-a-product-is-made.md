@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-17 10:11:26+00'
   template: drupal
   sha256: 799cfcb2cb85530eb72fbc7e2e49e14a1556d4f4aae3b47162b0a38a4c0b7cc2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Have you ever wondered how a product is made at Wizards, from start to finish?
 
@@ -397,7 +390,7 @@ And *that's* the general life cycle of a product. There's a lot more in there th
 
 Now, as I noted earlier, every product is different and requires different considerations and work. Sometimes there will be other stages added. But this should give you a general idea of how something is made.
 
-Hopefully you found this interesting and enlightening! Have any thoughts, questions, or comments? Feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me.
+Hopefully you found this interesting and enlightening! Have any thoughts, questions, or comments? Feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">email me</a>.
 
 Additionally, if you have any suggestions for article topics you'd like to hear about in future months, send those my way! I have some ideas . . . but I most want to write about what you want to hear about!
 

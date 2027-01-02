@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-10-04 20:19:11+00'
   template: drupal
   sha256: fc107aab01808f4c8b5b20e2bd84ba0912b7c95dfb53e4d94ac71a6ce16564bc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Do you have what it takes to beat some of the best gamers in **Magic Online** and be crowned the 2014 **Magic Online** Champion?
 
@@ -254,7 +247,7 @@ Each Season Finals event features its own format and follows the schedule below.
 
 The winner of each Season Finals will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the 2014 **Magic Online** Championship and verify your personal information.
+If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the 2014 **Magic Online** Championship and verify your personal information.
 
  
 

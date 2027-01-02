@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-02 12:12:49+00'
   template: aspx
   sha256: a99a3821c18194be5d5bbeb403ccbd14f9b1ea2334933cc87921e059dc809b56
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:doctor_why@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - doctor_why@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto: sales@thenextlevelgames.com '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sales@thenextlevelgames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/16/68/16680ca514219c50d5a811a9adf5c99e4e13d1b1ef9b6d198a4a89b315ec5790.jpg) 
 
@@ -154,7 +140,7 @@ The main tournament at Grand Prix–Nashville is open to **Magic** players of al
 
 **Judges** 
 
-The Head Judge for Grand Prix–Nashville is Seamus Campbell. If you wish to volunteer as a judge at Grand Prix–Nashville, please contact James Elliott at doctor\_why@hotmail.com.
+The Head Judge for Grand Prix–Nashville is Seamus Campbell. If you wish to volunteer as a judge at Grand Prix–Nashville, please contact James Elliott at <a href="mailto:" data-archived-email="doctor_why@hotmail.com">doctor\_why@hotmail.com</a>.
 
 **Notes**  
  
@@ -349,7 +335,7 @@ Grand Prix–Nashville is being held at the Gaylord Hotel and Convention Center.
 
 Tournament Organizer: The Next Level Games  
  Web site: [www.tnlg.net](http://www.tnlg.net/)  
- Email: sales@thenextlevelgames.com 
+ Email: <a href="mailto:" data-archived-email="sales@thenextlevelgames.com">sales@thenextlevelgames.com</a>
 
 **Venue Address** 
 

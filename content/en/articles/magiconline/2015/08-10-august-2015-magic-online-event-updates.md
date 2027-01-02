@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-07 09:15:01+00'
   template: drupal
   sha256: 4e392fb905d5842c4958364d8ea4d5fbff7cd57efc9ec3f96e75bf23680c5880
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **UPDATE 9/2/2015:** We've listened to player feedback and have decided to extend the [2-Player Legacy Cube queue](#legacycube) through Saturday, September 5!
 
@@ -93,7 +86,7 @@ The current deck building time in drafts (10 minutes) is a holdover from the pre
 
 We want to test this out slowly, however, so we're starting with the 8-4 Single Elimination drafts, where the most experienced drafters play, and lowering the deck building time from 10 minutes to 5 minutes to see how this affects things as well as how players react to the change. This change will occur starting with the August 26 downtime.
 
-If you have any feedback on these changes or other issues related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](https://twitter.com/MagicOnline), or [@mtg\_lee](https://twitter.com/mtg_lee) on Twitter, or to magiconlinefeedback@wizards.com. Thanks!
+If you have any feedback on these changes or other issues related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](https://twitter.com/MagicOnline), or [@mtg\_lee](https://twitter.com/mtg_lee) on Twitter, or to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. Thanks!
 
 Lee Sharpe  
  Digital Product Manager—*Magic Online* Events

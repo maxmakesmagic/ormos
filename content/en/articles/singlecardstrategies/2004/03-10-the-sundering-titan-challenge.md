@@ -1008,13 +1008,6 @@ render_recovery:
   labels:
   - Sea Snidd
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tadrianlsullivan@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - adrianlsullivan@yahoo.com
-  occurrences: 1
 ---
 ### The best decks from the readers
 
@@ -1154,4 +1147,4 @@ Thanks to everyone for contributing to the Sundering Titan Challenge. I hope tha
 I'll see you next week! 
 
 \- Adrian Sullivan  
-adrianlsullivan@yahoo.com
+<a href="mailto:" data-archived-email="adrianlsullivan@yahoo.com">adrianlsullivan@yahoo.com</a>

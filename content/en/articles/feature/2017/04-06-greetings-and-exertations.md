@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:49:33+00'
   template: contentful
   sha256: d2f118075602b879dae45855f0484dda0f4ebf91f25b92eb6a22c7c810834e8a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Amonkhet* is all about pushing yourself to the limits.
 
@@ -159,7 +152,7 @@ And then, of course, sometimes exerting will just kill your opponent. If there i
 
 Hopefully you enjoyed this look at exert, one of *Amonkhet*'s new mechanics! There's plenty to build with here, so try putting your exert cards together and seeing what happens.
 
-If you have any thoughts or questions, I'd love to hear from you. I can be reached on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or via email in English at BeyondBasicsMagic@gmail.com.
+If you have any thoughts or questions, I'd love to hear from you. I can be reached on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or via email in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back next week with another slice of *Amonkhet* previews. Enjoy all the other great preview cards up, and I'll talk with you again soon!
 

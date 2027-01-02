@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-07 04:26:32+00'
   template: drupal
   sha256: 454898fd2d9fbc47efe4a2093ab1ff3ac686896457fc348695c2e16e3d1a1ca9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:eshukan1@rcn.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - eshukan1@rcn.com
-  occurrences: 1
+render_recovery: []
 ---
 A judge’s primary responsibility during a tournament is to promote and maintain tournament integrity. This can be as simple as clarifying a rules question or pointing out that a player forgot to alter a life total on the scoresheet. However, situations involving procedural errors or miscommunications between players can be more complex. In these cases, and in many others, the judge will need to investigate in order to gain the information necessary to make the correct ruling.
 
@@ -75,4 +68,4 @@ How can you avoid this problem? Simply put: don’t lie to a judge - ever. If yo
 
 Eric Shukan, L3  
  Somerville, Massachusetts  
-eshukan1@rcn.com
+<a href="mailto:" data-archived-email="eshukan1@rcn.com">eshukan1@rcn.com</a>

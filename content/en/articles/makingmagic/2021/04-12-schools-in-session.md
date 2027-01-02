@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:05:38+00'
   template: contentful
   sha256: d4241b5cd0af9afc4eb64bd9b43f17a284101622202971c617a00db7ab6008e3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Today, I'm going to be sharing some card-by-card design stories from *Strixhaven*.
 
@@ -319,7 +312,7 @@ What this means moving forward is that white can draw multiple cards (we're stil
 
 # That's the Bell
 
-I hope you all enjoyed my peek behind the design of some of *Strixhaven*'s cards. As always, I'm eager to hear your feedback on today's column, on any of the cards I talked about, or about *Strixhaven: School of Mages* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you all enjoyed my peek behind the design of some of *Strixhaven*'s cards. As always, I'm eager to hear your feedback on today's column, on any of the cards I talked about, or about *Strixhaven: School of Mages* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I show off *Strixhaven*'s vision design handoff document.
 

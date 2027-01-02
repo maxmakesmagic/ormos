@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-09-11 13:20:19+00'
   template: drupal
   sha256: 884d4c7c44af90906cf829d61ace54e3416b05f465dd3d386d08b9ccb5cb9d7c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:WPNStories@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - WPNStories@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Was your Prerelease this epic?
 
@@ -127,4 +120,4 @@ Challenge your local game store to take it up a notch for their next major event
 
 **Does your store create amazing experiences like these retailers?**
 
-Ask your store to take photos of their next incredible event and send them to WPNStories@wizards.com with a brief description for a chance to be featured!
+Ask your store to take photos of their next incredible event and send them to <a href="mailto:" data-archived-email="WPNStories@wizards.com">WPNStories@wizards.com</a> with a brief description for a chance to be featured!

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:17+00'
   template: contentful
   sha256: 303c0523f324263cf55d53fa9b55a3fb87d811bfcfb2b165aac612c4a391211e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - send me an email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Ixalan* previews. I've got stories to tell, people to introduce and a preview card to show off, so sit back and let's get started.
 
@@ -317,7 +310,7 @@ With the bios out of the way, it's time to finally show off my preview card for 
   
 A little something for your Dinosaur deck. Okay, a big something.
 
-That's all I have for today. As always, I'd love feedback on the column or any aspect of *Ixalan* that I talked about today. You can send me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all I have for today. As always, I'd love feedback on the column or any aspect of *Ixalan* that I talked about today. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">send me an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I'll continue my story of *Ixalan*'s design in Part 2.
 

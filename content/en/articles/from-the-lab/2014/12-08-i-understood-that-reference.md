@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 What's up, labbies? A few weeks ago I issued a [challenge](/en/articles/from-the-lab/2014/11-17-mardu-or-die) to you all. Use your Johnny deck building skills to create something based on a movie or TV show. Quite a few of you rose to the challenge, using a wide variety of source material. In fact, no show or film appeared more than once. Today I'll be highlighting a few of my favorites.
 
@@ -619,4 +612,4 @@ The last deck I'll be showing off today took a very different approach to the ch
 
 # Cut! That's a Wrap
 
-Like many of the TV shows here, From the Lab will be in reruns for the next two weeks as we take a little break for the holiday season. In the meantime, let me know if you liked this contest, and feel free to share any ideas you have for future challenges. You can shoot me a message on Twitter through [@MTGCannon](http://www.twitter.com/MTGCannon/), or send an email to MTGCannon@gmail.com. See ya!
+Like many of the TV shows here, From the Lab will be in reruns for the next two weeks as we take a little break for the holiday season. In the meantime, let me know if you liked this contest, and feel free to share any ideas you have for future challenges. You can shoot me a message on Twitter through [@MTGCannon](http://www.twitter.com/MTGCannon/), or send an email to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. See ya!

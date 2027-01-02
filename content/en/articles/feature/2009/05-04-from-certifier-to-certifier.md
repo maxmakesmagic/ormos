@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-11-27 20:10:00+00'
   template: drupal
   sha256: c687a732f925e8477573b15f9edb7fcd5b9a7e4c453d584694fe2bc252a22131
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:alfonsojudge@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alfonsojudge@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *"You don't become a Level 1 passing an exam; you pass the exam because you already are a level 1."* 
 
@@ -149,6 +142,6 @@ The best thing we can do is:
 
 It's fine if you use more than one day to do this process.
 
-And this is all I can say about certification. I hope it has been useful for you. If you want to comment this article or if you have any questions on certification, please, contact me at alfonsojudge@gmail.com
+And this is all I can say about certification. I hope it has been useful for you. If you want to comment this article or if you have any questions on certification, please, contact me at <a href="mailto:" data-archived-email="alfonsojudge@gmail.com">alfonsojudge@gmail.com</a>
 
 Alfonso Bueno

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Giving something a name is a powerful way to create discussion. Words like "love" and "schadenfreude" give emotions and feelings a singular point of reference. Abstract notions can be distilled into words like "liberty" and "tyranny." Having a name for something allows it to be conveyed easier and, therefore, talked about in more meaningful ways.
 
@@ -820,7 +813,7 @@ I do enjoy my green and black decks, after all.
 
 This week's question follows this idea through: **What color pair is your favorite for building Commander decks, and why?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300-word limit to explain the reasons
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

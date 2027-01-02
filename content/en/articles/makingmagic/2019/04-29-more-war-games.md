@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:35+00'
   template: contentful
   sha256: b5178caa0f06529e6fd7dfb6b81f5faee6e353b1cb2002c170e518d667054bdd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/14/14/14146600771cdd2e942734c75f8c68ec3130cbf277e3b2423faf01c3e5586a6d.jpg)![](https://i.ormos.uk/90/1e/901e7132d27b71a483e21edeaeae733ba8024dba13608defc9ed8408ff31fb5d.jpg)![](https://i.ormos.uk/d1/7f/d17f5ef5bad8173055dbc96f02c397218cd783191fe583f1c2af77f7dfe3102c.jpg)](https://web.archive.org/web/20190429000000/https://magic.wizards.com/en/mtgarena?inline)
 
@@ -225,7 +218,7 @@ Even though Nissa left the Gatewatch, she still showed up for this final showdow
 
 # War Zone
 
-That's all the time I have for today. As always, I'm eager to hear your feedback on today's column, any of the cards I talked about, or *War of the Spark* itself. You can reach me through my email or on social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. As always, I'm eager to hear your feedback on today's column, any of the cards I talked about, or *War of the Spark* itself. You can reach me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or on social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I finish my *War of the Spark* card-by-card design stories.
 

@@ -1160,13 +1160,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindowSR('Transcendece')
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -1304,13 +1297,6 @@ render_recovery:
   labels:
   - Mirari
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\thouseofcards@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - houseofcards@wizards.com
-  occurrences: 1
 ---
 ### Exploring one of the new cycles
 
@@ -1406,7 +1392,7 @@ So ends a monocolor view of the uncommoon Incarnations. I hope that this approac
 
 As a bonus section, I have two notes about the [Transcendence article](/en/articles/houseofcards/2002/06-27-the-cult-of-transcendence) from Life Gain Week. I was apparently correct about the Cult of Transcendence, because you all *flooded* me with mail on the subject.
 
-First, apparently Transcendence is indeed too complex for my wee little brain. I actually misinterpreted how the thing works, the evidence of which showed up most glaringly in my Soulgourger Orgg example. It's too complicated to go into here, but the article should be correct now. Sorry for any confusion reading the article caused before the changes were made. If you see anything that still doesn't look right, email Aaron at editor@wizards.com. In probably about four months of editing, we'll collectively have something that approximates an accurate view of Transcendece. Ouch, my head hurts.
+First, apparently Transcendence is indeed too complex for my wee little brain. I actually misinterpreted how the thing works, the evidence of which showed up most glaringly in my Soulgourger Orgg example. It's too complicated to go into here, but the article should be correct now. Sorry for any confusion reading the article caused before the changes were made. If you see anything that still doesn't look right, email Aaron at <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>. In probably about four months of editing, we'll collectively have something that approximates an accurate view of Transcendece. Ouch, my head hurts.
 
 Second, Viparas wrote me to note how unnecessarily creature-light my Transcendence decks were. Especially when using "the traditional approach" he argued that a black/white beatdown deck could be lots of fun, even sometimes targeting *yourself* with Laquatus's Champion. I agree, so here is a bonus deck to make up for that week's errors...
 
@@ -1420,4 +1406,4 @@ Next week: The quest for the Mirari.
 
 * * *
 
-*Jay may be reached at houseofcards@wizards.com.*
+*Jay may be reached at <a href="mailto:" data-archived-email="houseofcards@wizards.com">houseofcards@wizards.com</a>.*

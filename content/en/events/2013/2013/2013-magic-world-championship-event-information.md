@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-04-24 17:26:08+00'
   template: aspx
   sha256: b3bc36abef51755a4b30be34428f44cd60050a7c60012d5df8d8477452090a06
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/d3/05/d305dd416567ac508d025fc7b50e20521698861fec0f6b2945d3a7441b809ab7.jpg)
 
@@ -77,7 +70,7 @@ The official Twitter hashtag for the 2013 **Magic** World Championship is [#mtgc
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a media credential for the 2013 **Magic** World Championship. Wizards of the Coast asks that all media requests be submitted by July 12 (three weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for the 2013 **Magic** World Championship. Wizards of the Coast asks that all media requests be submitted by July 12 (three weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
 ### Event Location
 

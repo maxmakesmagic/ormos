@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-02 07:47:10+00'
   template: drupal
   sha256: 9ecd598188f23720b99031da8fa9fa0e63122d2897a01fdc84b05bb39d9d730c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpmos14/gp_moscow_wide.jpg)**Information**
 
@@ -259,7 +252,7 @@ Tournament Organizer: Hasbro Russia LLC, represented by [tournamentcenter.eu](ht
  Khimki Business Park,  
  Moscow Region  
  Russia  
- Email: premierplay@hasbro.be  
+ Email: <a href="mailto:" data-archived-email="premierplay@hasbro.be">premierplay@hasbro.be</a>
 
 **Tournament Location**  
 

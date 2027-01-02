@@ -35,20 +35,6 @@ archive_source:
   template: drupal
   sha256: cf6794c41ac2f7d45801f8942be09d2c6317dcbc2539f3d19311ab973460befb
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:esports@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - esports@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -95,9 +81,9 @@ Decklists must be submitted using the Online Decklist Submission tool that is pr
 
 Registration takes place on Thursday, July 25 from 4 p.m. - 8 p.m. at the venue.
 
-If you are unable to attend the official player registration that day, please email esports@wizards.com as soon as possible so that we know that you will be attending and can plan accordingly.
+If you are unable to attend the official player registration that day, please email <a href="mailto:" data-archived-email="esports@wizards.com">esports@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.
 
-Players must have a signed waiver and consent form to compete at Mythic Championship IV. Forms are available onsite or can be obtained by contacting esports@wizards.com. Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
+Players must have a signed waiver and consent form to compete at Mythic Championship IV. Forms are available onsite or can be obtained by contacting <a href="mailto:" data-archived-email="esports@wizards.com">esports@wizards.com</a>. Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
 
 To register, all participants must present one of the following forms of identification:
 
@@ -191,7 +177,7 @@ Not qualified for this event? Are you traveling with a competitor, or do you liv
 
 ## Media Requests
 
-If you wish to set up a media credential for this event, contact press@wizards.com. Wizards of the Coast asks that all media requests be submitted at least two weeks prior to the event. Requests made after that date, including requests made on-site, may be denied.
+If you wish to set up a media credential for this event, contact <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a>. Wizards of the Coast asks that all media requests be submitted at least two weeks prior to the event. Requests made after that date, including requests made on-site, may be denied.
 
 ## Prize Structure
 

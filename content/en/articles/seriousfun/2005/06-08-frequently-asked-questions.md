@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2021-10-21 14:23:34+00'
   template: drupal
   sha256: f0a3f306e3754c7af13451d9b4b791c5a57b2b8fb25cb97957d9098cbfd00381
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:blah@blah.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - blah@blah.com
-  occurrences: 1
+render_recovery: []
 ---
 ## Anthony does his own unique take on reader email.
 
@@ -236,7 +229,7 @@ Besides, it's a real blast when the timer gets down under two minutes for a give
 
 **15) I didn't like this article. Should I send you an email using an anonymous, untraceable address to tell you so?**
 
-No. I've gotten into the habit of deleting any email from blah@blah.com or similar mechanisms. Part of my anti-spam routine. I'll never read it.
+No. I've gotten into the habit of deleting any email from <a href="mailto:" data-archived-email="blah@blah.com">blah@blah.com</a> or similar mechanisms. Part of my anti-spam routine. I'll never read it.
 
 **16) Okay, but really. I didn't like this article. Are you likely to inflict another FAQ-style article on us again soon?**
 

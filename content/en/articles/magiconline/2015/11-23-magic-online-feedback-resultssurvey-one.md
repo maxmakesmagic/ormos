@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-03 23:15:11+00'
   template: drupal
   sha256: f46fd505595a5dbe5621ae12616b7f348f4b36ae86440022b705d175d3a8244c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello! Brandon here, reporting the results from the first survey in the [new Feedback Program](/en/articles/magiconline/2015/10-05-introducing-the-magic-online-feedback-program). If you didn't get a chance to participate, let me fill you in. We've started a new program to get direct player feedback every month on a variety of topics. Once we collect that information, I'll share the results and what those results mean going forward. For this first survey, we asked a series of questions about *Battle for Zendikar* online Prerelease events. Thank you to everyone who took the survey—your feedback is greatly appreciated! Without further ado, let's jump into your answers.
 
@@ -123,7 +116,7 @@ When we consider different event offerings, we look at lots of data and use it t
 
 # Wrapping Up
 
-Thank you again to everyone who participated in this survey. Your feedback truly does help us make *Magic Online* the best it can be. As we continue this conversation, please keep us informed on your thoughts. If you have any feedback about this survey program or *Magic Online* in general, please shoot us an email at magiconlinefeedback@wizards.com.
+Thank you again to everyone who participated in this survey. Your feedback truly does help us make *Magic Online* the best it can be. As we continue this conversation, please keep us informed on your thoughts. If you have any feedback about this survey program or *Magic Online* in general, please shoot us an email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Our next survey is scheduled to come out in early December and will be all about Play Points and Leagues. See you then!
 

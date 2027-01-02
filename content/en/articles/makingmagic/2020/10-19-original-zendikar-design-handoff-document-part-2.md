@@ -76,14 +76,7 @@ archive_source:
   captured_at: '2022-05-20 11:57:37+00'
   template: drupal
   sha256: 27d1b839656b94547458a456242283a17fcf35306007a1c1041cd676ed78eead
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/10-12-original-zendikar-design-handoff-document-part-1), I started sharing the handoff document from *Zendikar* design. I only got halfway through, so this week is the second half.
 
@@ -302,7 +295,7 @@ This was one of the best design teams I have had the pleasure of working on, and
 
 # End Document
 
-And that is how I handed over original *Zendikar*. I hope you had fun reading it. Would you like to see other handoff documents from the past? If you would (or wouldn't), let me know through an email, or you can contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)). You can also give me feedback on this and last week's column or on any topic about *Magic* that you're interested bending my ear about.
+And that is how I handed over original *Zendikar*. I hope you had fun reading it. Would you like to see other handoff documents from the past? If you would (or wouldn't), let me know through an <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a>, or you can contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)). You can also give me feedback on this and last week's column or on any topic about *Magic* that you're interested bending my ear about.
 
 Join me next week for the start of *Commander Legends* previews.
 

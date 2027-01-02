@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:44+00'
   template: contentful
   sha256: d42e883e2b0c422605c963f4da6b263a8b8dd9106fa1c6b283f9aaae14109faa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2016/07-25-odds-ends-eldritch-moon-part-1) I started another "Odds & Ends" column, this time answering questions about *Eldritch Moon*. This week I continue to answer questions.
 
@@ -193,7 +186,7 @@ Meld can only exist in a world with double-faced cards, so no matter what world 
 
 # Two Down, One to Go
 
-Whew, you all asked a lot of questions. So many that I still haven't gotten through them all, but enough to call it quits for today. As always, I'm eager to hear your feedback on today's column as well as on *Eldritch Moon*. You can write to me through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Whew, you all asked a lot of questions. So many that I still haven't gotten through them all, but enough to call it quits for today. As always, I'm eager to hear your feedback on today's column as well as on *Eldritch Moon*. You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for the third and final "Odds & Ends: *Eldritch Moon*" column.
 

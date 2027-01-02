@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-21 13:28:41+00'
   template: contentful
   sha256: b0772730ae30eb3af0e8c930a0b257268dd2b72898e29d487d0f3b2521dac52c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Zendikar Rising* previews. Today, I'll begin by telling you the story of the set's design, introducing you to the Vision Design team, and previewing a bunch of cards. You all know the drill, so let's get to it.
 
@@ -247,7 +240,7 @@ Before I wrap up for today, I do want to touch upon one last element of party. A
 
 # End of the Party
 
-I hope you all enjoyed your first look at the party mechanic. It's a lot of fun. I'm excited for everyone to get a chance to play it. As always, please reach out to give me feedback on this column, on the party mechanic, on *Zendikar Rising*, or just to say hi. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you all enjoyed your first look at the party mechanic. It's a lot of fun. I'm excited for everyone to get a chance to play it. As always, please reach out to give me feedback on this column, on the party mechanic, on *Zendikar Rising*, or just to say hi. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about the rest of *Zendikar Rising*'s design.
 

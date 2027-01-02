@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2022-01-26 11:55:15+00'
   template: drupal
   sha256: 6d173dda9ac672111d72b72bff0e389e8a3e2dfc019ab5113f7f1f2c0b656e82
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 Last week, on [his Tumblr](http://markrosewater.tumblr.com/), Mark Rosewater was asked [a simple question](http://markrosewater.tumblr.com/post/78578743473/hey-can-you-give-a-high-five-to-matt-tabak-for-us) that then ballooned into hijinks in R&D. Here's what happened.
 

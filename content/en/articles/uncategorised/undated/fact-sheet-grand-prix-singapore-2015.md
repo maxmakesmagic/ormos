@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: b413b09002293fe0bf4bb093e77a91ac5290b04b949ce803cd99f45c61d3fc77
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@cl-consultations.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cl-consultations.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## GENERAL INFORMATION
@@ -227,4 +220,4 @@ An illustrator and digital artist from Indonesia, Luis is a new artist to *Magic
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** ChainLinks Events  
-**Email:** info@cl-consultations.com
+**Email:** <a href="mailto:" data-archived-email="info@cl-consultations.com">info@cl-consultations.com</a>

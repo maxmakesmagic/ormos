@@ -57,13 +57,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Welcome to Mardu Week! Of the wedges, Mardu is definitely my favorite. I was lucky enough to pick it in my playgroup's *Khans of Tarkir* mini-Prerelease (I'll have to share that with you in a future article). I was blessed with a great set of cards for the Prerelease, led by [Butcher of the Horde](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde), supported by [Ponyback Brigade](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade)s and [Hordeling Outburst](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst)s.
 
@@ -231,4 +224,4 @@ The most important lesson I learned from this game? Keep tokens handy! The deck 
 
 Bruce Richard  
 [@manaburned](http://www.twitter.com/manaburned/)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

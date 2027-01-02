@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:33:57+00'
   template: contentful
   sha256: 1f7d2d7afda090ad9826de68199e4871e620e1d354d7928e8e68a86f48480ebf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 For the last two weeks (in [Part 1](/en/articles/makingmagic/2022/08-29-dominaria-united-states-of-design-part-1) and [Part 2](/en/articles/makingmagic/2022/09-05-dominaria-united-states-of-design-part-2)), I've been telling card-by-card design stories from *Dominaria United*. I have more stories to tell, so today is the third and final part.
 
@@ -400,7 +393,7 @@ Here is Sol'Kanar's art description:
 
 # Happily Ever After
 
-That's all the story time I have for today. I hope these last three weeks of card-by-card design stories from *Dominaria United* have been fun. If you have any feedback on any of the articles, on any of the cards I talked about, or on *Dominaria United* as a set, please feel free to email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the story time I have for today. I hope these last three weeks of card-by-card design stories from *Dominaria United* have been fun. If you have any feedback on any of the articles, on any of the cards I talked about, or on *Dominaria United* as a set, please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week on Tuesday when I talk about the challenges of designing for other IPs.
 

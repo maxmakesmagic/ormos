@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:50:34+00'
   template: contentful
   sha256: 010d5d9c46297e0e67a06ab076f66b151fb2097c4fd499b1e21d9c760acca166
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 When each Standard-legal set comes out, I do a series called "Odds & Ends" where I answer questions about it from all of you. I got enough questions on *Aether Revolt* that I decided to make this a two-parter. (You can [read Part 1 here](/en/articles/makingmagic/2017/02-07-odds-ends-aether-revolt-part-1).) With that out of the way, let's get to the questions.
 
@@ -235,7 +228,7 @@ A number of reasons:
 
 # So Many Questions, So Little Time
 
-Sadly, we've run out of time for today, so I must call this two-parter to an end. As always, I am eager to hear any feedback either on my responses to today's questions or if you have new questions you'd like to ask me. Remember I answer questions every day on my blog. Please email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)) with your feedback.
+Sadly, we've run out of time for today, so I must call this two-parter to an end. As always, I am eager to hear any feedback either on my responses to today's questions or if you have new questions you'd like to ask me. Remember I answer questions every day on my blog. Please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)) with your feedback.
 
 Join me next week for my annual Nuts & Bolts column with tips on how all of you can make your own *Magic* sets.
 

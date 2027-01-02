@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-17 10:05:21+00'
   template: drupal
   sha256: e03183cfa482e204124884f9f2a52f540482190de7b4ed4bccec1e07653a82ff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sma@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sma@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Congratulations on qualifying for **Magic: The Gathering**® Junior Super Series Championship. This information will help you to prepare **now** to attend in **June**.
 
@@ -128,7 +121,7 @@ D. Alexander Gregory
 Sean Anderson  
  If calling in North America: (425) 204-8025  
  If calling from overseas: ++1-425-204-8025  
- Email: sma@wizards.com  
+ Email: <a href="mailto:" data-archived-email="sma@wizards.com">sma@wizards.com</a>\
  FAX: (425) 687-8259
 
 WALT DISNEY WORLD, **Magic Kingdom**, **Disney's Animal Kingdom**, and ***Epcot*** are registered trademarks of Disney. *Disney's Wide World of Sports* is a trademark of Disney. © Disney.

@@ -80,13 +80,6 @@ render_recovery:
   - Vault of Whispers
   - Wild Nacatl
   occurrences: 31
-- code: unsupported_link
-  element: a
-  target: 'mailto:info@tournamentcenter.eu '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/be/bf/bebfe5803135333c062d2c2efe795deb7655eaa4eca731fc0d149849cc63d1e2.jpg) 
 
@@ -338,7 +331,7 @@ Svetlin Velinov works and lives in Bulgaria, and is one of Europe's most talente
 ### Contact Information
 
 Tournament Organizer: [Dazzle Events](http://tournamentcenter.eu/) BVBA  
- Email: info@tournamentcenter.eu
+ Email: <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>
 
 **Venue Address**
 

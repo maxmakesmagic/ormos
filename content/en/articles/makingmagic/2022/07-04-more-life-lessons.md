@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: 3713ef9042e9405c68fb0f977d2cc4c7836a0627f1e173647bb7525dba6e6845
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/6bc57227
@@ -191,7 +184,7 @@ This lesson is an easy one to apply to *Magic* design. For example, I remember t
 
 # Keep on Learning
 
-That's my column for today. I'm sorry it's taken me so long to write a more personal column. If you'd like to see more of these (or rather not see them again), please let me know. As always, I'm eager for any feedback, be it through email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's my column for today. I'm sorry it's taken me so long to write a more personal column. If you'd like to see more of these (or rather not see them again), please let me know. As always, I'm eager for any feedback, be it through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I go through the As and Zs of design.
 

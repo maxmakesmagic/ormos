@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-05-03 02:33:45+00'
   template: drupal
   sha256: 65b249f7c1585fe0cf7fff6fa46af13271f074be50d1f0e9a42398b2cb4c3953
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:andy.heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - andy.heckt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *Updated June 11, 2007*
 
@@ -74,7 +67,7 @@ Invitations to Pro Tour-San Diego are awarded in the following manner:
 *   Any team of two players whose members' combined Pro Tour Players Club levels equal 5 or greater.
 
 1.  **Example**: Player A has a Pro Players Club level of 2 and Player B has a Pro Players Club level of 3. The total of these levels is 5. This team is invited to Pro Tour San Diego.
-2.  If you believe there is an error with your Pro Points or Pro Club Level, please contact Andy Heckt at andy.heckt@wizards.com
+2.  If you believe there is an error with your Pro Points or Pro Club Level, please contact Andy Heckt at <a href="mailto:" data-archived-email="andy.heckt@wizards.com">andy.heckt@wizards.com</a>
 
 *   The Top 50 DCI-ranked players in the Two-headed Giant – Limited format on May 16, 2007. The Top 50 invited players select a team mate of their choice.
 *   The Top 8 finishing teams of each Grand Prix tournament that feeds Pro Tour-San Diego.

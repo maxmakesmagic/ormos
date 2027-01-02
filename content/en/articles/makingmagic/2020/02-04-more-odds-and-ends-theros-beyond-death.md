@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:26:53+00'
   template: contentful
   sha256: b9de2f76557ed2c4a344f1a83edae999cbd87bbf65ff3b4c46d09d96d0afcd5d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](https://web.archive.org/web/20210502053337/https://magic.wizards.com/en/articles/archive/making-magic/more-odds-ends-theros-beyond-death-2020-01-20), I started answering your questions about *Theros Beyond Death*. This week, I keep doing that.
 
@@ -214,7 +207,7 @@ Whenever I explain this policy, the counter I get is how labeling cards that use
 
 # Game Over
 
-My time's up for today. I want to thank everyone who took the time to send in a question, and I'm sorry if I didn't get a chance to get to yours. As always, I'm eager to hear your thoughts on my answers or on the new set. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+My time's up for today. I want to thank everyone who took the time to send in a question, and I'm sorry if I didn't get a chance to get to yours. As always, I'm eager to hear your thoughts on my answers or on the new set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I finally get to talk about the design of *Unsanctioned*.
 

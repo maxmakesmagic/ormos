@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-11-09 13:27:12+00'
   template: drupal
   sha256: 80f90677320211652ab8f7588bdcdc1e0363b7d51b9927623b11c5c45733af8f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings one and all! I'm Alli Medwin from the *Magic Online* design team, and as usual, we've got a new set coming down the aether tubes for you. *Kaladesh* is one of the most exciting sets in some time: a bright, fresh world with shiny new devices and shinier new mechanics. One of my favorite parts of my job is walking through some of the changes for each release in this article series. So let's get to it, looking at what's new for *Magic Online* with *Kaladesh*!
 
@@ -159,6 +152,6 @@ That number spinner does have to start somewhere, so to match the most common us
 
 As usual, there's plenty of interesting little things going on with the set that we were able to include. In case you weren't aware how [Midnight Oil](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Oil) and [Midnight Oil](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Oil) interact, there's some helpful text telling you what your *actual* hand size is. (Only the newest Oil counts.) [Aetherborn Marauder](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherborn+Marauder) is a card that doesn't fit into every deck, but when it does, you're going to want to move lots of counters onto it—so we put a button that lets you move all of them at once.
 
-As usual, if you have comments or questions, you can always ship them to the *Magic Online* team at the [official Tumblr](http://wizardsmtgo.tumblr.com/), or via email to MagicOnlineFeedback@wizards.com. We're always happy to hear your feedback.
+As usual, if you have comments or questions, you can always ship them to the *Magic Online* team at the [official Tumblr](http://wizardsmtgo.tumblr.com/), or via email to <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>. We're always happy to hear your feedback.
 
 Until next time, when I'll have a commanding display change to show off!

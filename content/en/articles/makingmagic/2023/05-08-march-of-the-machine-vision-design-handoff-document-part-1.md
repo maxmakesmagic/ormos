@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 1be23e0480da8ec136c9a0bb6565dc38d718cd48f32a52914aac3666df81fb69
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -291,7 +284,7 @@ We think this suite of Phyrexian mechanics and themes comes together to capture 
 
 During vision design, we came up with a whole bunch of different ideas for what the Praetor cycle should be. Most of the design suggestions involved double-faced cards, as it allowed us to do things the Praetors never did before. From what I remember, we posted more of them in this document, but it looks like we just posted our two favorites (with the Saga version being our favorite—always put your favorite thing first). The second pitch followed the idea of the mirrored effects of the original Praetors but done in such a way that you could have just one at a time. It was thematic to the Praetors, but kind of boring, as we'd done that schtick twice already.
 
-That's all the time I have for today. As always, I'm eager for any feedback on the article, the document, or *March of the Machine* itself. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager for any feedback on the article, the document, or *March of the Machine* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of this document talking about the design of the Multiverse's defenders.
 

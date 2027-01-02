@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:05:42+00'
   template: contentful
   sha256: eaa7f8546b0c4de6df33754adb765497f8f4fa909e506edb7af46e16515d1c8a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/05-03-odds-ends-strixhaven-part-1), I started answering your questions about *Strixhaven*. There were a lot of good questions left, so I thought I'd spend another column answering them.
 
@@ -187,7 +180,7 @@ There's been a conscious shift on the Creative team that we can be a bit more li
 
 It's time to wrap up this mailbag column. I want to thank everyone who took time to send in a question. I'm sorry I couldn't get to them all. If you enjoy asking me questions, I do this every day on my blog, [Blogatog](https://markrosewater.tumblr.com/).
 
-As always, I'm eager for any feedback on any of my answers or on *Strixhaven* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As always, I'm eager for any feedback on any of my answers or on *Strixhaven* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I reveal the handoff document for *Future Sight*.
 

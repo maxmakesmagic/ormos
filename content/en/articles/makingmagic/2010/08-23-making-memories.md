@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 04:01:33+00'
   template: contentful
   sha256: 17371a340f24bbb534b2c180cd32c9dec4cfc12a819f317504206c4db44ea422
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:maro@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -306,7 +299,7 @@ What I love about this is two things. First, in the end it was memory that crack
 
 ### "An Inception Is Possible"
 
-For those of you wondering why I spent that entire Monday tweeting *Inception* quotes, now you know. Also, note that my teaser from the week before was "Join me next week when I plant an idea."—a direct reference from *Inception* about implanting a false memory. Anyway, I had a lot of fun with "Playing for Memories." I hope all you did as well. Drop me a line (in email, Twitter—@[maro254](http://www.twitter.com/maro254)—or the thread) and let me know what you thought. Were you fooled or did you figure it out?
+For those of you wondering why I spent that entire Monday tweeting *Inception* quotes, now you know. Also, note that my teaser from the week before was "Join me next week when I plant an idea."—a direct reference from *Inception* about implanting a false memory. Anyway, I had a lot of fun with "Playing for Memories." I hope all you did as well. Drop me a line (in <a href="mailto:" data-archived-email="maro@wizards.com">email</a>, Twitter—@[maro254](http://www.twitter.com/maro254)—or the thread) and let me know what you thought. Were you fooled or did you figure it out?
 
 Join me next week when I rinse and repeat (plus I have some exciting news you are not going to want to miss)
 

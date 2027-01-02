@@ -683,13 +683,6 @@ render_recovery:
   labels:
   - Words of Wisdom
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\thouseofcardsmail@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - houseofcardsmail@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -763,4 +756,4 @@ Until next week, have fun with House of Cards!
 
 * * *
 
-*Mark may be reached at houseofcardsmail@yahoo.com.*
+*Mark may be reached at <a href="mailto:" data-archived-email="houseofcardsmail@yahoo.com">houseofcardsmail@yahoo.com</a>.*

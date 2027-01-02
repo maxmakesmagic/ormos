@@ -41,20 +41,13 @@ archive_source:
   captured_at: '2021-11-27 02:06:04+00'
   template: drupal
   sha256: a796552f676734116b5b40647634336172e6a7172a76c50198648274aac45f5e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Magic Online Feedback
-  occurrences: 1
+render_recovery: []
 ---
 Hello, *Magic Online* players.
 
 Over the past few years, the *Magic Online* team has put a strong emphasis on soliciting feedback from our players, especially leading up to the launch of the new version of *Magic Online*. We have several ways for you to share your thoughts about *Magic Online* and we have been reviewing and using that feedback to improve *Magic Online*, both as a game client and a game service. If you are unsure about how you can share your opinions, check out the options below.
 
-[@MagicOnline](https://twitter.com/MagicOnline) | [Report an Issue](http://wizards.custhelp.com/app/answers/detail/a_id/668/~/magic-online%3A-reimbursement-requests-and-bug-reporting) | [*Magic Online* Forums](https://web.archive.org/web/20141029000000/http://community.wizards.com/forums/102401) | *Magic Online* Feedback | [Game Support](https://web.archive.org/web/20141029000000/https://company.wizards.com/contact-us)
+[@MagicOnline](https://twitter.com/MagicOnline) | [Report an Issue](http://wizards.custhelp.com/app/answers/detail/a_id/668/~/magic-online%3A-reimbursement-requests-and-bug-reporting) | [*Magic Online* Forums](https://web.archive.org/web/20141029000000/http://community.wizards.com/forums/102401) | <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">*Magic Online* Feedback</a> | [Game Support](https://web.archive.org/web/20141029000000/https://company.wizards.com/contact-us)
 
 We have a road map for where we ultimately want *Magic Online* to be, but your interaction helps us refine the prioritization of the features and improvements that matter most to you, and help us determine the best way to get there. [Many recent changes](/en/articles/magiconline/2014/10-06-magic-online-update-delve-deeper), including updating the presentation of player information, the addition of filters for binders and decks, and the return of player ratings, are all in response to your feedback.
 

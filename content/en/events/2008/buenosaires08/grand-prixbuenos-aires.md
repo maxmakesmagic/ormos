@@ -53,20 +53,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:nlord@secontur.com.ar
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nlord@secontur.com.ar
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jdelcom@domo-sur.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jdelcom@domo-sur.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -102,7 +88,7 @@ render_recovery:
 **NH Florida**  
  San Martín 839 – Buenos Aires
 
-For any hotel reservations contact Secontur: nlord@secontur.com.ar  
+For any hotel reservations contact Secontur: <a href="mailto:" data-archived-email="nlord@secontur.com.ar">nlord@secontur.com.ar</a>\
  +5411 - 43211050
 
 ### Entry Fee
@@ -138,7 +124,7 @@ For any hotel reservations contact Secontur: nlord@secontur.com.ar
 
 > The Head Judge for Grand Prix–Buenos Aires will be David Vogin.
 > 
-> If you wish to volunteer as a judge at Grand Prix–Buenos Aires, please contact jdelcom@domo-sur.com
+> If you wish to volunteer as a judge at Grand Prix–Buenos Aires, please contact <a href="mailto:" data-archived-email="jdelcom@domo-sur.com">jdelcom@domo-sur.com</a>
 
 ### Notes
 

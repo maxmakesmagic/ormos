@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-04 06:05:13+00'
   template: aspx
   sha256: 081707b395604a50a629b89cd7a4284637fb38dcaebb9b11f63c174ea53bcc3b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:tom@tjcollect.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - here
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:tjcollect@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tjcollect@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/0f/aa/0faa769c12973c44a0856ea1d348306a1ee5c693c6010d2f7ce5e65a34cc1370.jpg) 
 
@@ -149,7 +135,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Staff**  
- If you wish to volunteer as a judge or supporting staff member for Grand Prix Boston-Worcester, please contact our Judge Coordinator here.
+ If you wish to volunteer as a judge or supporting staff member for Grand Prix Boston-Worcester, please contact our Judge Coordinator <a href="mailto:" data-archived-email="tom@tjcollect.com">here</a>.
 
 **Notes**  
  
@@ -283,7 +269,7 @@ From upscale bistros to alfresco dining to historic inns specializing in time-ho
 
 Tournament Organizer: TJ Collectibles  
  Web site: [www.tjcollect.com](http://www.tjcollect.com/)  
- Email: tjcollect@aol.com  
+ Email: <a href="mailto:" data-archived-email="tjcollect@aol.com">tjcollect@aol.com</a>\
  Phone: 508-473-5874
 
 **Venue Address**

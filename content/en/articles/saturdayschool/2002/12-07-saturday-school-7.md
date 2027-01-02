@@ -625,14 +625,6 @@ render_recovery:
   labels:
   - Fireball
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\task@wizards.com\n\t\t\t\t?subject=\n\t\t\t\tRules
-    Question for Saturday School"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -895,4 +887,4 @@ Rune will answer more of your questions next week and every week here at "Saturd
 
 * * *
 
-*Send your rules questions to ask@wizards.com.*
+*Send your rules questions to <a href="mailto:" data-archived-email="ask@wizards.com?subject=Rules Question for Saturday School">ask@wizards.com</a>.*

@@ -41,56 +41,7 @@ archive_source:
   captured_at: '2017-10-30 08:28:36+00'
   template: drupal
   sha256: 134d03ae4d3234fe0bc7c36b50e5b7e50741730c410e4132c3627f3a273049cf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dci@portalarea.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@portalarea.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:rh@midcard.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rh@midcard.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:tb@midcard.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tb@midcard.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv-fr@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv-fr@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:uk@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - uk@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wotcit@tin.it
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wotcit@tin.it
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@wizards.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@wizards.be
-  occurrences: 1
+render_recovery: []
 ---
 ![Grand Prix](https://i.ormos.uk/fa/c5/fac5df1002e7a3436400d30e7f0c6285cf38df85a32025b62a58a2d94bc84a79.gif)
 
@@ -132,28 +83,28 @@ To register, call Wizards of the Coast Customer Service from November 27 for Leg
  Competitors may register via e-mail. 
 
 Sweden : 031-743 94 29  
- e-mail : dci@portalarea.com  
+ e-mail : <a href="mailto:" data-archived-email="dci@portalarea.com">dci@portalarea.com</a>\
  Online registration : [www.portalarea.com/Magic](https://web.archive.org/web/20150902000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists) 
 
 Norway : 22 11 61 60 (v. Rune Horvik)  
- e-mail : rh@midcard.com 
+ e-mail : <a href="mailto:" data-archived-email="rh@midcard.com">rh@midcard.com</a>
 
 Denmark : 32 96 66 29  
- e-mail : tb@midcard.com 
+ e-mail : <a href="mailto:" data-archived-email="tb@midcard.com">tb@midcard.com</a>
 
 France : 01 43 96 35 65  
- e-mail : custserv-fr@wizards.com 
+ e-mail : <a href="mailto:" data-archived-email="custserv-fr@wizards.com">custserv-fr@wizards.com</a>
 
 UK : 0345 125599  
- e-mail : uk@wizards.com 
+ e-mail : <a href="mailto:" data-archived-email="uk@wizards.com">uk@wizards.com</a>
 
 Ireland : +44 1628 780 530 
 
 Italy : 02 38 09 33 56  
- e-mail : wotcit@tin.it 
+ e-mail : <a href="mailto:" data-archived-email="wotcit@tin.it">wotcit@tin.it</a>
 
 All other European countries : +32 70 233 277  
- e-mail : custserv@wizards.be 
+ e-mail : <a href="mailto:" data-archived-email="custserv@wizards.be">custserv@wizards.be</a>
 
 USA and all other countries worldwide : +206 624 0933 
 

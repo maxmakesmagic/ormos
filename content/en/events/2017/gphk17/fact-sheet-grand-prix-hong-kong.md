@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: c86b521eb64fa6a12b0925bed04f2a6902526699615d71fc170d0028f4a1d126
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@cl-consultations.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cl-consultations.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/2kkj8CcP6dK2)
 
 **Tournament Organizer:** [Chain Links](https://cleventsgp.com/)  
-**Email:** info@cl-consultations.com  
+**Email:** <a href="mailto:" data-archived-email="info@cl-consultations.com">info@cl-consultations.com</a>
   
 **Main Event Registration Fee:** HK$700  
 **Maximum Main Event Capacity:** 800 Players  

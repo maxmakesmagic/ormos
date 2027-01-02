@@ -138,13 +138,6 @@ render_recovery:
   labels:
   - Flametongue Kavu
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tqueensknight@attbi.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - queensknight@attbi.com
-  occurrences: 1
 ---
 *Judgment* means to balance out the injustice green and white have suffered at the hands of *Torment's* black, and Anurid Brushhopper leads the charge. This cheap fatty with a powerful and subtle ability is going to warm the hearts of a lot of players, and is well suited to both beatdown and control strategies. It's not powerful enough to unbalance any formats, but we should definitely see some decks built around it.
 
@@ -189,4 +182,4 @@ This Brushhopper deck borrows some ideas from the PTQ Jank deck from a year ago 
 
 This deck is pretty single-minded. With eight mana creatures on turn one, you should play a 3-power threat on turn two pretty consistently. With both Mongrel and Brushhopper, casting your Arrogant Wurms shouldn't be too difficult. Against a control deck, you have enough continuing pressure to put them on the defensive and get them low enough that a Brushhopper can finish the job. Against a beatdown deck, your cheap fatties should stand well in the early to mid game, and a single Armadillo Cloak can finish things off. Violent Eruption and Flametongue Kavu make four the magic number for toughness, and a Cloak puts all of your offensive creatures out of range.
 
-Comments are always welcome via email at queensknight@attbi.com.
+Comments are always welcome via email at <a href="mailto:" data-archived-email="queensknight@attbi.com">queensknight@attbi.com</a>.

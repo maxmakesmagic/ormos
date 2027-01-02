@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 9
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 Welcome to Chandra week!
 
@@ -679,7 +672,7 @@ Show me what you can come up with for this challenge:
 > 
 > **Deadline:** Monday, August 10th, at 6 p.m. Pacific Time.
 > 
-> **Submit all decklists by emailing me at** **reconstructeddecks@gmail.com****.**
+> **Submit all decklists by emailing me at** **<a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.**
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 

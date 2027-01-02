@@ -165,13 +165,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:theferrett@theferrett.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - theferrett@theferrett.com
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -367,7 +360,7 @@ Thus endeth the X musings for the day.
 
 ### A Brief Note
 
-Alas, The Compendium closed less than a month after we moved stakes there. Now we're looking for a new place in the Cleveland area. In the meantime, if you think you'll be in the area on a given Wednesday, feel free to email me at theferrett@theferrett.com—or if you have a good place to suggest for us to play late into the evening, shoot it at me!
+Alas, The Compendium closed less than a month after we moved stakes there. Now we're looking for a new place in the Cleveland area. In the meantime, if you think you'll be in the area on a given Wednesday, feel free to email me at <a href="mailto:" data-archived-email="theferrett@theferrett.com">theferrett@theferrett.com</a>—or if you have a good place to suggest for us to play late into the evening, shoot it at me!
 
 Poll results from two weeks ago were this: 
 

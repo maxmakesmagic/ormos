@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:47:40+00'
   template: contentful
   sha256: aa4bc51941f1a573d12a57c727dbf254f50ea9a9e14eabbca06fc0e08bf7350f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You're playing a version of Temur [Dynavolt Tower](https://web.archive.org/web/20170615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) in Standard. You sit down for Game 1 of a match and draw your opening hand.
 
@@ -187,7 +180,7 @@ This is an area of *Magic* that isn't discussed much, and hopefully it helped yo
 
 May you always [Anticipate](https://web.archive.org/web/20170615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) when to best cast your spells.
 
-Have any thoughts or questions about this article? I'd love to hear from you! Please feel free to send me a [tweet](http://www.twitter.com/gavinverhey), a message on [Tumblr](http://www.gavinverhey.tumblr.com/), or a good ol' fashioned email by sending your thoughts to BeyondBasicsMagic@gmail.com. (In English, please.)
+Have any thoughts or questions about this article? I'd love to hear from you! Please feel free to send me a [tweet](http://www.twitter.com/gavinverhey), a message on [Tumblr](http://www.gavinverhey.tumblr.com/), or a good ol' fashioned email by sending your thoughts to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. (In English, please.)
 
 I'll be back next week with another Beyond the Basics. Have fun casting spells, and talk with you again then!
 

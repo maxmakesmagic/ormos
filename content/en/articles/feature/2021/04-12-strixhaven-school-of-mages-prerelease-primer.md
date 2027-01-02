@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-20 07:14:03+00'
   template: contentful
   sha256: 1ab1ba3c4f15ca64229fd0a649b23fbc97a5ce68bdaeee20d4b87839a2c67fca
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 Class is in session!
 
@@ -251,12 +244,12 @@ While you're at your store to pick up Prerelease Packs, you can also buy other t
 
 We've never quite done a world like this, and as someone who grew up loving all kinds of magical school stories, this set hits quite close to home for me. I hope you enjoy what we've created—and find a bit, of well. . .*Magic* in all of it!
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 I hope you've enjoyed *Strixhaven* previews, and whenever and however you play with the set: have fun! See you in class!
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

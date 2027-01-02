@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-07 03:32:36+00'
   template: drupal
   sha256: 006806fbb379522c1733ca313f9fd6e84a0bca6c6591ac935a9c62bb8db224ab
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sdoherty@nwu.edu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sdoherty@nwu.edu
-  occurrences: 1
+render_recovery: []
 ---
 *Shawn Doherty*
 
@@ -105,4 +98,4 @@ When the judge is playing in the tournament, it decreases the available time tha
 
 It is possible that other players in the tournament may feel that judges that play in their own events may show preferential treatment or be biased in their favor. This can occur anytime a rules question comes up in a match between a judge and another player. The non-judge may feel that other judge may rule in favor of the judge in the match. One can help avoid this potential problem by having three judges who do not know each other, or at least are not all friends. Another example of this problem occurred the last time I used the Three-Judge rule. I was playing in a match and the round was about to end. I was keeping the official time on my watch, so I knew exactly when the time would be called. If I had wanted to, I could have delayed my turn or ended it just before or just after time would be called, depending on which way would have given me an advantage in the match. In this case, I did not use the clock in my favor, but it showed me the possibility for abuse. To help prevent this, I now use a clock that everyone can see and have all three judges responsible for calling time.
 
-I believe that the Three-Judge rule is a wonderful tool that can be used in DCI sanctioned tournaments, even with its potential problems. I would like to hear about other judges' experiences in using the Three-Judge rule. Anyone with comments about this articles or the Three-Judge rule can feel free to email me at sdoherty@nwu.edu
+I believe that the Three-Judge rule is a wonderful tool that can be used in DCI sanctioned tournaments, even with its potential problems. I would like to hear about other judges' experiences in using the Three-Judge rule. Anyone with comments about this articles or the Three-Judge rule can feel free to email me at <a href="mailto:" data-archived-email="sdoherty@nwu.edu">sdoherty@nwu.edu</a>

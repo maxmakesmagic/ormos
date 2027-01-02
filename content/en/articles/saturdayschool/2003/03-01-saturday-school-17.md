@@ -71,13 +71,6 @@ archive_source:
   template: classic_asp
   sha256: 6767b000af5d25bf4963116965788d8c0730af86b09b0c61ee1fc2f313fd6001
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\task@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Viashino_Cutthroat')
@@ -507,7 +500,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-Send your rules questions to level 4 judge Rune Horvik at ask@wizards.com. He answers approximately 30 questions every week.
+Send your rules questions to level 4 judge Rune Horvik at <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. He answers approximately 30 questions every week.
 
 </div>
 

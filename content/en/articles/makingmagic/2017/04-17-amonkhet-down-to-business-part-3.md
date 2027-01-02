@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 06:37:21+00'
   template: contentful
   sha256: 9e58dcb8986c5c8a798e089e6c752b00fefd2904de52d57e03ada8a9352a0075
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 For the last two weeks, I've been talking about how *Amonkhet* got designed ([Part 1](/en/articles/makingmagic/2017/04-03-amonkhet-down-to-business-part-1) and [Part 2](/en/articles/makingmagic/2017/04-10-amonkhet-down-to-business-part-2)). I explained that it was a top-down design (and if you want more detail on what exactly that means, check out my "Drive to Work" podcast at the end of this article) based on capturing two things—Egyptian mythology and Nicol Bolas. I've talked all about how the design tried to capture top-down Egyptian influences, so today I will talk about the other half: how the design of the set was shaped by top-down Nicol Bolas influences.
 
@@ -207,7 +200,7 @@ This was the origin of the exert mechanic. It appears on white, red, and green c
 
 # If I Had a Nicol . . .
 
-And that is how we complemented the top-down Egyptian influences with the top-down Nicol Bolas influences. I hope you all enjoy how it all came together when you play in the [Prerelease this weekend](https://web.archive.org/web/20170417000000/http://magic.wizards.com/en/event-types/prerelease). As always, I am eager to hear your feedback on both today's column and the *Amonkhet* set. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that is how we complemented the top-down Egyptian influences with the top-down Nicol Bolas influences. I hope you all enjoy how it all came together when you play in the [Prerelease this weekend](https://web.archive.org/web/20170417000000/http://magic.wizards.com/en/event-types/prerelease). As always, I am eager to hear your feedback on both today's column and the *Amonkhet* set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I begin to tell some card-by-card design stories of *Amonkhet*.
 

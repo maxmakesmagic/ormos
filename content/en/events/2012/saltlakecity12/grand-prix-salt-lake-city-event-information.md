@@ -67,13 +67,6 @@ render_recovery:
   - All is Dust
   - Ob Nixilis, the Fallen
   occurrences: 10
-- code: unsupported_link
-  element: a
-  target: mailto:events@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@starcitygames.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/b5/11/b511ce0bc76557bd78f604d0c013f946ec721ededc00c0320fcbf77a76bb9c43.jpg) 
 
@@ -231,7 +224,7 @@ Directions to the Salt Palace Convention Center can be [found here](http://www.v
 ### Contact Information
 
 Tournament Organizer: [Star City Games](http://www.starcitygames.com/)  
- Email: events@starcitygames.com
+ Email: <a href="mailto:" data-archived-email="events@starcitygames.com">events@starcitygames.com</a>
 
 **Venue Address** 
 

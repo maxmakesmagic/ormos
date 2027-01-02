@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-07-16 23:27:21+00'
   template: contentful
   sha256: 193a48f5c07e69d7c64fa532504dbc84338cd9ce4f674dc31ca85deab6f1d985
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Every week for five consecutive weeks, I am revisiting a series of columns I wrote about color philosophy back in 2003. I started with white ("[The Great White Way Revisited](/en/articles/makingmagic/2015/07-13-the-great-white-way-revisited)"), then did blue ("[True Blue Revisited](/en/articles/makingmagic/2015/07-20-true-blue-revisited)"), followed by black ("[In the Black Revisited](/en/articles/makingmagic/2015/07-27-in-the-black-revisited)"), and today I'm up to red.
 
@@ -253,7 +246,7 @@ Homer is completely run by his emotions, leaving chaos in his wake. He is the em
 
 **Painting the Town Red**
 
-That is the philosophy of red. As always, I would love to hear your thoughts on each week of the color philosophy, either through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+That is the philosophy of red. As always, I would love to hear your thoughts on each week of the color philosophy, either through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for my fifth and final color philosophy article, covering green.
 

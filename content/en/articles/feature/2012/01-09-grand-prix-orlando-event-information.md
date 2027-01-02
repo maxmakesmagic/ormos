@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-17 15:45:22+00'
   template: drupal
   sha256: 2596130a6a57d9dc6e77d7771e782b788bd5df32bc29a2fc7d277c77caaefdb5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:bprill.MTG@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Bryan Prillaman
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:%20info@PhoenixGamesInc.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@PhoenixGamesInc.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/46/05/4605711ec32140714ccb382a29bed66b944f2c0550402fd65ada029015ce97fe.jpg)**Information**
 
@@ -153,7 +139,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Players must bring pen, paper, card sleeves and appropriate counters.
 
 **Judges and Admin Staff**  
- The Head Judge for this event is Riccardo Tessitori. The official application window to be considered for either a judge or an admin position has passed. However, if you wish to volunteer for this event, want to discuss testing, or have other questions, please contact Bryan Prillaman.
+ The Head Judge for this event is Riccardo Tessitori. The official application window to be considered for either a judge or an admin position has passed. However, if you wish to volunteer for this event, want to discuss testing, or have other questions, please contact <a href="mailto:" data-archived-email="bprill.MTG@gmail.com">Bryan Prillaman</a>.
 
 * * *
 
@@ -226,7 +212,7 @@ For local bus schedules around the Metro Area please visit [Lynx Transportation]
 ### Contact Information
 
 Tournament Organizer: [Phoenix Games - Jeff Williams](http://www.phoenixgamesinc.com/)  
- Email: info@PhoenixGamesInc.com  
+ Email: <a href="mailto:" data-archived-email="%20info@PhoenixGamesInc.com">info@PhoenixGamesInc.com</a>\
  Phone: 407-578-4263 for tournament or event questions 
 
 **Venue Address**
