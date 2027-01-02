@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 07:04:08+00'
   capture_id: 570621
   wayback_url: https://web.archive.org/web/20130630070408id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/photos1
+  sha256: 657f080477c973904d3540a6b41c1ce1872aeedc9f463198b3aae2f567944cf9
+- document_id: 47y1v7qs
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2010-magic-gathering-world-championships-photo-essay-opening
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2010-magic-gathering-world-championships-photo-essay-opening
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 15:56:50+00'
+  capture_id: 327552
+  wayback_url: https://web.archive.org/web/20220519155650id_/https://magic.wizards.com/en/articles/archive/event-coverage/2010-magic-gathering-world-championships-photo-essay-opening
+  sha256: a6ae5acbc05aa3187d39920fd1016c0fe289398cd8ade3ac30dc1f7268621374
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z4a9yadn

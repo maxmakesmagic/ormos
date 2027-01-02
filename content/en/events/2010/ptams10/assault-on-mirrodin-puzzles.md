@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:05:29+00'
   capture_id: 4000992
   wayback_url: https://web.archive.org/web/20140219230529id_/http://www.wizards.com/Magic/tcg/events.aspx?x=mtg/daily/eventcoverage/ptams10/assaultclues
+  sha256: 3ce643dfecbb94387ca41948535edf1759b5431819403d12b95224c07d67d60a
+- document_id: rrvr3p2x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/assault-mirrodin-puzzles-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/assault-mirrodin-puzzles-2010-09-04
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 08:04:22+00'
+  capture_id: 332301
+  wayback_url: https://web.archive.org/web/20221005080422id_/https://magic.wizards.com/en/articles/archive/event-coverage/assault-mirrodin-puzzles-2010-09-04
+  sha256: e32d6be39056218dc05cbf60e45554be33d6b9762ce7b4f285f7d99e8d4ca378
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c6p6p655
